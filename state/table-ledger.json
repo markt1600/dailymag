@@ -2729,9 +2729,39 @@
       "status": "OPEN",
       "checked": "No. 176 build",
       "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Revolver",
+      "key": "Revolver",
+      "runs": [
+        177
+      ],
+      "status": "OPEN",
+      "checked": "No. 177 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "SAUS",
+      "key": "SAUS",
+      "runs": [
+        177
+      ],
+      "status": "OPEN",
+      "checked": "No. 177 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Watcha Matcha",
+      "key": "Watcha Matcha",
+      "runs": [
+        177
+      ],
+      "status": "OPEN",
+      "checked": "No. 177 build",
+      "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 177,
+  "barred_for_issue": 178,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -2874,8 +2904,6 @@
     "Mala Mia",
     "Soi Stories",
     "Casa Vostra",
-    "Lobang",
-    "That Place",
     "British Hainan",
     "Stamford Social",
     "MUTED Gelato",
@@ -2891,6 +2919,9 @@
     "Roasting Plant Coffee",
     "Hawkers’ Street",
     "Makkee Dessert",
-    "Chock Full Of Beans"
+    "Chock Full Of Beans",
+    "Revolver",
+    "SAUS",
+    "Watcha Matcha"
   ]
 }

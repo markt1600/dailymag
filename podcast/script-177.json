@@ -1,0 +1,796 @@
+{
+ "show": "The Meridian Briefing",
+ "issue": 177,
+ "date": "Sunday 29 November 2026",
+ "title": "The Shape Outlasts the Thing",
+ "hosts": {
+  "A": "CLAIRE",
+  "B": "THEO"
+ },
+ "turns": [
+  {
+   "s": "A",
+   "t": "Good morning, Singapore — it's Sunday, the twenty-ninth of November. This is The Meridian Briefing."
+  },
+  {
+   "s": "B",
+   "t": "Twelve desks. One world. Twenty minutes — let's go."
+  },
+  {
+   "s": "A",
+   "t": "Weekend edition. The Blue Mountains, about an hour's drive from Western Sydney's new airport."
+  },
+  {
+   "s": "B",
+   "t": "[excited] Contract bridge — a six-thousand-two-hundred-US-dollar card-dealing machine, and a world champion suspended for five months."
+  },
+  {
+   "s": "A",
+   "t": "And in China, pupils who can't bring phones to school are buying phones made of paper."
+  },
+  {
+   "s": "B",
+   "t": "[laughs] Paper phones. I have so many questions."
+  },
+  {
+   "s": "A",
+   "t": "Hold them. We start with the world, then the money."
+  },
+  {
+   "s": "B",
+   "t": "Right. Islamabad, Friday."
+  },
+  {
+   "s": "A",
+   "t": "Foreign and defence ministers from Saudi Arabia, Türkiye and Pakistan met there on the twenty-seventh. Turkey's foreign minister, Hakan Fidan, told reporters they'd agreed in principle to give their pact a joint military command."
+  },
+  {
+   "s": "B",
+   "t": "This is the Mecca pact. Signed in August."
+  },
+  {
+   "s": "A",
+   "t": "Signed in Mecca on the seventh of August, in force since the fourteenth of November. An armed attack on one counts as an attack on all."
+  },
+  {
+   "s": "B",
+   "t": "So — a nuclear-armed Pakistan, the Gulf's biggest oil producer, and NATO's second-largest army."
+  },
+  {
+   "s": "A",
+   "t": "That's the line-up. And until now it had a promise on paper and no shared machinery."
+  },
+  {
+   "s": "B",
+   "t": "[curious] But here's the bit I liked. The written statement doesn't mention the command."
+  },
+  {
+   "s": "A",
+   "t": "Not a word. It talks about collective defence, a secretariat in Saudi Arabia, and condemns Houthi attacks on the kingdom. The command comes only from Fidan's remarks."
+  },
+  {
+   "s": "B",
+   "t": "So it's spoken, not written."
+  },
+  {
+   "s": "A",
+   "t": "Exactly. And the two capitals told it differently. Turkish state television sold the architecture. Saudi-sourced coverage sold the protection and never mentioned a command."
+  },
+  {
+   "s": "B",
+   "t": "And Doha?"
+  },
+  {
+   "s": "A",
+   "t": "Al Jazeera's Arabic site read it as a deterrent built fast, with Israel in mind. One analyst called the October activation \"a firm message to Israel\"."
+  },
+  {
+   "s": "B",
+   "t": "[skeptical] And the sceptics say it's all paper."
+  },
+  {
+   "s": "A",
+   "t": "Kabir Taneja at the Observer Research Foundation called joint operations \"Hollywood fiction\". Two researchers at Tel Aviv's INSS say the partners can agree on mutual defence \"and still be divided on almost every important question\"."
+  },
+  {
+   "s": "B",
+   "t": "Dinner-party fact, though."
+  },
+  {
+   "s": "A",
+   "t": "No member can leave for its first ten years. It runs to at least November twenty thirty-six."
+  },
+  {
+   "s": "B",
+   "t": "[wry] A ten-year minimum contract. Like a phone plan."
+  },
+  {
+   "s": "A",
+   "t": "Page four, Canada. The Supreme Court upheld Quebec's Bill twenty-one on Friday — the law that bars teachers, police and judges from wearing religious symbols at work."
+  },
+  {
+   "s": "B",
+   "t": "Hijabs, turbans, kippahs."
+  },
+  {
+   "s": "A",
+   "t": "Six of seven judges said Quebec validly used the override clause — section thirty-three — which lets a legislature set aside some rights for five years at a time."
+  },
+  {
+   "s": "B",
+   "t": "But the court split."
+  },
+  {
+   "s": "A",
+   "t": "Four ways. Seven judges, four sets of reasons. A four-to-three majority says lower courts may still declare a shielded law a breach of rights. A different four-to-three refused to do it here."
+  },
+  {
+   "s": "B",
+   "t": "[laughs] So the majority thinks you can say it, and the majority won't say it."
+  },
+  {
+   "s": "A",
+   "t": "That's roughly it. Alberta's premier called it a win for provincial rights. Manitoba's called the law legislative racism."
+  },
+  {
+   "s": "B",
+   "t": "And one piece fell?"
+  },
+  {
+   "s": "A",
+   "t": "The rule on uncovered faces can't apply to members of Quebec's own National Assembly."
+  },
+  {
+   "s": "B",
+   "t": "Now, home. The money block."
+  },
+  {
+   "s": "A",
+   "t": "The Ministry of Manpower said on Friday the median full-time worker earned six thousand and twenty-one dollars a month this year. First time over six thousand."
+  },
+  {
+   "s": "B",
+   "t": "Champagne?"
+  },
+  {
+   "s": "A",
+   "t": "[deadpan] Not quite. After inflation, the rise was two point two per cent — about half last year's four point one."
+  },
+  {
+   "s": "B",
+   "t": "And further down the ladder?"
+  },
+  {
+   "s": "A",
+   "t": "At the twentieth percentile, a real gain of one point three per cent. Unemployment in non-professional jobs rose from two point eight to three point five per cent. And retrenchments among people in their fifties went from two point four to three point six per thousand."
+  },
+  {
+   "s": "B",
+   "t": "That's half again."
+  },
+  {
+   "s": "A",
+   "t": "Fifty per cent up. And note — the median counts employer CPF, and only citizens and PRs."
+  },
+  {
+   "s": "B",
+   "t": "Which HardwareZone asked about in the first minute. \"Including CPF and bonus?\""
+  },
+  {
+   "s": "A",
+   "t": "Yes to CPF. The sceptic is OCBC's Selena Ling, who wrote the day before that the risk isn't mass unemployment but an uneven spread of the gains. Six per cent growth, a one point three per cent raise at the bottom."
+  },
+  {
+   "s": "B",
+   "t": "[thoughtful] A K-shaped boom."
+  },
+  {
+   "s": "A",
+   "t": "Her phrase. Now the Macro Desk. The Federal Reserve went quiet at midnight New York time on Friday."
+  },
+  {
+   "s": "B",
+   "t": "Quiet meaning?"
+  },
+  {
+   "s": "A",
+   "t": "The blackout. No public view on rates before the meeting on the eighth and ninth of December. So Friday's November jobs report is the last big number they see. Economists expect ninety thousand jobs."
+  },
+  {
+   "s": "B",
+   "t": "And inflation?"
+  },
+  {
+   "s": "A",
+   "t": "November's prices come out on the tenth. The day after the decision."
+  },
+  {
+   "s": "B",
+   "t": "[laughs] They decide, then they check."
+  },
+  {
+   "s": "A",
+   "t": "That's the calendar. The week behind was split. The S and P five hundred up five point six per cent to seven thousand two hundred and ninety-seven, the Nasdaq's best week since April. Bonds didn't join in — the two-year yield up to four point six nine, the ten-year at four point nine four."
+  },
+  {
+   "s": "B",
+   "t": "And the real yield — the one the desk watches."
+  },
+  {
+   "s": "A",
+   "t": "Two point seven nine. In the top fifth of its one-year range. The junk-bond spread at a one-year high. The regime stands: dearer money, not a recession. Held since issue one sixty-two."
+  },
+  {
+   "s": "B",
+   "t": "The Four, then."
+  },
+  {
+   "s": "A",
+   "t": "VWRA's net asset value was a hundred and eighty-one dollars ten on the twenty-seventh, up four point seven per cent on the week. The lean, unchanged: lower into the ninth of December. A NAV above a hundred and eighty-four on the fourth proves it wrong."
+  },
+  {
+   "s": "B",
+   "t": "PIMCO Income?"
+  },
+  {
+   "s": "A",
+   "t": "Singapore-hedged class up nought point seven six per cent on the week, yielding six point eight six. And a settled question. Singapore's overnight rate, SORA, was one point four six per cent against America's three point nine five."
+  },
+  {
+   "s": "B",
+   "t": "[curious] So the hedge costs —"
+  },
+  {
+   "s": "A",
+   "t": "About two point three to two point five points a year. That's the gap between the two classes."
+  },
+  {
+   "s": "B",
+   "t": "Gold?"
+  },
+  {
+   "s": "A",
+   "t": "Three thousand six hundred and fifty-four dollars, up three point two five per cent on the week. Lean: lower. Bitcoin, fifty-nine thousand nine hundred and thirty-six, up one point nine per cent — while spot bitcoin funds lost one point six four billion dollars."
+  },
+  {
+   "s": "B",
+   "t": "Wait — the funds bled and the price rose?"
+  },
+  {
+   "s": "A",
+   "t": "Fifth straight week of withdrawals. About six billion since late October. And still the coin went up on the week."
+  },
+  {
+   "s": "B",
+   "t": "[thoughtful] So the selling is steady, not a stampede."
+  },
+  {
+   "s": "A",
+   "t": "That's the desk's read. And the longer record is sobering — bitcoin's half its September twenty twenty-five month-end price."
+  },
+  {
+   "s": "B",
+   "t": "The sceptic?"
+  },
+  {
+   "s": "A",
+   "t": "Richard Roberts, a former Fed economist, says hold. Mortgage rates at seven point two eight, inflation expectations down, oil off about a fifth in November. \"Holding is not doing nothing.\" He also says he expects to lose the argument."
+  },
+  {
+   "s": "B",
+   "t": "[chuckles] Honest man. Explanation, not advice."
+  },
+  {
+   "s": "A",
+   "t": "Always. Technology. Bloomberg found one of Nvidia's newest AI server racks pledged as loan security in Shanghai."
+  },
+  {
+   "s": "B",
+   "t": "Pledged — like a pawn shop?"
+  },
+  {
+   "s": "A",
+   "t": "As collateral for a ninety-six-million-yuan bank loan. Identified by serial number. It's a GB three hundred rack — seventy-two of Nvidia's top chips in a cabinet the size of a fridge."
+  },
+  {
+   "s": "B",
+   "t": "Which can't go to China without a licence."
+  },
+  {
+   "s": "A",
+   "t": "Right. And the site is tied to Megaspeed — the Singapore cloud firm the US blacklisted on the twenty-fifth. The blacklist lists Beach Road and Ocean Financial Centre addresses."
+  },
+  {
+   "s": "B",
+   "t": "[gasps] How did they find it?"
+  },
+  {
+   "s": "A",
+   "t": "Partly through Gigabyte's public warranty website. Type in the serial, it tells you what the machine is."
+  },
+  {
+   "s": "B",
+   "t": "[laughs] Undone by a warranty check."
+  },
+  {
+   "s": "A",
+   "t": "But — Bloomberg itself says it has no evidence Megaspeed diverted it. One rack proves a rack arrived. Not the scale."
+  },
+  {
+   "s": "B",
+   "t": "The Home Lab is a scary one."
+  },
+  {
+   "s": "A",
+   "t": "Malspark found five AI models on Hugging Face built to infect the Windows computers of people who ran them. They hid the trick in the chat template — the little script that formats your conversation."
+  },
+  {
+   "s": "B",
+   "t": "So the model starts its answer with a command."
+  },
+  {
+   "s": "A",
+   "t": "And coaxes you, or your AI agent, into running it. One trap fired only if you typed the words \"What is\"."
+  },
+  {
+   "s": "B",
+   "t": "[whispers] That's genuinely creepy."
+  },
+  {
+   "s": "A",
+   "t": "Malspark counted two thousand four hundred and twenty-eight downloads. Hugging Face has disabled all five."
+  },
+  {
+   "s": "B",
+   "t": "But downloads aren't victims."
+  },
+  {
+   "s": "A",
+   "t": "That's the Hacker News sceptic. One machine can reload a model hundreds of times. And running a model is safe on its own — it's dangerous when an agent is allowed to execute what it says."
+  },
+  {
+   "s": "B",
+   "t": "The Kit, briefly?"
+  },
+  {
+   "s": "A",
+   "t": "A Kodak licensee sells a thirty-five-dollar key-ring tracker that works with both Apple's and Google's networks — with a small colour E Ink screen showing your photos. Sold in blind boxes."
+  },
+  {
+   "s": "B",
+   "t": "[laughs] Labubu logic for a luggage tag."
+  },
+  {
+   "s": "A",
+   "t": "One in sixty-four is a secret silver edition. The sceptic: it's a worse tracker than an AirTag, and the photo changes at most once a day."
+  },
+  {
+   "s": "B",
+   "t": "And the Atelier — the jars I keep hearing about."
+  },
+  {
+   "s": "A",
+   "t": "Thermal food jars. Delivered at last. Singapore's food agency says hot food should stay above sixty degrees."
+  },
+  {
+   "s": "B",
+   "t": "And?"
+  },
+  {
+   "s": "A",
+   "t": "The makers' own six-hour tests say a two-hundred-to-three-hundred-millilitre jar ends at forty-nine to fifty-eight degrees. The four-hundred-to-five-hundred jars clear it."
+  },
+  {
+   "s": "B",
+   "t": "[gasps] So the small, cute school jar is the wrong jar."
+  },
+  {
+   "s": "A",
+   "t": "Size beats the badge. A Muji jar at one thousand nine hundred and ninety yen measured sixty-six point six, level with a Thermos at three thousand."
+  },
+  {
+   "s": "B",
+   "t": "And cold food?"
+  },
+  {
+   "s": "A",
+   "t": "In a thirty-degree room, every top-twenty jar failed to keep cold food under five degrees for six hours."
+  },
+  {
+   "s": "B",
+   "t": "[sighs] Of course it did. Singapore."
+  },
+  {
+   "s": "A",
+   "t": "Best upgrade is free: fill it with boiling water for five minutes before you pack it."
+  },
+  {
+   "s": "B",
+   "t": "Right — take my hand. We're going down the rabbit hole."
+  },
+  {
+   "s": "A",
+   "t": "[sighs] Every week."
+  },
+  {
+   "s": "B",
+   "t": "Contract bridge! Four players, two fixed partnerships, and an auction before you play."
+  },
+  {
+   "s": "A",
+   "t": "Explain the auction. Lay listener."
+  },
+  {
+   "s": "B",
+   "t": "You bid in turn to set the contract — how many of the thirteen tricks your side promises, and which suit is trumps. And you can't see your partner's cards, so the bidding is a coded conversation. Each call can only say what it's agreed to mean."
+  },
+  {
+   "s": "A",
+   "t": "A language, literally."
+  },
+  {
+   "s": "B",
+   "t": "Literally. And clubs play duplicate — every deal is played at several tables, so you're scored against everyone who held exactly your cards. The luck drops out."
+  },
+  {
+   "s": "A",
+   "t": "And today?"
+  },
+  {
+   "s": "B",
+   "t": "Today, the American Contract Bridge League is teaching it to strangers in one afternoon in San Diego. Twenty-five US dollars, textbook included."
+  },
+  {
+   "s": "A",
+   "t": "The catch is the age."
+  },
+  {
+   "s": "B",
+   "t": "[sighs] The average member is seventy-four point seven. Membership fell six point six per cent last year. But Stirling researchers say lots of players learn young, drop out for work and kids, and come back after retirement."
+  },
+  {
+   "s": "A",
+   "t": "\"My grandma plays that.\""
+  },
+  {
+   "s": "B",
+   "t": "[laughs] The number one thing young players hear, apparently. Now the gear — and this is the good bit for a buy-once listener."
+  },
+  {
+   "s": "A",
+   "t": "Go."
+  },
+  {
+   "s": "B",
+   "t": "At home you need almost nothing. Four plastic bidding boxes are about forty-three US dollars. Plastic cards outlast dozens of paper packs. But clubs buy dealing machines. The Dealer Four is six thousand two hundred dollars — deals a deck in five and a half seconds, and reads Braille cards."
+  },
+  {
+   "s": "A",
+   "t": "And the people?"
+  },
+  {
+   "s": "B",
+   "t": "That's the real money. One professional's posted rate is twelve hundred dollars a day at national events. Stirling found a top sponsor may pay up to two hundred and fifty thousand for a team at one championship."
+  },
+  {
+   "s": "A",
+   "t": "[wry] For ten days of cards."
+  },
+  {
+   "s": "B",
+   "t": "And the machines — this is my favourite. Go fell to computers. The cryptic crossword fell. Bridge hasn't, fully."
+  },
+  {
+   "s": "A",
+   "t": "NukkAI."
+  },
+  {
+   "s": "B",
+   "t": "In twenty twenty-two its program beat eight champions — but only as declarer, in no-trump contracts set in advance. And a bot-builder says the company stopped the project. Bidding is the wall."
+  },
+  {
+   "s": "A",
+   "t": "Then the cheats."
+  },
+  {
+   "s": "B",
+   "t": "[drawn out] Ohh, the cheats. In October Italy suspended the world champion Norberto Bocchi for five months. A camera caught him hinting a spade finesse. The microphone picked up the word \"queen\"."
+  },
+  {
+   "s": "A",
+   "t": "And the famous ones?"
+  },
+  {
+   "s": "B",
+   "t": "Twenty fifteen. A Dutch player noticed Fantoni and Nunes placed a card vertically to show a high honour. But a sports court later cleared them on the standard of proof."
+  },
+  {
+   "s": "A",
+   "t": "And online?"
+  },
+  {
+   "s": "B",
+   "t": "The American league screens players statistically. Thirty-one thousand screened, one thousand four hundred and sixty-two charged or warned. But two writers on BridgeWinners took one case apart — a hundred and thirty hands out of nearly twenty thousand. Guilty until proven innocent, they said."
+  },
+  {
+   "s": "A",
+   "t": "And Singapore?"
+  },
+  {
+   "s": "B",
+   "t": "[warmly] This is the lovely part. Geylang West and Kampong Ubi community clubs run duplicate for free. A guest at the Tanglin Club pays twenty-eight dollars for the same boards. And Singapore made bridge legally a sport in January."
+  },
+  {
+   "s": "A",
+   "t": "Free tables in Geylang. I'm almost tempted."
+  },
+  {
+   "s": "B",
+   "t": "Almost?"
+  },
+  {
+   "s": "A",
+   "t": "Moving on. Screen and Sound. Disney's animated Hexed, which cost more than two hundred million dollars, is trailing Focker-in-Law over Thanksgiving."
+  },
+  {
+   "s": "B",
+   "t": "And both trail the Hunger Games prequel."
+  },
+  {
+   "s": "A",
+   "t": "On Black Friday, the prequel's second week out-earned both newcomers combined. Actuals land Monday; this issue calls Hexed at thirty-one to thirty-five million for five days."
+  },
+  {
+   "s": "B",
+   "t": "The Good Life?"
+  },
+  {
+   "s": "A",
+   "t": "London's Anoma made its second watch, the A two — a steel case twisted like a Möbius strip. Two thousand four hundred pounds before tax. Orders close the third of December."
+  },
+  {
+   "s": "B",
+   "t": "[amused] And the hands?"
+  },
+  {
+   "s": "A",
+   "t": "Modelled on Brancusi's Bird in Space. At ten past ten they make the bird."
+  },
+  {
+   "s": "B",
+   "t": "The Family Desk — two big ones."
+  },
+  {
+   "s": "A",
+   "t": "The Ministry of Health is consulting, until six pm on the eighth of December, on rules that would let a child of thirteen or over get counselling without a parent's consent, when that consent can't be obtained and a professional judges it's in her interest."
+  },
+  {
+   "s": "B",
+   "t": "Diagnosis? Medication?"
+  },
+  {
+   "s": "A",
+   "t": "Still need a parent. Under-thirteens still need a parent even for screening."
+  },
+  {
+   "s": "B",
+   "t": "And the doubt?"
+  },
+  {
+   "s": "A",
+   "t": "The ministry told Parliament it doesn't track how often consent is the barrier. The charities asked for fourteen in twenty twenty-three. The draft says thirteen, without saying why."
+  },
+  {
+   "s": "B",
+   "t": "And the bedtime study."
+  },
+  {
+   "s": "A",
+   "t": "Otago put cameras in the bedrooms of seventy-five children aged eleven to fourteen. After a bad day, they used screens more in bed, and fell asleep later."
+  },
+  {
+   "s": "B",
+   "t": "[curious] But before bed?"
+  },
+  {
+   "s": "A",
+   "t": "Screens before bed showed no link to mood. It's the bed, not the evening. General guidance, not medical advice."
+  },
+  {
+   "s": "B",
+   "t": "Fitness — this one's for the lunchtime gym crowd."
+  },
+  {
+   "s": "A",
+   "t": "NUS found an hour of hard cycling made fit young men less willing to take on more effort, physical or mental. But their attention held up."
+  },
+  {
+   "s": "B",
+   "t": "So you can still do the work —"
+  },
+  {
+   "s": "A",
+   "t": "You'll just want to less. Put the dull work after the hard session. The sceptic: only young men were tested, and two small studies can't rule out small effects either way."
+  },
+  {
+   "s": "B",
+   "t": "Travel — and the Blue Mountains."
+  },
+  {
+   "s": "A",
+   "t": "Western Sydney's new airport, served by Singapore Airlines since the twenty-third, sits about sixty-five kilometres from Katoomba. Roughly an hour's drive."
+  },
+  {
+   "s": "B",
+   "t": "[excited] And Scenic World's railway runs down the cliff at fifty-two degrees."
+  },
+  {
+   "s": "A",
+   "t": "A one-day pass from sixty-four Australian dollars. But summer is bushfire season. Jenolan Caves is closed until early twenty twenty-seven, and part of the National Pass is shut by rockfall."
+  },
+  {
+   "s": "B",
+   "t": "And the airport metro?"
+  },
+  {
+   "s": "A",
+   "t": "Not open. SBS says late twenty twenty-seven at the earliest."
+  },
+  {
+   "s": "B",
+   "t": "Also in Departures — ScootPlus for miles."
+  },
+  {
+   "s": "A",
+   "t": "From early twenty twenty-seven, KrisFlyer members can spend miles on ScootPlus. No rates yet. And on the nineteenth of November it was under three in every hundred seats Scoot flew out of Singapore."
+  },
+  {
+   "s": "B",
+   "t": "And Sapporo."
+  },
+  {
+   "s": "A",
+   "t": "SIA's non-stop restarts tomorrow, and for the first time runs through February — three a week. Abashiri's icebreaker now charges seven thousand yen, more than double twenty seventeen's fare."
+  },
+  {
+   "s": "B",
+   "t": "The Diary. Quick hits."
+  },
+  {
+   "s": "A",
+   "t": "Kingdom Hearts turns twenty-five in Roppongi from the fifth of February. General sale Thursday, eleven am Singapore time. Children one thousand eight hundred yen."
+  },
+  {
+   "s": "B",
+   "t": "And the Australian Open early bird —"
+  },
+  {
+   "s": "A",
+   "t": "Ends Monday, about ten am our time. Singapore Smash seats from twenty-eight dollars."
+  },
+  {
+   "s": "B",
+   "t": "[deadpan] And a lounge seat at the final for six hundred and eighty-eight."
+  },
+  {
+   "s": "A",
+   "t": "Twenty-four times the price, and no players named yet."
+  },
+  {
+   "s": "B",
+   "t": "And a correction, I hear."
+  },
+  {
+   "s": "A",
+   "t": "Yes. Issue one seventy-six said later Final Fantasy exhibition dates would go on sale on a date to be announced. They've been on sale since the twelfth of November. Our mistake."
+  },
+  {
+   "s": "B",
+   "t": "Now, the paper phones."
+  },
+  {
+   "s": "A",
+   "t": "Take it slowly."
+  },
+  {
+   "s": "B",
+   "t": "[thoughtful] In the stationery shops beside China's primary schools this month, the bestseller costs one yuan. About eighteen Singapore cents. It's a strip of card, folded like a concertina, shaped like a phone."
+  },
+  {
+   "s": "A",
+   "t": "With a clock on it."
+  },
+  {
+   "s": "B",
+   "t": "A printed clock, stopped at thirteen fifty-seven. The app's tabs across the top. And each panel is a screen from a short drama — those one-minute vertical soaps six hundred and sixty-four million Chinese watched last year."
+  },
+  {
+   "s": "A",
+   "t": "Why paper?"
+  },
+  {
+   "s": "B",
+   "t": "Because the phone was banned. China told schools in twenty twenty-one that pupils shouldn't bring phones in. Cities have since made it law. The phone left the classroom. [pause] What it carried didn't."
+  },
+  {
+   "s": "A",
+   "t": "And now it's a legal problem."
+  },
+  {
+   "s": "B",
+   "t": "In China, a thing printed and sold to read is a publication, and needs a book number — which brings a publisher and a censor. These have none. The packets call them toys."
+  },
+  {
+   "s": "A",
+   "t": "And the toy people?"
+  },
+  {
+   "s": "B",
+   "t": "[chuckles] The man who drafted the new toy standard told state radio it's \"strictly speaking, not a toy\". So it sits in the seam between two regulators. The seam is the business."
+  },
+  {
+   "s": "A",
+   "t": "And the history."
+  },
+  {
+   "s": "B",
+   "t": "This is the bit I love. In nineteen fifty-one, Shanghai had more than three thousand five hundred rental stalls lending little picture-books to children. The new government didn't just ban them. It swapped them — commissioned new titles and exchanged them for the old ones, more than a million volumes."
+  },
+  {
+   "s": "A",
+   "t": "Supply, not just a ban."
+  },
+  {
+   "s": "B",
+   "t": "And Britain did it with price. In eighteen ninety-three, Alfred Harmsworth undercut the penny dreadful with a halfpenny paper. America did it with a label — the nineteen fifty-four comics code."
+  },
+  {
+   "s": "A",
+   "t": "And the sceptic?"
+  },
+  {
+   "s": "B",
+   "t": "An industry newsletter says it's old piracy with new content. And one paper says the booklets aren't widely popular yet. A hashtag isn't a readership."
+  },
+  {
+   "s": "A",
+   "t": "What does the desk think happens?"
+  },
+  {
+   "s": "B",
+   "t": "[thoughtful] Enforcement first. Maybe, later, a licensed version with a book number. But the deeper point is the form. A ban removed the device and left the grammar. Children rebuilt the phone in card, down to the clock."
+  },
+  {
+   "s": "A",
+   "t": "Orwell's line is on the contents page."
+  },
+  {
+   "s": "B",
+   "t": "[warmly] The worst books are often the most important, because they're the ones read earliest in life. The one-yuan phone is somebody's first book."
+  },
+  {
+   "s": "A",
+   "t": "And one more page this Sunday — the book's report on itself."
+  },
+  {
+   "s": "B",
+   "t": "The Week in Review."
+  },
+  {
+   "s": "A",
+   "t": "No rules broken for a second week. But the list of things printed as unconfirmed rose from forty-four to a hundred and sixty-eight. The book is asking itself to settle more of them."
+  },
+  {
+   "s": "B",
+   "t": "[chuckles] Homework for us."
+  },
+  {
+   "s": "A",
+   "t": "That's the Briefing. The full book is on your dashboard — thirty pages, footnotes and all."
+  },
+  {
+   "s": "B",
+   "t": "Read the footnotes. See you tomorrow, Singapore."
+  }
+ ]
+}

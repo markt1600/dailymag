@@ -297,3 +297,6 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Hawkers’ Street | Hawkers’ Street | 176 | OPEN | No. 176 build | opening run — record the peg here |
 | Makkee Dessert | Makkee Dessert | 176 | OPEN | No. 176 build | opening run — record the peg here |
 | Chock Full Of Beans | Chock Full Of Beans | 176 | OPEN | No. 176 build | opening run — record the peg here |
+| Revolver | Revolver | 177 | OPEN | No. 177 build | opening run — record the peg here |
+| SAUS | SAUS | 177 | OPEN | No. 177 build | opening run — record the peg here |
+| Watcha Matcha | Watcha Matcha | 177 | OPEN | No. 177 build | opening run — record the peg here |

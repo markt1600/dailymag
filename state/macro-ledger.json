@@ -1521,6 +1521,10 @@
     {
      "date": "2026-11-24",
      "value": 4.63
+    },
+    {
+     "date": "2026-11-25",
+     "value": 4.61
     }
    ],
    "name": "US 2-year Treasury yield",
@@ -3051,6 +3055,10 @@
     {
      "date": "2026-11-24",
      "value": 4.91
+    },
+    {
+     "date": "2026-11-25",
+     "value": 4.85
     }
    ],
    "name": "US 10-year Treasury yield",
@@ -4581,6 +4589,10 @@
     {
      "date": "2026-11-24",
      "value": 2.79
+    },
+    {
+     "date": "2026-11-25",
+     "value": 2.73
     }
    ],
    "name": "US 10-year real yield (TIPS)",
@@ -6115,6 +6127,10 @@
     {
      "date": "2026-11-25",
      "value": 2.12
+    },
+    {
+     "date": "2026-11-27",
+     "value": 2.15
     }
    ],
    "name": "US 10-year breakeven inflation",
@@ -7649,6 +7665,10 @@
     {
      "date": "2026-11-25",
      "value": 0.24
+    },
+    {
+     "date": "2026-11-27",
+     "value": 0.25
     }
    ],
    "name": "US 10-year minus 2-year",
@@ -9497,6 +9517,10 @@
     {
      "date": "2026-11-18",
      "value": 6.741
+    },
+    {
+     "date": "2026-11-25",
+     "value": 6.732
     }
    ],
    "name": "Federal Reserve balance sheet",
@@ -11357,6 +11381,10 @@
     {
      "date": "2026-11-18",
      "value": 916.6
+    },
+    {
+     "date": "2026-11-25",
+     "value": 902.0
     }
    ],
    "name": "US Treasury General Account",
@@ -19803,10 +19831,6 @@
   "claims": {
    "readings": [
     {
-     "date": "2025-05-17",
-     "value": 225.0
-    },
-    {
      "date": "2025-05-24",
      "value": 236.0
     },
@@ -21942,9 +21966,8 @@
     },
     {
      "date": "2026-11-18",
-     "value": 55.844,
-     "source": "ICI estimated combined mutual fund and ETF flows, released 25 Nov 2026, week to 18 Nov: equity 55,844m (domestic 38,230m, world 17,614m); read at source",
-     "issue": 174
+     "value": 55.84,
+     "source": "ICI combined flows, released 25 Nov 2026, week to 18 Nov, re-read 28 Nov: equity 55,844m; no newer release (next expected Wed 2 Dec, unconfirmed)"
     }
    ],
    "name": "US equity fund and ETF flows, latest week",
@@ -21988,9 +22011,8 @@
     },
     {
      "date": "2026-11-18",
-     "value": -5.115,
-     "source": "ICI estimated combined flows, released 25 Nov 2026, week to 18 Nov: taxable bond -4,676m, municipal -439m (total -5,115m, desk sum); read at source",
-     "issue": 174
+     "value": -5.12,
+     "source": "ICI combined flows, released 25 Nov, week to 18 Nov, re-read 28 Nov: bond -5,115m; next release expected 2 Dec"
     }
    ],
    "name": "US bond fund and ETF flows, latest week",
@@ -22005,7 +22027,7 @@
     {
      "date": "2026-09-30",
      "value": 61.0,
-     "source": "World Gold Council, Central Bank Gold Statistics: September 2026 (Marissa Salim, 4 Nov; reported YTD 228t); GDT Q3 2026 (3 Nov): Q3 321.2t, YTD 675t incl. unreported; October stats not yet published; re-read 22 Nov SGT"
+     "source": "World Gold Council Central Bank Gold Statistics September 2026 (Marissa Salim, 4 Nov) remains latest: re-read Gold Focus listing 28 Nov, no October edition; data hub 'as of 30 September'; 61t, highest month of 2026, YTD 228t (-7%)"
     }
    ],
    "name": "Central-bank net gold purchases, latest month",
@@ -22038,6 +22060,11 @@
      "date": "2026-11-20",
      "value": -1.79,
      "source": "The Block, 23 Nov 2026, SoSoValue data: spot bitcoin ETFs about -US$1.79bn net in the week to 20 Nov (IBIT -1.37bn), total net assets $71.35bn; read at source (supersedes crypto.news/Farside -1.25bn)"
+    },
+    {
+     "date": "2026-11-27",
+     "value": -1.64,
+     "source": "Farside Investors data as reported by NewsBTC (TradingView) and Coin-Turk (Dr Levent Kurt, 28 Nov 14:23), read at source: US spot bitcoin ETFs -569.7m Mon, -231.4m Tue, -453.0m Wed, closed Thu, -389.0m Fri = -1,643.1m (IBIT -1,341.5m); EconoTimes (Miriam Hart, 28 Nov) confirms ~-1.64bn; eight straight outflow sessions -3.44bn; SoSoValue refused the sandbox (Cloudflare 403)"
     }
    ],
    "name": "US spot bitcoin ETF net flows, latest week",
@@ -25519,6 +25546,11 @@
      "value": 2.713,
      "source": "Japan Ministry of Finance jgbcme.csv, 10-year 2.713 on 25 Nov 2026 (2.781 on 24 Nov; 2-year 1.731; 10-year peak 3.111 on 7 Oct per jgbcme_all); 26 Nov not yet posted; read at source 26 Nov 21:10 UTC",
      "issue": 175
+    },
+    {
+     "date": "2026-11-26",
+     "value": 2.704,
+     "source": "Japan Ministry of Finance jgbcme.csv, 10-year 2.704 on 26 Nov 2026 (2.713 on 25 Nov; 2.838 on 20 Nov); 27 Nov not yet posted; read at source 28 Nov"
     }
    ],
    "name": "Japan 10-year government bond yield",
@@ -25600,6 +25632,11 @@
      "value": 178.42,
      "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page, NAV US$178.42 at close 26 Nov 2026 (+0.85, +0.48%); LSE GBP 138.20 on 27 Nov (+1.02%); 27 Nov NAV not posted; portfolio data still 31 Oct; read at source 27 Nov ~21:10 UTC",
      "issue": 176
+    },
+    {
+     "date": "2026-11-27",
+     "value": 181.1,
+     "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), NAV US$181.10 at close 27 Nov 2026 (+2.68, +1.50%); 20 Nov NAV 172.97, week +4.70%; portfolio data still 31 Oct; read at source 28 Nov"
     }
    ],
    "name": "VWRA, Vanguard FTSE All-World UCITS ETF, NAV",
@@ -25661,6 +25698,11 @@
      "value": 0.7639,
      "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), re-read 27 Nov ~21:15 UTC, unchanged from 26 Nov read: 1w +0.7639, 1m +0.0262, 3m -2.8049, YTD -3.44, 1y -3.3162, 12m div yield 6.86; ex-div 25 Nov 0.046157; undated, no price",
      "issue": 176
+    },
+    {
+     "date": "2026-11-28",
+     "value": 0.7639,
+     "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), re-read 28 Nov, unchanged: 1w +0.7639, 1m +0.0262, 3m -2.8049, YTD -3.44, 12m div yield 6.86; undated, no price. MAS SORA 26 Nov 1.4628 (3m comp 1.3891) vs SOFR 3.95: hedge gap ~2.3-2.5pp"
     }
    ],
    "name": "PIMCO GIS Income Fund, SGD-hedged class, 1-week total return",
@@ -25733,10 +25775,6 @@
   },
   "btc": {
    "readings": [
-    {
-     "date": "2025-05-17",
-     "value": 106473.46
-    },
     {
      "date": "2025-05-18",
      "value": 105616.18
@@ -27968,6 +28006,10 @@
     {
      "date": "2026-11-26",
      "value": 60665.63
+    },
+    {
+     "date": "2026-11-27",
+     "value": 59935.67
     }
    ],
    "name": "Bitcoin, Coinbase",
@@ -28029,6 +28071,11 @@
      "value": 0.7751,
      "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), re-read 27 Nov ~21:15 UTC, unchanged from 26 Nov read: 1w +0.7751, 1m +0.1012, 3m -2.3538, YTD -1.5583, 1y -1.1621, 12m div yield 6.57; ex-div 25 Nov 0.0496; undated, no price; PIMCO SG product page renders no NAV (tried 27 Nov)",
      "issue": 176
+    },
+    {
+     "date": "2026-11-28",
+     "value": 0.7751,
+     "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), re-read 28 Nov, unchanged: 1w +0.7751, 1m +0.1012, 3m -2.3538, YTD -1.5583, 12m div yield 6.57; undated, no price"
     }
    ],
    "name": "PIMCO GIS Income Fund, USD class, 1-week total return",
@@ -28052,18 +28099,18 @@
    ]
   },
   {
-   "issue": 176,
-   "date": "2026-11-28",
+   "issue": 177,
+   "date": "2026-11-29",
    "regime": "A real-rate shock: the Federal Reserve tightening",
    "since": 162,
    "triggers": [
     "The 10-year real yield closes below 2.60 per cent (2.79 on 27 November)",
     "The Federal Reserve does not raise rates on 9 December",
-    "The high-yield credit spread closes above 4.0 points (3.77 on 26 November, a 1-year high, 0.23 short), which would make it a growth scare rather than a rate shock"
+    "The high-yield credit spread closes above 4.0 points (3.77 on 26 November), which would make it a growth scare rather than a rate shock"
    ]
   }
  ],
- "fetched": "2026-11-27T21:03:47Z",
+ "fetched": "2026-11-28T21:03:14Z",
  "fetch_errors": {},
  "holds": {
   "fwd_eps": {

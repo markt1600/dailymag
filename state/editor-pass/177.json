@@ -1,0 +1,262 @@
+{
+ "issue": 177,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Saudi Arabia, Türkiye and Pakistan agreed in principle to give their new mutual-defence pact a joint command, but their written statement leaves the command out, and sceptics think the alliance is still mostly paper.",
+   "weakest": "India’s S. Jaishankar, in September: “What has the Mecca pact done in response to that?”",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 3,
+   "says": "Canada’s Supreme Court let Quebec’s ban on religious symbols for public employees stand under the override clause, but a 4–3 majority said lower courts may still declare such laws a breach of rights.",
+   "weakest": "“4 reasons … with majorities of 6–1, 4–3 and 4–2 on different questions”",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 4,
+   "says": "Singapore’s median full-time pay passed S$6,000, but real growth halved and lower-paid, non-professional and older workers are falling behind.",
+   "weakest": "“yakunkia saw the other half: ‘car and condo showrooms packed every weekend.’”",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 4,
+   "says": "Going by makers’ own six-hour tests, a food jar’s size matters more than its brand for keeping a child’s lunch above Singapore’s 60°C safety line, and jars under about 380ml don’t make it.",
+   "weakest": "“No specialist workshop making vacuum food jars could be found.”",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "Bloomberg used a serial number to trace a restricted Nvidia GB300 rack, pledged as loan security in Shanghai, to a site linked to Megaspeed, the Singapore firm the US has just blacklisted.",
+   "weakest": "“Jensen Huang testifies to the Senate Banking Committee on 3 December.” (said again in the next paragraph)",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 8,
+   "desk": "The Home Lab",
+   "keep_reading": 3,
+   "says": "Five AI models on Hugging Face used their chat templates to trick users or agents into installing a Windows trojan, and a scan found no others among 3.27 million public models.",
+   "weakest": "“Hugging Face’s counters read 2,807 downloads across the five” (the subhead says 2,428)",
+   "verdict": "rework",
+   "reason": "The page gives two download totals and never says why they differ.",
+   "fixed": "Body now explains Malspark's 2,428 (27 Nov) against Hugging Face's rolling 2,807 (28 Nov); dek says 'at least 2,428'.",
+   "recheck": 4
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 3,
+   "says": "A Kodak licensee is selling a US$35 key-ring tracker with an E Ink photo screen that works on both Apple’s and Google’s networks, in blind boxes with a rare silver edition.",
+   "weakest": "“For a Singapore owner the networks are the point, not the shop.”",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 4,
+   "says": "London’s Anoma launched its £2,400 A2, a watch with a Möbius-twisted steel case built around a basic hand-wound movement, and the critics like it.",
+   "weakest": "“London’s Anoma has the critics on side.”",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 3,
+   "says": "Disney’s costly animated Hexed is trailing Focker-in-Law over Thanksgiving, and both are behind the second weekend of Sunrise on the Reaping.",
+   "weakest": "“US$22.5m Black Friday for Sunrise on the Reaping … more than Focker-in-Law and Hexed combined”",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 5,
+   "says": "A Ministry of Health draft, open for comment until 8 December, would let children aged 13 and over get counselling and therapy without a parent’s consent in defined cases, while diagnoses and medication would still need a parent.",
+   "weakest": "“Held since No. 166, still open: SEAB’s page now gives Friday 18 December…”",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "An Otago camera study found that tweens use screens more in bed after a bad day, which delays their sleep, while screens before bed showed no link to mood, so the bed is where to draw the line.",
+   "weakest": "The Chatter box, which repeats the 2024 Otago advice already given in paragraph five",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "The Fed has gone quiet before its 9 December decision, so Friday’s jobs report is the last big data point; shares surged this week while bond yields rose.",
+   "weakest": "“The regime stands: dearer money, not a recession, is what moves prices, and has been since No. 162 (p15).”",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "US spot bitcoin funds lost money for a fifth week while share funds took money in, and the rest is a dashboard of other indicators.",
+   "weakest": "“Inside the Fund · Two-Thirds American, Estimates Still Rising” (a VWRA holdings box on a bitcoin page)",
+   "verdict": "rework",
+   "reason": "The page drifts from bitcoin funds into gold, VWRA weights and a repeat of the Fed call; stray footnote mid-sentence.",
+   "fixed": "Inside the Fund relabelled and tied to the share-fund inflows; gold paragraph opens as the slow-money contrast; stray marker moved. Gold, Inside the Fund and The Call are standing pieces of the Sunday Trend page (spec: Sunday theme includes central-bank gold; Inside the Fund and The Call are mandatory), so they stay.",
+   "recheck": 3
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Contract bridge is a bidding-and-play partnership game whose players are ageing and shrinking in number; America’s league is teaching it in an afternoon, and Singapore now counts it as a sport.",
+   "weakest": "“team events count IMPs, a scale that rises less than proportionately with the margin.”",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Serious bridge gear means dealing machines and scoring terminals for clubs, the real money goes on hiring professionals, and bots still cannot bid as well as experts.",
+   "weakest": "The Chatter box, which restates Bellicaud’s essay already quoted in the body",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Bridge catches cheats through video and statistics, as in Bocchi’s five-month suspension, and in Singapore you can start free at community clubs with a 90-day plan.",
+   "weakest": "“The minister was cooler: not ‘all sports equally’.”",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 4,
+   "says": "An NUS study found that an hour of hard cycling made fit young men less willing to take on further physical or mental effort, without hurting their attention.",
+   "weakest": "“though usable heart data covered only eight riders in the first study.”",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 20,
+   "desk": "The Travel Desk",
+   "keep_reading": 3,
+   "says": "KrisFlyer will let members book ScootPlus seats with miles from early 2027, but no rates are out and there are few such seats.",
+   "weakest": "“Another thought the headline photograph showed SIA’s new business class. ‘Behave!’ replied the author.”",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 21,
+   "desk": "The Travel Desk",
+   "keep_reading": 3,
+   "says": "SIA’s Sapporo non-stop restarts on 30 November and runs into February for the first time, while Hokkaido’s drift-ice trips and trains have new prices and schedules.",
+   "weakest": "“‘Geez. 2.3k SGD to fly to Japan,’ wrote a reader under last year’s schedule story”",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 22,
+   "desk": "The Travel Desk",
+   "keep_reading": 3,
+   "says": "Western Sydney’s new airport puts the Blue Mountains about an hour away, but summer brings fire closures, the metro isn’t running and some famous sights are shut.",
+   "weakest": "“TripAdvisor and Reddit threads could not be read for this page.”",
+   "verdict": "rework",
+   "reason": "The Chatter box is an access note, and the early-start advice appears repeatedly.",
+   "fixed": "Chatter replaced with the Sydney argument over the airport metro (SBS, Minns); body's duplicate metro quote and repeated opening-time advice cut; sceptic ending changed.",
+   "recheck": 3
+  },
+  {
+   "page": 23,
+   "desk": "The Travel Desk",
+   "keep_reading": 3,
+   "says": "A Blue Mountains family day centres on Scenic World’s steep railway and the Grand Canyon walk, best done as a two-night trip from Leura.",
+   "weakest": "The Sceptic box: “tracks close for fire danger and weather, the signature loop is part-shut by rockfall…”",
+   "verdict": "rework",
+   "reason": "The page repeats p22's closures, fire warnings and timing advice.",
+   "fixed": "Rockfall and fire repeats cut; a costing paragraph added; new Sceptic (the valley floor is free on foot).",
+   "recheck": 4
+  },
+  {
+   "page": 24,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "A booking calendar of events in Singapore and the region, led by the Kingdom Hearts exhibition’s general sale on 3 December and the Singapore Smash prices.",
+   "weakest": "“Ages: a twelve-year-old may attend the Kallang Countdown, and needs a birthday behind her for standing pens.”",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 25,
+   "desk": "The Diary",
+   "keep_reading": 2,
+   "says": "Three new or relaunched places to eat: a sauce-led hotel restaurant at Robertson Quay, Revolver with its founding chef back, and a matcha bar opening in Telok Ayer.",
+   "weakest": "“The Miramar opened in 1971; the room now serves Milo Dinosaur.”",
+   "verdict": "rework",
+   "reason": "No place has a price, review or verdict; hours contradiction; Milo Dinosaur repeated; stray tags.",
+   "fixed": "Page now leads with Revolver (prices, hours, record), SAUS second; hours contradiction fixed; repetition and tag labels cut. No reviews exist yet for any of the three: 'too new to call' is the honest verdict.",
+   "recheck": 3
+  },
+  {
+   "page": 26,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Chinese pupils barred from phones are buying one-yuan card booklets printed to look like phone screens showing short dramas, and because the booklets have no book number they are now under regulatory scrutiny.",
+   "weakest": "“A booklet runs to about thirty panels and several episodes.”",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 27,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "The booklets fall between toy and publication rules, and in 1951 Shanghai dealt with a similar picture-book panic by swapping in state-commissioned titles as well as banning the old ones.",
+   "weakest": "“Readers of No. 157 met the industry that makes those AI dramas; this is where its output ends up.”",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 28,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Britain answered the penny dreadful by undercutting it and America answered comics with a self-imposed code; China will likely enforce first, but the phone’s shape will outlast any one batch of content.",
+   "weakest": "“The week’s official traffic points to the first.”",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 29,
+   "desk": "The Reader’s Editor",
+   "keep_reading": 2,
+   "says": "The magazine’s own production log: no house rules broken, headline lengths, photo counts, build costs and a growing backlog of unconfirmed items.",
+   "weakest": "The Week in Numbers table, with its “Rules broken”, “Headline words” and “Build cost” columns",
+   "verdict": "rework",
+   "reason": "Reads as an internal production report; never says why it is in the book.",
+   "fixed": "Opening now says the page is the weekly report on the book that the reader asked for, and glosses the held-items ledger in plain words. The table's columns are mandated by the spec's Week in Review section.",
+   "recheck": 3
+  }
+ ]
+}

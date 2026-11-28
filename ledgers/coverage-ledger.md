@@ -3,6 +3,21 @@
 > Tracks DISCRETE / EVERGREEN subjects only (products, releases, awards, named events) to prevent re-covering the same thing without a new peg. NOT for developing situations (those stay in the Issue Log notes). **Working set = the last ~15 issues plus every standing ruling (CLOSED / SATURATED / STANDING); older concluded rows live in `ledgers/coverage-ledger-archive.md`** — both feed `state/coverage-ledger.json`, which is the complete dedup lookup. Move a row to the archive when it ages out un-ruled; a CLOSED/SATURATED row NEVER leaves this file. To reopen a CLOSED subject on a genuinely major new peg, UPDATE ITS ROW here (replace the ruling with the new peg) — the validate gate reads the current row.
 
 |Subject|Type|Last covered|Last peg covered|Status / next peg|
+|Mecca pact joint military command (Saudi Arabia, Türkiye, Pakistan)|Story|No. 177|Islamabad S-PDC 27 Nov: joint command and secretariat agreed "in principle" per Fidan; joint statement omits the command|Next peg = a named commander, HQ location, or the Türkiye meeting date|
+|Quebec Bill 21, Supreme Court of Canada ruling|Story|No. 177|27 Nov: upheld under s.33 (6-1); 4-3 lets lower courts declare breaches; MNA face-covering rule struck|Next peg = Quebec's s.33 renewal or a first lower-court declaration|
+|MOM Labour Force Advance Release 2026|Story|No. 177|27 Nov: median S$6,021, real +2.2%; P20 real +1.3%; non-PMET unemployment 3.5%|Next peg = full Labour Force report (late Jan 2027)|
+|Megaspeed / Nvidia GB300 rack in Shanghai|Story|No. 177|Bloomberg 27 Nov: GB300 NVL72 pledged for 96m-yuan loan (single-sourced); Entity List FR 2026-23999|Next peg = Huang Senate Banking 3 Dec; any entity listing of Shuoyao/Kezhan/Longjie|
+|Malspark poisoned GGUF models (Hugging Face)|Story|No. 177|27 Nov report: 5 repos, 2,428 downloads (HF 2,807 on 28 Nov), all disabled|Next peg = an HF scanning rule or llama.cpp trailing-data check|
+|Kodak SlideTag (RETO licensee)|Product|No. 177|launched late Nov, US$34.99 blind box, Find My + Find Hub, 1.54in colour E Ink|Next peg = Singapore listing or owner reviews|
+|Anoma A2|Product|No. 177|launched 26 Nov, £2,400 ex-VAT, orders to 3 Dec, delivery Apr 2027|Next peg = Phillips NY lot 79 result (5 Dec) or first deliveries|
+|Hexed / Focker-in-Law Thanksgiving|Story|No. 177|Black Friday: Focker $10.5m, Hexed ~$8m; THR 5-day projections $40.1m / ~$33.3m|Next peg = 5-day actuals (30 Nov); Hexed overseas|
+|MOH youth mental-health consent consultation|Story|No. 177|consultation 11 Nov to 6pm 8 Dec: therapy without parental consent from 13 in defined cases|Next peg = final guidelines|
+|Otago in-bed screens study (J Adolesc Health, Wickham et al.)|Study|No. 177|online 23 Nov: in-bed screens mediate 64.6% of mood-to-later-sleep link; single-sourced|Closed unless coverage or full text adds|
+|NUS exertion-and-motivation study (Sci Rep, Massar et al.)|Study|No. 177|23 Nov: hard cycling cuts willingness for effort, not attention|Closed unless replicated in older adults|
+|ScootPlus KrisFlyer awards|Story|No. 177|2027 programme notice: ScootPlus redeemable "from early 2027", no rates|Next peg = published rates/start date|
+|SIA Sapporo non-stop 2026/27 (SQ660/661)|Story|No. 177|restarts 30 Nov; daily to late Jan, 3 weekly in Feb (first February)|Next peg = fares re-read or schedule change|
+|Kingdom Hearts 25th Anniversary Exhibition, Mori Arts Center|Event|No. 177|5 Feb-4 Apr 2027; general sale 3 Dec 12:00 JST; child ¥1,800 advance|Next peg = sell-out status|
+|Singapore Smash 2027|Event|No. 177|18-28 Feb, OCBC Arena; S$28-688; general sale since 20 Nov|Next peg = player field|
 |Leather jackets (Atelier category)|Story|No. 176|Reader's Next-on-the-Bench chip offered in Nos. 174 and 175|Covered once at No. 176: hide/tannery/zip hierarchy; Schott 618 US$1,020, Aero Highwayman £875 ex-VAT, Himel Canuck US$2,950, Real McCoy's A-2 S$3,591; Sceptic Saint Laurent lamb US$5,600|
 |Final Fantasy 40th Anniversary Exhibition, Tokyo National Museum|Story|No. 176|opens 8 Jan 2027; phase-1 dated tickets on sale to 7 Jan|new marquee (Japan); first run|
 |Chingay 2027|Story|No. 176|ticket sales open 2 Dec 2026; parade 19-20 Feb, F1 Pit Building|new marquee (Singapore); first run|
