@@ -1,11 +1,11 @@
 # MACRO LEDGER
 
 The Macro Desk's memory. Rendered by `tools/macro_ledger.py` from `state/macro-ledger.json` — do not edit by hand.
-Last fetch: 2026-11-28T21:03:14Z.
+Last fetch: 2026-11-29T21:03:16Z.
 
 ## The Call
 
-**A real-rate shock: the Federal Reserve tightening** — held since No. 162, last stated No. 177 (2026-11-29).
+**A real-rate shock: the Federal Reserve tightening** — held since No. 162, last stated No. 178 (2026-11-30).
 
 What would change it:
 - The 10-year real yield closes below 2.60 per cent (2.79 on 27 November)
@@ -20,11 +20,11 @@ What would change it:
 
 | Key | Indicator | Latest | As of | 1 week | 4 weeks | 13 weeks | 1 year | Trend | Source |
 |---|---|---|---|---|---|---|---|---|---|
-| vwra | VWRA, Vanguard FTSE All-World UCITS ETF, NAV (US$) | 181.10 | 2026-11-27 | +8.13 | — | — | — | up 1 week running; 69% of its 1-year range | Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), NAV US$181.10 at close 27 Nov 2026 (+2.68, +1.50%); 20 Nov NAV 172.97, week +4.70%; portfolio data still 31 Oct; read at source 28 Nov |
-| pimco_income_1w | PIMCO GIS Income Fund, SGD-hedged class, 1-week total return (%) | 0.76 | 2026-11-28 | +0.88 | — | — | — | up 1 week running; at its 1-year high | POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), re-read 28 Nov, unchanged: 1w +0.7639, 1m +0.0262, 3m -2.8049, YTD -3.44, 12m div yield 6.86; undated, no price. MAS SORA 26 Nov 1.4628 (3m comp 1.3891) vs SOFR 3.95: hedge gap ~2.3-2.5pp |
-| gold | Gold, spot (US$/oz) | 3,654 | 2026-11-27 | +115.10 | — | — | — | up 1 week running; 37% of its 1-year range | Kitco spot gold, bid 3,653.00 / ask 3,655.00, +87.50 (+2.45%), range 3,569.60-3,686.00, 16:13 NY 27 Nov 2026; read at source |
-| btc | Bitcoin, Coinbase (US$) | 59,936 | 2026-11-27 | +1,105 | -17,256 | -17,903 | -31,158 | up 1 week running; 4% of its 1-year range | FRED CBBTCUSD |
-| pimco_income_usd_1w | PIMCO GIS Income Fund, USD class, 1-week total return (%) | 0.78 | 2026-11-28 | +0.78 | — | — | — | up 1 week running; at its 1-year high | POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), re-read 28 Nov, unchanged: 1w +0.7751, 1m +0.1012, 3m -2.3538, YTD -1.5583, 12m div yield 6.57; undated, no price |
+| vwra | VWRA, Vanguard FTSE All-World UCITS ETF, NAV (US$) | 181.10 | 2026-11-27 | +8.13 | — | — | — | up 1 week running; 69% of its 1-year range | Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), NAV US$181.10 at close 27 Nov 2026 (+2.68, +1.50%); London price GBP138.20; portfolio data still 31 Oct; re-read at source 29 Nov ~21:15 UTC |
+| pimco_income_1w | PIMCO GIS Income Fund, SGD-hedged class, 1-week total return (%) | 0.76 | 2026-11-29 | +0.88 | — | — | — | up 1 week running; at its 1-year high | POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 29 Nov ~21:15 UTC: 1w +0.7639, 1m +0.0262, 3m -2.8049, YTD -3.44, 1y -3.3162, 12m div yield 6.86; undated, no price; last dividend ex 25 Nov, paid 30 Nov |
+| gold | Gold, spot (US$/oz) | 3,654 | 2026-11-27 | +115.10 | — | — | — | up 1 week running; 37% of its 1-year range | Kitco spot gold, bid 3,653.00 / ask 3,655.00, +87.50 (+2.45%), range 3,569.60-3,686.00, Friday 27 Nov close carried over the weekend; re-read at source 29 Nov ~21:15 UTC |
+| btc | Bitcoin, Coinbase (US$) | 59,203 | 2026-11-28 | -867.82 | -18,201 | -19,012 | -31,716 | down 8 weeks running; at its 1-year low | FRED CBBTCUSD |
+| pimco_income_usd_1w | PIMCO GIS Income Fund, USD class, 1-week total return (%) | 0.78 | 2026-11-29 | +0.78 | — | — | — | up 1 week running; at its 1-year high | POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 29 Nov ~21:15 UTC: 1w +0.7751, 1m +0.1012, 3m -2.3538, YTD -1.5583, 1y -1.1621, 12m div yield 6.57; undated, no price; dividend 0.0496 ex 25 Nov, paid 30 Nov |
 
 ## Rates
 

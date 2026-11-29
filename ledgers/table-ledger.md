@@ -279,7 +279,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Pugners Dining | Pugners Dining | 168 | OPEN | No. 168 build | opening run — record the peg here |
 | Sagye Lite | Sagye Lite | 168 | OPEN | No. 168 build | opening run — record the peg here |
 | BB.Q Chicken | BB.Q Chicken | 168 | OPEN | No. 168 build | opening run — record the peg here |
-| Lobang | Lobang | 171 | OPEN | No. 171 build | opening run — record the peg here |
+| Lobang | Lobang | 171, 178 | SPENT | No. 171 build | opening run — record the peg here |
 | That Place | That Place | 171 | OPEN | No. 171 build | opening run — record the peg here |
 | British Hainan | British Hainan | 172 | OPEN | No. 172 build | opening run — record the peg here |
 | Stamford Social | Stamford Social | 172 | OPEN | No. 172 build | opening run — record the peg here |
@@ -300,3 +300,6 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Revolver | Revolver | 177 | OPEN | No. 177 build | opening run — record the peg here |
 | SAUS | SAUS | 177 | OPEN | No. 177 build | opening run — record the peg here |
 | Watcha Matcha | Watcha Matcha | 177 | OPEN | No. 177 build | opening run — record the peg here |
+| Seoul Tofu | Seoul Tofu | 178 | OPEN | No. 178 build | opening run — record the peg here |
+| Binge | Binge | 178 | OPEN | No. 178 build | opening run — record the peg here |
+| The Community Coffee | The Community Coffee | 178 | OPEN | No. 178 build | opening run — record the peg here |

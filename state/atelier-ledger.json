@@ -1,6 +1,11 @@
 {
   "covered": [
     {
+      "category": "Down jackets &amp; insulated parkas",
+      "issue": "178",
+      "angle": "<b>Western Mountaineering prints the down weight; Canada Goose leaves it off.</b> Auto-picked from No. 177&rsquo;s chips (desk chairs = Office chairs No. 116; wine glasses = Glassware No. 104). Fill power vs fill weight (WM Flight 850-fill 130g US$450 vs Montbell Plasma 1000-fill 96g); sewn-through "
+    },
+    {
       "category": "Thermal food jars (vacuum food jars)",
       "issue": "177",
       "angle": "<b>Size, not the badge, decides whether a hot lunch stays above SFA&rsquo;s 60&deg;C line.</b> Selected from the chips of Nos. 171&ndash;176 (offered five times; the cold read flagged the undelivered &ldquo;next&rdquo;). Tiger MCL-B 49/54/59&deg;C at 0.25/0.30/0.38L; Thermos JEG-200 &ge;55, JED-500 "
@@ -524,6 +529,24 @@
   "queued": [],
   "pipeline": [
     {
+      "category": "Running shoes (foam, last &amp; the factory)",
+      "rotation": "Sport / footwear",
+      "fit": "Midsole foams and how long they last; who stitches for whom (the Vietnamese and Chinese factories behind the badges)",
+      "sources": "RunRepeat lab tests, r/RunningShoeGeeks"
+    },
+    {
+      "category": "Folding bicycles",
+      "rotation": "Sport / transport",
+      "fit": "Brompton&rsquo;s London works and the Taiwanese brazing shops; the hinge as the part that fails",
+      "sources": "r/Brompton, folding-bike forums"
+    },
+    {
+      "category": "Sunglasses (frames &amp; lenses)",
+      "rotation": "Carry / optics",
+      "fit": "Sabae acetate workshops, glass against polycarbonate lenses, and the licensing giant behind the fashion labels",
+      "sources": "Sabae makers, r/sunglasses"
+    },
+    {
       "category": "~~Hand-built bicycle wheels &amp; hubs~~ (COVERED, No. 172)",
       "rotation": "Sport / tools",
       "fit": "Chris King, DT Swiss, Hope; named wheelbuilders; r/wheelbuild",
@@ -872,7 +895,7 @@
       "sources": "Tele Vue, Pentax, Baader, Explore Scientific, Takahashi; Cloudy Nights, r/telescopes"
     },
     {
-      "category": "Down jackets &amp; insulated parkas",
+      "category": "~~Down jackets &amp; insulated parkas~~ (COVERED, No. 178)",
       "rotation": "Clothing / ski",
       "fit": "Fill power and fill weight against the baffle construction; the down supplier behind the label and the Japan/ski-trip use case",
       "sources": "Western Mountaineering, Nanga, Rab, Feathered Friends, Canada Goose; r/Ultralight, Styleforum"

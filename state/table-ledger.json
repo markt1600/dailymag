@@ -2554,9 +2554,10 @@
       "venue": "Lobang",
       "key": "Lobang",
       "runs": [
-        171
+        171,
+        178
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 171 build",
       "note": "opening run — record the peg here"
     },
@@ -2759,9 +2760,39 @@
       "status": "OPEN",
       "checked": "No. 177 build",
       "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Seoul Tofu",
+      "key": "Seoul Tofu",
+      "runs": [
+        178
+      ],
+      "status": "OPEN",
+      "checked": "No. 178 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Binge",
+      "key": "Binge",
+      "runs": [
+        178
+      ],
+      "status": "OPEN",
+      "checked": "No. 178 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "The Community Coffee",
+      "key": "The Community Coffee",
+      "runs": [
+        178
+      ],
+      "status": "OPEN",
+      "checked": "No. 178 build",
+      "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 178,
+  "barred_for_issue": 179,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -2904,9 +2935,7 @@
     "Mala Mia",
     "Soi Stories",
     "Casa Vostra",
-    "British Hainan",
-    "Stamford Social",
-    "MUTED Gelato",
+    "Lobang",
     "Hot Burg",
     "Bonchon",
     "Hansang Korean Family Restaurant",
@@ -2922,6 +2951,9 @@
     "Chock Full Of Beans",
     "Revolver",
     "SAUS",
-    "Watcha Matcha"
+    "Watcha Matcha",
+    "Seoul Tofu",
+    "Binge",
+    "The Community Coffee"
   ]
 }

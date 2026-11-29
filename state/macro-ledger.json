@@ -25636,7 +25636,8 @@
     {
      "date": "2026-11-27",
      "value": 181.1,
-     "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), NAV US$181.10 at close 27 Nov 2026 (+2.68, +1.50%); 20 Nov NAV 172.97, week +4.70%; portfolio data still 31 Oct; read at source 28 Nov"
+     "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), NAV US$181.10 at close 27 Nov 2026 (+2.68, +1.50%); London price GBP138.20; portfolio data still 31 Oct; re-read at source 29 Nov ~21:15 UTC",
+     "issue": 178
     }
    ],
    "name": "VWRA, Vanguard FTSE All-World UCITS ETF, NAV",
@@ -25703,6 +25704,12 @@
      "date": "2026-11-28",
      "value": 0.7639,
      "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), re-read 28 Nov, unchanged: 1w +0.7639, 1m +0.0262, 3m -2.8049, YTD -3.44, 12m div yield 6.86; undated, no price. MAS SORA 26 Nov 1.4628 (3m comp 1.3891) vs SOFR 3.95: hedge gap ~2.3-2.5pp"
+    },
+    {
+     "date": "2026-11-29",
+     "value": 0.7639,
+     "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 29 Nov ~21:15 UTC: 1w +0.7639, 1m +0.0262, 3m -2.8049, YTD -3.44, 1y -3.3162, 12m div yield 6.86; undated, no price; last dividend ex 25 Nov, paid 30 Nov",
+     "issue": 178
     }
    ],
    "name": "PIMCO GIS Income Fund, SGD-hedged class, 1-week total return",
@@ -25762,8 +25769,8 @@
     {
      "date": "2026-11-27",
      "value": 3654.0,
-     "source": "Kitco spot gold, bid 3,653.00 / ask 3,655.00, +87.50 (+2.45%), range 3,569.60-3,686.00, 16:13 NY 27 Nov 2026; read at source",
-     "issue": 176
+     "source": "Kitco spot gold, bid 3,653.00 / ask 3,655.00, +87.50 (+2.45%), range 3,569.60-3,686.00, Friday 27 Nov close carried over the weekend; re-read at source 29 Nov ~21:15 UTC",
+     "issue": 178
     }
    ],
    "name": "Gold, spot",
@@ -25775,10 +25782,6 @@
   },
   "btc": {
    "readings": [
-    {
-     "date": "2025-05-18",
-     "value": 105616.18
-    },
     {
      "date": "2025-05-19",
      "value": 106883.24
@@ -28010,6 +28013,10 @@
     {
      "date": "2026-11-27",
      "value": 59935.67
+    },
+    {
+     "date": "2026-11-28",
+     "value": 59203.32
     }
    ],
    "name": "Bitcoin, Coinbase",
@@ -28076,6 +28083,12 @@
      "date": "2026-11-28",
      "value": 0.7751,
      "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), re-read 28 Nov, unchanged: 1w +0.7751, 1m +0.1012, 3m -2.3538, YTD -1.5583, 12m div yield 6.57; undated, no price"
+    },
+    {
+     "date": "2026-11-29",
+     "value": 0.7751,
+     "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 29 Nov ~21:15 UTC: 1w +0.7751, 1m +0.1012, 3m -2.3538, YTD -1.5583, 1y -1.1621, 12m div yield 6.57; undated, no price; dividend 0.0496 ex 25 Nov, paid 30 Nov",
+     "issue": 178
     }
    ],
    "name": "PIMCO GIS Income Fund, USD class, 1-week total return",
@@ -28099,8 +28112,8 @@
    ]
   },
   {
-   "issue": 177,
-   "date": "2026-11-29",
+   "issue": 178,
+   "date": "2026-11-30",
    "regime": "A real-rate shock: the Federal Reserve tightening",
    "since": 162,
    "triggers": [
@@ -28110,7 +28123,7 @@
    ]
   }
  ],
- "fetched": "2026-11-28T21:03:14Z",
+ "fetched": "2026-11-29T21:03:16Z",
  "fetch_errors": {},
  "holds": {
   "fwd_eps": {
@@ -28120,6 +28133,10 @@
   "btc_etf_flows": {
    "issue": 169,
    "reason": "Weekly total for 16-20 Nov not yet published: SoSoValue Friday data posts Saturday; The Block 20 Nov (SoSoValue) gives only 19 Nov -582.2m and Nov MTD -3.47bn; Farside returned 403"
+  },
+  "cftc_ust10": {
+   "issue": 178,
+   "reason": "CFTC TFF financial_lf.htm re-read at source 29 Nov 21:12 UTC: all 97 reports still 'Positions as of November 17, 2026'; the 24 Nov positions are delayed by Thanksgiving to Mon 30 Nov US time, after this edition's deadline (H147)"
   }
  }
 }
