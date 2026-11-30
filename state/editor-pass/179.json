@@ -1,0 +1,201 @@
+{
+ "issue": 179,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 5,
+   "says": "Duterte, 81, pleaded not guilty at the ICC to three counts of crimes against humanity over a drug war that killed thousands, and no verdict is expected before 2028.",
+   "weakest": "Beijing — Xinhua: \"Kept to procedure from The Hague: plea, judges, a trial into 2027.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Kim Jong Un is on his first official state visit to Beijing, which returns Xi's visit to Pyongyang and comes with rising trade but no published agenda.",
+   "weakest": "\"the Seoul Economic Daily reckons the last North Korean leader to make a state visit to China was Kim Il-sung, in September 1982 (single-sourced).\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 5,
+   "says": "Lawrence Wong says Washington's excess-capacity case for a tariff of up to 20 per cent is wrong and Singapore will contest it, though the IMF also thinks the surplus is too big.",
+   "weakest": "\"Insurance-linked investments. Investment-linked policies sold from 1 June 2027 must come with a MAS product highlights sheet...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 3,
+   "says": "When you buy sunglasses, UV protection comes cheap; the extra money pays for lens material and finish, and a lot of it goes on the brand.",
+   "weakest": "Headline: \"Oliver Peoples sources its glass sun lenses from Barberini\"",
+   "verdict": "rework",
+   "reason": "The headline promises a supplier story, the standfirst a price comparison, and the body is a buying guide that says 'lens first' and then spends two paragraphs on frame-making (Sabae, Masunaga, Cutler and Gross). Pick one subject, lead with it, and cut the frame craft or move it into a box.",
+   "fixed": "Page now has one subject, the lens; frame craft folded into one brief item; new hed and dek.",
+   "recheck": 4
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 2,
+   "says": "Nvidia is requiring foreign cloud companies that rent its chips to run tracking software and is hiring a compliance chief, a day before Huang faces House lawmakers about chips reaching China.",
+   "weakest": "\"I'm a lot less interested in Jensen Huang than I am in Alice Huang\"",
+   "verdict": "rework",
+   "reason": "The page assumes I know why Huang was 'reinstated', what code of conduct he 'admitted breaking', and who Alice Huang and Megaspeed are. It never says what he is accused of. Add one early paragraph on the scandal, explain Alice Huang or drop the quote, and cut the committee-seating detail to make room.",
+   "fixed": "Added a second paragraph on Huang's 12 Nov resignation, Alice Huang and Megaspeed (spy link flagged unproven); committee detail cut to one sentence.",
+   "recheck": 4
+  },
+  {
+   "page": 8,
+   "desk": "The Home Lab",
+   "keep_reading": 2,
+   "says": "Independent testers find PrismML's heavily compressed free AI model scores close to its full-size parent on most tests, with some weak spots.",
+   "weakest": "\"Take Q2_0 on llama.cpp build b11556 or later... PTQ1_0 is smaller and faster but still needs PrismML's own build\"",
+   "verdict": "rework",
+   "reason": "Paragraph two explains the rounding well, but then the page is all forum shorthand (Q2_0, PTQ1_0, Q4_K_M, tok/s, draft layers, perplexity, repeat penalty) that it never explains. Give one plain verdict on what an 8GB card owner gets, translate the speed figures, and move the build numbers and settings into a short how-to box.",
+   "fixed": "Added a plain verdict for an 8GB card owner and translated speed figures; build numbers and settings moved to a how-to box.",
+   "recheck": 4
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 3,
+   "says": "Huawei's 6.9mm titanium Watch Air goes on sale outside China from 16 December, with no global or Singapore price yet and a thickness figure that leaves out the sensor.",
+   "weakest": "\"No English-language owner reports yet; Reddit refused this desk.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 2,
+   "says": "Arnold & Son has put thin agate dials into sixteen Time Pyramid skeleton watches, and they cost CHF 5,600 to 6,700 more than the 2023 versions with the same movement.",
+   "weakest": "\"The references are 1TPER.Z01A.C1488A and 1TPEX.Z01A.C1483X.\"",
+   "verdict": "rework",
+   "reason": "The middle paragraph reads like a spec sheet (vibrations, jewels, reference codes) and lost me. The agate premium is given four times: standfirst, body, stat box and Sceptic. Cut the spec paragraph to the three facts a buyer needs and give the premium once, then add a reason to want the watch beyond the stone.",
+   "fixed": "Spec paragraph cut to three buyer facts; premium stated once; design case added; Sceptic moved to new ground (stone variation, no SG price, 30m rating).",
+   "recheck": 4
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 4,
+   "says": "Ramayana has passed ₹1,000 crore net in India, but takings are slowing and the gross is still well short of the two-film budget.",
+   "weakest": "\"Thanksgiving, revised: The Numbers now has Focker-In-Law at US$38.65 million for the five days...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 5,
+   "says": "The largest genetic study of teenage-onset depression ties 56 genes to it, many of them new and linked to puberty, but the genes explain little of any child's risk and no gene test can predict it.",
+   "weakest": "\"38 of 56\" stat box, which repeats the body text",
+   "verdict": "pass"
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "Girls of 9 to 12 meet diet messages on TikTok inside cooking and routine videos, and the researchers recommend media literacy over bans, though that remedy is thinly tested.",
+   "weakest": "\"TikTok's floor of 13 is the age most of Singapore's 2027 Secondary 1 class reaches next year\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "US shares lost about 3 per cent in November despite a Monday tech rally, which the desk blames on expected Fed rate rises, and it gives a lean for each of four holdings.",
+   "weakest": "\"The regime stands, as it has since No. 162; Friday's jobs report is next.\"",
+   "verdict": "rework",
+   "reason": "The lede claims the loss was 'the price of money, not earnings', but the page does not show why a higher real yield, a short in bond futures or a junk spread should matter to me before it moves on. 'The regime' is never defined. The gold-council paragraph drifts. Explain the one chain from the Fed to my fund in plain words, and cut the positioning jargon.",
+   "fixed": "Prose rewritten as one plain chain Fed -> real yield -> valuations -> VWRA; 'the regime' defined; positioning cut to one sentence; WGC dollar paragraph cut.",
+   "recheck": 4
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 4,
+   "says": "Analysts usually cut their year-ahead profit forecasts, but this year's rose 17 per cent, helped by oil, and next year's 16 per cent forecast now rests on less support.",
+   "weakest": "\"Two engines did the lifting.\" (only one engine, energy, is ever named)",
+   "verdict": "pass"
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Building valve amplifiers from kits is a small but devoted hobby; a cheap headphone kit is the usual start, and Elekit's new kit runs on either of two old valves.",
+   "weakest": "\"Singapore's scene is small and private... the desk could not confirm that it still stocks the kits.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 2,
+   "says": "Valve-amp gear runs from a US$375 kit to US$75,000 monoblocks, valve prices swing widely, and building your own does not save money.",
+   "weakest": "Headline: \"Western Electric prices Georgia-made 300B at US$1,499 a pair\"",
+   "verdict": "rework",
+   "reason": "Most of the prices were already on p16 (the 300B at US$699 and US$1,499, Crack US$375, TU-8900 £1,045 and £1,670), and the headline repeats one of them as news. Lead with what is new here, that building does not save money and that the valves are where money goes, and drop the prices p16 already gave.",
+   "fixed": "New kicker and headline lead with the money truth (Decware US$1,195 built undercuts Bottlehead's 300B kit); prices already on p16 removed; p18 now refers back.",
+   "recheck": 4
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Valve amplifiers can kill even when unplugged, so the first lesson is to drain the capacitors and work one-handed, and the page also covers the design camps and gives a 90-day starter plan.",
+   "weakest": "\"Weeks 9–13. Elekit TU-8900E, £1,045 before VAT, and a Psvane 300B pair, £188.27.\" (third time these prices appear)",
+   "verdict": "pass"
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 4,
+   "says": "A pooled analysis of 80 trials finds that strength training eases depression symptoms modestly, a little more than other exercise, at three or four short sessions a week.",
+   "weakest": "\"Men's Journal ran 'Weights Versus Cardio' on 21 November, but neither it nor Everyday Health would load for this desk.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 20,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "This is a booking list for BTS's month of light shows in Singapore, concerts into February and Tokyo exhibitions, with the Orsay show in Ueno as the Japan pick.",
+   "weakest": "\"22 JAN Gareth Gates · 25th Anniversary Live... prices on Ticketmaster only\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "A Guizhou restaurant soft-opens at Century Square at 20 per cent off, though its only write-up is sponsored, and Chick-fil-A, a Korean rice kiosk and a milk-tea counter also open.",
+   "weakest": "\"Downstairs at Tampines Mall, Charlie's Tea...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 22,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "'NISA poverty', young Japanese going without to fill a tax-free investment account, is on the buzzword shortlist and traces back to the 2019 warning of a ¥20 million pension gap.",
+   "weakest": "\"The averages move the same way, if gently.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Japan's 1938 wartime savings drive shows that thrift campaigns work when public and private fears line up; today's data show most young accounts are idle or small, and the extreme savers are rare.",
+   "weakest": "\"The headlines are about the red bar; the grey bar is larger by seventeen times\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 24,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "NISA poverty marks a shift of old-age saving from the state to the individual; the risk is young investors buying on social media without a plan, and the desk calls account numbers short of target.",
+   "weakest": "Chatter: \"one twenty-something put about ¥30,000 a month, a fifth of his pay, into NISA\" (already told on p23)",
+   "verdict": "pass"
+  }
+ ]
+}

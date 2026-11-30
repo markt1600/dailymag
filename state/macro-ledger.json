@@ -3,10 +3,6 @@
   "us2y": {
    "readings": [
     {
-     "date": "2025-05-19",
-     "value": 3.97
-    },
-    {
      "date": "2025-05-20",
      "value": 3.97
     },
@@ -1536,10 +1532,6 @@
   },
   "us10y": {
    "readings": [
-    {
-     "date": "2025-05-19",
-     "value": 4.46
-    },
     {
      "date": "2025-05-20",
      "value": 4.48
@@ -3071,10 +3063,6 @@
   "real10y": {
    "readings": [
     {
-     "date": "2025-05-19",
-     "value": 2.1
-    },
-    {
      "date": "2025-05-20",
      "value": 2.13
     },
@@ -4604,10 +4592,6 @@
   },
   "breakeven10": {
    "readings": [
-    {
-     "date": "2025-05-19",
-     "value": 2.36
-    },
     {
      "date": "2025-05-20",
      "value": 2.35
@@ -6143,10 +6127,6 @@
   "curve2s10s": {
    "readings": [
     {
-     "date": "2025-05-19",
-     "value": 0.49
-    },
-    {
      "date": "2025-05-20",
      "value": 0.51
     },
@@ -7680,10 +7660,6 @@
   },
   "termprem10": {
    "readings": [
-    {
-     "date": "2025-05-19",
-     "value": 0.5841
-    },
     {
      "date": "2025-05-20",
      "value": 0.5899
@@ -9533,10 +9509,6 @@
   "rrp": {
    "readings": [
     {
-     "date": "2025-05-19",
-     "value": 180.417
-    },
-    {
      "date": "2025-05-20",
      "value": 136.033
     },
@@ -11055,6 +11027,10 @@
     {
      "date": "2026-11-27",
      "value": 0.35
+    },
+    {
+     "date": "2026-11-30",
+     "value": 0.242
     }
    ],
    "name": "Fed overnight reverse repo",
@@ -11396,10 +11372,6 @@
   },
   "sofr": {
    "readings": [
-    {
-     "date": "2025-05-19",
-     "value": 4.29
-    },
     {
      "date": "2025-05-20",
      "value": 4.27
@@ -12915,6 +12887,10 @@
     {
      "date": "2026-11-25",
      "value": 3.95
+    },
+    {
+     "date": "2026-11-27",
+     "value": 3.98
     }
    ],
    "name": "Secured Overnight Financing Rate",
@@ -13252,10 +13228,6 @@
   },
   "dollar": {
    "readings": [
-    {
-     "date": "2025-05-19",
-     "value": 122.4186
-    },
     {
      "date": "2025-05-20",
      "value": 122.3199
@@ -14774,10 +14746,6 @@
   },
   "hy_oas": {
    "readings": [
-    {
-     "date": "2025-05-19",
-     "value": 3.21
-    },
     {
      "date": "2025-05-20",
      "value": 3.2
@@ -16385,6 +16353,10 @@
     {
      "date": "2026-11-26",
      "value": 3.77
+    },
+    {
+     "date": "2026-11-27",
+     "value": 3.68
     }
    ],
    "name": "US high-yield credit spread",
@@ -16396,10 +16368,6 @@
   },
   "ig_oas": {
    "readings": [
-    {
-     "date": "2025-05-19",
-     "value": 0.92
-    },
     {
      "date": "2025-05-20",
      "value": 0.9
@@ -18007,6 +17975,10 @@
     {
      "date": "2026-11-26",
      "value": 0.99
+    },
+    {
+     "date": "2026-11-27",
+     "value": 0.97
     }
    ],
    "name": "US investment-grade credit spread",
@@ -18018,10 +17990,6 @@
   },
   "vix": {
    "readings": [
-    {
-     "date": "2025-05-19",
-     "value": 18.14
-    },
     {
      "date": "2025-05-20",
      "value": 18.09
@@ -19601,6 +19569,10 @@
     {
      "date": "2026-11-26",
      "value": 26.8
+    },
+    {
+     "date": "2026-11-27",
+     "value": 23.81
     }
    ],
    "name": "VIX equity volatility",
@@ -20156,10 +20128,6 @@
   },
   "brent": {
    "readings": [
-    {
-     "date": "2025-05-19",
-     "value": 66.25
-    },
     {
      "date": "2025-05-20",
      "value": 66.93
@@ -21776,8 +21744,8 @@
     {
      "date": "2026-11-20",
      "value": 32.9,
-     "source": "FactSet Earnings Insight 20 Nov 2026, latest edition (re-confirmed 27 Nov, next 4 Dec): Q3 blended 32.9%; FactSet blog 26 Nov (Mag 7 note): Mag 7 Q3 27.0%, Q4 est Mag 7 24.1% vs other 493 30.8%",
-     "issue": 176
+     "source": "FactSet Earnings Insight 20 Nov 2026 remains latest (re-read 30 Nov: next edition 4 Dec; Butters blog posts dated 26 Nov repost earlier data): Q3 blended 32.9%, CY2026 33.7%, CY2027 16.4%, Q4 28.9%",
+     "issue": 179
     }
    ],
    "name": "S&P 500 blended earnings growth, current quarter",
@@ -21798,8 +21766,8 @@
     {
      "date": "2026-11-19",
      "value": 419.6,
-     "source": "FactSet Earnings Insight 20 Nov 2026, latest edition (re-confirmed 27 Nov, next 4 Dec): forward P/E 17.1 at 19 Nov close 7,175.83; 419.6 = 7,175.83/17.1 computed by the desk",
-     "issue": 176
+     "source": "FactSet Earnings Insight 20 Nov 2026 remains latest (re-read 30 Nov, next 4 Dec): 7,175.83/17.1 computed by the desk; CY2026 bottom-up EPS $363.94 at 29 Oct ($311.30 at 31 Dec 2025)",
+     "issue": 179
     }
    ],
    "name": "S&P 500 forward 12-month earnings per share",
@@ -21836,8 +21804,8 @@
     {
      "date": "2026-11-19",
      "value": 17.1,
-     "source": "FactSet Earnings Insight 20 Nov 2026 remains latest (re-read 27 Nov ~21:10 UTC: no 27 Nov edition, PDF EarningsInsight_112726A 404; four Butters blog notes dated 26 Nov carry no new P/E; Mag 7 note says next edition 4 Dec): forward P/E 17.1 vs 5-yr 19.8, 10-yr 19.1",
-     "issue": 176
+     "source": "FactSet Earnings Insight 20 Nov 2026 remains latest (re-read 30 Nov, next 4 Dec): forward P/E 17.1 vs 5-yr 19.8, 10-yr 19.1; trailing 22.9",
+     "issue": 179
     }
    ],
    "name": "S&P 500 forward price/earnings",
@@ -21923,6 +21891,12 @@
      "value": -2482.0,
      "source": "CFTC Traders in Financial Futures, futures only, positions 17 Nov 2026 (UST 10Y leveraged funds 539,725 long / 3,022,168 short); re-read at source 25 Nov ~21:00 UTC, no newer report: the 24 Nov positions are delayed to Mon 30 Nov by Thanksgiving (CFTC release schedule)",
      "issue": 174
+    },
+    {
+     "date": "2026-11-24",
+     "value": -2567.0,
+     "source": "CFTC Traders in Financial Futures, futures only (financial_lf.htm), positions 24 Nov 2026 released 30 Nov, UST 10Y NOTE leveraged funds long 543,465 / short 3,110,381 (short +88,213 on week); net -2,566,916 computed by the desk; read at source ~21:00 UTC 30 Nov",
+     "issue": 179
     }
    ],
    "name": "Speculative net position, 10-year Treasury futures",
@@ -22076,10 +22050,6 @@
   },
   "usdjpy": {
    "readings": [
-    {
-     "date": "2025-05-19",
-     "value": 144.99
-    },
     {
      "date": "2025-05-20",
      "value": 144.72
@@ -23598,10 +23568,6 @@
   },
   "usdcny": {
    "readings": [
-    {
-     "date": "2025-05-19",
-     "value": 7.2144
-    },
     {
      "date": "2025-05-20",
      "value": 7.2194
@@ -25551,6 +25517,12 @@
      "date": "2026-11-26",
      "value": 2.704,
      "source": "Japan Ministry of Finance jgbcme.csv, 10-year 2.704 on 26 Nov 2026 (2.713 on 25 Nov; 2.838 on 20 Nov); 27 Nov not yet posted; read at source 28 Nov"
+    },
+    {
+     "date": "2026-11-27",
+     "value": 2.709,
+     "source": "Japan Ministry of Finance jgbcme.csv, 10-year 2.709 on 27 Nov 2026 (2.704 on 26 Nov); read at source 30 Nov",
+     "issue": 179
     }
    ],
    "name": "Japan 10-year government bond yield",
@@ -25710,6 +25682,12 @@
      "value": 0.7639,
      "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 29 Nov ~21:15 UTC: 1w +0.7639, 1m +0.0262, 3m -2.8049, YTD -3.44, 1y -3.3162, 12m div yield 6.86; undated, no price; last dividend ex 25 Nov, paid 30 Nov",
      "issue": 178
+    },
+    {
+     "date": "2026-11-30",
+     "value": 0.5318,
+     "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 30 Nov ~21:05 UTC: 1w +0.5318, 1m +0.2557, 3m -2.4379, YTD -3.3288, 1y -3.3172, 12m div yield 6.86; undated, no price",
+     "issue": 179
     }
    ],
    "name": "PIMCO GIS Income Fund, SGD-hedged class, 1-week total return",
@@ -25771,6 +25749,12 @@
      "value": 3654.0,
      "source": "Kitco spot gold, bid 3,653.00 / ask 3,655.00, +87.50 (+2.45%), range 3,569.60-3,686.00, Friday 27 Nov close carried over the weekend; re-read at source 29 Nov ~21:15 UTC",
      "issue": 178
+    },
+    {
+     "date": "2026-11-30",
+     "value": 3626.7,
+     "source": "Kitco spot gold, 4:08pm ET Mon 30 Nov 2026: bid 3,625.70 / ask 3,627.70, -27.30 (-0.75%), range 3,607.70-3,703.70; read at source",
+     "issue": 179
     }
    ],
    "name": "Gold, spot",
@@ -25782,10 +25766,6 @@
   },
   "btc": {
    "readings": [
-    {
-     "date": "2025-05-19",
-     "value": 106883.24
-    },
     {
      "date": "2025-05-20",
      "value": 109699.54
@@ -28017,6 +27997,10 @@
     {
      "date": "2026-11-28",
      "value": 59203.32
+    },
+    {
+     "date": "2026-11-29",
+     "value": 60034.78
     }
    ],
    "name": "Bitcoin, Coinbase",
@@ -28089,6 +28073,12 @@
      "value": 0.7751,
      "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 29 Nov ~21:15 UTC: 1w +0.7751, 1m +0.1012, 3m -2.3538, YTD -1.5583, 1y -1.1621, 12m div yield 6.57; undated, no price; dividend 0.0496 ex 25 Nov, paid 30 Nov",
      "issue": 178
+    },
+    {
+     "date": "2026-11-30",
+     "value": 0.4396,
+     "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 30 Nov ~21:05 UTC: 1w +0.4396, 1m +0.3228, 3m -2.0331, YTD -1.4490, 1y -1.2508, 12m div yield 6.57; undated, no price; dividend 0.0496 ex 25 Nov paid 30 Nov",
+     "issue": 179
     }
    ],
    "name": "PIMCO GIS Income Fund, USD class, 1-week total return",
@@ -28112,18 +28102,18 @@
    ]
   },
   {
-   "issue": 178,
-   "date": "2026-11-30",
+   "issue": 179,
+   "date": "2026-12-01",
    "regime": "A real-rate shock: the Federal Reserve tightening",
    "since": 162,
    "triggers": [
-    "The 10-year real yield closes below 2.60 per cent (2.79 on 27 November)",
+    "The 10-year real yield closes below 2.60 per cent by 11 December (2.78 on 30 November, US Treasury)",
     "The Federal Reserve does not raise rates on 9 December",
-    "The high-yield credit spread closes above 4.0 points (3.77 on 26 November), which would make it a growth scare rather than a rate shock"
+    "The high-yield credit spread closes above 4.0 points by 11 December (3.68 on 27 November), which would make it a growth scare rather than a rate shock"
    ]
   }
  ],
- "fetched": "2026-11-29T21:03:16Z",
+ "fetched": "2026-11-30T21:02:53Z",
  "fetch_errors": {},
  "holds": {
   "fwd_eps": {

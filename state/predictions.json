@@ -8067,28 +8067,40 @@
    "desk": "The Macro Desk",
    "claim": "Lean: VWRA NAV not back under US$172.97 on 1 Dec 2026 (firmer)",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "right",
+   "result": "VWRA NAV US$181.10 (27 Nov), London US$182.36 on 30 Nov.",
+   "graded": "2026-12-01",
+   "gradedIn": 179
   },
   {
    "issue": 172,
    "desk": "The Macro Desk",
    "claim": "Lean: PIMCO Income steady; US 10-year yield not above 5.05% by 1 Dec 2026",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "right",
+   "result": "Ten-year closed near 4.92 on 30 Nov (4.85 on 25 Nov); never above 5.05.",
+   "graded": "2026-12-01",
+   "gradedIn": 179
   },
   {
    "issue": 172,
    "desk": "The Macro Desk",
    "claim": "Lean: gold does not close above US$3,700 by 1 Dec 2026",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "right",
+   "result": "Gold touched $3,703.70 intraday on 30 Nov but closed $3,626.70 (Kitco).",
+   "graded": "2026-12-01",
+   "gradedIn": 179
   },
   {
    "issue": 172,
    "desk": "The Macro Desk",
    "claim": "Lean: bitcoin flat to lower, not above US$66,000 by 1 Dec 2026",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "right",
+   "result": "Bitcoin US$58,721 on 30 Nov (Coinbase), down 24% in November.",
+   "graded": "2026-12-01",
+   "gradedIn": 179
   },
   {
    "issue": 172,
@@ -8137,7 +8149,10 @@
    "desk": "The World",
    "claim": "Estonia's road-border closure with Russia takes effect on 1 December as decided, without Russian military action against Estonia",
    "check_by": "2026-12-02",
-   "outcome": null
+   "outcome": "right",
+   "result": "Took effect at 19:00 on 30 Nov, for at least six months, without Russian military action; Moscow called it a \"new Iron Curtain\".",
+   "graded": "2026-12-01",
+   "gradedIn": 179
   },
   {
    "issue": 173,
@@ -8410,7 +8425,10 @@
    "desk": "The World",
    "claim": "Estonia's road crossings with Russia close at 07:00 on 1 December as decided",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Closed twelve hours early, at 19:00 on 30 Nov (RTÉ/AFP, Euronews).",
+   "graded": "2026-12-01",
+   "gradedIn": 179
   },
   {
    "issue": 176,
@@ -8739,6 +8757,139 @@
    "desk": "The World",
    "claim": "Vox backs a Feijóo investiture (yes or abstention enabling it) before 31 Jan 2027",
    "check_by": "2027-01-31",
+   "outcome": null
+  },
+  {
+   "issue": 179,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 179): VWRA lower by 8 December; wrong on a London close above US$186 (US$182.36 on 30 Nov)",
+   "check_by": "2026-12-08",
+   "outcome": null
+  },
+  {
+   "issue": 179,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 179): PIMCO Income (SGD-hedged and USD classes) flat to lower; wrong if the US 10-year yield is under 4.80% on 8 Dec (about 4.92 on 30 Nov)",
+   "check_by": "2026-12-08",
+   "outcome": null
+  },
+  {
+   "issue": 179,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 179): gold lower; wrong on a close above $3,750 (Kitco $3,626.70 on 30 Nov)",
+   "check_by": "2026-12-08",
+   "outcome": null
+  },
+  {
+   "issue": 179,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 179): bitcoin lower; wrong above $64,000 (Coinbase US$58,721 on 30 Nov)",
+   "check_by": "2026-12-08",
+   "outcome": null
+  },
+  {
+   "issue": 179,
+   "desk": "The Macro Desk",
+   "claim": "Call condition: the 10-year real yield closes under 2.60% by 11 Dec (2.78 on 30 Nov) — would end the real-rate-shock call",
+   "check_by": "2026-12-11",
+   "outcome": null
+  },
+  {
+   "issue": 179,
+   "desk": "The Macro Desk",
+   "claim": "Call condition: the Fed does not raise rates on 9 Dec — would end the real-rate-shock call",
+   "check_by": "2026-12-10",
+   "outcome": null
+  },
+  {
+   "issue": 179,
+   "desk": "The Macro Desk",
+   "claim": "Call condition: the junk-bond spread closes above 4.0 points by 11 Dec (3.68 on 27 Nov) — growth scare, not rate shock",
+   "check_by": "2026-12-11",
+   "outcome": null
+  },
+  {
+   "issue": 179,
+   "desk": "The World",
+   "claim": "No verdict in Duterte ICC trial before 2028",
+   "check_by": "2027-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 179,
+   "desk": "The World",
+   "claim": "Kim Jong Un leaves Beijing for home by 3 Dec (per South Korea NIS)",
+   "check_by": "2026-12-03",
+   "outcome": null
+  },
+  {
+   "issue": 179,
+   "desk": "Technology",
+   "claim": "Nvidia names an outside chief compliance officer before 31 Jan 2027",
+   "check_by": "2027-01-31",
+   "outcome": null
+  },
+  {
+   "issue": 179,
+   "desk": "Singapore",
+   "claim": "Singapore files written comments contesting the USTR finding by 5 Jan 2027",
+   "check_by": "2027-01-06",
+   "outcome": null
+  },
+  {
+   "issue": 179,
+   "desk": "Singapore",
+   "claim": "No date for the US duty on Singapore is set before the 25 Jan hearings",
+   "check_by": "2027-01-26",
+   "outcome": null
+  },
+  {
+   "issue": 179,
+   "desk": "The Family Desk",
+   "claim": "MOE releases Secondary 1 posting results on 18 Dec 2026",
+   "check_by": "2026-12-18",
+   "outcome": null
+  },
+  {
+   "issue": 179,
+   "desk": "The Kit",
+   "claim": "Huawei Singapore lists the Watch Air by 31 Dec 2026",
+   "check_by": "2026-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 179,
+   "desk": "The Diary",
+   "claim": "Grand Sumo January tickets go on sale 5 Dec at 10:00 JST",
+   "check_by": "2026-12-05",
+   "outcome": null
+  },
+  {
+   "issue": 179,
+   "desk": "The Table",
+   "claim": "Camellia Guizhou Cuisine officially opens 7 Dec",
+   "check_by": "2026-12-08",
+   "outcome": null
+  },
+  {
+   "issue": 179,
+   "desk": "The Rabbit Hole",
+   "claim": "Western Electric starts selling a new 12AX7 by 30 Jun 2027",
+   "check_by": "2027-06-30",
+   "outcome": null
+  },
+  {
+   "issue": 179,
+   "desk": "The Long Read",
+   "claim": "NISA貧乏 makes the 1 Dec buzzword top ten but does not win the grand prize",
+   "check_by": "2026-12-02",
+   "outcome": null
+  },
+  {
+   "issue": 179,
+   "desk": "The Long Read",
+   "claim": "FSA's end-2026 NISA survey shows under 32m accounts while cumulative purchases pass ¥85tn",
+   "check_by": "2027-07-31",
    "outcome": null
   }
  ]

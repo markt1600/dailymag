@@ -303,3 +303,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Seoul Tofu | Seoul Tofu | 178 | OPEN | No. 178 build | opening run — record the peg here |
 | Binge | Binge | 178 | OPEN | No. 178 build | opening run — record the peg here |
 | The Community Coffee | The Community Coffee | 178 | OPEN | No. 178 build | opening run — record the peg here |
+| Camellia Guizhou Cuisine | Camellia Guizhou Cuisine | 179 | OPEN | No. 179 build | opening run — record the peg here |
+| Chick-fil-A | Chick-fil-A | 179 | OPEN | No. 179 build | opening run — record the peg here |
+| OGOG: GO | OGOG: GO | 179 | OPEN | No. 179 build | opening run — record the peg here |
+| Charlie’s Tea | Charlie’s Tea | 179 | OPEN | No. 179 build | opening run — record the peg here |

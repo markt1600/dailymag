@@ -1,18 +1,18 @@
 {
  "publication": "MERIDIAN",
- "issue": 178,
- "date": "30 November 2026",
- "isoDate": "2026-11-30",
- "builtAt": "2026-11-30T05:39:43+08:00",
+ "issue": 179,
+ "date": "1 December 2026",
+ "isoDate": "2026-12-01",
+ "builtAt": "2026-12-01T05:37:50+08:00",
  "startedAt": null,
- "buildMinutes": 38,
- "buildTokens": 70972346,
+ "buildMinutes": 36,
+ "buildTokens": 60461647,
  "buildTokenBreakdown": {
-  "input": 795448,
-  "cached": 69925948,
-  "output": 250950
+  "input": 886139,
+  "cached": 59233216,
+  "output": 342292
  },
- "buildCostUSD": 46.21,
+ "buildCostUSD": 43.71,
  "buildModel": "claude-opus-5-5",
  "pages": 25,
  "qa": "pass",

@@ -4,6 +4,19 @@
 
 |Subject|Type|Last covered|Last peg covered|Status / next peg|
 |Yu-Gi-Oh! Art Works (Kazuki Takahashi exhibition, Creative Museum Tokyo)|Story|No. 178|opens 12 Dec, prices read at source|Next peg = a new event|
+|Duterte ICC trial|World|No. 179|The World &mdash; trial opened The Hague 30 Nov 2026; not-guilty plea to three counts of crimes against humanity; 70&ndash;100 prosecution witnesses; four viewpoint panels.|Next peg = first witness, the 18 Dec recess, or a ruling on fitness/interim release.|
+|Kim Jong Un state visit to China (Dec 2026)|World|No. 179|The World p4 &mdash; announced 30 Nov, Beijing 1&ndash;3 Dec (NIS), first state visit since Kim Il-sung 1982 (single-sourced).|Next peg = summit readout or joint statement.|
+|USTR Section 301 finding on Singapore|Singapore|No. 179|Singapore &mdash; Wong video 30 Nov: case &ldquo;misguided and wrong&rdquo;; up to 20% proposed vs 12.5% now; written reply due 5 Jan, hearings 25 Jan.|Next peg = Singapore&rsquo;s written submission or the hearing.|
+|Nvidia Fleet Intelligence / compliance overhaul|Technology|No. 179|Technology &mdash; 30 Nov package: chief compliance officer, security chief to Huang, foreign clouds must run Fleet Intelligence.|Next peg = Huang&rsquo;s 1 and 3 Dec testimony; CCO named.|
+|Ternary Bonsai 2.5 (PrismML)|Home Lab|No. 179|Home Lab &mdash; owner tests (Hutto, AISyndicate) near parent; llama.cpp PR 29672 open 62 days. Introduced No. 174.|Next peg = PR merged.|
+|Huawei Watch Air|Kit|No. 179|The Kit &mdash; 6.9mm titanium; global launch 10 Dec, sales 16 Dec; CNY 2,499; not on Huawei SG.|Next peg = SG price, first independent review.|
+|Arnold &amp; Son Time Pyramid 42.5 agate|Good Life|No. 179|The Good Life &mdash; eight pieces per metal, CHF 49,700 red gold / CHF 60,500 platinum (Monochrome 30 Nov).|Next peg = SG price at SHH.|
+|Ramayana (Nitesh Tiwari) box office|Screen|No. 179|Screen &amp; Sound &mdash; &#8377;1,000 crore net in India on day 23 (Sacnilk); ww &#8377;1,854.85 crore; Deadline US$198m.|Next peg = China release (2027) or Part Two.|
+|Teenage-depression GWAS (Grimes et al., Nature Genetics)|Family|No. 179|Family &mdash; 30 Nov: 56 genes, 106,000 cases with onset 10&ndash;19; puberty link; SMC reactions.|Next peg = replication or an East Asian sample.|
+|Ben-Gurion TikTok diet-content study (Yaron &amp; Elias)|Family|No. 179|Tween Years &mdash; 30 girls aged 9&ndash;12; single-sourced to BGU release.|Next peg = independent coverage.|
+|Resistance training and depression meta-analysis (Limerick, JAMA Netw Open)|Fitness|No. 179|Fitness &mdash; 80 RCTs, 6,123 people; NNT ~5.|Closed unless replicated.|
+|BTS The City Arirang Singapore|Diary|No. 179|Diary &mdash; citywide 1&ndash;31 Dec around four National Stadium concerts.|No repeat unless a new event.|
+|Mus&eacute;e d&rsquo;Orsay show, Tokyo Metropolitan Art Museum|Diary|No. 179|Diary &mdash; Van Gogh in Ueno to 28 Mar 2027, free under 18.|No repeat.|
 |Bach Collegium Japan Messiah, Esplanade|Story|No. 178|26–27 Dec, prices posted|Next peg = a new event|
 |Hayley Williams Singapore 26 Feb|Story|No. 178|prices posted on thestar.sg (H068)|Next peg = a new event|
 |Bruno Mars Singapore National Stadium 13–18 Apr 2027|Story|No. 178|four nights on Live Nation, Anderson .Paak support|Next peg = a new event|
