@@ -4,6 +4,21 @@
 
 |Subject|Type|Last covered|Last peg covered|Status / next peg|
 |Yu-Gi-Oh! Art Works (Kazuki Takahashi exhibition, Creative Museum Tokyo)|Story|No. 178|opens 12 Dec, prices read at source|Next peg = a new event|
+|Israel coalition formation (Eisenkot bloc)|World|No. 180|The World &mdash; 1 Dec Yashar&ndash;B&rsquo;Yachad deal completes 48-seat four-party bloc; 61 needed; Herzog deadline 6 Dec; Netanyahu &ldquo;insanity&rdquo; rally.|Next peg = confidence vote or extension.|
+|Ford Cologne-Niehl car production end|World|No. 180|The World p4 &mdash; ends June 2028, ~2,300 jobs, charges up to US$2.2bn; plant at 22% (GlobalData).|Next peg = IG Metall action, social plan.|
+|MHA death-penalty survey 2025|Singapore|No. 180|Singapore &mdash; Shanmugam 30 Nov: 86.9% (77.4% 2023); safeguards confidence 84.3&rarr;78.2%; Chan Wing Cheong sceptic.|Next peg = next survey or execution.|
+|Jensen Huang House interview|Technology|No. 180|Technology &mdash; 1 Dec five-page statement (&ldquo;unfaithful to my wife&rdquo;; no secrets to Alice Huang). Follows No. 178/179.|Next peg = transcript, Senate Banking 3 Dec.|
+|Qwen 4 open weights (absence)|Home Lab|No. 180|Home Lab &mdash; Qwen4-Max API-only since 16 Nov; fake/poisoned GGUFs on Ollama.|Next peg = official weights.|
+|Insta360 Ace Pro 3|Kit|No. 180|The Kit &mdash; China launch 1 Dec CNY 3,298; autofocus, f/1.77&ndash;4.0; region-locked activation.|Next peg = global price, first review.|
+|Alain Silberstein 40th-anniversary set|Good Life|No. 180|The Good Life &mdash; 40 trios at CHF 84,000; subscriptions 1 Dec; designer died 25 Nov; Revolution SG retailer.|Next peg = W&amp;W April 2027 collection.|
+|Gotham Awards 2026 (The Invite)|Screen|No. 180|Screen &amp; Sound &mdash; Best Feature The Invite; four tied categories; Possible Love screenplay.|Next peg = Oscar nominations.|
+|Twenge teen-boredom paper (J Adolesc Health)|Family|No. 180|Family &mdash; 30 Nov, 172,599 teens 2008&ndash;24; effect sizes paywalled.|Next peg = replication/critique.|
+|Kent HBSC school-loneliness study|Family|No. 180|Tween Years &mdash; 5,377 pupils; teacher support no link; Kent release 1 Dec.|Next peg = longitudinal data.|
+|Amsterdam training-to-failure RCT (Benali et al., JCSM)|Fitness|No. 180|Fitness &mdash; 295 frail adults, 20&ndash;80% 1RM all similar; leg press +25kg.|Next peg = replication in younger adults.|
+|Tate Turner show, NMWA Ueno|Diary|No. 180|Diary &mdash; &#9733; to 21 Feb, &yen;2,400; YOASOBI National Stadium 20 Feb &#9733;; KidsFest 2027 rows.|Next peg = reviews.|
+|Puzzle hunts|Rabbit Hole|No. 180|The Rabbit Hole &mdash; see the Hobby Ledger.|Next peg = MIT Mystery Hunt 2027 result (18 Jan).|
+|Telescope eyepieces|Atelier|No. 180|The Atelier &mdash; see the Atelier Ledger.|&mdash;|
+|Bangladesh kishor gangs|Policy|No. 180|The Undercurrent &mdash; see the Undercurrent Ledger.|Next peg = a patron charged, or committee abuses.|
 |Duterte ICC trial|World|No. 179|The World &mdash; trial opened The Hague 30 Nov 2026; not-guilty plea to three counts of crimes against humanity; 70&ndash;100 prosecution witnesses; four viewpoint panels.|Next peg = first witness, the 18 Dec recess, or a ruling on fitness/interim release.|
 |Kim Jong Un state visit to China (Dec 2026)|World|No. 179|The World p4 &mdash; announced 30 Nov, Beijing 1&ndash;3 Dec (NIS), first state visit since Kim Il-sung 1982 (single-sourced).|Next peg = summit readout or joint statement.|
 |USTR Section 301 finding on Singapore|Singapore|No. 179|Singapore &mdash; Wong video 30 Nov: case &ldquo;misguided and wrong&rdquo;; up to 20% proposed vs 12.5% now; written reply due 5 Jan, hearings 25 Jan.|Next peg = Singapore&rsquo;s written submission or the hearing.|

@@ -307,3 +307,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Chick-fil-A | Chick-fil-A | 179 | OPEN | No. 179 build | opening run — record the peg here |
 | OGOG: GO | OGOG: GO | 179 | OPEN | No. 179 build | opening run — record the peg here |
 | Charlie’s Tea | Charlie’s Tea | 179 | OPEN | No. 179 build | opening run — record the peg here |
+| Beauty in The Pot | Beauty in The Pot | 180 | OPEN | No. 180 build | opening run — record the peg here |
+| Pretty Good Club | Pretty Good Club | 180 | OPEN | No. 180 build | opening run — record the peg here |
+| Ling’s Patisseries | Ling’s Patisseries | 180 | OPEN | No. 180 build | opening run — record the peg here |
+| Lantine | Lantine | 180 | OPEN | No. 180 build | opening run — record the peg here |

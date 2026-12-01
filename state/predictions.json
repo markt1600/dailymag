@@ -8883,13 +8883,77 @@
    "desk": "The Long Read",
    "claim": "NISA貧乏 makes the 1 Dec buzzword top ten but does not win the grand prize",
    "check_by": "2026-12-02",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Missed the U-Can top ten (1 Dec); grand prize Rikuryu. Printed No. 180 p2."
   },
   {
    "issue": 179,
    "desk": "The Long Read",
    "claim": "FSA's end-2026 NISA survey shows under 32m accounts while cumulative purchases pass ¥85tn",
    "check_by": "2027-07-31",
+   "outcome": null
+  },
+  {
+   "issue": 180,
+   "desk": "The Macro Desk",
+   "claim": "VWRA London close at or below US$188 on 8 Dec (lean lower from US$184.26)",
+   "check_by": "2026-12-08",
+   "outcome": null
+  },
+  {
+   "issue": 180,
+   "desk": "The Macro Desk",
+   "claim": "PIMCO Income lower over the week; wrong if US 10-year closes under 4.90% on 8 Dec",
+   "check_by": "2026-12-08",
+   "outcome": null
+  },
+  {
+   "issue": 180,
+   "desk": "The Macro Desk",
+   "claim": "Gold below US$3,700 at close 8 Dec (lean lower from $3,609.70)",
+   "check_by": "2026-12-08",
+   "outcome": null
+  },
+  {
+   "issue": 180,
+   "desk": "The Macro Desk",
+   "claim": "Bitcoin below US$64,000 on 8 Dec (lean flat to lower from $60,177)",
+   "check_by": "2026-12-08",
+   "outcome": null
+  },
+  {
+   "issue": 180,
+   "desk": "The Macro Desk",
+   "claim": "Call stands: 10-year real yield not below 2.60% by 11 Dec; Fed raises on 9 Dec; HY spread not above 4.0 by 11 Dec",
+   "check_by": "2026-12-11",
+   "outcome": null
+  },
+  {
+   "issue": 180,
+   "desk": "The World",
+   "claim": "Eisenkot presents a government to the Knesset or requests an extension by 6 Dec (bloc 48 of 120)",
+   "check_by": "2026-12-06",
+   "outcome": null
+  },
+  {
+   "issue": 180,
+   "desk": "The Long Read",
+   "claim": "No sitting MP, upazila or union parishad chairman charged in Bangladesh as a teen-gang patron by 30 Jun 2027",
+   "check_by": "2027-06-30",
+   "outcome": null
+  },
+  {
+   "issue": 180,
+   "desk": "The Home Lab",
+   "claim": "Alibaba publishes Qwen 4 open weights on Hugging Face by 31 Dec 2026",
+   "check_by": "2026-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 180,
+   "desk": "The Kit",
+   "claim": "Insta360 Ace Pro 3 global launch at US$499-599 by CES (10 Jan 2027) — RedShark forecast",
+   "check_by": "2027-01-10",
    "outcome": null
   }
  ]
