@@ -1,0 +1,198 @@
+{
+ "issue": 181,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Rubio told NATO ministers in Brussels that Poland may shoot down Russian missiles over Ukraine after three Kh-101s landed in Poland on 20 November, but the allies would not agree.",
+   "weakest": "Al Jazeera aside on Ukraine's strikes on Russian ships in Libya",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Buffett died at 96, Berkshire's shares edged up as he had predicted, and his stake goes to four family foundations.",
+   "weakest": "Türkiye F-35 brief: never says what 'the 400' is",
+   "verdict": "pass"
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 4,
+   "says": "SIA will put up to S$1.21 billion more into loss-making Air India to keep its 25.1% stake, in tranches tied to the turnaround.",
+   "weakest": "Deck mixes US$3.2bn with body's S$4.2bn",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 2,
+   "says": "Super-foam racing shoes return more energy but wear out by about 450km; most are made in a few Asian contract factories.",
+   "weakest": "Headline: Nike's Vaporfly 5 moves to lighter ZoomX LT foam",
+   "verdict": "rework",
+   "reason": "Headline, deck and body were three different stories; pick one lead.",
+   "fixed": "Re-headed on the Castilla-La Mancha 450km foam-wear study; factory paragraph cut to three facts serving it; Vaporfly 5 lead dropped.",
+   "recheck": 4
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "Democrats say Huang admitted in an 11-hour House interview that Nvidia chips reached China via Megaspeed; the transcript is unreleased.",
+   "weakest": "Alice Huang dropped in with no background",
+   "verdict": "pass"
+  },
+  {
+   "page": 8,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "Amazon released its trillion-parameter Ergo free, but even the smallest download exceeds any Mac Studio's memory.",
+   "weakest": "Download format sizes in spec-sheet jargon",
+   "verdict": "pass"
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 4,
+   "says": "Fujifilm's US$2,099 X-T6 is a refined, better-focusing X-T5; reviewers say most X-T5 owners need not upgrade.",
+   "weakest": "Motorola Signature 27 held-item line",
+   "verdict": "pass"
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 4,
+   "says": "Phillips New York reoffers a Journe tourbillon made for Sincere at over US$1m, five years after it sold for US$718,200.",
+   "weakest": "Lot 35 calibre shorthand",
+   "verdict": "pass"
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 4,
+   "says": "Bad Bunny was Spotify's most-streamed artist a fifth time; the top song was a 2022 Djo track revived by Stranger Things.",
+   "weakest": "'a fifth ring'",
+   "verdict": "pass"
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "A Maine twin study found screen time's links to children's symptoms largely vanish within families.",
+   "weakest": "Chatter admitting no reaction yet",
+   "verdict": "pass"
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "A Michigan study found girls who used more social media went on to higher self-esteem.",
+   "weakest": "Teen-depression genes brief",
+   "verdict": "pass"
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "Gold rose 1.5% on weak US private hiring; the Fed is still expected to raise on 9 December; four leans set out.",
+   "weakest": "Graded: No. 173's leans paragraph",
+   "verdict": "rework",
+   "reason": "Back half in private language and a repeated scorecard.",
+   "fixed": "Grading cut to one plain clause; plain sentence introducing the four investments; jargon glossed (hedged share class, NAV), tests as plain sentences; reader ownership not stated (house rule).",
+   "recheck": 3
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "The riskiest junk bonds' spreads have passed April 2025's tariff peak while the wider junk market stays calm.",
+   "weakest": "The Call: 'no condition is met... one has begun at the bottom'",
+   "verdict": "pass"
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 2,
+   "says": "An introduction to bouldering wrapped around a Japanese team win in Fukuoka.",
+   "weakest": "Headline on the Fukuoka finale",
+   "verdict": "rework",
+   "reason": "Headline sold a competition result the page dropped; boxes forced to fit.",
+   "fixed": "Re-headed on Singapore's after-work bouldering crowd; Chatter now Singapore climbers on why they climb; Sceptic on crowding, price rises and slowing gym growth.",
+   "recheck": 4
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Light-up training boards share problems worldwide by app; Kilter's split from Aurora wiped users' logbooks.",
+   "weakest": "Crank Factory chalk and brush prices",
+   "verdict": "pass"
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "A beginner should start in flat shoes, learn the grades, expect to spend S$510 in ninety days and watch for pulley injuries.",
+   "weakest": "Headline: Ondra Comp at S$295",
+   "verdict": "rework",
+   "reason": "Headline and deck buried the S$510 plan and the injury warning; Sceptic label made no sense.",
+   "fixed": "Re-headed 'Bouldering's first ninety days cost S$510 in Singapore'; dek rewritten on the starter costs; Sceptic retitled.",
+   "recheck": 3
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 4,
+   "says": "A Mayo Clinic Proceedings review finds fitness and steps predict long life more than diet; a UK study says you need both.",
+   "weakest": "Attia chatter quote",
+   "verdict": "pass"
+  },
+  {
+   "page": 20,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "A booking calendar led by ENHYPEN at the National Stadium and the Tale of Genji in Tokyo.",
+   "weakest": "Chingay held-line tacked onto ENHYPEN note",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Diary",
+   "keep_reading": 2,
+   "says": "Si Yan opened at Palais Renaissance unreviewed; a gelato shop, a café and MODU briefly reviewed.",
+   "weakest": "Tag pills at the foot",
+   "verdict": "rework",
+   "reason": "Lead restaurant unreviewed; boxes restated that; stray tags.",
+   "fixed": "Led on BOOSA Gelato (reviewed by Daniel Food Diary); Si Yan cut to a too-new-to-call paragraph; boxes re-aimed at BOOSA. Recheck still asked to remove the tag pills and merge the Chatter: overruled on both — the .tag row is standing Table furniture under the spec and the Chatter box is a mandatory per-desk receipt (Box Law); no second round run.",
+   "recheck": 3
+  },
+  {
+   "page": 22,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "From 8 December Kyrgyzstan bans energy-drink imports, leaving Abdysh-Ata holding the market.",
+   "weakest": "'The question here is what a ban is for'",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "The ban rests on one survey of 231 pupils, carries harsh penalties and replaces an unenforced age limit.",
+   "weakest": "1 January plastic-bag line",
+   "verdict": "pass"
+  },
+  {
+   "page": 24,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Earlier prohibitions suggest the Kyrgyz ban will shrink the tax base before it ends the habit; adults will still drink on 1 July 2027.",
+   "weakest": "Mill flourish",
+   "verdict": "pass"
+  }
+ ]
+}

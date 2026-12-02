@@ -69,13 +69,13 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H024 | 167 | The Macro Desk | fact | Why gold fell 3.25 per cent on 18 Nov on a day the real yield eased — no single cause found |  | RESOLVED | 168 | No. 168: Attributed, one source: Saxo Bank Market Quick Take 19 Nov ties the 3.25% fall to the hawkish minutes and selling of liquid assets to raise dollars; no flow data confirms it. Printed p14. |
 | H025 | 167 | The Atelier | fact | Which Hanpin turntable models are sold under Audio-Technica and AlphaTheta badges (customs records show shipments only) |  | OPEN | 180 | re-checked No. 180, still open |
 | H026 | 167 | The Atelier | ask | Singapore dealers and SGD prices for Linn and Technics turntables — none confirmed |  | OPEN | 167 |  |
-| H027 | 167 | The Diary | date | LONGJING Tampines Mall opening date, hours and prices | 2026-12-15 | OPEN | 179 | not in DFD Tampines Mall guide 12 Nov |
+| H027 | 167 | The Diary | date | LONGJING Tampines Mall opening date, hours and prices | 2026-12-15 | DROPPED | 181 | No. 181: Tampines Mall page still 'Opening soon' with no date after 14 issues; re-open when the outlet opens |
 | H028 | 167 | The Long Read | fact | Pharmacists for a Healthy Society's KRW 1.012tn first-half 2026 Mounjaro supply figure — single-sourced |  | RESOLVED | 171 | No. 171: No. 171: KRW 1.012tn is the H1 2026 value of Mounjaro supplied to Korean medical institutions per the Pharmacists for a Healthy Society commentary of 17 Nov 2026 (Dailypharm, Kang Hye-kyung, read at source); underlying dataset unnamed. Printed p2. |
 | H029 | 167 | The Rabbit Hole | fact | Whether any hobbyist Raspberry Shake station operates in Singapore — station service returned HTTP 502 |  | RESOLVED | 171 | No. 171: No. 171: Yes - Raspberry Shake public station metadata (data.raspberryshake.org) lists open citizen stations inside Singapore, AM.R1475 since 26 Jan 2026, plus R165D, R14CF, R9273. Printed p2. |
-| H030 | 167 | The Kit | fact | GrapheneOS official support for the Motorola Signature 27 — unlisted at press |  | OPEN | 176 | re-checked No. 175; still open |
+| H030 | 167 | The Kit | fact | GrapheneOS official support for the Motorola Signature 27 — unlisted at press |  | DROPPED | 181 | No. 181: GrapheneOS FAQ and releases pages (read 2 Dec) list only Pixels and give no Motorola date; re-enter when a release names the Signature 27 |
 | H031 | 167 | The Good Life | fact | A second independent outlet for Algorithme du Temps' Rêveries des Secondes (single-sourced to Monochrome) | 2026-11-26 | RESOLVED | 168 | No. 168: Splendore Journal, 19 Nov 2026, independent of Monochrome, confirms release, 40 pieces, SW200-1; says the brand has announced no price, so CHF 16,800 is Monochrome's alone. Printed p10. |
 | H032 | 168 | The World | date | Trump's Shenzhen news conference of 20 Nov and any White House readout of the Putin-Trump bilateral | 2026-11-21 | RESOLVED | 169 | No. 169: Trump's news conference was at the White House on 20 Nov, not Shenzhen; Putin wants the war ended 'by diplomatic means'; no White House readout (Reuters, Erickson & Chiacu, 20 Nov). Printed p4. |
-| H033 | 168 | The World | fact | Kremlin answer to the Berlin winter energy truce call, and a date or venue for talks including Europeans |  | OPEN | 179 | Putin 19 Nov: 'no agreements' on energy truce after bridge strikes; no talks date |
+| H033 | 168 | The World | fact | Kremlin answer to the Berlin winter energy truce call, and a date or venue for talks including Europeans |  | OPEN | 181 | Peskov 1 Dec: 'no one has been proposed to us as a negotiator'; no energy-truce answer (p4 brief) |
 | H034 | 168 | Singapore | date | MTI Economic Survey: final Q3 2026 GDP and the 2027 forecast | 2026-11-26 | RESOLVED | 171 | No. 171: No. 171: METI notice of 17 Nov confirms the Economic Survey at 8:00am Tue 24 Nov (meti.gov.sg, read at source); the trade ministry is now METI. Printed p5. |
 | H035 | 168 | Singapore | fact | First licence decision or BIS clarification of 'significant volume' under 91 FR 74970 |  | OPEN | 179 | no licence decision, law-firm notes only |
 | H036 | 168 | The Atelier | ask | Singapore S$ price for the Carl Hansen CH24 Wishbone, and whether Carl Hansen publishes an EN 16139 level for it |  | OPEN | 168 |  |
@@ -89,7 +89,7 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H044 | 169 | The World | fact | Whether The Gambia refers Myanmar to the UN Security Council, or the US sanctions ICJ judges, after the 19 Nov genocide judgment | 2026-12-19 | OPEN | 178 | not re-checked at source this issue (time); still open |
 | H045 | 169 | The World | date | Whether Estonia's road-border closure starts 07:00 1 Dec as decided, and Russia's response | 2026-12-01 | RESOLVED | 179 | No. 179: Estonia shut its road crossings with Russia at 19:00 on 30 Nov (not 07:00 1 Dec), for at least six months, rail freight continuing (RTÉ/AFP, Euronews, 30 Nov); Peskov: 'People will suffer' (Moscow Times); printed p4 |
 | H046 | 169 | The World | date | COP31 Antalya final text: any fossil-fuel language restored | 2026-11-23 | RESOLVED | 171 | No. 171: No. 171: COP31 closed 22 Nov with no overarching decision; final drafts carried no fossil-fuel language from 19 Nov; EU, Panama, Marshall Islands rejected the text (Anadolu, NBC, Reuters, 22 Nov, read at source). Printed p3. |
-| H047 | 169 | Singapore | fact | CSFTA 4.0: first negotiating round date, chapters or timetable; JCBC outcome | 2026-11-30 | OPEN | 180 | re-checked No. 180, still open |
+| H047 | 169 | Singapore | fact | CSFTA 4.0: first negotiating round date, chapters or timetable; JCBC outcome | 2026-11-30 | OPEN | 181 | Talks launched 20 Nov (Wong-Xi); no first-round date; 22nd JCBC not held |
 | H048 | 169 | Technology | fact | SEC inquiry into Nvidia accounting (Reuters, unnamed sources): confirmation by filing or SEC | 2026-12-04 | OPEN | 179 | EDGAR 30 Nov: 8-Ks only, no 10-Q; reword as a disclosure inquiry |
 | H049 | 169 | Technology | fact | Trump 'tremendous tax' on US firms' overseas data centres: any text, any country named | 2026-12-04 | OPEN | 176 | re-checked No. 175; still open |
 | H050 | 169 | The Kit | fact | Teenage Engineering EP/BC-1 Singapore price/stockist and first independent review | 2026-12-05 | OPEN | 178 | teenage.engineering/products/bc-1 read 29 Nov: no price shown; Gear Patrol 27 Nov lists US$329; no independent review or SG stockist found; printed p9 as still open |
@@ -130,7 +130,7 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H085 | 170 | The Travel Desk | fact | SQ672 SIN–NGO schedule (01:20/~09:00) — booking-site snippet only; singaporeair.com page 404 |  | RESOLVED | 176 | No. 176: SQ672 SIN–NGO timetabled 01:20 dep / 08:30 arr JST on a 787-10 (FlightStats flight tracker, flight of 27 Nov 2026, read at source; ran 01:45/08:38). Printed p21. Airline's own page still not read. |
 | H086 | 170 | The Travel Desk | fact | Nohi Bus Takayama–Shirakawa-go regular fare and which departures need reservation (official fare page not read) |  | OPEN | 176 |  |
 | H087 | 170 | The World | fact | Iran nuclear doctrine: any formal NPT-withdrawal step, Majlis bill, or a Mojtaba Khamenei ruling revising the fatwa | 2026-12-15 | OPEN | 178 | not re-checked at source this issue; still open |
-| H088 | 170 | The World | fact | Denmark Kyivstoner case: Russia's 'appropriate response' (tit-for-tat expulsion?) and published evidence of GRU/FSB direction | 2026-12-01 | OPEN | 180 | re-checked No. 180, still open |
+| H088 | 170 | The World | fact | Denmark Kyivstoner case: Russia's 'appropriate response' (tit-for-tat expulsion?) and published evidence of GRU/FSB direction | 2026-12-01 | OPEN | 181 | No Russian expulsion of Danish staff found; Zakharova 2 Dec briefing silent on Denmark |
 | H089 | 170 | Singapore | date | 22nd JCBC: date, Ding Xuexiang visit, the 20+ deliverables and the EdTech/AI education MOU signing | 2026-11-30 | RESOLVED | 171 | No. 171: No. 171: Ding Xuexiang visiting 22-23 Nov, called on PM Wong at the Istana 22 Nov; 22nd JCBC on 23 Nov co-chaired by Gan Kim Yong, 20+ agreements expected (PMO 21 Nov; ST/ANN via The Star 22 Nov). Printed p5. Deliverables held as a new item. |
 | H090 | 171 | The World | fact | Whether COP31 talks are reconvened or a cover decision adopted later (Telegraph: 'suspended and reconvened next year'; no official process found) |  | OPEN | 178 | not re-checked at source this issue; still open |
 | H091 | 171 | The World | fact | Malaysia to take the ICJ Myanmar ruling to the UN, OIC and Asean (Anadolu briefing headline only, single-sourced) |  | OPEN | 175 | re-checked No. 175; still open |
@@ -156,12 +156,12 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H111 | 171 | The Long Read | fact | Cho Kuk 2019 admissions plan (16 universities, nine at 40%) read only via Asia Economy 2020, not the ministry document |  | OPEN | 176 | re-checked No. 175; still open |
 | H112 | 172 | The World | fact | Merkury strike: confirmed death toll, true drone count, launch site, and whether Angara is the Maltese-flagged ship |  | OPEN | 175 | re-checked No. 175; still open |
 | H113 | 172 | Technology | fact | Nvidia 23 Nov official close (Yahoo panel 165.09-165.38, unlabelled) and Rene Haas's Arm contract to 2033 (NBC only) |  | OPEN | 176 | re-checked No. 175; still open |
-| H114 | 172 | Technology | date | Huang closed-door House session 1 Dec and Senate Banking hearing ~3 Dec: what is disclosed | 2026-12-03 | OPEN | 179 | House Intelligence dropped from 1 Dec session; check 4 Dec |
+| H114 | 172 | Technology | date | Huang closed-door House session 1 Dec and Senate Banking hearing ~3 Dec: what is disclosed | 2026-12-03 | RESOLVED | 181 | No. 181: House interview 1 Dec: committee's five takeaways plus Meeks, Mast, Moolenaar readouts (p7); Teter interviewed 2 Dec, no readout; transcript unreleased; Senate Banking hearing 3 Dec 10:00 ET after press |
 | H115 | 172 | The Home Lab | fact | Names of the three inference hosts Dragos found breached and of the Chinese lab; Together AI's June-July notice |  | OPEN | 176 | re-checked No. 175; still open |
 | H116 | 172 | The Long Read | date | Japan 2026 New Words and Buzzwords Award top ten and grand prize: is gengoka in, does it win (our call: top ten, not the prize) | 2026-12-01 | RESOLVED | 180 | No. 180: U-Can 2026 buzzword top ten, 1 Dec: grand prize Rikuryu (Miura/Kihara); gengoka in the ten (ReseMom 1 Dec, read at source); printed p2 |
 | H117 | 172 | The Diary | fact | Wonder Festival 2027 Winter venue; Westlife 16-17 Jan sold-out status (secondary only); Disney On Ice category prices |  | RESOLVED | 173 | No. 173: Wonder Festival 2027 Winter at Makuhari Messe Halls 1-8, 13-14 Feb, 10am-5pm (wonfes.jp/info). Westlife/other parts not re-checked. Printed p20. |
 | H118 | 172 | The Table | fact | Stamford Social opening date and first independent review; British Hainan Tiong Bahru second review |  | OPEN | 178 | Stamford Social and British Hainan are barred for 178; not researched |
-| H119 | 172 | Screen & Sound | fact | I Play Rocky Singapore release date |  | OPEN | 179 | Golden Village 403, Shaw no listings |
+| H119 | 172 | Screen & Sound | fact | I Play Rocky Singapore release date |  | RESOLVED | 181 | No. 181: I Play Rocky opens in Singapore 3 Dec at 14 cinemas (Popcorn.app and showtimes.sg listings; distributor not confirmed) |
 | H120 | 172 | The Macro Desk | date | FactSet 20 Nov Mag 7 Q4 growth: 24.1% (A PDF) vs 22.6% (other PDF); other-493 Q3 printed both 32.6 and 34.7 - re-read the 4 Dec edition | 2026-12-04 | OPEN | 180 | re-checked No. 180, still open |
 | H121 | 173 | The World | fact | Names, owners or flag states of the three tankers the IRGC said hit mines on 23 Nov; any UKMTO/insurer confirmation |  | RESOLVED | 174 | No. 174: UKMTO logged three ships hit by 'unidentified projectiles', not mines, 20:25 GMT 23 Nov; printed p4. Ship names re-held. |
 | H122 | 173 | The Home Lab | fact | Independent tok/s for Ling-3.2-air Q4_K_M on a 128GB Mac or Ryzen AI Max |  | OPEN | 178 | No independent Ling-3.2-air tok/s found; HF trending shows 3,077 downloads; still open. |
@@ -170,7 +170,7 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H125 | 173 | The Atelier | ask | Diptyque 190g and Trudon 270g Singapore shelf prices (diptyqueparis en_sg 404/429; Mytheresa JS) |  | OPEN | 173 |  |
 | H126 | 173 | The Long Read | fact | Final vote on Vietnam Labour Code amendment making 27 July a paid holiday from 2027 |  | OPEN | 176 | re-checked No. 175; still open |
 | H127 | 173 | The Family Desk | fact | Gut 2026 pooled Scandinavian IBD study: HRs, CIs and authors (bmj.com 403) |  | OPEN | 176 | Authors now known; HRs still unread (bmj 403) |
-| H128 | 173 | The Table | date | Hot Burg second independent review; Bonchon ION opening date | 2026-12-15 | OPEN | 178 | Hot Burg and Bonchon barred for 178; DFD 22 Nov and Eatbook 26 Nov say Bonchon ION reopens 'in December'/'soon', no date |
+| H128 | 173 | The Table | date | Hot Burg second independent review; Bonchon ION opening date | 2026-12-15 | OPEN | 181 | Bonchon ION #B3-24 'December 2026', prices TBA; Hot Burg Eatbook only |
 | H129 | 173 | The Good Life | fact | Auffret Tourbillon a Paris subscription run size (14 or 15 per Phillips; ~15 per Hairspring) |  | OPEN | 176 |  |
 | H130 | 174 | The World | fact | Ras Tanura: Aramco or Saudi statement on damage from the 25 Nov Houthi drone attack |  | OPEN | 178 | re-checked: no Aramco/Saudi damage statement on Ras Tanura found; Houthis claimed a Jazan refinery attack 26 Nov (NBC: one worker killed) — separate incident [news-index headlines only, not read at source this issue] |
 | H131 | 174 | The World | fact | Names, owners or flags of the three ships UKMTO logged hit by projectiles in Hormuz, 23 Nov |  | OPEN | 178 | re-checked via news index 30 Nov: no names/owners/flags published [news-index headlines only, not read at source this issue] |
@@ -182,9 +182,9 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H137 | 174 | The Home Lab | fact | Independent (non-PrismML) quality test of Ternary Bonsai 2.5 27B and llama.cpp merge of its format |  | RESOLVED | 179 | No. 179: Independent owner tests of Ternary Bonsai 2.5 27B by Mark Hutto (HF discussion 22) and Victor Klaue/AISyndicate (discussion 29); llama.cpp PR 29672 still open awaiting two approvals; printed p8 |
 | H138 | 174 | The Atelier | fact | KitchenAid nylon worm gear as deliberate weak link: Whirlpool statement or readable teardown (parts sites 403) |  | OPEN | 175 | re-checked No. 175; still open |
 | H139 | 174 | The Atelier | ask | Singapore distributor and S$ prices for Kenwood Chef, Magimix and Bosch Universal Plus |  | OPEN | 175 | re-checked No. 175; still open |
-| H140 | 174 | The Kit | fact | Coros Vertix 4 Singapore price and stockist |  | OPEN | 179 | coros.com/sg 404 |
-| H141 | 174 | The Good Life | fact | Blancpain Carrousel Incline Singapore price |  | OPEN | 178 | blancpain.com en-sg search 404 on 29 Nov; still open, not printed |
-| H142 | 174 | Screen & Sound | date | Peter Gabriel o\i first-week UK/US chart positions | 2026-12-05 | OPEN | 179 | o\i not in Official Charts top 30 dated 27 Nov; first full week 4 Dec |
+| H140 | 174 | The Kit | fact | Coros Vertix 4 Singapore price and stockist |  | OPEN | 181 | coros.com/sg/vertix4 404; rdrc.sg lists none |
+| H141 | 174 | The Good Life | fact | Blancpain Carrousel Incline Singapore price |  | DROPPED | 181 | No. 181: Converted to ask: Blancpain shows no price and no Singapore region; Monochrome CHF 380,000 printed p10 |
+| H142 | 174 | Screen & Sound | date | Peter Gabriel o\i first-week UK/US chart positions | 2026-12-05 | OPEN | 181 | o\i out 27 Nov; UK chart 4 Dec, US ~6 Dec |
 | H143 | 174 | The Family Desk | fact | JAMA research letter (Zhao, Hale, Christakis): participant ages and per-app minutes (paywalled) |  | OPEN | 179 | paper: 1,803 Android ABCD users; still no ages/per-app minutes |
 | H144 | 174 | The Family Desk | fact | Meta multistate teen settlement total: US$17bn or US$18bn, and signing date |  | RESOLVED | 176 | No. 176: Meta multistate settlement announced 26 Aug 2026: 'up to $17.1 billion' — at least US$12.1bn guaranteed over 10 years plus $5bn contingent on rival platforms adopting similar teen protections; 47 states plus DC and territories; subject to court approval, no signing date published. '$18bn' in some headlines is rounding. Sources: NY AG and Tennessee AG releases, 26 Aug 2026, read at source. Printed p13. |
 | H145 | 174 | The Family Desk | ask | Independent expert reaction to the Kent interoception/body-image study |  | OPEN | 176 |  |
@@ -192,18 +192,18 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H147 | 174 | The Macro Desk | date | CFTC TFF for 24 Nov positions, delayed to 30 Nov by Thanksgiving | 2026-11-30 | RESOLVED | 179 | No. 179: CFTC TFF released 30 Nov for 24 Nov positions: leveraged funds UST 10-year 543,465 long / 3,110,381 short, net -2.57m, deeper a third week; read at source, printed p14 |
 | H148 | 174 | The Macro Desk | fact | Dallas Fed trimmed-mean PCE for October (not posted when read 25 Nov) |  | RESOLVED | 176 | No. 176: Dallas Fed Trimmed Mean PCE, October 2026 (page updated 25 Nov, read at source 27 Nov): 12-month 2.4%, 6-month annualised 2.4%, 1-month annualised 2.8%. Printed p14 'Held since No. 174, now settled'. |
 | H149 | 174 | The Rabbit Hole | fact | Taiwan Sourcing: closed, merged or moved? (domain redirects to a sale page) |  | OPEN | 175 | re-checked No. 175; still open |
-| H150 | 174 | The Rabbit Hole | date | L&H Autumn 2026 pu-erh sale: lot 158 Jing Chang Hao 1930s stack result vs HK$4.2-6.8m | 2026-11-30 | OPEN | 179 | L&H lot 158 is a Song Pin Hao lot, not Jing Chang Hao; results pages do not render |
+| H150 | 174 | The Rabbit Hole | date | L&H Autumn 2026 pu-erh sale: lot 158 Jing Chang Hao 1930s stack result vs HK$4.2-6.8m | 2026-11-30 | RESOLVED | 181 | No. 181: Lot 158 (1930s Jing Chang Hao stack) hammered HK$4.9m excluding premium on 29 Nov, inside its HK$4.2-6.8m estimate (L&H Auction blog, 2 Dec) — printed p10 |
 | H151 | 174 | The Rabbit Hole | fact | r/tea, r/puer subscriber counts (reddit refused) |  | OPEN | 176 |  |
 | H152 | 174 | The Diary | date | Ghibli exhibition peak/off-peak calendar (Klook 403) | 2026-12-18 | RESOLVED | 175 | No. 175: Ghibli exhibition peak dates: 24, 25, 31 Dec 2026; 1 Jan; 5-8 Feb; 9, 10, 25, 26 Mar; 30 Apr; 1, 17, 19, 20 May 2027; peak adult S$55 / concession S$49, off-peak S$49 / S$43. Source: TheSmartLocal ticket guide reproducing the organiser's table; printed p20 |
 | H153 | 174 | The Diary | date | Bon Jovi Tokyo Dome general sale 28 Nov: sell-out status | 2026-11-30 | RESOLVED | 178 | No. 178: No. 178: Bon Jovi Tokyo Dome 25 & 27 Feb 2027: general sale (from 28 Nov 10:00) still open ('受付期間中') on every channel on 29 Nov; no seat class marked sold out. Source: udo.jp/shows/BonJovi27, read 29 Nov 2026 — p20 |
-| H154 | 174 | The Table | fact | Kindle Cafe and CUDITO second independent reviews; MODU Raffles City first review |  | OPEN | 178 | Kindle Cafe, CUDITO, MODU barred for 178; not researched |
-| H155 | 174 | The Long Read | date | Nepal Supreme Court interim-order hearing on TU AI-detector writ: order issued or refused | 2026-11-30 | OPEN | 180 | re-checked No. 180, still open |
+| H154 | 174 | The Table | fact | Kindle Cafe and CUDITO second independent reviews; MODU Raffles City first review |  | OPEN | 181 | Kindle Cafe second review DFD 30 Nov; MODU first review Eatbook 1 Dec (p21); CUDITO still open |
+| H155 | 174 | The Long Read | date | Nepal Supreme Court interim-order hearing on TU AI-detector writ: order issued or refused | 2026-11-30 | OPEN | 181 | Justice Bagchand issued show-cause 25 Nov (15-day reply); interim-order hearing set 29 Dec (Ratopati) |
 | H156 | 174 | The Long Read | fact | Text of clause 10(3) of TU's Anti-Plagiarism Software Regulation 2080 |  | OPEN | 176 | re-checked No. 175; still open |
 | H157 | 175 | The Atelier | ask | Where Jaques of London's 1849/1854 reproduction pieces are carved: Jaques's pages name no country; only The Chess Empire's own claim covers it. Ask Jaques directly. |  | OPEN | 176 |  |
 | H158 | 175 | The Atelier | fact | Share of world wooden Staunton chess production carved in Amritsar/Punjab: no published figure (Tribune: 35 units, 12 exporters, Rs20 crore a year) |  | OPEN | 176 |  |
 | H159 | 175 | The Atelier | fact | Whether Chopra Chess sets were used at the Gukesh-Ding 2024 World Championship in Singapore (owner claim only; FIDE or organiser confirmation needed) |  | OPEN | 176 |  |
 | H160 | 175 | The Table | fact | Soi Stories (The Centrepoint): stall prices, confirmed hours, names of the two Bangkok hawkers, first independent review after 9 Dec opening | 2026-12-15 | OPEN | 178 | Soi Stories SPENT; opens 9 Dec, not re-checked |
-| H161 | 175 | The Table | date | Da Shi Jia Big Prawn Mee VivoCity opening date; Onori Capitol and Hong Jiu Claypot second independent reviews | 2026-12-31 | OPEN | 178 | Onori/Hong Jiu/Da Shi Jia barred for 178; not researched |
+| H161 | 175 | The Table | date | Da Shi Jia Big Prawn Mee VivoCity opening date; Onori Capitol and Hong Jiu Claypot second independent reviews | 2026-12-31 | OPEN | 181 | Hong Jiu prices listed (Eatbook 1 Dec), no verdict; Da Shi Jia no date |
 | H162 | 175 | The Diary | fact | Pop after Pop: how many of the 200+ works are Guggenheim loans | 2026-12-11 | OPEN | 176 |  |
 | H163 | 175 | The Diary | fact | DIVA (NACT, 24 Mar-19 Jul 2027) ticket prices |  | OPEN | 178 | re-checked 29 Nov: nact.jp DIVA page (exhibition_special/2027/diva2027) still has no ticket prices |
 | H164 | 175 | The Diary | fact | Attack on Titan: The Musical (Sands Theatre, 15 Apr-2 May 2027) read at primary (marinabaysands.com 503; Bandwagon only) | 2026-12-15 | OPEN | 179 | MBS 503; secondary S$58-188 |
@@ -216,7 +216,7 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H171 | 175 | The Good Life | fact | Second outlet confirming Christie's Iconic 40 results (Christie's own results page only at press) | 2026-11-28 | RESOLVED | 177 | No. 177: Martin Cid Magazine (Lisbeth Thalberg, 27 Nov 2026) confirms Christie's HK season HK$588.2m, Sky Moon Tourbillon HK$37.5m, Journe TS HK$36.28m — p10 |
 | H172 | 175 | The Home Lab | fact | Independent quality (perplexity or task) test of llama-cpp-rdna-boosts output vs mainline llama.cpp; any block merged upstream |  | OPEN | 176 |  |
 | H173 | 175 | The Kit | date | Huawei Mate X8: Singapore launch date and S$ price; first independent crease/durability review after 4 Dec open sales | 2026-12-10 | OPEN | 179 | Huawei SG lists only Pura 90s |
-| H174 | 175 | The Long Read | date | Is Netflix's Jo Bachay Hain Sang Samait Lo released on 4 Dec 2026 (The Tribune only), and is it available in India? | 2026-12-05 | OPEN | 178 | Netflix release of Jo Bachay Hain Sang Samait Lo (4 Dec per The Tribune only) — not yet due; not re-checked this issue |
+| H174 | 175 | The Long Read | date | Is Netflix's Jo Bachay Hain Sang Samait Lo released on 4 Dec 2026 (The Tribune only), and is it available in India? | 2026-12-05 | OPEN | 181 | Jang 22 Nov gives 4 Dec Netflix date; confirm 4-5 Dec |
 | H175 | 175 | The Long Read | fact | Did Delhi police stop Dar-e-Nijaat screenings? (claim on X via Pakistan Observer, 25 Nov; no police statement found) |  | OPEN | 176 |  |
 | H176 | 175 | The Long Read | fact | Dar-e-Nijaat watch parties in Bengaluru and Hyderabad: single-sourced to AirNews.in |  | OPEN | 176 |  |
 | H177 | 175 | The Macro Desk | date | Bank of Korea 26 Nov minutes: the reasons Hwang Kunil and Lee Soohyung gave for voting to hold at 3.00% | 2026-12-15 | OPEN | 178 | not re-checked this issue (Bank of Korea minutes); still open. |
@@ -297,7 +297,7 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H252 | 178 | The Rabbit Hole | fact | WXforum.net member/post counts and owner threads on Davis bearings and WS90 rain in tropical downpours (wxforum.net 403 to the desk) |  | OPEN | 178 |  |
 | H253 | 178 | The Rabbit Hole | ask | Any authorised Singapore consumer stockist for Davis, Ecowitt or Tempest, with SGD prices (RS sg 403, Desertcart 403; none found) |  | OPEN | 178 |  |
 | H254 | 178 | The Rabbit Hole | fact | MSS 29-30 Nov 2026 daily rainfall as officially published (desk summed 5-min API readings: West Coast Road 101.6mm max, 1.2mm min, median 29.8mm, 24h to 05:05) | 2026-12-07 | OPEN | 178 |  |
-| H255 | 178 | Technology | date | What Huang told the Senate Banking Committee on 3 Dec (sole witness) and anything disclosed from the 1 Dec House interviews and Teter's 2 Dec session | 2026-12-04 | OPEN | 178 |  |
+| H255 | 178 | Technology | date | What Huang told the Senate Banking Committee on 3 Dec (sole witness) and anything disclosed from the 1 Dec House interviews and Teter's 2 Dec session | 2026-12-04 | OPEN | 181 | House readouts printed p7; transcript unreleased; Senate 3 Dec after press |
 | H256 | 178 | Singapore | fact | PSD 2026 year-end AVC payment date (not in 25 Nov release) and 'highest in two decades' claim in Malay Mail headline (403, unread) |  | OPEN | 180 | re-checked No. 180, still open |
 | H257 | 178 | The Home Lab | fact | Independent (non-ISTA) quality or speed test of ISTA GSQ-RCO Inkling 2 Mini IQ3_S vs Unsloth Q4_K_M; status of llama.cpp reasoning-loop regression reported in discussion 9 |  | OPEN | 178 |  |
 | H258 | 178 | Technology | fact | Fitch Ratings' APAC data-centre report quoted by AFP 27-28 Nov: primary text |  | OPEN | 178 |  |
@@ -306,10 +306,10 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H261 | 178 | The World | fact | OPEC+ 29 Nov: formal statement on Q1 2027 targets and the capacity-review timetable (Reuters unnamed sources only; opec.org refused) |  | OPEN | 180 | re-checked No. 180, still open |
 | H262 | 178 | The Rabbit Hole | fact | HDB 'Keeping killer litter away' page: exact penalty and items-outside-window rule (hdb.gov.sg refused the desk) |  | OPEN | 178 |  |
 | H263 | 179 | Singapore | ask | GovTech post-incident report on the 13 Nov 22-hour government Outlook outage (from H009) |  | OPEN | 179 |  |
-| H264 | 179 | Technology | date | What Huang disclosed at the 1 Dec House and 3 Dec Senate sessions; start date for Nvidia's Fleet Intelligence requirement | 2026-12-04 | OPEN | 179 |  |
-| H265 | 179 | The Home Lab | date | llama.cpp PR 29672 (PTQ1_0 for Ternary Bonsai) merged or renamed | 2026-12-31 | OPEN | 180 | re-checked No. 180, still open |
-| H266 | 179 | The Family Desk | fact | Nature Genetics teenage-depression paper's own case count and loci (preprint 102,428 cases/17 loci vs release 106,000+/56 genes); East Asian hits |  | OPEN | 180 | re-checked No. 180, still open |
-| H267 | 179 | The Family Desk | date | MOE confirmation of Secondary 1 posting date (tentatively 18 Dec) | 2026-12-18 | OPEN | 180 | re-checked No. 180, still open |
+| H264 | 179 | Technology | date | What Huang disclosed at the 1 Dec House and 3 Dec Senate sessions; start date for Nvidia's Fleet Intelligence requirement | 2026-12-04 | OPEN | 181 | House readouts printed p7; transcript unreleased; Senate 3 Dec after press |
+| H265 | 179 | The Home Lab | date | llama.cpp PR 29672 (PTQ1_0 for Ternary Bonsai) merged or renamed | 2026-12-31 | OPEN | 181 | PR 29672 still open |
+| H266 | 179 | The Family Desk | fact | Nature Genetics teenage-depression paper's own case count and loci (preprint 102,428 cases/17 loci vs release 106,000+/56 genes); East Asian hits |  | OPEN | 181 | SMC gives 'more than 100,000' cases, no loci count |
+| H267 | 179 | The Family Desk | date | MOE confirmation of Secondary 1 posting date (tentatively 18 Dec) | 2026-12-18 | OPEN | 181 | SEAB page updated 2 Dec, still 18 Dec tentative |
 | H268 | 179 | The World | date | Kim-Xi summit outcome and any joint statement | 2026-12-03 | RESOLVED | 180 | No. 180: Xinhua 1 Dec readout of Xi-Kim talks: no joint statement, no denuclearisation mention; printed p4 |
 | H269 | 179 | The World | fact | ICC 30 Nov release on Duterte trial witnesses before the 18 Dec recess (icc-cpi.int 403) |  | OPEN | 179 |  |
 | H270 | 179 | The World | fact | Paris appeal court ruling on Sarkozy, 30 Nov (paywalled brief only) |  | RESOLVED | 180 | No. 180: Paris appeal court 30 Nov upheld Sarkozy's five-year sentence, no incarceration order; cassation next (France 24); printed p4 |
@@ -319,21 +319,21 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H274 | 179 | The Kit | date | Huawei Watch Air global and Singapore price | 2026-12-10 | OPEN | 180 | re-checked No. 180, still open |
 | H275 | 179 | The Good Life | ask | Arnold & Son Time Pyramid agate S$ price at Sincere/SHH |  | OPEN | 179 |  |
 | H276 | 179 | Screen & Sound | fact | Sacnilk 'first non-sequel past 1,000 crore net' claim for Ramayana, read in full |  | OPEN | 180 | re-checked No. 180, still open |
-| H277 | 179 | Screen & Sound | date | Spotify Wrapped 2026 date and Singapore top lists | 2026-12-03 | OPEN | 180 | re-checked No. 180, still open |
+| H277 | 179 | Screen & Sound | date | Spotify Wrapped 2026 date and Singapore top lists | 2026-12-03 | RESOLVED | 181 | No. 181: Spotify Wrapped 2026 published 2 Dec (p11) |
 | H278 | 179 | The Atelier | ask | Which Sabae factory makes Oliver Peoples' frames (brand says only Fukui); Masunaga, JMM and Lunor Singapore stockists |  | OPEN | 179 |  |
 | H279 | 179 | The Atelier | fact | Cutler and Gross bespoke price: £1,095 at source vs £895 in a snippet |  | OPEN | 179 |  |
 | H280 | 179 | The Rabbit Hole | date | Elekit TU-4523 shipping date and street price | 2026-12-15 | OPEN | 179 |  |
 | H281 | 179 | The Rabbit Hole | ask | Whether Horizon Acoustics still stocks Elekit in Singapore; Electra-Print status; Monolith Magnetics price list |  | OPEN | 179 |  |
-| H282 | 179 | The Diary | date | Chingay 2027 ticket prices (sales open 2 Dec) | 2026-12-02 | OPEN | 180 | re-checked No. 180, still open |
+| H282 | 179 | The Diary | date | Chingay 2027 ticket prices (sales open 2 Dec) | 2026-12-02 | RESOLVED | 181 | No. 181: Chingay 2027 on SISTIC: S$50/40/28.50/20 (19 Feb), S$60/50/28.50/20 (20 Feb); early-bird 30% off 2 Dec-3 Jan; ages 2+ ticketed (chingay.gov.sg) — p20 |
 | H283 | 179 | The Table | date | Camellia Guizhou Cuisine first independent review; Chick-fil-A Novena opening-day queue | 2026-12-10 | OPEN | 180 | re-checked No. 180, still open |
 | H284 | 179 | The Long Read | date | Japan 2026 buzzword top ten and grand prize: does NISA貧乏 make it | 2026-12-02 | RESOLVED | 180 | No. 180: NISA貧乏 missed the top ten; grand prize Rikuryu (ReseMom 1 Dec); No. 179 call graded wrong on p2 |
 | H285 | 179 | The Long Read | fact | FSA end-June 2026 NISA account figure (Diamond: 30.48m, not read at source) |  | OPEN | 179 |  |
-| H286 | 180 | The Macro Desk | date | Vanguard VWRA 30 Nov portfolio data (country weights, top ten) not posted at 1 Dec | 2026-12-04 | OPEN | 180 |  |
+| H286 | 180 | The Macro Desk | date | Vanguard VWRA 30 Nov portfolio data (country weights, top ten) not posted at 1 Dec | 2026-12-04 | OPEN | 181 | Vanguard still shows 31 Oct portfolio data on 2 Dec |
 | H287 | 180 | The World | date | Eisenkot coalition: Knesset confidence vote or extension request by 6 Dec; Arab-party abstention terms | 2026-12-06 | OPEN | 180 |  |
 | H288 | 180 | The World | fact | Ford Cologne: IG Metall/works-council response read at source; charge split ($600m non-cash/$1.6bn cash) |  | OPEN | 180 |  |
 | H289 | 180 | Singapore | fact | MHA 2025 death-penalty survey full release (2,001 respondents?) read at MHA; whether 76.9% mandatory figure was first aired in March 2026 (Malay Mail 403) |  | OPEN | 180 |  |
-| H290 | 180 | Technology | date | Huang House transcript release and what Teter (2 Dec) and Huang at Senate Banking (3 Dec) disclose | 2026-12-04 | OPEN | 180 |  |
-| H291 | 180 | The Home Lab | fact | Qwen 4 open weights: first Qwen-org Hugging Face model card (size, licence) |  | OPEN | 180 |  |
+| H290 | 180 | Technology | date | Huang House transcript release and what Teter (2 Dec) and Huang at Senate Banking (3 Dec) disclose | 2026-12-04 | OPEN | 181 | House readouts printed p7; transcript unreleased; Senate 3 Dec after press |
+| H291 | 180 | The Home Lab | fact | Qwen 4 open weights: first Qwen-org Hugging Face model card (size, licence) |  | OPEN | 181 | Qwen HF org nothing newer than 9 Oct |
 | H292 | 180 | The Kit | date | Insta360 Ace Pro 3 global/Singapore price and first independent review | 2027-01-10 | OPEN | 180 |  |
 | H293 | 180 | The Good Life | ask | Alain Silberstein 40th set: US$/S$ price at Revolution Singapore |  | OPEN | 180 |  |
 | H294 | 180 | The Family Desk | fact | Twenge J Adolesc Health boredom paper: effect sizes (Elsevier 403) |  | OPEN | 180 |  |
@@ -341,3 +341,33 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H296 | 180 | The Atelier | fact | Where Tele Vue's glass is ground; Long Perng/Dual ED white-label claims read at source (Cloudy Nights, SGL 403) |  | OPEN | 180 |  |
 | H297 | 180 | The Long Read | fact | Bangladesh teen-gang committees: first meeting minutes or any patron named/charged |  | OPEN | 180 |  |
 | H298 | 180 | The Diary | fact | YOASOBI National Stadium booking fee (page shows tiered S$6/3/1 and S$10) |  | OPEN | 180 |  |
+| H299 | 181 | The Good Life | ask | Blancpain Carrousel Incline Singapore boutique price (site: 'Enquire for availability') |  | OPEN | 181 |  |
+| H300 | 181 | Technology | date | Senate Banking export-controls hearing (3 Dec): what Huang said; House interview transcript release | 2026-12-04 | OPEN | 181 |  |
+| H301 | 181 | Technology | date | Lutnick closed Senate interview, 17 Dec: what is disclosed | 2026-12-17 | OPEN | 181 |  |
+| H302 | 181 | The Home Lab | fact | First owner-measured home speed of Amazon Ergo; Magnitude/llama.cpp support | 2026-12-09 | OPEN | 181 |  |
+| H303 | 181 | Technology | fact | Whether Nvidia publishes Nemotron 4 weights | 2026-12-09 | OPEN | 181 |  |
+| H304 | 181 | The Kit | date | Fujifilm X-T6 Singapore price (Fujifilm SG launch notice, no S$) | 2026-12-21 | OPEN | 181 |  |
+| H305 | 181 | The Good Life | date | Phillips New York XV results: lots 35 (Sincere Journe), 123 (Patek 2499), 10 | 2026-12-07 | OPEN | 181 |  |
+| H306 | 181 | The Kit | fact | Nikon Z70 confirmed price and specs (leaks only) | 2026-12-04 | OPEN | 181 |  |
+| H307 | 181 | The Atelier | fact | adidas Adios Pro Evo 3 Singapore price (adidas.com.sg 403) | 2026-12-10 | OPEN | 181 |  |
+| H308 | 181 | The Atelier | fact | Whether Lai Yih makes for New Balance (search snippet only) | 2026-12-17 | OPEN | 181 |  |
+| H309 | 181 | The Atelier | ask | Key Power Sports running range and S$ prices |  | OPEN | 181 |  |
+| H310 | 181 | The Rabbit Hole | ask | Any climbing-shoe resoler in Singapore |  | OPEN | 181 |  |
+| H311 | 181 | The Rabbit Hole | fact | r/bouldering and r/climbing subscriber counts (reddit refused) |  | OPEN | 181 |  |
+| H312 | 181 | The Rabbit Hole | fact | Boulder Movement, boulder+ and Boulder World current rates (hosts unreachable) |  | OPEN | 181 |  |
+| H313 | 181 | The Rabbit Hole | date | Tokyo Boulder World Cup 9-11 Apr 2027 on World Climbing's own calendar (Lacrux only) | 2026-12-07 | OPEN | 181 |  |
+| H314 | 181 | The Long Read | date | Kyrgyzstan energy-drink law in force 1 Jan 2027, and whether it keeps the consumption ban | 2027-01-05 | OPEN | 181 |  |
+| H315 | 181 | The Long Read | fact | EEC, Russian or Kazakh objection to Kyrgyz Resolution 791 import ban | 2027-01-15 | OPEN | 181 |  |
+| H316 | 181 | The Long Read | date | Kyrgyz energy-drink import ban renewed when it lapses ~8 Jun 2027 | 2027-06-10 | OPEN | 181 |  |
+| H317 | 181 | The Family Desk | fact | Alexander twin screen-time paper (Addictive Behaviors): full text and a second outlet |  | OPEN | 181 |  |
+| H318 | 181 | The Family Desk | fact | Hampton & Hales Sage Open: effect sizes (Sage refused) |  | OPEN | 181 |  |
+| H319 | 181 | Screen & Sound | date | Golden Globe nominations, 7 Dec | 2026-12-08 | OPEN | 181 |  |
+| H320 | 181 | The Family Desk | date | Australia eSafety one-year review of the under-16 social media ban | 2026-12-15 | OPEN | 181 |  |
+| H321 | 181 | Fitness | fact | Gaesser & Sallis Mayo Clin Proc full text, disclosures and study table (403) | 2026-12-10 | OPEN | 181 |  |
+| H322 | 181 | The Table | fact | Si Yan Teochew Dining: first independent review | 2026-12-17 | OPEN | 181 | Si Yan cut to 'too new to call' on p21; still no review |
+| H323 | 181 | The Diary | fact | ENHYPEN Singapore booking fee |  | OPEN | 181 |  |
+| H324 | 181 | The Diary | fact | Genji exhibition prices at Tokyo National Museum's own site | 2027-01-10 | OPEN | 181 |  |
+| H325 | 181 | Screen & Sound | fact | Spotify Wrapped 2026 Singapore top artists/songs lists |  | OPEN | 181 |  |
+| H326 | 181 | The World | date | First Form 4 / 8-K filings on the Buffett estate's Berkshire shares | 2026-12-10 | OPEN | 181 |  |
+| H327 | 181 | The World | date | Whether Poland's 10-50km no-fly zone over Ukraine takes effect without NATO consensus | 2027-01-31 | OPEN | 181 |  |
+| H328 | 181 | Singapore | fact | SIA's SGX filing on the S$1.21bn Air India commitment: tranche schedule read at source (SGX refused) |  | OPEN | 181 |  |

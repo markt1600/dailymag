@@ -287,8 +287,8 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Hot Burg | Hot Burg | 173 | OPEN | No. 173 build | opening run — opened 26 Oct, The Star Vista; Eatbook only |
 | Bonchon | Bonchon | 173 | OPEN | No. 173 build | opening run — ION Orchard return announced for Dec 2026 (DFD 22 Nov) |
 | Hansang Korean Family Restaurant | Hansang Korean Family Restaurant | 173 | OPEN | No. 173 build | opening run — relocated to Great World (DFD 24 Nov) |
-| MODU | MODU | 174 | OPEN | No. 174 build | opening run — record the peg here |
-| Kindle Cafe | Kindle Cafe | 174 | OPEN | No. 174 build | opening run — record the peg here |
+| MODU | MODU | 174, 181 | SPENT | No. 174 build | opening run — record the peg here |
+| Kindle Cafe | Kindle Cafe | 174, 181 | SPENT | No. 174 build | opening run — record the peg here |
 | CUDITO | CUDITO | 174 | OPEN | No. 174 build | opening run — record the peg here |
 | Onori | Onori | 175 | OPEN | No. 175 build | opening run — record the peg here |
 | Hong Jiu Claypot | Hong Jiu Claypot | 175 | OPEN | No. 175 build | opening run — record the peg here |
@@ -311,3 +311,5 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Pretty Good Club | Pretty Good Club | 180 | OPEN | No. 180 build | opening run — record the peg here |
 | Ling’s Patisseries | Ling’s Patisseries | 180 | OPEN | No. 180 build | opening run — record the peg here |
 | Lantine | Lantine | 180 | OPEN | No. 180 build | opening run — record the peg here |
+| BOOSA Gelato | BOOSA Gelato | 181 | OPEN | No. 181 build | opening run — record the peg here |
+| Si Yan Teochew Dining | Si Yan Teochew Dining | 181 | OPEN | No. 181 build | opening run — record the peg here |

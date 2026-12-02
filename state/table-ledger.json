@@ -2635,9 +2635,10 @@
       "venue": "MODU",
       "key": "MODU",
       "runs": [
-        174
+        174,
+        181
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 174 build",
       "note": "opening run — record the peg here"
     },
@@ -2645,9 +2646,10 @@
       "venue": "Kindle Cafe",
       "key": "Kindle Cafe",
       "runs": [
-        174
+        174,
+        181
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 174 build",
       "note": "opening run — record the peg here"
     },
@@ -2870,9 +2872,29 @@
       "status": "OPEN",
       "checked": "No. 180 build",
       "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "BOOSA Gelato",
+      "key": "BOOSA Gelato",
+      "runs": [
+        181
+      ],
+      "status": "OPEN",
+      "checked": "No. 181 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Si Yan Teochew Dining",
+      "key": "Si Yan Teochew Dining",
+      "runs": [
+        181
+      ],
+      "status": "OPEN",
+      "checked": "No. 181 build",
+      "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 181,
+  "barred_for_issue": 182,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3016,9 +3038,8 @@
     "Soi Stories",
     "Casa Vostra",
     "Lobang",
-    "Onori",
-    "Hong Jiu Claypot",
-    "Da Shi Jia Big Prawn Mee",
+    "MODU",
+    "Kindle Cafe",
     "Roasting Plant Coffee",
     "Hawkers’ Street",
     "Makkee Dessert",
@@ -3036,6 +3057,8 @@
     "Beauty in The Pot",
     "Pretty Good Club",
     "Ling’s Patisseries",
-    "Lantine"
+    "Lantine",
+    "BOOSA Gelato",
+    "Si Yan Teochew Dining"
   ]
 }
