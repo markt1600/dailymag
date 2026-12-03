@@ -1,6 +1,11 @@
 {
   "covered": [
     {
+      "category": "Folding bicycles",
+      "issue": "182",
+      "angle": "<b>The part that decides whether a Brompton lasts is a &pound;7 hinge plate, replaced every 5,000 miles when the gap falls below 0.9mm.</b> Auto-picked from No. 181&rsquo;s chips. Brazed steel in London, titanium TIG-welded in Sheffield; Birdy built by Pacific Cycles (Taoyuan) from the start; Bike F"
+    },
+    {
       "category": "Running shoes (foam, last &amp; the factory)",
       "issue": "181",
       "angle": "<b>A PEBA racer&rsquo;s 1.8% edge over EVA is gone by 450km; train in the foam that lasts, race in the one that fades.</b> Auto-picked from No. 180&rsquo;s chips; reworked after the Reader&rsquo;s Editor off a Vaporfly 5 lead onto the Castilla-La Mancha wear study (Rodrigo-Carranza 2024); Yue Yuen U"
@@ -550,7 +555,7 @@
       "sources": "Rogue, Kettlebell Kings, Eleiko, r/kettlebell, r/homegym"
     },
     {
-      "category": "Folding bicycles",
+      "category": "~~Folding bicycles~~ (COVERED, No. 182)",
       "rotation": "Sport / transport",
       "fit": "Brompton&rsquo;s London works and the Taiwanese brazing shops; the hinge as the part that fails",
       "sources": "r/Brompton, folding-bike forums"
@@ -584,6 +589,18 @@
       "rotation": "Home / tools",
       "fit": "Zarges, Hailo, Little Giant, Japanese Hasegawa; EN 131 classes",
       "sources": "The load class and the rung profile; aluminium against fibreglass; who actually extrudes the stiles"
+    },
+    {
+      "category": "Screwdrivers &amp; hex keys",
+      "rotation": "Tools",
+      "fit": "Wera, PB Swiss, Wiha, Vessel, Hozan; r/Tools, garage-journal forums",
+      "sources": "Tip hardness and tolerance against cam-out; who makes the bits for whom"
+    },
+    {
+      "category": "Rice cookers",
+      "rotation": "Kitchen",
+      "fit": "Zojirushi, Tiger, Toshiba, Buffalo; induction-pressure against the clay-coated pot",
+      "sources": "The inner pot is the product, and the replacement-pot price tells you the maker&rsquo;s plan"
     },
     {
       "category": "Umbrellas (hand-made)",

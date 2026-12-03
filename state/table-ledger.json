@@ -2615,9 +2615,10 @@
       "venue": "Bonchon",
       "key": "Bonchon",
       "runs": [
-        173
+        173,
+        182
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 173 build",
       "note": "opening run — ION Orchard return announced for Dec 2026 (DFD 22 Nov)"
     },
@@ -2892,9 +2893,49 @@
       "status": "OPEN",
       "checked": "No. 181 build",
       "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Sushi Tachi",
+      "key": "Sushi Tachi",
+      "runs": [
+        182
+      ],
+      "status": "OPEN",
+      "checked": "No. 182 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Somewhere Nice",
+      "key": "Somewhere Nice",
+      "runs": [
+        182
+      ],
+      "status": "OPEN",
+      "checked": "No. 182 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Bao Zhi Lin Dessert",
+      "key": "Bao Zhi Lin Dessert",
+      "runs": [
+        182
+      ],
+      "status": "OPEN",
+      "checked": "No. 182 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Legendary Hong Kong",
+      "key": "Legendary Hong Kong",
+      "runs": [
+        182
+      ],
+      "status": "OPEN",
+      "checked": "No. 182 build",
+      "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 182,
+  "barred_for_issue": 183,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3038,12 +3079,9 @@
     "Soi Stories",
     "Casa Vostra",
     "Lobang",
+    "Bonchon",
     "MODU",
     "Kindle Cafe",
-    "Roasting Plant Coffee",
-    "Hawkers’ Street",
-    "Makkee Dessert",
-    "Chock Full Of Beans",
     "Revolver",
     "SAUS",
     "Watcha Matcha",
@@ -3059,6 +3097,10 @@
     "Ling’s Patisseries",
     "Lantine",
     "BOOSA Gelato",
-    "Si Yan Teochew Dining"
+    "Si Yan Teochew Dining",
+    "Sushi Tachi",
+    "Somewhere Nice",
+    "Bao Zhi Lin Dessert",
+    "Legendary Hong Kong"
   ]
 }

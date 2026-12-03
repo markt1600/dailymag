@@ -285,7 +285,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Stamford Social | Stamford Social | 172 | OPEN | No. 172 build | opening run — record the peg here |
 | MUTED Gelato | MUTED Gelato | 172 | OPEN | No. 172 build | opening run — record the peg here |
 | Hot Burg | Hot Burg | 173 | OPEN | No. 173 build | opening run — opened 26 Oct, The Star Vista; Eatbook only |
-| Bonchon | Bonchon | 173 | OPEN | No. 173 build | opening run — ION Orchard return announced for Dec 2026 (DFD 22 Nov) |
+| Bonchon | Bonchon | 173, 182 | SPENT | No. 173 build | opening run — ION Orchard return announced for Dec 2026 (DFD 22 Nov) |
 | Hansang Korean Family Restaurant | Hansang Korean Family Restaurant | 173 | OPEN | No. 173 build | opening run — relocated to Great World (DFD 24 Nov) |
 | MODU | MODU | 174, 181 | SPENT | No. 174 build | opening run — record the peg here |
 | Kindle Cafe | Kindle Cafe | 174, 181 | SPENT | No. 174 build | opening run — record the peg here |
@@ -313,3 +313,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Lantine | Lantine | 180 | OPEN | No. 180 build | opening run — record the peg here |
 | BOOSA Gelato | BOOSA Gelato | 181 | OPEN | No. 181 build | opening run — record the peg here |
 | Si Yan Teochew Dining | Si Yan Teochew Dining | 181 | OPEN | No. 181 build | opening run — record the peg here |
+| Sushi Tachi | Sushi Tachi | 182 | OPEN | No. 182 build | opening run — record the peg here |
+| Somewhere Nice | Somewhere Nice | 182 | OPEN | No. 182 build | opening run — record the peg here |
+| Bao Zhi Lin Dessert | Bao Zhi Lin Dessert | 182 | OPEN | No. 182 build | opening run — record the peg here |
+| Legendary Hong Kong | Legendary Hong Kong | 182 | OPEN | No. 182 build | opening run — record the peg here |
