@@ -1,0 +1,233 @@
+{
+ "issue": 183,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Edmundo González, whom much of the world saw as the winner of Venezuela's 2024 election, came home to Caracas after two years in Spain, with his arrest warrant still in force and no date set for a new vote.",
+   "weakest": "\"Twin earthquakes struck in June, and much of the airport where González landed is still being rebuilt\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 3,
+   "says": "A blast blamed on a gunpowder charge killed five workers at Russia's main nuclear-weapons laboratory in Sarov; officials say no radiation escaped, but the timing beside Ukrainian drone raids raised questions.",
+   "weakest": "\"Andrei Sakharov, who worked there, won the 1975 Nobel Peace Prize.\"",
+   "verdict": "rework",
+   "reason": "The last paragraph repeats the drone-raid and Zelensky point already made in the paragraph before it, then ends on an unrelated Sakharov trivia line. Cut it to the new facts and end on what would change the picture.",
+   "recheck": 4,
+   "fixed": "Cut the repeated drone paragraph and the Sakharov aside; the last paragraph now gives only new facts and ends on what would change the picture."
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 4,
+   "says": "Singapore says it will probably not buy Indonesian green power at Jakarta's 27-US-cent asking price, which would land well above what households pay now, and that puts its import target in doubt.",
+   "weakest": "\"uselessbum: 'I think we will in the end.'\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 2,
+   "says": "Ductile-iron kettlebells and well-made dumbbells last a lifetime, and Rogue's American-cast bell costs barely more than its imported one.",
+   "weakest": "\"the E-Coat's handle goes from 1.2 to 1.5 inches, with a tolerance of +3%/-0%, never light\"",
+   "verdict": "rework",
+   "reason": "The bell-ladder and dumbbell paragraphs read like a spec catalogue with no thread; the US$105 against US$103 point repeats in deck, lede and Sceptic. Pick one clear recommendation per tier and make the Sceptic challenge something.",
+   "recheck": 4,
+   "fixed": "Rebuilt around what makes a bell or dumbbell break, one pick per tier with the reason; the price comparison appears once; the Sceptic now argues handle geometry (Freides, StrongFirst)."
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "Congress is writing three China chip-export bills into the annual defence law, which would take the rules out of the White House's hands and make advanced chips prove where they are.",
+   "weakest": "\"Held since No. 178, now settled. What Huang told the Senate on 3 December ran in No. 182\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 8,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "Alibaba's first downloadable Qwen 4 model is free to use, runs quickly on a mid-range gaming card or a Mac, but is very wordy and slips into Chinese when asked questions in German.",
+   "weakest": "\"plus a 20-billion-entry lookup table of common word pairs and triples and a 2-billion helper that drafts words ahead\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 4,
+   "says": "Nikon's US$2,199.95 Z70 is a fast, well-handled crop-sensor camera for birds and sport, but its stabilisation falls short of the claim and it costs as much as Nikon's own full-frame Z6III.",
+   "weakest": "\"A US$349.95 remote, the WR-R12, fires several cameras at once.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 3,
+   "says": "Vacheron Constantin has unveiled a one-off, hand-carved 15-complication watch, which turns out to be close to an earlier one-off on the same movement.",
+   "weakest": "\"Fyne Audio's own page lists the F1-10 Anniversary speakers at £37,000 a pair\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 3,
+   "says": "Nolan's The Odyssey got a record 19 Critics Choice nominations, though Barbie's record haul shows that nominations do not predict wins.",
+   "weakest": "two paragraphs of nominee lists",
+   "verdict": "pass"
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "A three-year study of 10,048 Chinese teenagers linked heavy, compulsive short-video watching with later suicidal thoughts and self-harm, though critics say the link may run both ways.",
+   "weakest": "\"teenage salty snacks aHR 1.32 for bowel disease (0.99-1.77, borderline)\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 3,
+   "says": "British parents let children out alone at about 10.8, girls about eight months after boys, although the authors' own data show little change since 2020.",
+   "weakest": "\"MOE's Secondary 1 page, updated 30 November, still gives Friday 18 December as the tentative date\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "Shares fell on Friday after reports that OpenAI's growth has stalled and a weak jobs report, yet markets still expect the Fed to raise rates on 9 December.",
+   "weakest": "\"Lean: lower into the Fed's rise; wrong above US$186 on 11 December.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "US shares are now only 2.8 points more rewarding than inflation-proof Treasuries, near a ten-year low, so this year's cheaper share prices are less of a bargain than they look.",
+   "weakest": "\"Held since No. 162; no condition is met.\"",
+   "verdict": "rework",
+   "reason": "Falls into insider shorthand (the standing call, real-rate shock, held since No. 162/172/180) and a dashboard a new reader cannot use; Inside the Fund has little to do with the gap.",
+   "recheck": 4,
+   "fixed": "The Call rewritten in plain words; Inside the Fund now computes VWRA's own profit yield against TIPS; settled-held clutter moved to a footnote; dashboard labels made plain."
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Kendo is a lifelong bamboo-sword combat sport whose top grade is extremely hard to pass, and Singapore has a club where beginners can start for S$180 a month.",
+   "weakest": "\"The federation's ambassador for them is Motoka Murakami, who drew Musashi no Ken\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "Kendo armour runs from a S$581 machine-stitched set to a S$16,149 hand-made commission, and finer stitching is not necessarily better.",
+   "weakest": "\"Its No. 300, ¥433,422 (S$3,491), comes from Nippon Kendo Equipment Manufacturing...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 2,
+   "says": "In Singapore, kendo runs through one club and its affiliates, with June and December gradings and a cheap first three months.",
+   "weakest": "the 'What kendo costs' box (repeats costs from pp16-17)",
+   "verdict": "rework",
+   "reason": "The deck promises the Lim Kwa Chwee tournament and the World Championships and the body never mentions either; costs repeat pages 16 and 17. Give the page its own material.",
+   "recheck": 4,
+   "fixed": "Repeated costs removed; the page now covers the grading itself, the first lessons, the Lim Kwa Chwee Memorial and the Worlds schedule, as the deck promises."
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 4,
+   "says": "In a large UK Biobank study, people who packed their weekly exercise into one or two days had about 11% less osteoarthritis than inactive people, as much benefit as daily exercisers got.",
+   "weakest": "\"Too much exercise, older skin? A Cell Metabolism paper...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 20,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "Delta will return to Singapore with a daily Seattle non-stop from late 2027, bringing SkyTeam back to Changi and giving Singapore Airlines' Seattle route its first direct rival.",
+   "weakest": "\"Kris+ at KrisShop...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "From January, Priority Pass charges US$38 a paid lounge visit and ends unlimited visits on its top plan, but card holders' bigger risk is their bank trimming the benefit.",
+   "weakest": "\"A paid lounge visit has gone from US$27 to US$38 in eight years: up 41 per cent.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 22,
+   "desk": "The Travel Desk",
+   "keep_reading": 3,
+   "says": "Niseko's peak adult day pass rises to ¥13,500 this winter; go in January for snow and avoid the Christmas and Chinese New Year crowds.",
+   "weakest": "\"This book covered Hokkaido in summer (No. 39) and the drift-ice east (No. 156)\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "For a family with a 12-year-old, Furano costs about half what Niseko does in lift passes, but it suits children who can already ski.",
+   "weakest": "\"Logged for The Scoreboard.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 24,
+   "desk": "The Diary",
+   "keep_reading": 2,
+   "says": "Chingay seats cost S$20 to S$60 and January sumo tickets go on sale today, along with a list of other events worth booking.",
+   "weakest": "\"Still not settled: KATSEYE, Freya Skye, Kenshi Yonezu and Bruno Mars face values\"",
+   "verdict": "rework",
+   "reason": "Chingay's prices and no-refund rule appear twice; Planning Notes brings in concerts not in the listings. State each fact once.",
+   "recheck": 3,
+   "fixed": "Each Chingay fact stated once; the stray concert line cut; Planning Notes now carry booking advice the listing cannot hold."
+  },
+  {
+   "page": 25,
+   "desk": "The Diary",
+   "keep_reading": 4,
+   "says": "Jean-Pierre, a new Parisian bistro on Craig Road, uses a S$2 egg as its lure, but a real dinner costs about S$200 for three; the page adds four other openings and a verdict on Cudito.",
+   "weakest": "\"Shio pan, the salt-bread craze, starts at S$2.50.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 26,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Men of Fajr, a craze for taking boys to dawn prayer that began with one Algerian teacher, has reached Indonesia, where a mayor was already paying children to attend and clerics are claiming it.",
+   "weakest": "\"The parenting site Popmama found an Indonesian creator captioning his own call\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 27,
+   "desk": "The Long Read",
+   "keep_reading": 2,
+   "says": "Governments have either embraced or condemned the dawn dare, Indonesia remembers dawn prayer being used as a political rally in 2017, and an 1857 New York prayer meeting shows how such crazes grow.",
+   "weakest": "\"its suit against Hadda Hazam is 'to defend the dignity of the imams'\"",
+   "verdict": "rework",
+   "reason": "Hadda Hazam and the case against her are never introduced; origin town inconsistent between p26 and p27.",
+   "recheck": 4,
+   "fixed": "Hadda Hazam and the case against her introduced; origin given consistently as eastern Algeria."
+  },
+  {
+   "page": 28,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Crazes last when an establishment adopts them, as the Sunday schools and Fulton Street did, and Meridian predicts that an Indonesian national body will issue a child-safe dawn-prayer guideline by March.",
+   "weakest": "\"Muhammadiyah, the modernist movement Abdul Mu'ti served as secretary-general...\"",
+   "verdict": "pass"
+  }
+ ]
+}

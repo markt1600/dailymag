@@ -2658,9 +2658,10 @@
       "venue": "CUDITO",
       "key": "CUDITO",
       "runs": [
-        174
+        174,
+        183
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 174 build",
       "note": "opening run — record the peg here"
     },
@@ -2933,9 +2934,49 @@
       "status": "OPEN",
       "checked": "No. 182 build",
       "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Jean-Pierre",
+      "key": "Jean-Pierre",
+      "runs": [
+        183
+      ],
+      "status": "OPEN",
+      "checked": "No. 183 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "YenneY Express",
+      "key": "YenneY Express",
+      "runs": [
+        183
+      ],
+      "status": "OPEN",
+      "checked": "No. 183 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "88 Desserts",
+      "key": "88 Desserts",
+      "runs": [
+        183
+      ],
+      "status": "OPEN",
+      "checked": "No. 183 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Auntie Peng Banana Pie",
+      "key": "Auntie Peng Banana Pie",
+      "runs": [
+        183
+      ],
+      "status": "OPEN",
+      "checked": "No. 183 build",
+      "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 183,
+  "barred_for_issue": 184,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3082,9 +3123,7 @@
     "Bonchon",
     "MODU",
     "Kindle Cafe",
-    "Revolver",
-    "SAUS",
-    "Watcha Matcha",
+    "CUDITO",
     "Seoul Tofu",
     "Binge",
     "The Community Coffee",
@@ -3101,6 +3140,10 @@
     "Sushi Tachi",
     "Somewhere Nice",
     "Bao Zhi Lin Dessert",
-    "Legendary Hong Kong"
+    "Legendary Hong Kong",
+    "Jean-Pierre",
+    "YenneY Express",
+    "88 Desserts",
+    "Auntie Peng Banana Pie"
   ]
 }

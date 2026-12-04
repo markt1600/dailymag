@@ -3,6 +3,26 @@
 > Tracks DISCRETE / EVERGREEN subjects only (products, releases, awards, named events) to prevent re-covering the same thing without a new peg. NOT for developing situations (those stay in the Issue Log notes). **Working set = the last ~15 issues plus every standing ruling (CLOSED / SATURATED / STANDING); older concluded rows live in `ledgers/coverage-ledger-archive.md`** — both feed `state/coverage-ledger.json`, which is the complete dedup lookup. Move a row to the archive when it ages out un-ruled; a CLOSED/SATURATED row NEVER leaves this file. To reopen a CLOSED subject on a genuinely major new peg, UPDATE ITS ROW here (replace the ruling with the new peg) — the validate gate reads the current row.
 
 |Subject|Type|Last covered|Last peg covered|Status / next peg|
+|Edmundo Gonz&aacute;lez returns to Venezuela|World|No. 183|Lands Maiquet&iacute;a 3 Dec 2026 after two years in Spain; 2024 warrant stands; two panels (VTV/EFE, Al Jazeera).|Next peg = arrest or election date; pardons list.|
+|Sarov VNIIEF blast|World|No. 183|Five killed 3 Dec 2026, &lsquo;self-detonated&rsquo; gunpowder charge; Rosatom: no radiation.|Next peg = cause, inspection, any IAEA statement.|
+|Indonesia green-power price to Singapore|Singapore|No. 183|METI 4 Dec: imports unlikely at 27 US cents/kWh (Bahlil 2 Dec).|Next peg = a revised price or conditional-approval change.|
+|Kettlebells &amp; dumbbells (Atelier)|Atelier|No. 183|Rogue E-Coat Michigan-cast US$105 vs import US$103 at 24kg; see Atelier Ledger.|Covered once.|
+|NDAA China chip bills (AI Overwatch, Chip Security, MATCH)|Technology|No. 183|Tim Scott sign-off 3 Dec (Bloomberg, single-sourced); 180-day location rule.|Next peg = final NDAA text and vote.|
+|Qwen4-35B-A3B open weights|Home Lab|No. 183|Public on Hugging Face 4 Dec 2026; German-language leakage confirmed by Unsloth.|Next peg = larger Qwen 4 weights or a fix.|
+|Nikon Z70|Kit|No. 183|Announced 2 Dec 2026, US$2,199.95, reviews 3 Dec; no SG price.|Next peg = Singapore price; ships mid-Dec.|
+|Vacheron Constantin Les Cabinotiers Acanthus Leaves|Good Life|No. 183|Unique 15-complication piece unveiled 3 Dec 2026, price on request.|Discrete; no repeat.|
+|32nd Critics Choice nominations|Screen|No. 183|4 Dec 2026: The Odyssey 19 (record), La Bola Negra 11.|Next peg = ceremony 3 Jan 2027.|
+|Duan et al. short-video &amp; teen self-harm (JAMA Pediatrics)|Family|No. 183|23 Nov 2026, 10,048 pupils.|Discrete.|
+|British Children&rsquo;s Play Survey 2025 (Exeter, PLOS One)|Family|No. 183|2 Dec 2026: out alone 10.84; girls 11.24 vs boys 10.54.|Discrete.|
+|Weekend-warrior exercise and osteoarthritis (UK Biobank)|Fitness|No. 183|J Sports Sci Med 1 Dec 2026, HR 0.894.|Discrete.|
+|Kendo (Rabbit Hole)|Rabbit Hole|No. 183|AJKF eighth dan 15 of 2,343; see Hobby Ledger.|Covered once.|
+|Delta Seattle&ndash;Singapore non-stop|Travel|No. 183|Delta release 2 Dec 2026: daily A350-900 from Q4 2027, subject to approval.|Next peg = schedule filing / on sale.|
+|Priority Pass fee rise|Travel|No. 183|US$38 a paid visit; Prestige capped at 20, from 6 Jan 2027.|Next peg = bank card cuts.|
+|Niseko &amp; Furano 2026&ndash;27 season (Grand Tour)|Travel|No. 183|Niseko peak day &yen;13,500; Furano Kids Free; see Destination Ledger.|Covered.|
+|Chingay 2027 ticket prices|Diary|No. 183|S$20&ndash;60, sale from 2 Dec (H191 settled).|Next peg = parade 19&ndash;20 Feb.|
+|Grand Sumo January 2027 tickets|Diary|No. 183|English-site sale 5 Dec 10:00 JST.|Next peg = sell-out.|
+|Men of Fajr (Undercurrent)|Long Read|No. 183|Indonesia; see Undercurrent Ledger.|Covered once.|
+|Nvidia/OpenAI sell-off and November payrolls|Macro|No. 183|4 Dec: S&amp;P 500 &minus;1.47% to 7,297, Nvidia &minus;8.1%, payrolls &minus;6,000.|Next peg = Fed 9 Dec, CPI 10 Dec, Nvidia 10-Q.|
 |November 2026 above 2&deg;C / record El Ni&ntilde;o|World|No. 182|The World &mdash; AFP/BBC analyses of Copernicus ERA5: November 2.05&deg;C (prior record 1.78, Dec 2023); WMO 3 Dec: strongest El Ni&ntilde;o since 1950, lasts to at least March.|Next peg = Copernicus&rsquo;s official November bulletin (week of 7 Dec); SE Asia haze/rainfall impacts.|
 |Bargny pirogue deaths (Senegal&ndash;Mauritania)|World|No. 182|The World p4 &mdash; ~395 aboard, 176 reached Nouadhibou; locals say 224 dead, IOM recorded 4; Canaries record 15,754 November arrivals.|Next peg = IOM or Mauritanian confirmation of the toll; Spain&rsquo;s full-year count.|
 |UOB Kay Hian and Azalea data breaches; MAS heightened alert|Singapore|No. 182|Singapore &mdash; UOBKH ~85,000 (30 Nov, SGX 3 Dec); Azalea ~87,000 (disclosed 1 Dec); MAS sector on heightened alert 3 Dec.|Next peg = root cause, PDPC action, any link.|

@@ -289,7 +289,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Hansang Korean Family Restaurant | Hansang Korean Family Restaurant | 173 | OPEN | No. 173 build | opening run — relocated to Great World (DFD 24 Nov) |
 | MODU | MODU | 174, 181 | SPENT | No. 174 build | opening run — record the peg here |
 | Kindle Cafe | Kindle Cafe | 174, 181 | SPENT | No. 174 build | opening run — record the peg here |
-| CUDITO | CUDITO | 174 | OPEN | No. 174 build | opening run — record the peg here |
+| CUDITO | CUDITO | 174, 183 | SPENT | No. 174 build | opening run — record the peg here |
 | Onori | Onori | 175 | OPEN | No. 175 build | opening run — record the peg here |
 | Hong Jiu Claypot | Hong Jiu Claypot | 175 | OPEN | No. 175 build | opening run — record the peg here |
 | Da Shi Jia Big Prawn Mee | Da Shi Jia Big Prawn Mee | 175 | OPEN | No. 175 build | opening run — record the peg here |
@@ -317,3 +317,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Somewhere Nice | Somewhere Nice | 182 | OPEN | No. 182 build | opening run — record the peg here |
 | Bao Zhi Lin Dessert | Bao Zhi Lin Dessert | 182 | OPEN | No. 182 build | opening run — record the peg here |
 | Legendary Hong Kong | Legendary Hong Kong | 182 | OPEN | No. 182 build | opening run — record the peg here |
+| Jean-Pierre | Jean-Pierre | 183 | OPEN | No. 183 build | opening run — record the peg here |
+| YenneY Express | YenneY Express | 183 | OPEN | No. 183 build | opening run — record the peg here |
+| 88 Desserts | 88 Desserts | 183 | OPEN | No. 183 build | opening run — record the peg here |
+| Auntie Peng Banana Pie | Auntie Peng Banana Pie | 183 | OPEN | No. 183 build | opening run — record the peg here |

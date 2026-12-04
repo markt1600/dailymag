@@ -313,7 +313,10 @@
    "desk": "Technology",
    "claim": "Nvidia's actual Q3 FY2027 revenue lands at or above the $108B ±2% guide.",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Nvidia reported record Q3 FY2027 revenue of US$115.8bn on 17 Nov, above the US$108bn guide. (Nvidia results via MERIDIAN No. 166)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 86,
@@ -600,7 +603,10 @@
    "desk": "The Travel Desk",
    "claim": "Singapore Airlines reports a second consecutive quarterly net loss for the quarter to 30 September 2026.",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "No second loss: SIA's Q1 lost S$76m, but first-half net profit was S$134m (-43.9%), so the September quarter made about S$210m. (SIA H1 FY2026/27 results, 12 Nov; Malay Mail, The Star)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 107,
@@ -2434,7 +2440,10 @@
    "desk": "The World",
    "claim": "Brent settles below US$90 on any day before 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Brent futures closed at US$89.37 on 23 Nov, the lowest close since August, after first trading below US$90 on 10 Nov. (Nation Thailand, 23 Nov; oilprice.com, 10 Nov)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 124,
@@ -2556,7 +2565,10 @@
    "desk": "The Home Lab",
    "claim": "llama.cpp PR 29887 is merged by 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "PR 29887, 'llama : add a GPU cache for MoE experts kept in host memory', was merged on 7 Oct 2026. (github.com/ggml-org/llama.cpp/pull/29887)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 125,
@@ -2742,7 +2754,10 @@
    "desk": "The World",
    "claim": "Spain holds its general election on 29 November 2026, as called after the 5 October dissolution",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "right",
+   "result": "Spain voted on 29 November 2026. (El Constitucional live count, via MERIDIAN No. 178 p3)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 128,
@@ -2893,7 +2908,10 @@
    "desk": "The Diary",
    "claim": "ART SG publishes a public ticket price before 1 December 2026",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "right",
+   "result": "ART SG published ticket prices before 1 Dec (it ran a two-for-one offer extended to 2 Dec); advance adults S$34-40. (artsg.com, via MERIDIAN Nos. 176, 182)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 129,
@@ -2907,7 +2925,10 @@
    "desk": "The World",
    "claim": "US national average retail diesel is below $6.28/gal on 1 December 2026",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "right",
+   "result": "US average on-highway diesel was US$5.474/gal on 30 Nov (released 1 Dec), below US$6.28. (EIA Gasoline and Diesel Fuel Update)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 129,
@@ -2931,7 +2952,10 @@
    "desk": "Technology",
    "claim": "Mistral publishes Large 4 weights with a named licence before 1 December 2026",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "right",
+   "result": "Mistral published Large 4 open weights on 29 Oct under a modified MIT licence. (Mistral model card, via MERIDIAN No. 148)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 129,
@@ -3052,14 +3076,20 @@
    "desk": "The World",
    "claim": "Mexico's US$175m IBRD Pacific catastrophe bond pays nothing on Hurricane Simon",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "The bond paid nothing: Simon peaked at 928mb outside the trigger box and turned to sea without landfall. (MERIDIAN No. 142 scoreboard)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 130,
    "desk": "Singapore",
    "claim": "Singapore's 24-hour PSI does not cross 200 (and the Haze Task Force mask/shelter tier is not activated) before 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "The west's 24-hour PSI reached 230 on 18 Oct, six days after the call. (NEA, via predictions ledger grade of No. 140 and MERIDIAN No. 149)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 130,
@@ -3136,7 +3166,10 @@
    "desk": "Screen & Sound",
    "claim": "Other Mommy's worldwide gross passes US$100m before 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Other Mommy: US$122.7m worldwide (US$60.1m domestic, US$62.7m international), released 9 Oct. (Box Office Mojo, read 5 Dec)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 130,
@@ -3150,7 +3183,10 @@
    "desk": "The Diary",
    "claim": "I'm Donut? announces a confirmed Singapore opening date and address before 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Address yes (ION Orchard #B2-19), date no: the brand still says only 'December 2026'. (Little Big Red Dot; Miss Lobang)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 130,
@@ -3229,14 +3265,20 @@
    "desk": "The Home Lab",
    "claim": "Mistral Large 4 open weights are published with a stated licence before 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Mistral published Large 4 open weights on 29 Oct under a modified MIT licence. (Mistral model card, via MERIDIAN No. 148)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 132,
    "desk": "The Home Lab",
    "claim": "Reflection's Beam weights are published under Apache 2.0 before 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Reflection AI released Beam-1.0-501B-A23B weights on 16 Oct under Apache 2.0. (Hugging Face model card, via MERIDIAN No. 141)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 132,
@@ -3257,7 +3299,10 @@
    "desk": "Singapore",
    "claim": "Singapore's 24-hour PSI reaches 200 in any region before 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "The west's 24-hour PSI reached 230 on 18 Oct. (NEA, via predictions ledger and MERIDIAN No. 149)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 132,
@@ -3359,7 +3404,10 @@
    "desk": "Singapore",
    "claim": "The 24-hour PSI does not exceed 200 in Singapore before 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "The west's 24-hour PSI reached 230 on 18 Oct, above 200. (NEA, via predictions ledger and MERIDIAN No. 149)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 133,
@@ -3904,7 +3952,10 @@
    "desk": "Singapore",
    "claim": "Singapore's 24-hour PSI does not reach the hazardous band (above 300) before the O-Level papers conclude",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "The 24-hour PSI peaked at 230 (west, 18 Oct) and was below 100 everywhere from 26 Oct; it never reached the hazardous band. (NEA, via predictions ledger and MERIDIAN No. 149)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": "137",
@@ -4108,7 +4159,10 @@
    "desk": "Technology",
    "claim": "Anthropic files publicly on EDGAR (S-1 or equivalent) by end-November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Anthropic's Form S-1 was public on EDGAR, amended on 17 Nov, final prospectus 18 Nov. (EDGAR, via MERIDIAN Nos. 166-168)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 141,
@@ -4173,7 +4227,10 @@
    "desk": "The Macro Desk",
    "claim": "Brent settles below US$110 a barrel on at least one day before 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Brent fell below US$110 within days: US$107.39 on 2 Nov and US$91.84 on 4 Nov (spot). (FRED DCOILBRENTEU via state/macro-ledger.json)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 142,
@@ -4264,7 +4321,10 @@
    "desk": "Screen & Sound",
    "claim": "Klara and the Sun's Rotten Tomatoes score stays below 35 per cent once the critic count passes 100",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Klara and the Sun stands at 25% on Rotten Tomatoes from 103 critics. (rottentomatoes.com, read 5 Dec)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 142,
@@ -4300,7 +4360,10 @@
    "desk": "The World",
    "claim": "Israel's Hebron closure is lifted, in whole or in part, by 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Israeli forces left Hebron on 2 Nov after a ten-day siege. (MERIDIAN No. 153)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 143,
@@ -4314,7 +4377,10 @@
    "desk": "Singapore",
    "claim": "MAS Core Inflation for October 2026 prints at or below 2.0 per cent year on year",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "MAS core inflation fell to 1.5% in October from 2.0%; headline 1.9%. (MAS/MTI, via MERIDIAN No. 172)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 143,
@@ -4468,7 +4534,10 @@
    "desk": "The World",
    "claim": "Serbia's Republic Electoral Commission certifies the Student List with at least 126 of 250 seats by 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "RIK declared final results on 5 Nov: Student List 2,354,417 votes and 140 of 250 seats; United Serbia 103. (AP, 5 Nov; N1)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 144,
@@ -4490,7 +4559,10 @@
    "desk": "The World",
    "claim": "The widened Hebron closure is still in force on 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Israeli forces left Hebron on 2 Nov after a ten-day siege; the closure was not in force on 30 Nov. (MERIDIAN No. 153)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 144,
@@ -4844,7 +4916,10 @@
    "desk": "The World",
    "claim": "Netanyahu receives the first mandate from President Herzog",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "President Herzog gave the first mandate to Gadi Eisenkot on 8 Nov, 67 recommendations to 46. (JTA, 8 Nov, via MERIDIAN No. 157 p3)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 147,
@@ -4879,7 +4954,10 @@
    "desk": "Technology",
    "claim": "llama.cpp releases v1.0.0 by 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "llama.cpp v1.0.0 was tagged on 13 Nov 2026, 10:20 UTC. (ggml-org release notes, via MERIDIAN No. 162)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 147,
@@ -4900,7 +4978,10 @@
    "desk": "The Kit",
    "claim": "A Singapore price for the Sigma fp2 is published by 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Alan Photo's Singapore listing priced the fp2 kit at S$3,688 by 12 Nov. (MERIDIAN No. 160 p9)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 147,
@@ -5142,14 +5223,20 @@
    "desk": "The World",
    "claim": "No government formally attributes the 6.36bn Binance theft to North Korea before 1 December 2026",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "The FBI attributed the theft to North Korea's TraderTraitor around 31 Oct-1 Nov, as No. 150 went to press; Kim Yo Jong dismissed 'the American attribution' on 4 Nov. (Korea Times, 1 Nov; Cointelegraph; MERIDIAN No. 154)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 150,
    "desk": "The Macro Desk",
    "claim": "Gold closes above US$3,874/oz by 30 November 2026, i.e. October's decoupling from falling real yields reverses",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Gold closed well above US$3,874 in early November: spot US$3,941 on 2 Nov and US$4,066 on 4 Nov (MERIDIAN Nos. 152-153 strips); the later slide to 3,539 came after. (MERIDIAN Nos. 152-153, 155)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 150,
@@ -5184,7 +5271,10 @@
    "desk": "Screen & Sound",
    "claim": "Christmas at the Kringles is still at 0 per cent on Rotten Tomatoes with 30 or more reviews on 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "No longer zero: 3% on Rotten Tomatoes from 34 critics. (rottentomatoes.com, read 5 Dec)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 150,
@@ -5199,7 +5289,10 @@
    "desk": "The Table",
    "claim": "Yee3 opens its first Singapore counter at ION Orchard B4-70 during November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Yee3 opened its first Singapore shop at ION Orchard #B4-70, with grand-opening deals 20-22 Nov. (Miss Lobang, citing @yee3.sg)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 150,
@@ -5258,7 +5351,10 @@
    "desk": "The World",
    "claim": "The 10-year breakeven stays at or below 2.45% a fortnight after any strike",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "right",
+   "result": "The 10-year breakeven never rose above 2.38% from late October through 3 Dec (2.13% on 3 Dec). (FRED T10YIE via state/macro-ledger.json)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 151,
@@ -5404,7 +5500,10 @@
    "desk": "Singapore",
    "claim": "The transboundary haze amendments pass Parliament this sitting",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Parliament passed the transboundary haze amendments on 4 Nov, raising the maximum fine tenfold. (MERIDIAN No. 154)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 152,
@@ -5461,14 +5560,20 @@
    "desk": "The Macro Desk",
    "claim": "Brent closes below US$90 before the end of November",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Brent futures closed at US$89.37 on 23 Nov. (Nation Thailand, 23 Nov)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 152,
    "desk": "The Macro Desk",
    "claim": "The US 10-year real yield is above 2.62% at month-end",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "The US 10-year real yield was 2.78% on 30 Nov, above 2.62%. (FRED DFII10 via state/macro-ledger.json)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 152,
@@ -5482,7 +5587,10 @@
    "desk": "The Diary",
    "claim": "Gardens by the Bay confirms Christmas Wonderland 2026 dates and prices",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Gardens by the Bay's pages carried Christmas Wonderland's 27 Nov-3 Jan dates and its bundle prices (adult S$18-22) by mid-November; advance entry S$9-13. (Gardens by the Bay, via MERIDIAN Nos. 164, 176)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 152,
@@ -5637,7 +5745,10 @@
    "desk": "The Diary",
    "claim": "The Japan Sumo Association publishes a price table for the January 2027 Hatsu Basho",
    "check_by": "2026-12-05",
-   "outcome": null
+   "outcome": "right",
+   "result": "The Japan Sumo Association's ticket guide carries Hatsu Basho seat prices (chair seats about ¥3,500-5,500), sale from 5 Dec. (Japan Sumo Association, via MERIDIAN No. 177 p20)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 153,
@@ -5756,7 +5867,10 @@
    "desk": "The Diary",
    "claim": "Gardens by the Bay publishes Christmas Wonderland 2026 dates AND prices",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Gardens by the Bay's pages carried Christmas Wonderland's 27 Nov-3 Jan dates and its bundle prices (adult S$18-22) by mid-November; advance entry S$9-13. (Gardens by the Bay, via MERIDIAN Nos. 164, 176)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 154,
@@ -5878,7 +5992,10 @@
    "desk": "The Macro Desk",
    "claim": "The US 10-year real yield is above 2.63% at the end of November 2026",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "right",
+   "result": "The US 10-year real yield was 2.78% on 30 Nov, above 2.63%. (FRED DFII10 via state/macro-ledger.json)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 155,
@@ -5892,7 +6009,10 @@
    "desk": "The Macro Desk",
    "claim": "Brent closes above $97.93 at the end of November 2026",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Brent's front-month January contract expired on 30 Nov at about US$95.66 and February settled at US$90.44, below US$97.93 (the 6 Nov futures settle). Dated spot was US$99.13. (Nation Thailand/Energy News, 30 Nov; FRED DCOILBRENTEU)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 155,
@@ -6274,7 +6394,10 @@
    "desk": "The Long Read",
    "claim": "「NISA貧乏」 wins Japan's 2026 word of the year, announced 1 December",
    "check_by": "2026-12-02",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "NISA poverty did not win; it missed the top ten. The 1 Dec grand prize went to Rikuryu. (MERIDIAN No. 180 p2)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 158,
@@ -6430,7 +6553,10 @@
    "desk": "Technology",
    "claim": "Anthropic's IPO prices at or above the $70 floor of its $70-78 range and trades by 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Anthropic priced at US$83 on 18 Nov, above its 70-78 range, and opened on Nasdaq at US$111.50 on 19 Nov. (final prospectus on EDGAR, via MERIDIAN No. 168)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 160,
@@ -6473,7 +6599,10 @@
    "desk": "Screen & Sound",
    "claim": "Godzilla Minus Zero passes US$100m worldwide by 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Godzilla Minus Zero: US$117.5m worldwide (US$57.9m domestic, US$59.7m international). (Box Office Mojo, read 5 Dec)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 160,
@@ -6558,7 +6687,10 @@
    "desk": "Screen & Sound",
    "claim": "Carnaval de Luz enters the Billboard 200 top five on the chart dated 22 November 2026",
    "check_by": "2026-11-24",
-   "outcome": null
+   "outcome": "right",
+   "result": "Carnaval de Luz debuted at No. 4 on the Billboard 200, U2's 14th US top-ten album. (AceShowbiz; Kursiv, citing Billboard)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 161,
@@ -6674,14 +6806,20 @@
    "desk": "Screen & Sound",
    "claim": "Box Office Mojo's opening-weekend figure for Godzilla Minus Zero is still $30,628,265 on 1 December 2026 (no fourth revision)",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Box Office Mojo now shows a US$30,637,997 opening, not US$30,628,265; the figure moved again (No. 165 already saw 30,637,997). (Box Office Mojo title page, read 5 Dec)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 162,
    "desk": "Screen & Sound",
    "claim": "Wikipedia's List of 2026 box office number-one films still shows $30,587,672 against 8 November on 1 December 2026",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "right",
+   "result": "Wikipedia's list still shows US$30,587,672 for the weekend of 8 Nov. (en.wikipedia.org, List of 2026 box office number-one films in the United States, read 5 Dec)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 162,
@@ -6775,7 +6913,10 @@
    "desk": "The World",
    "claim": "PAHO formally announces that the United States has lost measles elimination status",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "PAHO announced on 17 Nov that the US had lost measles elimination status, held since 2000, with Mexico and Bolivia. (ABC News; Al Jazeera, 17 Nov)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 163,
@@ -7097,7 +7238,10 @@
    "desk": "Technology",
    "claim": "The Senate Banking Committee holds no hearing with Jensen Huang on 3 December 2026",
    "check_by": "2026-12-05",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Jensen Huang testified in public for about three hours before the full Senate Banking Committee on 3 Dec. (NBC News live blog, CNBC, 3 Dec, via MERIDIAN No. 182 p7)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 165,
@@ -7134,7 +7278,10 @@
    "desk": "The Family Desk",
    "claim": "The Ministry of Education confirms the Secondary 1 posting date in writing before 1 December 2026",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "No written confirmation: SEAB's page (updated 2 Dec) still gives Secondary 1 posting as tentatively 18 December. (SEAB, via MERIDIAN No. 181)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 165,
@@ -7678,7 +7825,10 @@
    "desk": "The Diary",
    "claim": "Australian Open early-bird prices end 30 Nov 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "The A$49 ground-pass early-bird ran to 12:59pm Melbourne time on 30 Nov. (Melbourne Park Australian Open 2027 guide, via MERIDIAN No. 177 p20)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 169,
@@ -7714,7 +7864,10 @@
    "desk": "The Macro Desk",
    "claim": "Lean: VWRA lower; wrong if NAV above US$180 on 27 Nov (178.81 on 19 Nov)",
    "check_by": "2026-11-28",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "VWRA NAV closed at US$181.10 on 27 Nov, above the US$180 line and up from 178.81 on 19 Nov. (Vanguard VWRA product page NAV, via state/macro-ledger.json)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 169,
@@ -7809,7 +7962,10 @@
    "desk": "The World",
    "claim": "Estonia's five road checkpoints close at 07:00 on 1 Dec 2026, rail freight continuing",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Estonia shut its Russian road crossings at 19:00 on 30 November, not 07:00 on 1 December; rail freight continues. (RTE/AFP and Euronews, 30 Nov, via MERIDIAN No. 179 p4)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 170,
@@ -7839,7 +7995,10 @@
    "desk": "The Diary",
    "claim": "Tokyo Marathon 2027 Friendship Run overseas entry opens 1 Dec 2026",
    "check_by": "2026-12-02",
-   "outcome": null
+   "outcome": "right",
+   "result": "Overseas entry opened at 12:00 JST on Tuesday 1 Dec, first come first served, and is already closed. (marathon.tokyo Friendship Run page, read 5 Dec)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 170,
@@ -7861,28 +8020,40 @@
    "desk": "The Macro Desk",
    "claim": "Lean: VWRA lower; wrong if NAV closes above US$180 by 27 Nov (172.97 on 20 Nov)",
    "check_by": "2026-11-29",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "VWRA NAV closed at US$181.10 on 27 Nov, above US$180 and 4.7% above the 172.97 of 20 Nov. (Vanguard VWRA product page NAV, via state/macro-ledger.json)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 170,
    "desk": "The Macro Desk",
    "claim": "Lean: PIMCO Income (both classes) steady to slightly up; wrong if the US 10-year closes above 5.10% (4.92 on 20 Nov)",
    "check_by": "2026-11-29",
-   "outcome": null
+   "outcome": "right",
+   "result": "The 10-year never closed above 5.10% to 29 Nov (high 4.94 on 27 Nov); PIMCO Income returned +0.76% SGD-hedged and +0.78% USD on the week to 26 Nov. (FRED DGS10; POEMS via state/macro-ledger.json)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 170,
    "desk": "The Macro Desk",
    "claim": "Lean: gold lower while the dollar stays firm; wrong on a spot close above $3,700 (3,538 on 20 Nov)",
    "check_by": "2026-11-29",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Gold rose, not fell: Kitco spot US$3,654 at the 27 Nov close against 3,538.90 on 20 Nov. The US$3,700 stop was not hit, but the direction was wrong (the standard applied to No. 169's identical lean). (Kitco via state/macro-ledger.json)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 170,
    "desk": "The Macro Desk",
    "claim": "Lean: bitcoin lower; wrong above $64,000 (60,320 on 21 Nov)",
    "check_by": "2026-11-29",
-   "outcome": null
+   "outcome": "right",
+   "result": "Bitcoin was lower: Coinbase US$60,035 on 29 Nov against 60,320 on 21 Nov, never above US$64,000 (high close 61,300 on 23 Nov). (FRED CBBTCUSD via state/macro-ledger.json)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 170,
@@ -7931,7 +8102,10 @@
    "desk": "The Travel Desk",
    "claim": "Singapore Airlines operates its first SIN–Western Sydney flight (SQ261) on 23 Nov 2026 and The Rayleigh lounge opens with it",
    "check_by": "2026-11-25",
-   "outcome": null
+   "outcome": "right",
+   "result": "SQ261 landed at Western Sydney International on 23 Nov with PM Lawrence Wong aboard; dnata's Rayleigh Lounge opened with the SIA service. (AeroTime; aerocorner; Canberra Times/ACM on the Rayleigh unveiling)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 170,
@@ -8018,28 +8192,40 @@
    "desk": "The Macro Desk",
    "claim": "Lean: VWRA flat to lower over the week; wrong if NAV above US$180 on 30 Nov",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "VWRA NAV US$182.72 at the 30 Nov close, above US$180 and up from 172.97 on 20 Nov. (Vanguard VWRA product page, via state/macro-ledger.json)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 171,
    "desk": "The Macro Desk",
    "claim": "Lean: PIMCO Income steady; wrong if the US 10-year yield is above 5.10%",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "The 10-year closed at 4.93% on 30 Nov, never above 5.10% that week; PIMCO Income +0.76%/+0.78% on the week to 26 Nov. (FRED DGS10; POEMS via state/macro-ledger.json)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 171,
    "desk": "The Macro Desk",
    "claim": "Lean: gold lower; wrong if it closes above $3,700",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Gold rose: Kitco spot US$3,626.70 at the 30 Nov close against 3,539 on 20 Nov. No close above US$3,700 (30 Nov intraday 3,703.70), but the direction was wrong. (Kitco via state/macro-ledger.json)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 171,
    "desk": "The Macro Desk",
    "claim": "Lean: bitcoin lower; wrong if above $64,000",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Bitcoin was lower: Coinbase US$59,340 on 30 Nov against 60,892 on 22 Nov, never above US$64,000. (FRED CBBTCUSD via state/macro-ledger.json)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 171,
@@ -8114,35 +8300,50 @@
    "desk": "The Long Read",
    "claim": "Gengoka makes Japan's 2026 New Words and Buzzwords top ten (1 Dec) but does not win the grand prize",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "right",
+   "result": "Gengoka made the 2026 U-Can New Words and Buzzwords top ten on 1 Dec; the grand prize went to Rikuryu (Riku Miura and Ryuichi Kihara). (MERIDIAN No. 180 p2)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 173,
    "desk": "The Macro Desk",
    "claim": "The Four lean: VWRA lower into 9 December; wrong if NAV is above US$182 on 2 December (178.33 on 23 Nov)",
    "check_by": "2026-12-02",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "VWRA NAV US$184.20 on 2 Dec, above US$182 (178.33 on 23 Nov). Graded wrong in No. 181 p14. (Vanguard VWRA product page, via state/macro-ledger.json)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 173,
    "desk": "The Macro Desk",
    "claim": "The Four lean: PIMCO Income steady to firmer; wrong if the US 10-year yield closes above 5.05% (4.91 on 24 Nov)",
    "check_by": "2026-12-02",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "The 10-year closed at 5.06% on 1 Dec and 5.07% on 2 Dec, above 5.05%. Graded wrong in No. 181 p14. (FRED DGS10 via state/macro-ledger.json)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 173,
    "desk": "The Macro Desk",
    "claim": "The Four lean: gold lower; wrong on a close above $3,700 (3,551 on 24 Nov)",
    "check_by": "2026-12-02",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Gold rose: Kitco spot US$3,660.20 on 2 Dec against 3,551 on 24 Nov (+3.1%), though no close above US$3,700. No. 181 p14 counted it right on the stop; on the direction standard applied to Nos. 169-171 it is wrong. (Kitco via state/macro-ledger.json)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 173,
    "desk": "The Macro Desk",
    "claim": "The Four lean: bitcoin lower; wrong above $64,000 (59,639 on 24 Nov)",
    "check_by": "2026-12-02",
-   "outcome": null
+   "outcome": "right",
+   "result": "Bitcoin was lower: Coinbase US$59,279 on 2 Dec against 59,639 on 24 Nov, never above US$64,000. Graded right in No. 181 p14. (FRED CBBTCUSD via state/macro-ledger.json)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 173,
@@ -8180,28 +8381,40 @@
    "desk": "The Macro Desk",
    "claim": "The Four lean: VWRA lower into 9 December; wrong if NAV is above US$182 on 3 December (178.76 on 24 Nov)",
    "check_by": "2026-12-03",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "VWRA NAV US$184.70 at the 3 Dec close (US$184.20 on 2 Dec), above US$182. (Vanguard VWRA product page, read 5 Dec SGT)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 174,
    "desk": "The Macro Desk",
    "claim": "The Four lean: PIMCO Income (both classes) steady; wrong if the US 10-year yield closes above 5.05% (4.85 on 25 Nov)",
    "check_by": "2026-12-03",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "The 10-year closed at 5.06% on 1 Dec and 5.07% on 2 Dec, above 5.05%; PIMCO Income 1-week -0.69% SGD-hedged, -0.67% USD (3 Dec). (FRED DGS10; POEMS via state/macro-ledger.json)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 174,
    "desk": "The Macro Desk",
    "claim": "The Four lean: gold lower; wrong on a spot close above $3,700 (3,571 on 25 Nov)",
    "check_by": "2026-12-03",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Gold closed at US$3,741.30 on 3 Dec (Kitco spot, +2.2% on the day), above US$3,700. (Kitco via state/macro-ledger.json)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 174,
    "desk": "The Macro Desk",
    "claim": "The Four lean: bitcoin lower; wrong above $64,000 (60,146 on 25 Nov)",
    "check_by": "2026-12-03",
-   "outcome": null
+   "outcome": "right",
+   "result": "Bitcoin fell to US$52,950 on 3 Dec (Coinbase), down from 60,146 on 25 Nov, never above US$64,000. (FRED CBBTCUSD via state/macro-ledger.json)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 174,
@@ -8271,7 +8484,10 @@
    "desk": "The Diary",
    "claim": "Bon Jovi Tokyo Dome general sale opens 28 Nov 10:00 JST as printed",
    "check_by": "2026-11-28",
-   "outcome": null
+   "outcome": "right",
+   "result": "The general sale for Bon Jovi's 25 and 27 Feb Tokyo Dome nights opened on 28 Nov. (Udo Artists, via MERIDIAN No. 177 p20)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 175,
@@ -8285,7 +8501,10 @@
    "desk": "The Diary",
    "claim": "Bon Jovi's Tokyo Dome dates show a sold-out notice on udo.jp within a week of the 28 Nov general sale",
    "check_by": "2026-12-05",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "No sold-out notice: udo.jp shows both Tokyo Dome nights (25 and 27 Feb) still on general sale, with no seat class marked sold out. (udo.jp/shows/BonJovi27, read 5 Dec SGT)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 175,
@@ -8306,7 +8525,10 @@
    "desk": "Screen & Sound",
    "claim": "Focker-In-Law finishes ahead of Hexed over the US five-day Thanksgiving frame (25-29 Nov), and neither reaches US$40m",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Five days to 29 Nov: Focker In-Law US$38,653,345, Hexed US$32,010,902; Focker ahead, neither at US$40m. (The Numbers, read 5 Dec)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 175,
@@ -8341,28 +8563,40 @@
    "desk": "The Macro Desk",
    "claim": "Lean (No. 175): VWRA lower; a NAV above US$182 on 3 December proves it wrong (US$177.56 on 25 Nov)",
    "check_by": "2026-12-04",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "VWRA NAV US$184.70 at the 3 Dec close, above US$182 (177.56 on 25 Nov). No. 182 printed the No. 175 leans 1/4. (Vanguard VWRA product page, read 5 Dec SGT)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 175,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 175): PIMCO Income (SGD-hedged and USD classes) steady; a US 10-year yield above 5.05% proves it wrong",
    "check_by": "2026-12-04",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "The 10-year closed at 5.06% on 1 Dec and 5.07% on 2 Dec, above 5.05%. (FRED DGS10 via state/macro-ledger.json)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 175,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 175): gold lower; a close above $3,700 proves it wrong (Kitco $3,566.50 on 26 Nov)",
    "check_by": "2026-12-04",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Gold closed at US$3,741.30 on 3 Dec (Kitco spot), above US$3,700. (Kitco via state/macro-ledger.json)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 175,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 175): bitcoin lower; above $64,000 proves it wrong (Coinbase $60,737 on 26 Nov)",
    "check_by": "2026-12-04",
-   "outcome": null
+   "outcome": "right",
+   "result": "Bitcoin fell 12.4% on 3 Dec to about US$52,000 (Coinbase US$52,950 daily), from 60,737 on 26 Nov. (FRED CBBTCUSD; MERIDIAN No. 182 p14)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 175,
@@ -8418,7 +8652,10 @@
    "desk": "The World",
    "claim": "PP and Vox together win at least 176 of 350 seats in Spain's 29 Nov election",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "PP 132 + Vox 52 = 184 seats on the provisional count at 99.8% (176 needed); Sanchez conceded. Overseas ballots still to be added, nine seats short of mattering. (Euronews, 29 Nov; Interior Ministry data; MERIDIAN No. 178 p3)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 175,
@@ -8519,14 +8756,20 @@
    "desk": "Screen & Sound",
    "claim": "Focker-In-Law finishes the five-day Thanksgiving frame ahead of Hexed (Deadline projections US$40m vs US$35m, printed attributed)",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "right",
+   "result": "Focker In-Law US$38.65m to Hexed's US$32.01m over the five days to 29 Nov. (The Numbers, read 5 Dec)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 176,
    "desk": "Screen & Sound",
    "claim": "Hexed's five-day total lands closer to Deadline's ~US$35m than to Box Office Theory's US$23m",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "right",
+   "result": "Hexed took US$32.01m over five days, about US$3m off Deadline's ~35m and US$9m above Box Office Theory's 23m. (The Numbers, read 5 Dec)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 176,
@@ -8575,7 +8818,10 @@
    "desk": "Screen & Sound",
    "claim": "Five-day Thanksgiving actuals: Focker-in-Law US$38-42m; Hexed US$31-35m and third for the five days",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "right",
+   "result": "Five-day actuals: Focker In-Law US$38.65m (inside 38-42), Hexed US$32.01m (inside 31-35) and third, behind Sunrise on the Reaping. (The Numbers; Box Office Mojo, read 5 Dec)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 177,
@@ -8680,7 +8926,10 @@
    "desk": "Screen & Sound",
    "claim": "Hexed's final five-day Thanksgiving actual stays below US$40m (printed US$32m estimate)",
    "check_by": "2026-12-02",
-   "outcome": null
+   "outcome": "right",
+   "result": "Hexed's five days to 29 Nov: US$32,010,902, below US$40m. (The Numbers, weekend chart 27-29 Nov, read 5 Dec)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 178,
@@ -8968,7 +9217,10 @@
    "desk": "Technology",
    "claim": "The House committee's Huang interview transcript is not released before 4 Dec 2026",
    "check_by": "2026-12-04",
-   "outcome": null
+   "outcome": "right",
+   "result": "The House Foreign Affairs Committee posted only 'Top Five Takeaways From Jensen Huang's Transcribed Interview' (1 Dec); no transcript on its news page through 4 Dec. (foreignaffairs.house.gov/news, read 5 Dec SGT)",
+   "graded": "2026-12-05",
+   "gradedIn": 183
   },
   {
    "issue": 181,
@@ -9143,6 +9395,153 @@
    "desk": "The Good Life",
    "claim": "Neode N01 Slate Grey first deliveries slip past Q4 2027",
    "check_by": "2027-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 183,
+   "desk": "The Diary",
+   "claim": "Jean-Pierre (20 Craig Road) is too new to call; no named critic review had been published by 5 Dec 2026 — check for a first paid review",
+   "check_by": "2027-01-05",
+   "outcome": null
+  },
+  {
+   "issue": 183,
+   "desk": "The Diary",
+   "claim": "YenneY Express (Chinatown Point) and 88 Desserts (Circuit Road) too new to call as of 5 Dec 2026",
+   "check_by": "2027-01-05",
+   "outcome": null
+  },
+  {
+   "issue": 183,
+   "desk": "The Diary",
+   "claim": "Grand Sumo January 2027 tournament (10-24 Jan) English-site tickets went on sale 5 Dec 2026 10:00 JST; check whether weekend box seats sold out",
+   "check_by": "2026-12-12",
+   "outcome": null
+  },
+  {
+   "issue": 183,
+   "desk": "The Diary",
+   "claim": "Chingay 2027 (19-20 Feb) prices S$20-60; check for sell-out of Saturday 20 Feb before early-bird ends 3 Jan",
+   "check_by": "2027-01-04",
+   "outcome": null
+  },
+  {
+   "issue": 183,
+   "desk": "The Family Desk",
+   "claim": "MOE releases Secondary 1 posting results on Friday 18 December 2026 as tentatively scheduled (S1 Portal and SMS from 9am)",
+   "check_by": "2026-12-18",
+   "outcome": null
+  },
+  {
+   "issue": 183,
+   "desk": "The Long Read",
+   "claim": "By 31 Mar 2027 a national Indonesian body (Ministry of Religious Affairs, Kemendikdasmen, MUI, Nahdlatul Ulama or Muhammadiyah) issues a written guideline or programme for children's congregational dawn (subuh) prayer that names Men of Fajr / Rijalul Fajr and sets a child-protection condition such as parental consent or accompaniment.",
+   "check_by": "2027-03-31",
+   "outcome": null
+  },
+  {
+   "issue": 183,
+   "desk": "The Long Read",
+   "claim": "By 31 Jan 2027 Google Trends search interest in 'Men of Fajr' from Indonesia falls below 10% of its early-December 2026 peak, while local dawn-prayer programmes (e.g. Probolinggo's Rp5,000 pocket money) continue.",
+   "check_by": "2027-01-31",
+   "outcome": null
+  },
+  {
+   "issue": 183,
+   "desk": "The Macro Desk",
+   "claim": "VWRA lean: lower into the Fed's 9 December rise; wrong if the NAV is above US$186 on 11 December (US$184.70 on 3 Dec)",
+   "check_by": "2026-12-12",
+   "outcome": null
+  },
+  {
+   "issue": 183,
+   "desk": "The Macro Desk",
+   "claim": "PIMCO Income lean (both SGD-hedged and USD classes): flat to higher as the jobs miss caps yields; wrong if the US 10-year Treasury yield closes above 5.15 per cent on 11 December (about 5.02 on 4 Dec)",
+   "check_by": "2026-12-12",
+   "outcome": null
+  },
+  {
+   "issue": 183,
+   "desk": "The Macro Desk",
+   "claim": "Gold lean: holds up while the AI and encryption scares last; wrong if spot is below $3,700 on 11 December ($3,783.60 on 4 Dec, Kitco)",
+   "check_by": "2026-12-12",
+   "outcome": null
+  },
+  {
+   "issue": 183,
+   "desk": "The Macro Desk",
+   "claim": "Bitcoin lean: lower; wrong if above $54,000 on 11 December (US$48,285 Coinbase 21:15 UTC 4 Dec)",
+   "check_by": "2026-12-12",
+   "outcome": null
+  },
+  {
+   "issue": 183,
+   "desk": "The Macro Desk",
+   "claim": "The Call (real-rate shock, held since No. 162) changes if the Federal Reserve does not raise rates on 9 December",
+   "check_by": "2026-12-10",
+   "outcome": null
+  },
+  {
+   "issue": 183,
+   "desk": "The Macro Desk",
+   "claim": "The Call changes if the US 10-year real yield closes below 2.60 per cent by 18 December (2.95 on 3 Dec)",
+   "check_by": "2026-12-18",
+   "outcome": null
+  },
+  {
+   "issue": 183,
+   "desk": "The Macro Desk",
+   "claim": "The Call changes (to a growth scare) if the ICE BofA US high-yield spread closes above 4.0 points by 18 December (3.48 on 3 Dec)",
+   "check_by": "2026-12-18",
+   "outcome": null
+  },
+  {
+   "issue": 183,
+   "desk": "The Rabbit Hole",
+   "claim": "The 20th World Kendo Championships are held at the Nippon Budokan, Tokyo, on 27-30 May 2027 with more than 60 countries and regions taking part.",
+   "check_by": "2027-05-31",
+   "outcome": null
+  },
+  {
+   "issue": 183,
+   "desk": "The Rabbit Hole",
+   "claim": "The AJKF's FY2027 kendo eighth-dan pass rate stays at or below 1.0 per cent across its examinations (FY2026: 49 of 5,837, 0.8%).",
+   "check_by": "2027-12-15",
+   "outcome": null
+  },
+  {
+   "issue": 183,
+   "desk": "Singapore",
+   "claim": "No Indonesia-Singapore power-import price agreed at or near 27 US cents/kWh by 30 Jun 2027; any deal comes with export permits longer than five years (Ember's framing)",
+   "check_by": "2027-06-30",
+   "outcome": null
+  },
+  {
+   "issue": 183,
+   "desk": "The Travel Desk",
+   "claim": "Prince Hotels keeps Furano's free lift passes for children aged 12 and under in the 2027-28 season",
+   "check_by": "2027-11-30",
+   "outcome": null
+  },
+  {
+   "issue": 183,
+   "desk": "The Travel Desk",
+   "claim": "Niseko United's 2027-28 peak adult All Mountain one-day pass is ¥14,000 or more",
+   "check_by": "2027-11-30",
+   "outcome": null
+  },
+  {
+   "issue": 183,
+   "desk": "The World",
+   "claim": "Venezuela: no presidential election date set and Edmundo González's 2024 arrest warrant not formally withdrawn by 31 Mar 2027 (Gunson: limited impact)",
+   "check_by": "2027-03-31",
+   "outcome": null
+  },
+  {
+   "issue": 183,
+   "desk": "The World",
+   "claim": "Sarov blast: no independent inspection or credible evidence of a drone strike emerges; Russia's gunpowder-accident account stands by 31 Jan 2027",
+   "check_by": "2027-01-31",
    "outcome": null
   }
  ]
