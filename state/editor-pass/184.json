@@ -1,0 +1,238 @@
+{
+ "issue": 184,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Separatist gunmen took over the camp at Pakistan's Reko Diq copper-gold mine, and eight hostages were dead when commandos ended the siege, three of them foreigners; Islamabad's claim that India was behind it has no evidence published.",
+   "weakest": "the first, in April, killed at least nine people, including a Turkish national,.",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Gadi Eisenkot turned down Netanyahu's final offers and is trying to form a government by Sunday's deadline, with an ultra-Orthodox party or Arab-led parties providing the votes he lacks.",
+   "weakest": "Religious youths rallied outside the wavering Yashar MK Elyasaf Peretz's home for 'unity'.",
+   "verdict": "pass"
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 4,
+   "says": "At their Ipoh retreat Wong and Anwar agreed small practical steps: SIA and MAS will let travellers switch to an earlier flight, plus a GPS update to the strait boundary and work on payments and power links.",
+   "weakest": "Single-sourced via an aggregator.",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 4,
+   "says": "A good nail clipper depends on blades that meet exactly; Suwada's forged Sanjo nippers are the sweet spot and in Singapore's humidity you should buy stainless steel.",
+   "weakest": "No maker publishes a hardness figure.",
+   "verdict": "pass"
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 3,
+   "says": "Nvidia will file its quarterly report late for the first time since 2006 and has withdrawn its earlier finding that its financial controls worked.",
+   "weakest": "Held since No. 183, now settled ... 27 minutes after this desk looked",
+   "verdict": "rework",
+   "reason": "The page takes for granted 'the Huang affair', Megaspeed and the diversion case; the 'Also on the desk' items are bookkeeping.",
+   "fixed": "Added two sentences of background on Huang, Alice Huang and Megaspeed and why Congress is involved; cut the bookkeeping briefs for a TSMC Arizona news brief.",
+   "recheck": 4
+  },
+  {
+   "page": 8,
+   "desk": "The Home Lab",
+   "keep_reading": 2,
+   "says": "A programmer has made Amazon's huge free Ergo model run on one 128GB home computer by streaming it from the drive, but at under two words a second.",
+   "weakest": "runs a 368GB GGUF (IQ2_XXS and Q2_K experts...) from a local SSD",
+   "verdict": "rework",
+   "reason": "After two clear paragraphs the page becomes a spec sheet; keep the single 128GB result and the cost of renting; explain or drop perplexity; cut cluster numbers.",
+   "fixed": "Rewrote from paragraph three for a general reader: one 128GB result, perplexity explained in plain words, what it is good for, renting cost (43 US cents a day); cut quant labels, PR numbers and cluster figures.",
+   "recheck": 4
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 3,
+   "says": "Meta now sells its US$299 Muse Charm in its US stores; not in Singapore, wait for battery tests.",
+   "weakest": "It tumbles when flipped, and carries pinball and a fidget spinner.",
+   "verdict": "pass"
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 3,
+   "says": "An F.P. Journe tourbillon made for Singapore's Sincere sold for US$6.05m in New York, eight times its 2021 price.",
+   "weakest": "Sincere's 50th-anniversary series ran to five tourbillons...",
+   "verdict": "pass"
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 3,
+   "says": "Sony has re-released Spider-Man: Brand New Day as a longer cut to push toward the first US$1bn North American gross.",
+   "weakest": "Wilding wrote that the re-release will not make it the first US$1bn domestic film.",
+   "verdict": "rework",
+   "reason": "The page says 'the billion is out of reach' four times; make it once and use the space for what the added scenes are worth.",
+   "fixed": "Billion point made once; dek, stat, pull and Sceptic replaced; new 'What the ticket buys' paragraph on the after-credits scene; new Sceptic on the leak.",
+   "recheck": 3
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "Britain has told games firms to tighten loot-box protections after nearly half of 11- to 17-year-olds paid for random rewards.",
+   "weakest": "Don't be alarmist: this measures a market, not an injury.",
+   "verdict": "pass"
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "A review finds a single energy drink measurably raises children's blood pressure; England restricts sales to under-16s.",
+   "weakest": "Even 1mg per kilo lifted diastolic pressure in one cohort of 7- to 9-year-olds.",
+   "verdict": "pass"
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "Bitcoin fell 28 per cent in a week to about US$43,000 on forced selling and fund withdrawals against higher US rates.",
+   "weakest": "The US agencies' encryption warning started the fall (No. 182)",
+   "verdict": "rework",
+   "reason": "The 'encryption warning' trigger is never explained; the leans box needs a line on what a lean is.",
+   "fixed": "Named and explained the 2 December White House cyber office/NSA/CISA warning; added a one-line gloss of 'lean' and 'wrong above' in The Four.",
+   "recheck": 4
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "Seven central banks decide rates in the next fortnight, led by an expected Fed rise; investors pulled money from funds while central banks bought gold.",
+   "weakest": "The Dashboard table, which repeats the strip",
+   "verdict": "pass"
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 5,
+   "says": "Fly fishing is hard to learn because you cast the line, not the weightless fly; America has 7.9 million fly anglers.",
+   "weakest": "The Japanese fixed-line method the desk visited in No. 91 sits beside all of it.",
+   "verdict": "pass"
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Premium fly rods have settled around US$1,000, led by Sage's Power R8; bamboo rods run to US$4,000.",
+   "weakest": "Sage's mid-range Arrow arrived this year...",
+   "verdict": "pass"
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Fly fishing is banned at all Singapore's legal fishing sites; a first kit costs about S$1,245 and tying does not save money.",
+   "weakest": "The Chatter box built on a 1998 post",
+   "verdict": "pass"
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 4,
+   "says": "A mouse study found six weeks of exercise doubled the firing of the nerve cells that slow the heart, with lactate driving it.",
+   "weakest": "Meridian found no independent comment yet.",
+   "verdict": "pass"
+  },
+  {
+   "page": 20,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "Jetstar will stop all Singapore flights by August 2027; Scoot already flies four times as much on those routes.",
+   "weakest": "Trade voices, not a survey.",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "Japan now charges visitors tax at the till and refunds it at departure; department-store tax-free sales fell up to 29 per cent.",
+   "weakest": "Singapore–KL brief (same as p5's lead)",
+   "verdict": "pass"
+  },
+  {
+   "page": 22,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "Busan has a record number of foreign visitors; winter is cold, dry and clear with free light festivals and no K-ETA for Singaporeans.",
+   "weakest": "This desk deep-dived Busan in No. 86, in August",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "Tongyeong grows most of Korea's oysters and they are in season; eat them cooked in norovirus season.",
+   "weakest": "The Calls · Busan In 2027 ... Logged for The Scoreboard.",
+   "verdict": "pass"
+  },
+  {
+   "page": 24,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Christmas Wonderland runs to 3 January at S$9–16, plus what to book in Singapore and the region through March.",
+   "weakest": "Further out, Esplanade's Huayi festival has its programme up...",
+   "verdict": "pass"
+  },
+  {
+   "page": 25,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Ducoo moves to Tampines on 12 December; Fung Yi's three-noodle Hokkien mee opens in Chai Chee.",
+   "weakest": "Those prices come from the stall's own posts as SETHLUI relays them...",
+   "verdict": "pass"
+  },
+  {
+   "page": 26,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Pickle, an AI agent that makes calls for phone-shy young Koreans, is being shut out by Coupang, Naver, carriers and public offices.",
+   "weakest": "Naver followed by cutting off Pickle's log-ins outright.",
+   "verdict": "pass"
+  },
+  {
+   "page": 27,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "The platforms' case against Pickle echoes AT&T's lost fights against the Hush-A-Phone and Carterfone.",
+   "weakest": "Hush-A-Phone, 1956: ... (restates the paragraph above it)",
+   "verdict": "pass"
+  },
+  {
+   "page": 28,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Coupang's 'written approval' is a gatekeeper's gate; Korea will likely move to registering approved agents by September 2027.",
+   "weakest": "Readers bound for Busan this winter (p22) will book their trains by hand",
+   "verdict": "pass"
+  },
+  {
+   "page": 29,
+   "desk": "The Reader's Editor",
+   "keep_reading": 2,
+   "says": "The magazine's own production report: no rules broken, a stock phrase swapped for another, and a growing list of unconfirmed facts.",
+   "weakest": "This morning's build settled eight more ... Leonard Horner. It dropped nine.",
+   "verdict": "rework",
+   "reason": "Internal bookkeeping a reader cannot use; rewrite for the reader and explain the ledger and Horner line.",
+   "fixed": "Explained the unconfirmed-claims list in plain words, gave the Horner line its quotation and context, added a key under the table; table and counts kept because the reader asked for this page and spec requires them.",
+   "recheck": 3
+  }
+ ]
+}

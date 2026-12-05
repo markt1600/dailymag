@@ -2249,9 +2249,10 @@
       "venue": "HI BOWL",
       "key": "HI BOWL",
       "runs": [
-        157
+        157,
+        184
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 157 build",
       "note": "opening run — record the peg here"
     },
@@ -2974,9 +2975,39 @@
       "status": "OPEN",
       "checked": "No. 183 build",
       "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Ducoo",
+      "key": "Ducoo",
+      "runs": [
+        184
+      ],
+      "status": "OPEN",
+      "checked": "No. 184 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Fung Yi Delights",
+      "key": "Fung Yi Delights",
+      "runs": [
+        184
+      ],
+      "status": "OPEN",
+      "checked": "No. 184 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "TamJai Mixian",
+      "key": "TamJai Mixian",
+      "runs": [
+        184
+      ],
+      "status": "OPEN",
+      "checked": "No. 184 build",
+      "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 184,
+  "barred_for_issue": 185,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3114,6 +3145,7 @@
     "Greenwood Fish Market",
     "Earworm",
     "JJAN",
+    "HI BOWL",
     "Three Bowls",
     "Cranki Patisserie",
     "Mala Mia",
@@ -3124,9 +3156,6 @@
     "MODU",
     "Kindle Cafe",
     "CUDITO",
-    "Seoul Tofu",
-    "Binge",
-    "The Community Coffee",
     "Camellia Guizhou Cuisine",
     "Chick-fil-A",
     "OGOG: GO",
@@ -3144,6 +3173,9 @@
     "Jean-Pierre",
     "YenneY Express",
     "88 Desserts",
-    "Auntie Peng Banana Pie"
+    "Auntie Peng Banana Pie",
+    "Ducoo",
+    "Fung Yi Delights",
+    "TamJai Mixian"
   ]
 }

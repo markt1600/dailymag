@@ -1521,6 +1521,10 @@
     {
      "date": "2026-12-02",
      "value": 4.86
+    },
+    {
+     "date": "2026-12-03",
+     "value": 4.86
     }
    ],
    "name": "US 2-year Treasury yield",
@@ -3051,6 +3055,10 @@
     {
      "date": "2026-12-02",
      "value": 5.07
+    },
+    {
+     "date": "2026-12-03",
+     "value": 5.08
     }
    ],
    "name": "US 10-year Treasury yield",
@@ -4581,6 +4589,10 @@
     {
      "date": "2026-12-02",
      "value": 2.91
+    },
+    {
+     "date": "2026-12-03",
+     "value": 2.95
     }
    ],
    "name": "US 10-year real yield (TIPS)",
@@ -6115,6 +6127,10 @@
     {
      "date": "2026-12-03",
      "value": 2.13
+    },
+    {
+     "date": "2026-12-04",
+     "value": 2.11
     }
    ],
    "name": "US 10-year breakeven inflation",
@@ -7648,6 +7664,10 @@
     },
     {
      "date": "2026-12-03",
+     "value": 0.22
+    },
+    {
+     "date": "2026-12-04",
      "value": 0.22
     }
    ],
@@ -19807,10 +19827,6 @@
   "claims": {
    "readings": [
     {
-     "date": "2025-05-24",
-     "value": 236.0
-    },
-    {
      "date": "2025-05-31",
      "value": 244.0
     },
@@ -22103,6 +22119,11 @@
      "date": "2026-11-27",
      "value": -1.64,
      "source": "Farside Investors data as reported by NewsBTC (TradingView) and Coin-Turk (Dr Levent Kurt, 28 Nov 14:23), read at source: US spot bitcoin ETFs -569.7m Mon, -231.4m Tue, -453.0m Wed, closed Thu, -389.0m Fri = -1,643.1m (IBIT -1,341.5m); EconoTimes (Miriam Hart, 28 Nov) confirms ~-1.64bn; eight straight outflow sessions -3.44bn; SoSoValue refused the sandbox (Cloudflare 403)"
+    },
+    {
+     "date": "2026-12-04",
+     "value": -1.8,
+     "source": "Farside Investors data as reported by crypto.news (Lawrence Mondal, 5 Dec 09:16 UTC), read at source 5 Dec ~21:20 UTC: Mon 30 Nov -423.5m, Tue -314.4m, Wed +190.2m, Thu -715.6m, Fri -535.7m = -1.80bn; IBIT -1.54bn (Fri -528.4m); cumulative net inflows 49.47bn; TokenPost (5 Dec) and CEO Economy (5 Dec) confirm -1.80bn; farside.co.uk not fetched from the sandbox"
     }
    ],
    "name": "US spot bitcoin ETF net flows, latest week",
@@ -25683,6 +25704,11 @@
      "value": 184.7,
      "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), read at source 4 Dec ~21:14 UTC: NAV US$184.70 at close 3 Dec (+0.50, +0.27%); London market price GBP140.82 at close 4 Dec (-1.60, -1.12%); 4 Dec NAV not yet posted",
      "issue": 183
+    },
+    {
+     "date": "2026-12-04",
+     "value": 182.37,
+     "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), read at source 5 Dec ~21:40 UTC: NAV US$182.37 at close 4 Dec (-2.32, -1.26%); London market price GBP140.82 at close 4 Dec (-1.12%); portfolio data 31 Oct (P/E 19.6x, earnings growth 19.7%)"
     }
    ],
    "name": "VWRA, Vanguard FTSE All-World UCITS ETF, NAV",
@@ -25869,9 +25895,8 @@
     },
     {
      "date": "2026-12-04",
-     "value": 3783.6,
-     "source": "Kitco spot gold, 4:13pm NY Fri 4 Dec 2026, read at source: bid 3,782.60 / ask 3,784.60 (mid 3,783.60), +49.90 (+1.34%), range 3,630.00-3,790.50",
-     "issue": 183
+     "value": 3795.1,
+     "source": "Kitco spot gold, final Friday 4 Dec 2026 quote shown at 21:11 UTC Sat 5 Dec (page timestamp 4:11pm NY, market closed): bid 3,794.10 / ask 3,796.10 (mid 3,795.10), +61.40 (+1.64%), range 3,630.00-3,797.20; supersedes the 4:13pm NY 4 Dec read of 3,783.60"
     }
    ],
    "name": "Gold, spot",
@@ -25883,10 +25908,6 @@
   },
   "btc": {
    "readings": [
-    {
-     "date": "2025-05-24",
-     "value": 109048.68
-    },
     {
      "date": "2025-05-25",
      "value": 109464.32
@@ -28118,6 +28139,10 @@
     {
      "date": "2026-12-03",
      "value": 52950.06
+    },
+    {
+     "date": "2026-12-04",
+     "value": 43877.55
     }
    ],
    "name": "Bitcoin, Coinbase",
@@ -28241,18 +28266,18 @@
    ]
   },
   {
-   "issue": 183,
-   "date": "2026-12-05",
+   "issue": 184,
+   "date": "2026-12-06",
    "regime": "A real-rate shock: the Federal Reserve tightening",
    "since": 162,
    "triggers": [
-    "The Federal Reserve does not raise rates on 9 December (98.2 per cent priced for a rise to 4.00-4.25, Investing.com Fed Rate Monitor 3:55pm ET 4 Dec)",
+    "The Federal Reserve does not raise rates on 9 December (98.2 per cent priced for a rise to 4.00-4.25, Investing.com Fed Rate Monitor 12:35am EST 5 Dec)",
     "The 10-year real yield closes below 2.60 per cent by 18 December (2.95 on 3 December, Treasury real yield curve)",
     "The high-yield credit spread closes above 4.0 points by 18 December (3.48 on 3 December, FRED BAMLH0A0HYM2), which would make it a growth scare rather than a rate shock"
    ]
   }
  ],
- "fetched": "2026-12-04T21:03:49Z",
+ "fetched": "2026-12-05T21:02:50Z",
  "fetch_errors": {},
  "holds": {
   "fwd_eps": {

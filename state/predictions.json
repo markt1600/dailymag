@@ -8700,28 +8700,32 @@
    "desk": "The Macro Desk",
    "claim": "Lean: VWRA lower into 9 December; wrong if NAV above US$184 on 4 Dec (178.42 on 26 Nov)",
    "check_by": "2026-12-05",
-   "outcome": null
+   "outcome": "right",
+   "result": "VWRA NAV US$182.37 on 4 Dec (Vanguard), graded No. 184 p14"
   },
   {
    "issue": 176,
    "desk": "The Macro Desk",
    "claim": "Lean: PIMCO Income (both classes) slightly lower as yields rise; wrong if the US 10-year closes under 4.80% on 4 Dec (4.94 on 27 Nov)",
    "check_by": "2026-12-05",
-   "outcome": null
+   "outcome": "right",
+   "result": "US 10-year 5.02 on 4 Dec; PIMCO 1w -0.81 SGD-h / -0.67 USD (POEMS), graded No. 184 p14"
   },
   {
    "issue": 176,
    "desk": "The Macro Desk",
    "claim": "Lean: gold lower; wrong on a spot close above $3,750 (3,654 on 27 Nov)",
    "check_by": "2026-12-05",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Gold closed US$3,795.10 on 4 Dec (Kitco), above the stop, graded No. 184 p14"
   },
   {
    "issue": 176,
    "desk": "The Macro Desk",
    "claim": "Lean: bitcoin lower; wrong above $64,000 (59,791 on 27 Nov)",
    "check_by": "2026-12-05",
-   "outcome": null
+   "outcome": "right",
+   "result": "Bitcoin US$43,337 (Coinbase 21:11 UTC 5 Dec), graded No. 184 p14"
   },
   {
    "issue": 176,
@@ -8943,28 +8947,32 @@
    "desk": "The Macro Desk",
    "claim": "Lean (No. 178): VWRA lower into 9 December; wrong if NAV above US$184 on 4 December (NAV US$181.10 on 27 Nov)",
    "check_by": "2026-12-07",
-   "outcome": null
+   "outcome": "right",
+   "result": "VWRA NAV US$182.37 on 4 Dec (Vanguard), graded No. 184 p14"
   },
   {
    "issue": 178,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 178): PIMCO Income slightly lower as yields hold (SGD-h 1w +0.76, USD 1w +0.78 on POEMS 29 Nov); wrong if the US 10-year is under 4.80% on 4 December",
    "check_by": "2026-12-07",
-   "outcome": null
+   "outcome": "right",
+   "result": "US 10-year 5.02 on 4 Dec; PIMCO 1w -0.81 SGD-h / -0.67 USD (POEMS), graded No. 184 p14"
   },
   {
    "issue": 178,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 178): gold lower from $3,654 (Kitco, 27 Nov close); wrong on a close above $3,750",
    "check_by": "2026-12-07",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Gold closed US$3,795.10 on 4 Dec (Kitco), above the stop, graded No. 184 p14"
   },
   {
    "issue": 178,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 178): bitcoin lower from US$59,926 (Coinbase, 21:11 UTC 29 Nov); wrong above $64,000",
    "check_by": "2026-12-07",
-   "outcome": null
+   "outcome": "right",
+   "result": "Bitcoin US$43,337 (Coinbase 21:11 UTC 5 Dec), graded No. 184 p14"
   },
   {
    "issue": 178,
@@ -9542,6 +9550,216 @@
    "desk": "The World",
    "claim": "Sarov blast: no independent inspection or credible evidence of a drone strike emerges; Russia's gunpowder-accident account stands by 31 Jan 2027",
    "check_by": "2027-01-31",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "The Macro Desk",
+   "claim": "VWRA lean: lower into the Fed and CPI; wrong if NAV above US$186 on 11 Dec (182.37 on 4 Dec)",
+   "check_by": "2026-12-13",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "The Macro Desk",
+   "claim": "PIMCO Income lean (SGD-hedged and USD): flat to higher; wrong if the US 10-year closes above 5.15% on 11 Dec (5.02 on 4 Dec)",
+   "check_by": "2026-12-13",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "The Macro Desk",
+   "claim": "Gold lean: holds up; wrong if spot below US$3,700 on 11 Dec (3,795.10 on 4 Dec)",
+   "check_by": "2026-12-13",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "The Macro Desk",
+   "claim": "Bitcoin lean: no quick recovery; wrong if above US$50,000 on 11 Dec (43,337 Coinbase 21:11 UTC 5 Dec)",
+   "check_by": "2026-12-13",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "The Macro Desk",
+   "claim": "Call condition (held since No. 162): the Fed does not raise rates on 9 December (98.2% priced)",
+   "check_by": "2026-12-10",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "The Macro Desk",
+   "claim": "Call condition: the 10-year real yield closes below 2.60% by 18 December (2.95 on 3 Dec)",
+   "check_by": "2026-12-18",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "The Macro Desk",
+   "claim": "Call condition: the high-yield spread closes above 4.0 points by 18 December (3.48 on 3 Dec)",
+   "check_by": "2026-12-18",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "Technology",
+   "claim": "Nvidia files its Q3 FY2027 10-Q within the extension, by 9 December 2026",
+   "check_by": "2026-12-09",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "Technology",
+   "claim": "If Nvidia misses 9 December it loses timely-filer status (per Pete Cleary, as printed)",
+   "check_by": "2026-12-10",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "The World",
+   "claim": "Eisenkot tells Herzog he can form a government without asking for an extension",
+   "check_by": "2026-12-07",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "The World",
+   "claim": "If Eisenkot declares a government, a Knesset confidence vote is held within a week",
+   "check_by": "2026-12-14",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "Singapore",
+   "claim": "SIA/Malaysia Airlines earlier-flight switch introduced in early 2027",
+   "check_by": "2027-04-30",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "Singapore",
+   "claim": "RTS Link opens in February 2027",
+   "check_by": "2027-02-28",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "Singapore",
+   "claim": "JS-SEZ master plan launched in early 2027",
+   "check_by": "2027-03-31",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "Singapore",
+   "claim": "Nexus payments pilot live by end-2027",
+   "check_by": "2027-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "Singapore",
+   "claim": "Second Malaysia-Singapore power interconnector by 2030",
+   "check_by": "2030-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "Singapore",
+   "claim": "Singapore consulates in Sabah and Sarawak open in 2027",
+   "check_by": "2027-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "The Family Desk",
+   "claim": "England's ban on sales of drinks above 150mg/L caffeine to under-16s takes effect April 2027",
+   "check_by": "2027-04-30",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "The Good Life",
+   "claim": "Phillips NY XV passes June's US$75.8m record only if Sunday adds about US$8.8m",
+   "check_by": "2026-12-07",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "The Kit",
+   "claim": "Samsung Intelligent Eyewear goes on general sale 10 December",
+   "check_by": "2026-12-10",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "The Diary",
+   "claim": "Final Fantasy 40th exhibition opens at the Tokyo National Museum's Hyokeikan on 8 January",
+   "check_by": "2027-01-08",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "The Diary",
+   "claim": "FF40 phase-one early-bird sales end 7 January",
+   "check_by": "2027-01-07",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "The Diary",
+   "claim": "Sapporo Snow Festival runs 4-11 February 2027 across all three sites",
+   "check_by": "2027-02-04",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "The Table",
+   "claim": "Ducoo reopens at Kopi House 1990, Tampines, on 12 December with S$10.70 aglio olio and S$10.50 carbonara",
+   "check_by": "2026-12-12",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "The Long Read",
+   "claim": "By 30 Sep 2027 Coupang, Naver or a carrier formally admits an outside AI agent (partnership, approved list or identity standard) and a ministry/PIPC publishes agent-identity rules",
+   "check_by": "2027-09-30",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "The Long Read",
+   "claim": "PIPC publishes its promised guidance on agentic AI by 31 December 2026",
+   "check_by": "2026-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "The Travel Desk",
+   "claim": "Jetstar's last Singapore flight is no later than 1 August 2027",
+   "check_by": "2027-08-02",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "The Travel Desk",
+   "claim": "Busan reports more than 5 million foreign visitors for 2026",
+   "check_by": "2027-02-28",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "The Travel Desk",
+   "claim": "South Korea extends the K-ETA waiver for Singaporeans beyond 2027",
+   "check_by": "2027-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 184,
+   "desk": "The Travel Desk",
+   "claim": "Japan's department-store tax-free sales are still below year-earlier levels in December 2026",
+   "check_by": "2027-01-10",
    "outcome": null
   }
  ]

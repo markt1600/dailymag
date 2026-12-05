@@ -249,7 +249,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Greenwood Fish Market | Greenwood Fish Market | 156, 166 | SPENT | No. 156 build | opening run — record the peg here |
 | Earworm | Earworm | 156, 163 | SPENT | No. 156 build | opening run — record the peg here |
 | JJAN | JJAN | 157, 164 | SPENT | No. 157 build | opening run — record the peg here |
-| HI BOWL | HI BOWL | 157 | OPEN | No. 157 build | opening run — record the peg here |
+| HI BOWL | HI BOWL | 157, 184 | SPENT | No. 157 build | opening run — record the peg here |
 | Three Bowls | Three Bowls | 157, 169 | SPENT | No. 157 build | opening run — record the peg here |
 | Cranki Patisserie | Cranki Patisserie | 158, 166 | SPENT | No. 158 build | opening run — record the peg here |
 | Casa Osteria | Casa Osteria | 158 | OPEN | No. 158 build | opening run — record the peg here |
@@ -321,3 +321,6 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | YenneY Express | YenneY Express | 183 | OPEN | No. 183 build | opening run — record the peg here |
 | 88 Desserts | 88 Desserts | 183 | OPEN | No. 183 build | opening run — record the peg here |
 | Auntie Peng Banana Pie | Auntie Peng Banana Pie | 183 | OPEN | No. 183 build | opening run — record the peg here |
+| Ducoo | Ducoo | 184 | OPEN | No. 184 build | opening run — record the peg here |
+| Fung Yi Delights | Fung Yi Delights | 184 | OPEN | No. 184 build | opening run — record the peg here |
+| TamJai Mixian | TamJai Mixian | 184 | OPEN | No. 184 build | opening run — record the peg here |
