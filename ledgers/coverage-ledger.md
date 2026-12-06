@@ -3,6 +3,23 @@
 > Tracks DISCRETE / EVERGREEN subjects only (products, releases, awards, named events) to prevent re-covering the same thing without a new peg. NOT for developing situations (those stay in the Issue Log notes). **Working set = the last ~15 issues plus every standing ruling (CLOSED / SATURATED / STANDING); older concluded rows live in `ledgers/coverage-ledger-archive.md`** — both feed `state/coverage-ledger.json`, which is the complete dedup lookup. Move a row to the archive when it ages out un-ruled; a CLOSED/SATURATED row NEVER leaves this file. To reopen a CLOSED subject on a genuinely major new peg, UPDATE ITS ROW here (replace the ruling with the new peg) — the validate gate reads the current row.
 
 |Subject|Type|Last covered|Last peg covered|Status / next peg|
+|Eisenkot forms Israel&rsquo;s 38th government|World|No. 185|Declared to Herzog 6 Dec 2026, 47-seat minority government backed from outside by Ra&rsquo;am and Joint List; five panels.|Next peg = Knesset confidence vote within 7 days; swearing-in ~9 Dec.|
+|Jikeng tunnel fire, Fujian|World|No. 185|Truck fire 4 Dec 2026, 26 dead, five detained (Xinhua/CCTV via Reuters, Euronews).|Next peg = investigation findings, casualty list.|
+|Standard Chartered digital-banking outage|Singapore|No. 185|Group &lsquo;cybersecurity controls&rsquo; switch-off from 5 Dec 2026, 24h+; MAS following up.|Next peg = MAS action or bank explanation.|
+|Tweezers (Atelier)|Atelier|No. 185|Dumont/Ideal-tek/Rubis/Tweezerman; see Atelier Ledger.|Covered once.|
+|TSMC Arizona fab 5 groundbreaking|Technology|No. 185|4 Dec 2026; US$265bn (TSMC) vs US$365bn (White House).|Next peg = Fab 2 3nm production Q3 2027.|
+|llama.cpp native FP8 on Metal (PR 33533)|Home Lab|No. 185|Merged 6 Dec 2026, b13030; Qwen3.8-27B-NVFP4 3&rarr;25 tok/s on M5 Ultra.|Next peg = independent tests; macOS 27 tensor path.|
+|Leica Q3 43 Monochrom|Kit|No. 185|On sale 3 Dec 2026, US$8,500; Arsham edition US$9,900 (999).|Next peg = Singapore price.|
+|Patek Philippe 3452/1 Dual Time (Christie&rsquo;s NY)|Good Life|No. 185|US$5,183,000, 4 Dec 2026, Christie&rsquo;s NY record; Phillips 2499 US$5.565m 6 Dec.|Discrete; Phillips XV total pending.|
+|Don Toliver NITROUS|Screen|No. 185|Released 4 Dec 2026; YouTube off Billboard until charts dated 16 Jan 2027.|Next peg = Billboard 200 dated 19 Dec.|
+|Home tDCS for ADHD (JAMA Netw Open, Schlechter)|Family|No. 185|3 Dec 2026, 38 analysed, primary null.|Discrete.|
+|Appearance-related social media consciousness and sleep (J Res Adolesc)|Family|No. 185|1 Dec 2026, 1,158 eighth-graders.|Discrete.|
+|Excessive exercise, muscle acid and EPDR1 (Cell Metabolism)|Fitness|No. 185|2 Dec 2026, mouse mechanism; NUS MSSE sceptic.|Discrete.|
+|Riichi mahjong (Rabbit Hole)|Rabbit Hole|No. 185|AMOS JPIII &yen;396,000; see Hobby Ledger.|Covered once.|
+|Fed standing repo facility month-end use|Macro|No. 185|US$41.7bn 30 Nov, US$34.0bn 1 Dec 2026; RRP US$0.24bn.|Next peg = Fed 9 Dec, H.4.1 10 Dec, year-end.|
+|The Kallang Countdown 2027|Diary|No. 185|Stadium Roar 31 Dec, S$28&ndash;38, 12+ (starred).|Discrete.|
+|Ito Jakuchu Colorful Realm, Sannomaru Shozokan|Diary|No. 185|4 Feb&ndash;14 Mar 2027, &yen;3,000, under-23s free with reservation (starred).|Next peg = ticket sale date.|
+|terjah raids (Undercurrent)|Long Read|No. 185|Malaysia; see Undercurrent Ledger.|Covered once.|
 |Edmundo Gonz&aacute;lez returns to Venezuela|World|No. 183|Lands Maiquet&iacute;a 3 Dec 2026 after two years in Spain; 2024 warrant stands; two panels (VTV/EFE, Al Jazeera).|Next peg = arrest or election date; pardons list.|
 |Sarov VNIIEF blast|World|No. 183|Five killed 3 Dec 2026, &lsquo;self-detonated&rsquo; gunpowder charge; Rosatom: no radiation.|Next peg = cause, inspection, any IAEA statement.|
 |Indonesia green-power price to Singapore|Singapore|No. 183|METI 4 Dec: imports unlikely at 27 US cents/kWh (Bahlil 2 Dec).|Next peg = a revised price or conditional-approval change.|

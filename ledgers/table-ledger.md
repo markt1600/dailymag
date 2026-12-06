@@ -282,7 +282,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Lobang | Lobang | 171, 178 | SPENT | No. 171 build | opening run — record the peg here |
 | That Place | That Place | 171 | OPEN | No. 171 build | opening run — record the peg here |
 | British Hainan | British Hainan | 172 | OPEN | No. 172 build | opening run — record the peg here |
-| Stamford Social | Stamford Social | 172 | OPEN | No. 172 build | opening run — record the peg here |
+| Stamford Social | Stamford Social | 172, 185 | SPENT | No. 172 build | opening run — record the peg here |
 | MUTED Gelato | MUTED Gelato | 172 | OPEN | No. 172 build | opening run — record the peg here |
 | Hot Burg | Hot Burg | 173 | OPEN | No. 173 build | opening run — opened 26 Oct, The Star Vista; Eatbook only |
 | Bonchon | Bonchon | 173, 182 | SPENT | No. 173 build | opening run — ION Orchard return announced for Dec 2026 (DFD 22 Nov) |
@@ -324,3 +324,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Ducoo | Ducoo | 184 | OPEN | No. 184 build | opening run — record the peg here |
 | Fung Yi Delights | Fung Yi Delights | 184 | OPEN | No. 184 build | opening run — record the peg here |
 | TamJai Mixian | TamJai Mixian | 184 | OPEN | No. 184 build | opening run — record the peg here |
+| Lumu Kitchen & Bar | Lumu Kitchen & Bar | 185 | OPEN | No. 185 build | opening run — record the peg here |
+| Brew:33 | Brew:33 | 185 | OPEN | No. 185 build | opening run — record the peg here |
+| Goodbye, Alibi | Goodbye, Alibi | 185 | OPEN | No. 185 build | opening run — record the peg here |
+| Yo-Chi | Yo-Chi | 185 | OPEN | No. 185 build | opening run — record the peg here |

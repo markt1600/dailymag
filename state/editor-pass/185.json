@@ -1,0 +1,202 @@
+{
+ "issue": 185,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 5,
+   "says": "Gadi Eisenkot beat his deadline with a 47-seat minority government that relies on two Arab-led parties backing it from outside, and if it wins a Knesset vote within a week Netanyahu is out.",
+   "weakest": "Beijing — CGTN: \"Wire-neutral before the deadline… No post-announcement line by Monday morning.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "A burning truck trailer left in a 2.4km Fujian expressway tunnel killed 26 people, most of them on the bus behind it, and the inquiry will turn on ventilation and detection rather than on the drivers who were detained.",
+   "weakest": "\"this desk could not confirm a Chinese government release on the fire itself.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 4,
+   "says": "Standard Chartered's London group deliberately switched off its Singapore app and internet banking for more than a day to add unexplained cybersecurity controls, and MAS is now asking whether that breaks its four-hour downtime rule.",
+   "weakest": "\"Bloomberg reported that Citi and JPMorgan are also wrestling with disruptive security patches… (No. 182).\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 4,
+   "says": "Every maker sells the same No. 5 tweezer shape, so what you pay for is a published tip size and a steel that is hard without being magnetic, and past roughly US$26 the extra money stops buying anything most people need.",
+   "weakest": "The deck's 0.10 by 0.06mm figure muddles the 0.05mm in the headline.",
+   "verdict": "pass"
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 5,
+   "says": "TSMC broke ground on a fifth Arizona fab, Trump inflated its US investment total to $365bn while TSMC insists it is $265bn, and the customers on stage mostly wanted more wafers.",
+   "weakest": "\"Fab 1 uses about 1.7 billion gallons of water a year…\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 8,
+   "desk": "Technology",
+   "keep_reading": 3,
+   "says": "llama.cpp can now run Nvidia-format compressed AI models entirely on a Mac's graphics chip, so a 27-billion-parameter model is roughly eight times faster, though that is measured against a broken fallback.",
+   "weakest": "\"Pull request 33533 adds native FP8 E4M3 kernels to the Metal backend…\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 4,
+   "says": "Leica's US$8,500 Q3 43 Monochrom shoots only black and white, which gives it finer detail and about a stop more light at the cost of colour and worse autofocus.",
+   "weakest": "\"DPReview's Richard Butler puts the price at a $550, 7 per cent, premium…\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 4,
+   "says": "A 1961 Patek Philippe Dual Time with a Louis Cottier dial made US$5.18m at Christie's New York, and a Phillips 2499 beat it two days later, even though the wider watch market is only lukewarm.",
+   "weakest": "\"A titanium Voutilainen world-timer… over US$3.2 million.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 3,
+   "says": "Don Toliver launched NITROUS on YouTube just as YouTube's plays are missing from Billboard's charts; the page also covers the weekend box office.",
+   "weakest": "\"At the cinema the weekend belonged to holdovers…\"",
+   "verdict": "rework",
+   "reason": "An unrelated box-office paragraph splits the Toliver story; move it to the brief strip and explain what YouTube's absence costs the debut.",
+   "fixed": "Box office moved to 'Also on the desk'; new paragraph explains the two-thirds conversion and why the cost cannot be put in units.",
+   "recheck": 4
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "A small European trial of an at-home brain-stimulation headset for children with ADHD failed to improve working memory; only a parent-rated drop in inattention survived, and the study has a company conflict of interest.",
+   "weakest": "\"The home set-up, they add, 'may favor highly organized families'.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 2,
+   "says": "Thirteen-year-olds who worry about how they look online sleep worse, through compulsive night scrolling rather than total screen time, while Singapore and Australia regulate design.",
+   "weakest": "\"There was an odd twist…\"",
+   "verdict": "rework",
+   "reason": "Contradictory 'odd twist' sentence, journal-name headline, repeated Australia item, and a Chatter that is the desk's own summary.",
+   "fixed": "Cut the twist sentence and the repeated Canberra brief; headline rewritten around the 1,158 American eighth-graders; Chatter relabelled to say honestly that no outside reaction exists yet.",
+   "recheck": 3
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 4,
+   "says": "US banks borrowed $41.7bn from the Fed's emergency repo window at month-end because spare cash has run out, days before the Fed is expected to raise rates again; the page ends with leans on four holdings.",
+   "weakest": "\"Friday's tape is context.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "The Fed's reverse-repo cushion has fallen from $461bn to almost nothing while Treasury cash and flat reserves soak up liquidity.",
+   "weakest": "\"So the Fed is raising its rate while holding the supply of cash flat…\"",
+   "verdict": "rework",
+   "reason": "Repeats p14 (cash-flat line, 17.5x multiple, $2,905bn reserves) and figures disagree with p14 and the Strip.",
+   "fixed": "Removed the repeated line, multiple and weekly reserves figure; dated the dashboard's reverse-repo (4 Dec) and bitcoin (5 Dec close) rows; labelled FactSet's 34.4% as full-year 2026.",
+   "recheck": 4
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Riichi, the Japanese form of mahjong, is a skill game closer to poker, with apps, manga, a pro league and a Singapore club at NUSS, even as Japan's parlours close.",
+   "weakest": "Headline credits a July 2025 win the page never shows lifting anything.",
+   "verdict": "pass"
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "Riichi gear means smaller Japanese tiles, a mat and, for the obsessed, a Japan-only automatic table such as AMOS's new ¥396,000 JPIII, though a beginner should buy tiles and rent table time.",
+   "weakest": "\"On screen, Mahjong Soul's collaboration with the anime Frieren…\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 2,
+   "says": "Japan nominally bans stakes mahjong, and the page then gives the circuit, a starter plan, a glossary and a warning about app spending.",
+   "weakest": "Opening: \"this page is about that, the luck, the vocabulary and the first ninety days.\"",
+   "verdict": "rework",
+   "reason": "Grab bag with no spine, leading on a 2021 court case with no reason given.",
+   "fixed": "Rebuilt around the newcomer's ninety-day path (app, NUSS club, home set), Kurokawa folded in as the law paragraph; headline rewritten as the ninety-day path.",
+   "recheck": 3
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 4,
+   "says": "A mouse study claims too much exercise acidifies muscle and releases a protein that ages skin, lung and heart, which baking soda blocked, while an NUS study of 84,000 people the same week found no mortality penalty.",
+   "weakest": "\"A Chinese registry lists a trial… there are no results.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 20,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "The Diary's picks are a S$28 New Year's Eve countdown at The Kallang and Jakuchu's thirty scrolls in Tokyo from February, with dated listings for other shows and exhibitions.",
+   "weakest": "\"Moulin Rouge! The Musical · World Tour — prices not posted on SISTIC\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Diary",
+   "keep_reading": 2,
+   "says": "A few new places have opened (Lumu, a Stamford Social breakfast, Brew:33, a Yo-Chi in Katong), but the desk has not tried any of them and says so.",
+   "weakest": "\"Two openings worth a look, one verdict, and no praise borrowed from a press release.\"",
+   "verdict": "rework",
+   "reason": "Promises a verdict and delivers none; says 'a map' three times; Honesty Ledger is about venues not on the page.",
+   "fixed": "Removed the broken 'one verdict' promise and the repeated 'map' lines; pull now carries Lumu's offer.",
+   "recheck": 2,
+   "overruled": "The reviewer's fix (eat at a venue and review it) would be untrue: the desk cannot visit, and the spec's honesty rule requires 'too new to call' rather than invented praise when only launch coverage exists. The November-December opening slate is largely spent on the Table ledger, so a thin page honestly labelled is the correct outcome; the Honesty Ledger is standing Table furniture under the spec. Repetition and the false promise were fixed."
+  },
+  {
+   "page": 22,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Malaysian influencers filming terjah raids on Rohingya and supposed foreign traders confronted a man the state's own registry then confirmed is a Malaysian citizen, and the misfire has drawn in muftis, MPs and police.",
+   "weakest": "\"a petition… had gathered between 416,000 and almost 500,000 signatures…\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "The raiders claim to fill an enforcement gap that the Home Ministry's 25,000 arrests show does not exist, and demanding to see a MyKad is itself illegal; the mood was set by Anwar's deportation deal and the Kulai firebombing.",
+   "weakest": "\"Its lawyer, Zaid Malek, put the contradiction plainly…\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 24,
+   "desk": "The Long Read",
+   "keep_reading": 3,
+   "says": "Britain absorbed its vigilantes into the evidence system and South Africa's Operation Dudula lost at the polls but not on the street; Malaysia must choose, and the essay predicts the outcome by 31 January.",
+   "weakest": "\"The registry has said more than that…\"",
+   "verdict": "rework",
+   "reason": "New reporting after the dated call kills the ending; the rape threat is repeated from p22.",
+   "fixed": "Security-guard and MalaysiaNow paragraph moved to p23; repeated rape-threat clause cut.",
+   "recheck": 4
+  }
+ ]
+}

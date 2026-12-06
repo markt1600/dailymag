@@ -2586,9 +2586,10 @@
       "venue": "Stamford Social",
       "key": "Stamford Social",
       "runs": [
-        172
+        172,
+        185
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 172 build",
       "note": "opening run — record the peg here"
     },
@@ -3005,9 +3006,49 @@
       "status": "OPEN",
       "checked": "No. 184 build",
       "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Lumu Kitchen & Bar",
+      "key": "Lumu Kitchen & Bar",
+      "runs": [
+        185
+      ],
+      "status": "OPEN",
+      "checked": "No. 185 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Brew:33",
+      "key": "Brew:33",
+      "runs": [
+        185
+      ],
+      "status": "OPEN",
+      "checked": "No. 185 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Goodbye, Alibi",
+      "key": "Goodbye, Alibi",
+      "runs": [
+        185
+      ],
+      "status": "OPEN",
+      "checked": "No. 185 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Yo-Chi",
+      "key": "Yo-Chi",
+      "runs": [
+        185
+      ],
+      "status": "OPEN",
+      "checked": "No. 185 build",
+      "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 185,
+  "barred_for_issue": 186,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3152,14 +3193,11 @@
     "Soi Stories",
     "Casa Vostra",
     "Lobang",
+    "Stamford Social",
     "Bonchon",
     "MODU",
     "Kindle Cafe",
     "CUDITO",
-    "Camellia Guizhou Cuisine",
-    "Chick-fil-A",
-    "OGOG: GO",
-    "Charlie’s Tea",
     "Beauty in The Pot",
     "Pretty Good Club",
     "Ling’s Patisseries",
@@ -3176,6 +3214,10 @@
     "Auntie Peng Banana Pie",
     "Ducoo",
     "Fung Yi Delights",
-    "TamJai Mixian"
+    "TamJai Mixian",
+    "Lumu Kitchen & Bar",
+    "Brew:33",
+    "Goodbye, Alibi",
+    "Yo-Chi"
   ]
 }

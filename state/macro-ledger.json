@@ -21778,8 +21778,8 @@
     {
      "date": "2026-12-03",
      "value": 29.5,
-     "source": "FactSet Earnings Insight 4 Dec 2026, read at source: Q4 2026 estimated growth 29.5% (29.6% a week earlier, 27.6% on 30 Sep) — series now the Q4 estimate as Q3 is 99% reported (Q3 blended 32.9% on 20 Nov); CY2026 34.4%, CY2027 16.5%; net margin Q4 15.0%; 52 negative / 56 positive Q4 guidance",
-     "issue": 183
+     "source": "FactSet Earnings Insight 4 Dec 2026 (EarningsInsight_120426.pdf), re-read at source 6 Dec ~21:10 UTC: Q4 2026 estimated growth 29.5%, fourth straight quarter above 25% if realised; no newer edition (next 11 Dec)",
+     "issue": 185
     }
    ],
    "name": "S&P 500 blended earnings growth, current quarter",
@@ -21806,8 +21806,8 @@
     {
      "date": "2026-12-03",
      "value": 423.2,
-     "source": "FactSet Earnings Insight 4 Dec 2026, read at source: 7,405.98 close / 17.5 forward P/E = 423.2 computed by the desk; CY2026 bottom-up EPS 367.20 (361.95 on 30 Sep); CY2027 bottom-up 427.70; Q4 bottom-up 94.94 (93.52 on 30 Sep)",
-     "issue": 183
+     "source": "FactSet Earnings Insight 4 Dec 2026, re-read 6 Dec: 7,405.98 close / 17.5 forward P/E = 423.2 computed by the desk; no newer edition",
+     "issue": 185
     }
    ],
    "name": "S&P 500 forward 12-month earnings per share",
@@ -21850,8 +21850,8 @@
     {
      "date": "2026-12-03",
      "value": 17.5,
-     "source": "FactSet Earnings Insight, John Butters, 4 Dec 2026 (EarningsInsight_120426.pdf), read at source ~21:12 UTC 4 Dec: forward 12-month P/E 17.5 vs 5-yr 19.7, 10-yr 19.1, 19.0 on 30 Sep; trailing 23.7; index -3.2% and forward EPS +4.8% since 30 Sep; bottom-up target 9,066.01 vs close 7,405.98",
-     "issue": 183
+     "source": "FactSet Earnings Insight 4 Dec 2026 (EarningsInsight_120426.pdf), re-read at source 6 Dec ~21:10 UTC: forward 12-month P/E 17.5, below 5-yr avg 19.7 and 10-yr 19.1; no newer edition",
+     "issue": 185
     }
    ],
    "name": "S&P 500 forward price/earnings",
@@ -22009,8 +22009,9 @@
     },
     {
      "date": "2026-11-24",
-     "value": -8.63,
-     "source": "ICI estimated long-term mutual fund and ETF combined flows, released 2 Dec 2026, week ended 24 Nov: total -20,647m; equity -8,633m (domestic -775m, world -7,858m); hybrid -4,714m; bond -4,219m (taxable -5,245m, muni +1,026m); commodity -3,080m; prior week equity revised to 56,105m; read at source 2 Dec ~21:15 UTC"
+     "value": -8.633,
+     "source": "ICI combined estimated long-term fund and ETF flows (ici.org/research/stats/combined_flows), re-read 6 Dec ~21:10 UTC, still the 2 Dec release, week ended 24 Nov (six days): equity -8,633m (domestic -775m, world -7,858m), total -20,647m; next release 9 Dec",
+     "issue": 185
     }
    ],
    "name": "US equity fund and ETF flows, latest week",
@@ -22059,8 +22060,9 @@
     },
     {
      "date": "2026-11-24",
-     "value": -4.22,
-     "source": "ICI combined flows, released 2 Dec 2026, week ended 24 Nov: bond -4,219m (taxable -5,245m, municipal +1,026m); second straight outflow; read at source 2 Dec ~21:15 UTC"
+     "value": -4.219,
+     "source": "ICI combined flows, re-read 6 Dec ~21:10 UTC, 2 Dec release, week ended 24 Nov: bond -4,219m (taxable -5,245m, muni +1,026m); prior week -5,115m",
+     "issue": 185
     }
    ],
    "name": "US bond fund and ETF flows, latest week",
@@ -25595,6 +25597,12 @@
      "value": 2.783,
      "source": "Japan Ministry of Finance jgbcme.csv (Interest Rate December 2026), 10-year 2.783 on 2 Dec 2026 (2.724 on 1 Dec, 2.710 on 30 Nov); 2-year 1.851, 30-year 3.996; 3 Dec not yet posted; read at source 3 Dec ~21:12 UTC",
      "issue": 182
+    },
+    {
+     "date": "2026-12-03",
+     "value": 2.81,
+     "source": "Japan Ministry of Finance jgbcme.csv (Interest Rate December 2026), read at source 6 Dec ~21:10 UTC: 10-year 2.810 on 3 Dec (2.783 on 2 Dec); 2-year 1.862, 30-year 4.039, 40-year 4.112; 4 Dec not yet posted",
+     "issue": 185
     }
    ],
    "name": "Japan 10-year government bond yield",
@@ -25708,7 +25716,8 @@
     {
      "date": "2026-12-04",
      "value": 182.37,
-     "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), read at source 5 Dec ~21:40 UTC: NAV US$182.37 at close 4 Dec (-2.32, -1.26%); London market price GBP140.82 at close 4 Dec (-1.12%); portfolio data 31 Oct (P/E 19.6x, earnings growth 19.7%)"
+     "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), re-read at source 6 Dec ~21:05 UTC: NAV US$182.37 at close 4 Dec (-2.32, -1.26%); London market price GBP140.82 at close 4 Dec (-1.60, -1.12%); portfolio data still 31 Oct (US 62.83%, P/E 19.6x)",
+     "issue": 185
     }
    ],
    "name": "VWRA, Vanguard FTSE All-World UCITS ETF, NAV",
@@ -25807,8 +25816,8 @@
     {
      "date": "2026-12-04",
      "value": -0.8065,
-     "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 4 Dec ~21:15 UTC: 1w -0.8065, 1m -0.9636, 3m -2.9069, 6m -3.5641, YTD -4.2187, 1y -4.1073, 12m div yield 6.84; undated, no price",
-     "issue": 183
+     "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), re-read at source 6 Dec ~21:05 UTC (unchanged from 4 Dec read): 1w -0.8065, 1m -0.9636, 3m -2.9069, 6m -3.5641, YTD -4.2187, 1y -4.1073, 12m div yield 6.84; last ex-date 25 Nov (0.046157/unit, paid 30 Nov); undated, no price",
+     "issue": 185
     }
    ],
    "name": "PIMCO GIS Income Fund, SGD-hedged class, 1-week total return",
@@ -25896,7 +25905,8 @@
     {
      "date": "2026-12-04",
      "value": 3795.1,
-     "source": "Kitco spot gold, final Friday 4 Dec 2026 quote shown at 21:11 UTC Sat 5 Dec (page timestamp 4:11pm NY, market closed): bid 3,794.10 / ask 3,796.10 (mid 3,795.10), +61.40 (+1.64%), range 3,630.00-3,797.20; supersedes the 4:13pm NY 4 Dec read of 3,783.60"
+     "source": "Kitco spot gold, re-read 6 Dec ~21:05 UTC (market closed, last Friday 4 Dec quote): bid 3,794.10 / ask 3,796.10 (mid 3,795.10), +61.40 (+1.64%), range 3,630.00-3,797.20",
+     "issue": 185
     }
    ],
    "name": "Gold, spot",
@@ -25908,10 +25918,6 @@
   },
   "btc": {
    "readings": [
-    {
-     "date": "2025-05-25",
-     "value": 109464.32
-    },
     {
      "date": "2025-05-26",
      "value": 108978.46
@@ -28143,6 +28149,10 @@
     {
      "date": "2026-12-04",
      "value": 43877.55
+    },
+    {
+     "date": "2026-12-05",
+     "value": 43063.24
     }
    ],
    "name": "Bitcoin, Coinbase",
@@ -28241,8 +28251,8 @@
     {
      "date": "2026-12-04",
      "value": -0.6667,
-     "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 4 Dec ~21:15 UTC: 1w -0.6667 (unchanged from 3 Dec read), 1m -0.7807, 3m -2.3766, 6m -2.4991, YTD -2.2146, 1y -2.0180, 12m div yield 6.60; undated, no price",
-     "issue": 183
+     "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), re-read at source 6 Dec ~21:05 UTC (unchanged): 1w -0.6667, 1m -0.7807, 3m -2.3766, 6m -2.4991, YTD -2.2146, 1y -2.0180, 12m div yield 6.60; ex-date 25 Nov, paid 30 Nov; undated, no price",
+     "issue": 185
     }
    ],
    "name": "PIMCO GIS Income Fund, USD class, 1-week total return",
@@ -28266,18 +28276,18 @@
    ]
   },
   {
-   "issue": 184,
-   "date": "2026-12-06",
+   "issue": 185,
+   "date": "2026-12-07",
    "regime": "A real-rate shock: the Federal Reserve tightening",
    "since": 162,
    "triggers": [
-    "The Federal Reserve does not raise rates on 9 December (98.2 per cent priced for a rise to 4.00-4.25, Investing.com Fed Rate Monitor 12:35am EST 5 Dec)",
-    "The 10-year real yield closes below 2.60 per cent by 18 December (2.95 on 3 December, Treasury real yield curve)",
-    "The high-yield credit spread closes above 4.0 points by 18 December (3.48 on 3 December, FRED BAMLH0A0HYM2), which would make it a growth scare rather than a rate shock"
+    "The Federal Reserve does not raise rates on 9 December (98.2 per cent priced for a rise to 4.00-4.25, Investing.com 5 Dec)",
+    "The 10-year real yield closes below 2.60 per cent by 18 December (2.95 on 3 December)",
+    "Standing repo facility use tops US$50bn on any day before 31 December, which would make funding, not rates, the driver (peak $41.7bn on 30 November)"
    ]
   }
  ],
- "fetched": "2026-12-05T21:02:50Z",
+ "fetched": "2026-12-06T21:02:54Z",
  "fetch_errors": {},
  "holds": {
   "fwd_eps": {
