@@ -11051,6 +11051,10 @@
     {
      "date": "2026-12-04",
      "value": 0.504
+    },
+    {
+     "date": "2026-12-07",
+     "value": 0.686
     }
    ],
    "name": "Fed overnight reverse repo",
@@ -12911,6 +12915,10 @@
     {
      "date": "2026-12-03",
      "value": 3.93
+    },
+    {
+     "date": "2026-12-04",
+     "value": 3.91
     }
    ],
    "name": "Secured Overnight Financing Rate",
@@ -14767,10 +14775,6 @@
   "hy_oas": {
    "readings": [
     {
-     "date": "2025-05-26",
-     "value": 3.4
-    },
-    {
      "date": "2025-05-27",
      "value": 3.24
     },
@@ -16377,6 +16381,10 @@
     {
      "date": "2026-12-03",
      "value": 3.48
+    },
+    {
+     "date": "2026-12-04",
+     "value": 3.55
     }
    ],
    "name": "US high-yield credit spread",
@@ -16388,10 +16396,6 @@
   },
   "ig_oas": {
    "readings": [
-    {
-     "date": "2025-05-26",
-     "value": 0.93
-    },
     {
      "date": "2025-05-27",
      "value": 0.91
@@ -17999,6 +18003,10 @@
     {
      "date": "2026-12-03",
      "value": 0.93
+    },
+    {
+     "date": "2026-12-04",
+     "value": 0.94
     }
    ],
    "name": "US investment-grade credit spread",
@@ -18010,10 +18018,6 @@
   },
   "vix": {
    "readings": [
-    {
-     "date": "2025-05-26",
-     "value": 20.57
-    },
     {
      "date": "2025-05-27",
      "value": 18.96
@@ -19593,6 +19597,10 @@
     {
      "date": "2026-12-03",
      "value": 18.46
+    },
+    {
+     "date": "2026-12-04",
+     "value": 21.67
     }
    ],
    "name": "VIX equity volatility",
@@ -21778,8 +21786,7 @@
     {
      "date": "2026-12-03",
      "value": 29.5,
-     "source": "FactSet Earnings Insight 4 Dec 2026 (EarningsInsight_120426.pdf), re-read at source 6 Dec ~21:10 UTC: Q4 2026 estimated growth 29.5%, fourth straight quarter above 25% if realised; no newer edition (next 11 Dec)",
-     "issue": 185
+     "source": "FactSet Earnings Insight 4 Dec 2026 (EarningsInsight_120426.pdf), re-read at source 7 Dec ~21:15 UTC; Butters blog 7 Dec: Q4 bottom-up EPS +1.6% Sep 30-Nov 30 (93.52 to 95.05) vs 5-yr avg -1.9%, 3rd straight quarter of increases; CY2026 EPS 361.95->367.20; CY2027 427.70 (+16.5%); IT sector earnings est +3.7% since 30 Sep while its price -14.4%"
     }
    ],
    "name": "S&P 500 blended earnings growth, current quarter",
@@ -21806,8 +21813,7 @@
     {
      "date": "2026-12-03",
      "value": 423.2,
-     "source": "FactSet Earnings Insight 4 Dec 2026, re-read 6 Dec: 7,405.98 close / 17.5 forward P/E = 423.2 computed by the desk; no newer edition",
-     "issue": 185
+     "source": "FactSet Earnings Insight 4 Dec 2026, re-read 7 Dec: 7,405.98/17.5 computed by the desk; forward EPS +4.8% since 30 Sep per FactSet"
     }
    ],
    "name": "S&P 500 forward 12-month earnings per share",
@@ -21850,8 +21856,7 @@
     {
      "date": "2026-12-03",
      "value": 17.5,
-     "source": "FactSet Earnings Insight 4 Dec 2026 (EarningsInsight_120426.pdf), re-read at source 6 Dec ~21:10 UTC: forward 12-month P/E 17.5, below 5-yr avg 19.7 and 10-yr 19.1; no newer edition",
-     "issue": 185
+     "source": "FactSet Earnings Insight 4 Dec 2026, re-read at source 7 Dec ~21:15 UTC: forward P/E 17.5 vs 5-yr 19.7, 10-yr 19.1, 19.0 at 30 Sep; since 30 Sep price -3.2%, forward EPS +4.8%; trailing P/E 23.7"
     }
    ],
    "name": "S&P 500 forward price/earnings",
@@ -25818,6 +25823,11 @@
      "value": -0.8065,
      "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), re-read at source 6 Dec ~21:05 UTC (unchanged from 4 Dec read): 1w -0.8065, 1m -0.9636, 3m -2.9069, 6m -3.5641, YTD -4.2187, 1y -4.1073, 12m div yield 6.84; last ex-date 25 Nov (0.046157/unit, paid 30 Nov); undated, no price",
      "issue": 185
+    },
+    {
+     "date": "2026-12-07",
+     "value": -0.58,
+     "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 7 Dec ~21:15 UTC: 1w -0.5754, 1m -1.1838, 3m -2.5686, 6m -3.3329, YTD -3.8850, 1y -3.7732, 12m div yield 6.84; undated, no price"
     }
    ],
    "name": "PIMCO GIS Income Fund, SGD-hedged class, 1-week total return",
@@ -25907,6 +25917,11 @@
      "value": 3795.1,
      "source": "Kitco spot gold, re-read 6 Dec ~21:05 UTC (market closed, last Friday 4 Dec quote): bid 3,794.10 / ask 3,796.10 (mid 3,795.10), +61.40 (+1.64%), range 3,630.00-3,797.20",
      "issue": 185
+    },
+    {
+     "date": "2026-12-07",
+     "value": 3779.9,
+     "source": "Kitco spot gold, read at source 7 Dec ~21:10 UTC (NY close 16:06): bid 3,778.90 / ask 3,780.90 (mid 3,779.90), -15.20 (-0.40%), range 3,746.90-3,823.40"
     }
    ],
    "name": "Gold, spot",
@@ -25918,10 +25933,6 @@
   },
   "btc": {
    "readings": [
-    {
-     "date": "2025-05-26",
-     "value": 108978.46
-    },
     {
      "date": "2025-05-27",
      "value": 107819.29
@@ -28153,6 +28164,10 @@
     {
      "date": "2026-12-05",
      "value": 43063.24
+    },
+    {
+     "date": "2026-12-06",
+     "value": 45904.19
     }
    ],
    "name": "Bitcoin, Coinbase",
@@ -28253,6 +28268,11 @@
      "value": -0.6667,
      "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), re-read at source 6 Dec ~21:05 UTC (unchanged): 1w -0.6667, 1m -0.7807, 3m -2.3766, 6m -2.4991, YTD -2.2146, 1y -2.0180, 12m div yield 6.60; ex-date 25 Nov, paid 30 Nov; undated, no price",
      "issue": 185
+    },
+    {
+     "date": "2026-12-07",
+     "value": -0.44,
+     "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 7 Dec ~21:15 UTC: 1w -0.4440, 1m -0.9941, 3m -2.1541, 6m -2.2751, YTD -1.8865, 1y -1.5879, 12m div yield 6.60; undated, no price"
     }
    ],
    "name": "PIMCO GIS Income Fund, USD class, 1-week total return",
@@ -28276,18 +28296,18 @@
    ]
   },
   {
-   "issue": 185,
-   "date": "2026-12-07",
+   "issue": 186,
+   "date": "2026-12-08",
    "regime": "A real-rate shock: the Federal Reserve tightening",
    "since": 162,
    "triggers": [
-    "The Federal Reserve does not raise rates on 9 December (98.2 per cent priced for a rise to 4.00-4.25, Investing.com 5 Dec)",
+    "The Federal Reserve does not raise rates on 9 December (96.2 per cent priced for a rise to 4.00-4.25, Investing.com 7 Dec)",
     "The 10-year real yield closes below 2.60 per cent by 18 December (2.95 on 3 December)",
-    "Standing repo facility use tops US$50bn on any day before 31 December, which would make funding, not rates, the driver (peak $41.7bn on 30 November)"
+    "Standing repo facility use tops US$50bn on any day before 31 December (US$8m on 7 December; peak $41.7bn on 30 November)"
    ]
   }
  ],
- "fetched": "2026-12-06T21:02:54Z",
+ "fetched": "2026-12-07T21:03:24Z",
  "fetch_errors": {},
  "holds": {
   "fwd_eps": {

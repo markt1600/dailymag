@@ -2681,9 +2681,10 @@
       "venue": "Hong Jiu Claypot",
       "key": "Hong Jiu Claypot",
       "runs": [
-        175
+        175,
+        186
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 175 build",
       "note": "opening run — record the peg here"
     },
@@ -2711,9 +2712,10 @@
       "venue": "Hawkers’ Street",
       "key": "Hawkers’ Street",
       "runs": [
-        176
+        176,
+        186
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 176 build",
       "note": "opening run — record the peg here"
     },
@@ -2721,9 +2723,10 @@
       "venue": "Makkee Dessert",
       "key": "Makkee Dessert",
       "runs": [
-        176
+        176,
+        186
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 176 build",
       "note": "opening run — record the peg here"
     },
@@ -3048,7 +3051,7 @@
       "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 186,
+  "barred_for_issue": 187,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3198,10 +3201,9 @@
     "MODU",
     "Kindle Cafe",
     "CUDITO",
-    "Beauty in The Pot",
-    "Pretty Good Club",
-    "Ling’s Patisseries",
-    "Lantine",
+    "Hong Jiu Claypot",
+    "Hawkers’ Street",
+    "Makkee Dessert",
     "BOOSA Gelato",
     "Si Yan Teochew Dining",
     "Sushi Tachi",

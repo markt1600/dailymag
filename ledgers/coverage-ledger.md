@@ -1438,3 +1438,14 @@
 |Christmas Wonderland 2026|Diary|No. 184|Full price tiers posted: adults S$9&ndash;13 advance, children S$7; to 3 Jan.|Concluded after 3 Jan.|
 |Final Fantasy 40th Anniversary Exhibition (TNM)|Diary|No. 184|All phases on sale; early bird to 7 Jan; opens 8 Jan.|Next peg = opening.|
 |Pickle (AI agent app, Korea)|Undercurrent|No. 184|Coupang ban in force 4 Dec; Naver login block 2 Dec.|Next peg = an approved-agent list or PIPC guidance.|
+|Nafez Sbeih killing (Qassam Brigades chief)|World|No. 186|Israeli strike, Gaza City, 6 Dec; six killed; fifth Qassam chief since Oct 2023.|Next peg = successor named, Knesset vote by 14 Dec.|
+|Houthi strike on Al Faisaliah Tower, Riyadh|World|No. 186|Drone hit 6 Dec, limited damage; Farasan power plant hit; extends No. 174 PIF tower row.|Next peg = further strikes on Riyadh.|
+|Singapore Customs traveller fines 2026|Singapore|No. 186|34,936 travellers fined S$8.3m Jan&ndash;Oct (7 Dec), from 23,742.|Next peg = full-year figures.|
+|Taiex 7 Dec rout and Taiwan MOEA chip export controls|Technology|No. 186|Taiex &minus;5.07%, TSMC &minus;5.31% on 7 Dec; MOEA weighing tighter controls 6 Dec.|Next peg = draft text.|
+|Qwen4 drafting-layer (MTP) update|Home Lab|No. 186|7 Dec update; Unsloth speed-up 1.31x to 1.51x.|Concluded unless independent tests.|
+|Dyson CameraJet|Kit|No. 186|Back on US sale after jet-tube fault; Engadget 6.5/10 (7 Dec).|Next peg = Singapore return.|
+|A. Lange &amp; S&ouml;hne Odysseus platinum (250 pcs)|Good Life|No. 186|Announced 7 Dec on rubber, no price.|Next peg = price.|
+|84th Golden Globe nominations|Screen|No. 186|The Odyssey 9; The Invite, La Bola Negra 7.|Next peg = ceremony 10 Jan.|
+|Hawkers&rsquo; Street Kallang Wave Mall|Table|No. 186|Opens 11 Dec, 478 seats, 16 stalls (second Table run; SPENT).|Closed for the Table.|
+|PGL Major Singapore (Counter-Strike 2)|Diary|No. 186|Finals 10&ndash;13 Dec, Indoor Stadium, S$144&ndash;369.|Concluded after 13 Dec.|
+|SlowAge trial (Copenhagen)|Fitness|No. 186|medRxiv 29 Nov: exercise moved more clocks than NR; inflammation primary missed.|Next peg = peer-reviewed paper.|
