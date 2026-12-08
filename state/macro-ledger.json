@@ -3,10 +3,6 @@
   "us2y": {
    "readings": [
     {
-     "date": "2025-05-27",
-     "value": 3.92
-    },
-    {
      "date": "2025-05-28",
      "value": 3.96
     },
@@ -1525,6 +1521,10 @@
     {
      "date": "2026-12-03",
      "value": 4.86
+    },
+    {
+     "date": "2026-12-04",
+     "value": 4.79
     }
    ],
    "name": "US 2-year Treasury yield",
@@ -1536,10 +1536,6 @@
   },
   "us10y": {
    "readings": [
-    {
-     "date": "2025-05-27",
-     "value": 4.43
-    },
     {
      "date": "2025-05-28",
      "value": 4.47
@@ -3059,6 +3055,10 @@
     {
      "date": "2026-12-03",
      "value": 5.08
+    },
+    {
+     "date": "2026-12-04",
+     "value": 5.01
     }
    ],
    "name": "US 10-year Treasury yield",
@@ -3070,10 +3070,6 @@
   },
   "real10y": {
    "readings": [
-    {
-     "date": "2025-05-27",
-     "value": 2.11
-    },
     {
      "date": "2025-05-28",
      "value": 2.15
@@ -4593,6 +4589,10 @@
     {
      "date": "2026-12-03",
      "value": 2.95
+    },
+    {
+     "date": "2026-12-04",
+     "value": 2.9
     }
    ],
    "name": "US 10-year real yield (TIPS)",
@@ -4604,10 +4604,6 @@
   },
   "breakeven10": {
    "readings": [
-    {
-     "date": "2025-05-27",
-     "value": 2.32
-    },
     {
      "date": "2025-05-28",
      "value": 2.32
@@ -6131,6 +6127,10 @@
     {
      "date": "2026-12-04",
      "value": 2.11
+    },
+    {
+     "date": "2026-12-07",
+     "value": 2.12
     }
    ],
    "name": "US 10-year breakeven inflation",
@@ -6142,10 +6142,6 @@
   },
   "curve2s10s": {
    "readings": [
-    {
-     "date": "2025-05-27",
-     "value": 0.51
-    },
     {
      "date": "2025-05-28",
      "value": 0.51
@@ -7669,6 +7665,10 @@
     {
      "date": "2026-12-04",
      "value": 0.22
+    },
+    {
+     "date": "2026-12-07",
+     "value": 0.22
     }
    ],
    "name": "US 10-year minus 2-year",
@@ -7680,10 +7680,6 @@
   },
   "termprem10": {
    "readings": [
-    {
-     "date": "2025-05-27",
-     "value": 0.5841
-    },
     {
      "date": "2025-05-28",
      "value": 0.5896
@@ -9529,10 +9525,6 @@
   "rrp": {
    "readings": [
     {
-     "date": "2025-05-27",
-     "value": 138.066
-    },
-    {
      "date": "2025-05-28",
      "value": 173.641
     },
@@ -11055,6 +11047,10 @@
     {
      "date": "2026-12-07",
      "value": 0.686
+    },
+    {
+     "date": "2026-12-08",
+     "value": 0.481
     }
    ],
    "name": "Fed overnight reverse repo",
@@ -11396,10 +11392,6 @@
   },
   "sofr": {
    "readings": [
-    {
-     "date": "2025-05-27",
-     "value": 4.31
-    },
     {
      "date": "2025-05-28",
      "value": 4.33
@@ -12919,6 +12911,10 @@
     {
      "date": "2026-12-04",
      "value": 3.91
+    },
+    {
+     "date": "2026-12-07",
+     "value": 3.91
     }
    ],
    "name": "Secured Overnight Financing Rate",
@@ -13256,10 +13252,6 @@
   },
   "dollar": {
    "readings": [
-    {
-     "date": "2025-05-27",
-     "value": 121.6099
-    },
     {
      "date": "2025-05-28",
      "value": 121.9888
@@ -14763,6 +14755,26 @@
     {
      "date": "2026-11-27",
      "value": 123.9881
+    },
+    {
+     "date": "2026-11-30",
+     "value": 124.3334
+    },
+    {
+     "date": "2026-12-01",
+     "value": 124.3031
+    },
+    {
+     "date": "2026-12-02",
+     "value": 124.4114
+    },
+    {
+     "date": "2026-12-03",
+     "value": 124.6154
+    },
+    {
+     "date": "2026-12-04",
+     "value": 124.5892
     }
    ],
    "name": "Broad trade-weighted US dollar",
@@ -14774,10 +14786,6 @@
   },
   "hy_oas": {
    "readings": [
-    {
-     "date": "2025-05-27",
-     "value": 3.24
-    },
     {
      "date": "2025-05-28",
      "value": 3.23
@@ -16385,6 +16393,10 @@
     {
      "date": "2026-12-04",
      "value": 3.55
+    },
+    {
+     "date": "2026-12-07",
+     "value": 3.63
     }
    ],
    "name": "US high-yield credit spread",
@@ -16396,10 +16408,6 @@
   },
   "ig_oas": {
    "readings": [
-    {
-     "date": "2025-05-27",
-     "value": 0.91
-    },
     {
      "date": "2025-05-28",
      "value": 0.9
@@ -18007,6 +18015,10 @@
     {
      "date": "2026-12-04",
      "value": 0.94
+    },
+    {
+     "date": "2026-12-07",
+     "value": 0.96
     }
    ],
    "name": "US investment-grade credit spread",
@@ -18018,10 +18030,6 @@
   },
   "vix": {
    "readings": [
-    {
-     "date": "2025-05-27",
-     "value": 18.96
-    },
     {
      "date": "2025-05-28",
      "value": 19.31
@@ -19580,19 +19588,19 @@
     },
     {
      "date": "2026-11-27",
-     "value": 23.81
+     "value": 23.76
     },
     {
      "date": "2026-11-30",
-     "value": 21.96
+     "value": 21.85
     },
     {
      "date": "2026-12-01",
-     "value": 19.26
+     "value": 19.08
     },
     {
      "date": "2026-12-02",
-     "value": 18.38
+     "value": 18.21
     },
     {
      "date": "2026-12-03",
@@ -19601,6 +19609,10 @@
     {
      "date": "2026-12-04",
      "value": 21.67
+    },
+    {
+     "date": "2026-12-07",
+     "value": 23.26
     }
    ],
    "name": "VIX equity volatility",
@@ -20160,10 +20172,6 @@
   },
   "brent": {
    "readings": [
-    {
-     "date": "2025-05-27",
-     "value": 64.32
-    },
     {
      "date": "2025-05-28",
      "value": 65.72
@@ -21744,7 +21752,7 @@
     },
     {
      "date": "2026-10-01",
-     "value": 3.1036
+     "value": 1.6079
     }
    ],
    "name": "Atlanta Fed GDPNow, current quarter",
@@ -22142,10 +22150,6 @@
   },
   "usdjpy": {
    "readings": [
-    {
-     "date": "2025-05-27",
-     "value": 144.37
-    },
     {
      "date": "2025-05-28",
      "value": 145.04
@@ -23648,10 +23652,6 @@
   },
   "usdcny": {
    "readings": [
-    {
-     "date": "2025-05-27",
-     "value": 7.195
-    },
     {
      "date": "2025-05-28",
      "value": 7.1941
@@ -25608,6 +25608,11 @@
      "value": 2.81,
      "source": "Japan Ministry of Finance jgbcme.csv (Interest Rate December 2026), read at source 6 Dec ~21:10 UTC: 10-year 2.810 on 3 Dec (2.783 on 2 Dec); 2-year 1.862, 30-year 4.039, 40-year 4.112; 4 Dec not yet posted",
      "issue": 185
+    },
+    {
+     "date": "2026-12-07",
+     "value": 2.771,
+     "source": "Japan Ministry of Finance jgbcme.csv, read at source 8 Dec ~21:10 UTC: 10-year 2.771 on 7 Dec (2.783 on 4 Dec, 2.810 on 3 Dec); 2-year 1.858, 30-year 4.019, 40-year 4.090"
     }
    ],
    "name": "Japan 10-year government bond yield",
@@ -25723,6 +25728,11 @@
      "value": 182.37,
      "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), re-read at source 6 Dec ~21:05 UTC: NAV US$182.37 at close 4 Dec (-2.32, -1.26%); London market price GBP140.82 at close 4 Dec (-1.60, -1.12%); portfolio data still 31 Oct (US 62.83%, P/E 19.6x)",
      "issue": 185
+    },
+    {
+     "date": "2026-12-07",
+     "value": 180.83,
+     "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), read at source 8 Dec ~21:10 UTC: NAV US$180.83 at close 7 Dec (-1.55, -0.85%); London price GBP138.80 at close 8 Dec (-0.22, -0.16%); portfolio data still 31 Oct"
     }
    ],
    "name": "VWRA, Vanguard FTSE All-World UCITS ETF, NAV",
@@ -25828,6 +25838,11 @@
      "date": "2026-12-07",
      "value": -0.58,
      "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 7 Dec ~21:15 UTC: 1w -0.5754, 1m -1.1838, 3m -2.5686, 6m -3.3329, YTD -3.8850, 1y -3.7732, 12m div yield 6.84; undated, no price"
+    },
+    {
+     "date": "2026-12-08",
+     "value": -0.46,
+     "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 8 Dec ~21:10 UTC: 1w -0.4603, 1m -1.1819, 3m -2.4558, 6m -2.6939, YTD -3.7738, 1y -3.4603, 12m div yield 6.84; undated, no price; last div 0.046157 ex 25 Nov"
     }
    ],
    "name": "PIMCO GIS Income Fund, SGD-hedged class, 1-week total return",
@@ -25922,6 +25937,11 @@
      "date": "2026-12-07",
      "value": 3779.9,
      "source": "Kitco spot gold, read at source 7 Dec ~21:10 UTC (NY close 16:06): bid 3,778.90 / ask 3,780.90 (mid 3,779.90), -15.20 (-0.40%), range 3,746.90-3,823.40"
+    },
+    {
+     "date": "2026-12-08",
+     "value": 3758.5,
+     "source": "Kitco spot gold, read at source 8 Dec ~21:10 UTC (NY 16:08): bid 3,757.50 / ask 3,759.50, -22.60 (-0.60%), range 3,756.40-3,800.60"
     }
    ],
    "name": "Gold, spot",
@@ -25933,10 +25953,6 @@
   },
   "btc": {
    "readings": [
-    {
-     "date": "2025-05-27",
-     "value": 107819.29
-    },
     {
      "date": "2025-05-28",
      "value": 105572.58
@@ -28168,6 +28184,10 @@
     {
      "date": "2026-12-06",
      "value": 45904.19
+    },
+    {
+     "date": "2026-12-07",
+     "value": 46775.25
     }
    ],
    "name": "Bitcoin, Coinbase",
@@ -28273,6 +28293,11 @@
      "date": "2026-12-07",
      "value": -0.44,
      "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 7 Dec ~21:15 UTC: 1w -0.4440, 1m -0.9941, 3m -2.1541, 6m -2.2751, YTD -1.8865, 1y -1.5879, 12m div yield 6.60; undated, no price"
+    },
+    {
+     "date": "2026-12-08",
+     "value": -0.44,
+     "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 8 Dec ~21:10 UTC: 1w -0.4435, 1m -0.9924, 3m -2.0450, 6m -1.7517, YTD -1.7771, 1y -1.3766, 12m div yield 6.60; undated, no price; last div 0.0496 ex 25 Nov"
     }
    ],
    "name": "PIMCO GIS Income Fund, USD class, 1-week total return",
@@ -28296,18 +28321,18 @@
    ]
   },
   {
-   "issue": 186,
-   "date": "2026-12-08",
+   "issue": 187,
+   "date": "2026-12-09",
    "regime": "A real-rate shock: the Federal Reserve tightening",
    "since": 162,
    "triggers": [
-    "The Federal Reserve does not raise rates on 9 December (96.2 per cent priced for a rise to 4.00-4.25, Investing.com 7 Dec)",
-    "The 10-year real yield closes below 2.60 per cent by 18 December (2.95 on 3 December)",
-    "Standing repo facility use tops US$50bn on any day before 31 December (US$8m on 7 December; peak $41.7bn on 30 November)"
+    "The Federal Reserve does not raise rates on 9 December (96.5 per cent priced for a rise to 4.00-4.25, Investing.com 8 Dec)",
+    "The 10-year real yield closes below 2.60 per cent by 18 December (2.90 on 4 December)",
+    "US core consumer prices rise less than 0.2 per cent in November (BLS, 10 December)"
    ]
   }
  ],
- "fetched": "2026-12-07T21:03:24Z",
+ "fetched": "2026-12-08T21:04:33Z",
  "fetch_errors": {},
  "holds": {
   "fwd_eps": {

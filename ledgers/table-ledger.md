@@ -328,3 +328,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Brew:33 | Brew:33 | 185 | OPEN | No. 185 build | opening run — record the peg here |
 | Goodbye, Alibi | Goodbye, Alibi | 185 | OPEN | No. 185 build | opening run — record the peg here |
 | Yo-Chi | Yo-Chi | 185 | OPEN | No. 185 build | opening run — record the peg here |
+| Far East Fried Chicken | Far East Fried Chicken | 187 | OPEN | No. 187 build | opening run — record the peg here |
+| Hot Crush | Hot Crush | 187 | OPEN | No. 187 build | opening run — record the peg here |
+| Xian Zhuo Handmade | Xian Zhuo Handmade | 187 | OPEN | No. 187 build | opening run — record the peg here |
+| Botanica | Botanica | 187 | OPEN | No. 187 build | opening run — record the peg here |

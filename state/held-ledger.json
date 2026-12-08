@@ -624,8 +624,8 @@
       "item": "YOASOBI CAT 8 price (The Kallang page lists S$288, likely an error)",
       "due": "2026-12-05",
       "status": "OPEN",
-      "checked": "186",
-      "outcome": "The Kallang page still lists YOASOBI CAT 8 at S$288 on 7 Dec; Bandwagon too; Ticketmaster unreadable"
+      "checked": "187",
+      "outcome": "The Kallang page still lists CAT 8 at S$288, 8 Dec"
     },
     {
       "id": "H058",
@@ -1338,9 +1338,9 @@
       "kind": "fact",
       "item": "Independent tok/s for Ling-3.2-air Q4_K_M on a 128GB Mac or Ryzen AI Max",
       "due": "",
-      "status": "OPEN",
-      "checked": "178",
-      "outcome": "No independent Ling-3.2-air tok/s found; HF trending shows 3,077 downloads; still open."
+      "status": "DROPPED",
+      "checked": "187",
+      "outcome": "No. 187: Ling-3.2-air superseded by newer models; no independent figure in 14 issues"
     },
     {
       "id": "H123",
@@ -1360,9 +1360,9 @@
       "kind": "fact",
       "item": "EN 15493:2026 publication date (TUV SUD via search; DIN lists draft withdrawn)",
       "due": "",
-      "status": "OPEN",
-      "checked": "173",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "187",
+      "outcome": "No. 187: EN 15493 date no longer matters to the reader; candles page closed (No. 173)"
     },
     {
       "id": "H125",
@@ -1404,9 +1404,9 @@
       "kind": "date",
       "item": "Hot Burg second independent review; Bonchon ION opening date",
       "due": "2026-12-15",
-      "status": "OPEN",
-      "checked": "181",
-      "outcome": "Bonchon ION #B3-24 'December 2026', prices TBA; Hot Burg Eatbook only"
+      "status": "DROPPED",
+      "checked": "187",
+      "outcome": "No. 187: Bonchon now barred from The Table and Hot Burg past its window; nothing to print"
     },
     {
       "id": "H129",
@@ -1415,9 +1415,9 @@
       "kind": "fact",
       "item": "Auffret Tourbillon a Paris subscription run size (14 or 15 per Phillips; ~15 per Hairspring)",
       "due": "",
-      "status": "OPEN",
-      "checked": "176",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "187",
+      "outcome": "No. 187: Auffret subscription closed; '14 or 15' immaterial to any future page"
     },
     {
       "id": "H130",
@@ -1426,9 +1426,9 @@
       "kind": "fact",
       "item": "Ras Tanura: Aramco or Saudi statement on damage from the 25 Nov Houthi drone attack",
       "due": "",
-      "status": "OPEN",
-      "checked": "178",
-      "outcome": "re-checked: no Aramco/Saudi damage statement on Ras Tanura found; Houthis claimed a Jazan refinery attack 26 Nov (NBC: one worker killed) — separate incident [news-index headlines only, not read at source this issue]"
+      "status": "DROPPED",
+      "checked": "187",
+      "outcome": "No. 187: Aramco declined comment (Defense Post 26 Nov); coalition said only fragments fell; no statement will follow two weeks on"
     },
     {
       "id": "H131",
@@ -1438,8 +1438,8 @@
       "item": "Names, owners or flags of the three ships UKMTO logged hit by projectiles in Hormuz, 23 Nov",
       "due": "",
       "status": "OPEN",
-      "checked": "178",
-      "outcome": "re-checked via news index 30 Nov: no names/owners/flags published [news-index headlines only, not read at source this issue]"
+      "checked": "187",
+      "outcome": "UKMTO warning 221-26 (24 Nov) names no ships; ukmto.org 403"
     },
     {
       "id": "H132",
@@ -1448,9 +1448,9 @@
       "kind": "fact",
       "item": "Rosstat leak: any formal Russian rebuttal of the BBC/Mediazona 490,334 count",
       "due": "",
-      "status": "OPEN",
-      "checked": "175",
-      "outcome": "re-checked No. 175; still open"
+      "status": "RESOLVED",
+      "checked": "187",
+      "outcome": "No. 187: No formal rebuttal: Peskov 25 Nov said only the Defence Ministry may disclose casualties, gave no counter-figure (Moscow Times)"
     },
     {
       "id": "H133",
@@ -1702,8 +1702,8 @@
       "item": "Nepal Supreme Court interim-order hearing on TU AI-detector writ: order issued or refused",
       "due": "2026-11-30",
       "status": "OPEN",
-      "checked": "186",
-      "outcome": "No new reporting; interim-order hearing still set for 29 Dec (Ratopati, 25 Nov)"
+      "checked": "187",
+      "outcome": "Onlinekhabar 23 Nov: writ registered; no interim order reported"
     },
     {
       "id": "H156",
@@ -2790,9 +2790,9 @@
       "kind": "fact",
       "item": "MSS 29-30 Nov 2026 daily rainfall as officially published (desk summed 5-min API readings: West Coast Road 101.6mm max, 1.2mm min, median 29.8mm, 24h to 05:05)",
       "due": "2026-12-07",
-      "status": "OPEN",
-      "checked": "186",
-      "outcome": "weather.gov.sg November daily CSV 404 on 7 Dec; MSS posts daily records by the 10th; retry after 10 Dec"
+      "status": "RESOLVED",
+      "checked": "187",
+      "outcome": "No. 187: MSS fortnightly outlook (1 Dec): highest daily rainfall 16-30 Nov was 105.0mm, Seraya Road on 29 Nov and West Coast Road on 30 Nov; no record claimed (weather.gov.sg)"
     },
     {
       "id": "H255",
@@ -3351,9 +3351,9 @@
       "kind": "date",
       "item": "Phillips New York XV results: lots 35 (Sincere Journe), 123 (Patek 2499), 10",
       "due": "2026-12-07",
-      "status": "OPEN",
-      "checked": "186",
-      "outcome": "Lot 123 Patek 2499 US$5,565,000 on phillips.com (printed p10); sale total still unposted"
+      "status": "RESOLVED",
+      "checked": "187",
+      "outcome": "No. 187: Phillips NY XV: lot 35 Journe Sincere US$6,049,000; lot 123 Patek 2499 US$5,565,000 (phillips.com NY080226); sale total unpublished, H422 stays open for it"
     },
     {
       "id": "H306",
@@ -3439,9 +3439,9 @@
       "kind": "date",
       "item": "Tokyo Boulder World Cup 9-11 Apr 2027 on World Climbing's own calendar (Lacrux only)",
       "due": "2026-12-07",
-      "status": "OPEN",
-      "checked": "186",
-      "outcome": "worldclimbing.com does not yet render 2027 events (7 Dec); dates rest on Lacrux's 11 Oct report of the federation calendar"
+      "status": "RESOLVED",
+      "checked": "187",
+      "outcome": "No. 187: World Climbing event page lists World Climbing Series Tokyo 2027, Boulder, 9-11 Apr 2027, venue TBA (worldclimbing.com)"
     },
     {
       "id": "H314",
@@ -3956,9 +3956,9 @@
       "kind": "date",
       "item": "Nvidia fiscal Q3 10-Q (due 4 Dec) not on SEC EDGAR at 21:16 UTC 4 Dec, nor an NT 10-Q; Semafor reports a further delay — check EDGAR for the filing or NT 10-Q and its stated reason",
       "due": "2026-12-08",
-      "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "187",
+      "outcome": "No. 187: Not filed by 8 Dec 21:00 UTC; NT 10-Q (4 Dec) discloses board probe of Huang/Megaspeed; printed p7"
     },
     {
       "id": "H361",
@@ -4023,8 +4023,8 @@
       "item": "Peter Gabriel o\\i first-week US Billboard 200 position (chart dated 12 Dec)",
       "due": "2026-12-08",
       "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "checked": "187",
+      "outcome": "Billboard 200 dated 12 Dec not yet online 8 Dec"
     },
     {
       "id": "H367",
@@ -4638,9 +4638,9 @@
       "kind": "date",
       "item": "Phillips NY XV final total and lot 123 (Patek 2499) result",
       "due": "2026-12-07",
-      "status": "OPEN",
-      "checked": "186",
-      "outcome": "Lot 123 settled US$5,565,000 (Phillips results page, 7 Dec); total unposted"
+      "status": "RESOLVED",
+      "checked": "187",
+      "outcome": "No. 187: Phillips NY XV total US$110,110,445 with premium, all 196 lots sold (Haute Time, 8 Dec); lot 123 US$5,565,000 (phillips.com)"
     },
     {
       "id": "H423",
@@ -4938,6 +4938,94 @@
       "status": "OPEN",
       "checked": "186",
       "outcome": ""
+    },
+    {
+      "id": "H450",
+      "since": "187",
+      "desk": "Technology",
+      "kind": "date",
+      "item": "Nvidia fiscal Q3 10-Q: filed on EDGAR after the 4 Dec NT 10-Q (due ~9 Dec)?",
+      "due": "2026-12-10",
+      "status": "OPEN",
+      "checked": "187",
+      "outcome": ""
+    },
+    {
+      "id": "H451",
+      "since": "187",
+      "desk": "Technology",
+      "kind": "fact",
+      "item": "Any MAS/Singapore government statement on Megaspeed International Pte Ltd after the 8 Dec superseding indictment",
+      "due": "",
+      "status": "OPEN",
+      "checked": "187",
+      "outcome": ""
+    },
+    {
+      "id": "H452",
+      "since": "187",
+      "desk": "The Diary",
+      "kind": "fact",
+      "item": "Face values for Kenshi Yonezu (29-30 Jan), KATSEYE (10 Feb), Freya Skye (14 Feb), Bruno Mars (13-18 Apr) — Ticketmaster SG refused the desk",
+      "due": "",
+      "status": "OPEN",
+      "checked": "187",
+      "outcome": ""
+    },
+    {
+      "id": "H453",
+      "since": "187",
+      "desk": "The Table",
+      "kind": "date",
+      "item": "Hot Crush VivoCity opening date and prices; first independent review",
+      "due": "2026-12-31",
+      "status": "OPEN",
+      "checked": "187",
+      "outcome": ""
+    },
+    {
+      "id": "H454",
+      "since": "187",
+      "desk": "The Kit",
+      "kind": "fact",
+      "item": "Nothing Ear (note) Singapore price and on-sale date (sg.nothing.tech 404)",
+      "due": "",
+      "status": "OPEN",
+      "checked": "187",
+      "outcome": ""
+    },
+    {
+      "id": "H455",
+      "since": "187",
+      "desk": "The Good Life",
+      "kind": "fact",
+      "item": "Vacheron 4300V/220R-H190 price at source (Monochrome's EUR 194,000 only; vacheron-constantin.com 403)",
+      "due": "",
+      "status": "OPEN",
+      "checked": "187",
+      "outcome": ""
+    },
+    {
+      "id": "H456",
+      "since": "187",
+      "desk": "The World",
+      "kind": "fact",
+      "item": "WHO's latest confirmed Bundibugyo Ebola count (AP: >12,000 cases, >6,000 deaths; WHO DON622 to 20 Oct: 9,704/4,687)",
+      "due": "",
+      "status": "OPEN",
+      "checked": "187",
+      "outcome": ""
+    },
+    {
+      "id": "H457",
+      "since": "187",
+      "desk": "The Long Read",
+      "kind": "date",
+      "item": "JFA November 2026 convenience-store statistics: existing-store customers (17th fall?) — release 21 Dec 14:00",
+      "due": "2026-12-21",
+      "status": "OPEN",
+      "checked": "187",
+      "outcome": ""
     }
   ],
   "open": [
@@ -4952,14 +5040,8 @@
     "H077",
     "H103",
     "H107",
-    "H122",
-    "H124",
     "H125",
-    "H128",
-    "H129",
-    "H130",
     "H131",
-    "H132",
     "H133",
     "H134",
     "H135",
@@ -5054,7 +5136,6 @@
     "H251",
     "H252",
     "H253",
-    "H254",
     "H256",
     "H257",
     "H258",
@@ -5090,14 +5171,12 @@
     "H301",
     "H303",
     "H304",
-    "H305",
     "H307",
     "H308",
     "H309",
     "H310",
     "H311",
     "H312",
-    "H313",
     "H314",
     "H315",
     "H316",
@@ -5143,7 +5222,6 @@
     "H357",
     "H358",
     "H359",
-    "H360",
     "H361",
     "H362",
     "H363",
@@ -5200,7 +5278,6 @@
     "H419",
     "H420",
     "H421",
-    "H422",
     "H423",
     "H424",
     "H426",
@@ -5226,6 +5303,14 @@
     "H446",
     "H447",
     "H448",
-    "H449"
+    "H449",
+    "H450",
+    "H451",
+    "H452",
+    "H453",
+    "H454",
+    "H455",
+    "H456",
+    "H457"
   ]
 }

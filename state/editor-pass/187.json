@@ -1,0 +1,201 @@
+{
+ "issue": 187,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "The AfD's Ulrich Siegmund became premier of Saxony-Anhalt with at least five votes from other parties, so the German parties' postwar refusal to govern with the far right has broken in one state.",
+   "weakest": "More than 2,000 people protested outside; a fire alarm delayed his oath.",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 3,
+   "says": "Armed attacks in eastern Congo, including the killing of two men moving WHO supplies, are hampering the response to a fast-growing Bundibugyo Ebola outbreak that has no approved vaccine.",
+   "weakest": "The outbreak has outrun the tools that ended Congo's last big epidemic...",
+   "verdict": "rework",
+   "reason": "Fifth paragraph repeated paragraphs two and four (no vaccine, TUMAINI trial).",
+   "fixed": "Cut the repeated paragraph; on recheck the reviewer flagged that paragraph four's list of obstacles duplicated the Chatter, so paragraph four was rewritten around the emergency's age, the TUMAINI trial and the convoys.",
+   "recheck": 3
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 4,
+   "says": "From 1 March 2027 Singapore's drink-driving limit falls from 35 to 15 micrograms of breath alcohol, after 888 arrests in the first half of 2026 and a record 149 road deaths last year.",
+   "weakest": "For most drivers the change is a habit, not a calculation...",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 4,
+   "says": "A good jeweller's loupe is a corrected 10x triplet that costs about US$50 to US$150 from Nikon, Zeiss or Eschenbach, and paying more buys comfort, not detail.",
+   "weakest": "Magnification is a focal length: 250mm divided by the lens's focal length...",
+   "verdict": "pass"
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 3,
+   "says": "US prosecutors added Sam Shao to a case alleging about $2.5bn of Super Micro servers with Nvidia chips were diverted to China through Singapore-registered Megaspeed.",
+   "weakest": "For Singapore the case is reputational before it is legal...",
+   "verdict": "rework",
+   "reason": "Fifth paragraph repeated the first two; say something concrete about the case's history or Singapore's exposure.",
+   "fixed": "Replaced with the March charges, the February 2025 compliance hold, Owner-1 and the NYT's MSS report; Sceptic notes no Singapore authority has commented.",
+   "recheck": 4
+  },
+  {
+   "page": 8,
+   "desk": "Technology",
+   "keep_reading": 3,
+   "says": "An Austrian lab's compressed Qwen4 35B builds fit a 12GB card while keeping 95-100% of test scores, but need a large lookup table on a fast SSD.",
+   "weakest": "The lab's only speed test ran on a single Nvidia H200...",
+   "verdict": "pass"
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 2,
+   "says": "Nothing's US$199 Ear (note) earbuds have a case that records and transcribes meetings, with 300 free minutes a month and paid plans after that.",
+   "weakest": "It is also Nothing's first product sold partly as a service...",
+   "verdict": "rework",
+   "reason": "Subscription, recording light, consent and rivals each made twice; use the space for battery life, sound or where audio is processed.",
+   "fixed": "Merged the repeats and cut the rivals brief; added battery, ANC, IP rating, offline recording time and the fact that transcription runs in Nothing's cloud with ElevenLabs, from Nothing's product page.",
+   "recheck": 3
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 2,
+   "says": "Vacheron Constantin has released a pink-gold, green-dialled skeleton version of its ultra-thin Overseas perpetual calendar, reportedly priced at EUR194,000.",
+   "weakest": "Ultra-thin is the point of the reference...",
+   "verdict": "rework",
+   "reason": "Fourth paragraph repeated height, weight and dial; the Phillips paragraph was a different story.",
+   "fixed": "Cut both; Phillips moved to the brief strip; added the press release's indications, moon phase, Hallmark of Geneva, rotor, anti-magnetic ring and clasp; on recheck the 'worth wanting' paragraph duplicated the Sceptic and was cut.",
+   "recheck": 3
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 3,
+   "says": "The GTA VI soundtrack held No. 1 on the Billboard 200 for a second week, the first video-game album to top the chart, helped by heavy vinyl sales.",
+   "weakest": "It is with immense gratitude that we enter a new chapter of Rockstar Games.",
+   "verdict": "pass"
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 3,
+   "says": "A small JAMA Pediatrics study found most Australian 14- and 15-year-olds still had social media eight months into the under-16 ban because platforms rarely checked ages.",
+   "weakest": "What a parent can take from it is modest and practical...",
+   "verdict": "rework",
+   "reason": "Closing paragraph repeated the Singapore lesson and cited Schweizer before introducing her; move the paywall note.",
+   "fixed": "Cut the paragraph, moved the paywall note to the sources, added the experts' findings on time shifting to messaging and gaming.",
+   "recheck": 4
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 3,
+   "says": "A large US trial found starting the HPV vaccine at nine or ten raised completion before 13 from 45 to 62 per cent.",
+   "weakest": "England's cervical cancer rate was 87 per cent lower...",
+   "verdict": "pass"
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "The Fed is all but certain to raise rates to 4.00-4.25% on Thursday, Singapore time, though US jobs fell and pay growth is the slowest since 2021.",
+   "weakest": "The Four box's Lean lines assume the house format.",
+   "verdict": "pass"
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "Brent nearly doubled this year but bond markets' ten-year inflation expectation fell to 2.12%, so yields now mostly pay a real return, weighing on shares.",
+   "weakest": "A central bank tightening into inflation the market expects to fade lifts real yields...",
+   "verdict": "pass"
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Woodturning has a large international club and a cheap pen-kit way in; Singapore's door is a S$180 bowl class at Tombalek in Mandai.",
+   "weakest": "AAW's own pages variously claim 12,000, 13,000 and 16,000 members...",
+   "verdict": "pass"
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "A lathe is chosen by swing, weight and low-speed power; about US$3,000 is the buy-once floor and Robust's US$9,395 American Beauty the top.",
+   "weakest": "The Lathe Ladder At A Glance box repeats the tiers.",
+   "verdict": "pass"
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Gouges, grinder and chuck cost about US$2,000 for a starter kit and US$4,700 to buy once; the real risks are flying blanks and hardwood dust.",
+   "weakest": "Hollowing, the deep-vessel speciality, starts with a Carter Hollow Roller at US$101.21.",
+   "verdict": "pass"
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 2,
+   "says": "In Whitehall II, older Britons with a weak daily rhythm, little movement and poor sleep had nearly twice the dementia risk; poor sleep alone did not raise it.",
+   "weakest": "The most active profile, 0.55, was not significant either.",
+   "verdict": "rework",
+   "reason": "'Poor sleep alone' appeared four times; hazard ratios never explained; stranded line.",
+   "fixed": "Cut the repeats and the pull, explained what a hazard ratio of 1.94 means, folded in the stranded line, and added the four components of the rhythm measure.",
+   "recheck": 3
+  },
+  {
+   "page": 20,
+   "desk": "The Diary",
+   "keep_reading": 4,
+   "says": "Worth booking: HSBC SVNS rugby sevens on 30-31 January with a S$369 family pass, and Kabukiza's New Year programme, booking from 14 December.",
+   "weakest": "The Sceptic's label names SVNS, though SVNS prices are published.",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Far East Fried Chicken has opened at Far East Plaza at S$9 a piece, alongside Hot Crush, Xian Zhuo and Mandai's Botanica bar.",
+   "weakest": "Mandai's bar is the one with a reason to exist beyond novelty...",
+   "verdict": "pass"
+  },
+  {
+   "page": 22,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Japan's convenience stores are losing and ageing their customers, and FamilyMart's answer is 100-yen crane games where magazine racks stood.",
+   "weakest": "September was worse than October...",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "FamilyMart and Lawson are turning konbini into the neighbourhood arcade as game centres close, charging for loitering once given away free.",
+   "weakest": "The comparison with Singapore is instructive...",
+   "verdict": "pass"
+  },
+  {
+   "page": 24,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Rooftop playgrounds and Space Invaders suggest play buys a fading format time, not a revival; the desk predicts more falling visits and no Seven-Eleven rollout by mid-2027.",
+   "weakest": "The claw left the arcade... (repeats p23)",
+   "verdict": "pass"
+  }
+ ]
+}

@@ -1449,3 +1449,14 @@
 |Hawkers&rsquo; Street Kallang Wave Mall|Table|No. 186|Opens 11 Dec, 478 seats, 16 stalls (second Table run; SPENT).|Closed for the Table.|
 |PGL Major Singapore (Counter-Strike 2)|Diary|No. 186|Finals 10&ndash;13 Dec, Indoor Stadium, S$144&ndash;369.|Concluded after 13 Dec.|
 |SlowAge trial (Copenhagen)|Fitness|No. 186|medRxiv 29 Nov: exercise moved more clocks than NR; inflammation primary missed.|Next peg = peer-reviewed paper.|
+|Singapore drink-driving limit cut (35&rarr;15&micro;g breath)|Singapore|No. 187|Announced 8 Dec by Edwin Tong; in force 1 Mar 2027.|Next peg = 1 Mar commencement or first post-March enforcement figures.|
+|Megaspeed International superseding indictment (Sam Shao)|Technology|No. 187|DOJ SDNY unsealed 8 Dec; ~$2.5bn Super Micro/Nvidia servers.|Next peg = arrest, plea, trial date or any Singapore statement.|
+|ISTA DASLab Qwen4-35B-A3B GSQ-RCO GGUF|Home Lab|No. 187|Posted 5 Dec; 11.88&ndash;15.11GB, self-reported 95&ndash;100% recovery.|Next peg = independent consumer-GPU tok/s or quality test.|
+|Nothing Ear (note)|The Kit|No. 187|Launched 8 Dec, US$199, on sale 15 Dec; cloud transcription.|Next peg = first independent reviews / Singapore price.|
+|Vacheron Constantin Overseas QP Ultra-Thin Skeleton pink gold &amp; green (4300V/220R-H190)|Good Life|No. 187|Announced 8 Dec; &euro;194,000 per Monochrome.|Closed unless hands-on review or published price.|
+|Grand Theft Auto VI: The Album|Screen &amp; Sound|No. 187|Second week No. 1 on Billboard 200 dated 12 Dec (109k units).|Next peg = falls from No. 1 or year-end chart.|
+|JAMA Pediatrics Australian under-16 ban survey (Teague et al.)|Family|No. 187|7 Dec: 77% still had an account, 46% never asked their age.|Next peg = eSafety formal evaluation or first-anniversary data.|
+|HPV vaccine at 9&ndash;10 cluster RCT (Kempe, JAMA)|Family|No. 187|2 Dec: completion before 13 ~62% vs 45%.|Next peg = AAP January 2027 schedule.|
+|Whitehall II sleep-wake profiles and dementia (Vidil, Sabia)|Fitness|No. 187|JAMA Netw Open 18 Nov: HR 1.94 for poor rhythm/activity/sleep.|Closed.|
+|HSBC SVNS Singapore 2027|Diary|No. 187|30&ndash;31 Jan, National Stadium, family 2+3 S$369 (marquee).|Do not re-star; concluded after 31 Jan.|
+|Kabukiza New Year Grand Kabuki 2027|Diary|No. 187|2&ndash;26 Jan; booking 14 Dec 10am JST; &yen;5,000&ndash;20,000 (marquee).|Do not re-star.|
