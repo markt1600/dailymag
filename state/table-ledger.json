@@ -2702,9 +2702,10 @@
       "venue": "Roasting Plant Coffee",
       "key": "Roasting Plant Coffee",
       "runs": [
-        176
+        176,
+        188
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 176 build",
       "note": "opening run — record the peg here"
     },
@@ -2764,9 +2765,10 @@
       "venue": "Watcha Matcha",
       "key": "Watcha Matcha",
       "runs": [
-        177
+        177,
+        188
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 177 build",
       "note": "opening run — record the peg here"
     },
@@ -3089,9 +3091,29 @@
       "status": "OPEN",
       "checked": "No. 187 build",
       "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Marumori Cafe",
+      "key": "Marumori Cafe",
+      "runs": [
+        188
+      ],
+      "status": "OPEN",
+      "checked": "No. 188 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Niang Lu Guan Guan",
+      "key": "Niang Lu Guan Guan",
+      "runs": [
+        188
+      ],
+      "status": "OPEN",
+      "checked": "No. 188 build",
+      "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 188,
+  "barred_for_issue": 189,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3242,12 +3264,10 @@
     "Kindle Cafe",
     "CUDITO",
     "Hong Jiu Claypot",
+    "Roasting Plant Coffee",
     "Hawkers’ Street",
     "Makkee Dessert",
-    "Sushi Tachi",
-    "Somewhere Nice",
-    "Bao Zhi Lin Dessert",
-    "Legendary Hong Kong",
+    "Watcha Matcha",
     "Jean-Pierre",
     "YenneY Express",
     "88 Desserts",
@@ -3262,6 +3282,8 @@
     "Far East Fried Chicken",
     "Hot Crush",
     "Xian Zhuo Handmade",
-    "Botanica"
+    "Botanica",
+    "Marumori Cafe",
+    "Niang Lu Guan Guan"
   ]
 }

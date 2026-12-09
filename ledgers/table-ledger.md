@@ -293,13 +293,13 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Onori | Onori | 175 | OPEN | No. 175 build | opening run — record the peg here |
 | Hong Jiu Claypot | Hong Jiu Claypot | 175, 186 | SPENT | No. 175 build | opening run — record the peg here |
 | Da Shi Jia Big Prawn Mee | Da Shi Jia Big Prawn Mee | 175 | OPEN | No. 175 build | opening run — record the peg here |
-| Roasting Plant Coffee | Roasting Plant Coffee | 176 | OPEN | No. 176 build | opening run — record the peg here |
+| Roasting Plant Coffee | Roasting Plant Coffee | 176, 188 | SPENT | No. 176 build | opening run — record the peg here |
 | Hawkers’ Street | Hawkers’ Street | 176, 186 | SPENT | No. 176 build | opening run — record the peg here |
 | Makkee Dessert | Makkee Dessert | 176, 186 | SPENT | No. 176 build | opening run — record the peg here |
 | Chock Full Of Beans | Chock Full Of Beans | 176 | OPEN | No. 176 build | opening run — record the peg here |
 | Revolver | Revolver | 177 | OPEN | No. 177 build | opening run — record the peg here |
 | SAUS | SAUS | 177 | OPEN | No. 177 build | opening run — record the peg here |
-| Watcha Matcha | Watcha Matcha | 177 | OPEN | No. 177 build | opening run — record the peg here |
+| Watcha Matcha | Watcha Matcha | 177, 188 | SPENT | No. 177 build | opening run — record the peg here |
 | Seoul Tofu | Seoul Tofu | 178 | OPEN | No. 178 build | opening run — record the peg here |
 | Binge | Binge | 178 | OPEN | No. 178 build | opening run — record the peg here |
 | The Community Coffee | The Community Coffee | 178 | OPEN | No. 178 build | opening run — record the peg here |
@@ -332,3 +332,5 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Hot Crush | Hot Crush | 187 | OPEN | No. 187 build | opening run — record the peg here |
 | Xian Zhuo Handmade | Xian Zhuo Handmade | 187 | OPEN | No. 187 build | opening run — record the peg here |
 | Botanica | Botanica | 187 | OPEN | No. 187 build | opening run — record the peg here |
+| Marumori Cafe | Marumori Cafe | 188 | OPEN | No. 188 build | opening run — record the peg here |
+| Niang Lu Guan Guan | Niang Lu Guan Guan | 188 | OPEN | No. 188 build | opening run — record the peg here |

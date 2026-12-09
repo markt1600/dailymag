@@ -1460,3 +1460,17 @@
 |Whitehall II sleep-wake profiles and dementia (Vidil, Sabia)|Fitness|No. 187|JAMA Netw Open 18 Nov: HR 1.94 for poor rhythm/activity/sleep.|Closed.|
 |HSBC SVNS Singapore 2027|Diary|No. 187|30&ndash;31 Jan, National Stadium, family 2+3 S$369 (marquee).|Do not re-star; concluded after 31 Jan.|
 |Kabukiza New Year Grand Kabuki 2027|Diary|No. 187|2&ndash;26 Jan; booking 14 Dec 10am JST; &yen;5,000&ndash;20,000 (marquee).|Do not re-star.|
+|Afghanistan claims strike on ISI site at Nushki, Balochistan|World|No. 188|Kabul claims 24 killed/wounded 8 Dec after Pakistani strike on Zaranj; Pakistan says two drones jammed, no casualties; five panels.|Next peg = a named Pakistani casualty, drone identification, talks.|
+|Papua riots after Kendari dormitory firebombing and hoax voice note|World|No. 188|Police name 17 suspects 8 Dec; 64 dead, 5,119 flown out of Wamena; Interpol notice sought for Sebby Sambom.|Next peg = a charge for the Kendari firebombing; Interpol notice.|
+|RWS manager Zhou Huange charged in crypto-for-chips laundering|Singapore|No. 188|Charged 9 Dec with Bao Jie and Bao Guangqing; raids 7 Dec seized S$4.44m cash and ~S$7m crypto.|Next peg = court 16 Dec; any GRA action on RWS.|
+|Nvidia late Q3 FY27 10-Q (NT 10-Q 4 Dec)|Technology|No. 188|Not on EDGAR at 4:24pm ET 9 Dec, last day of 12b-25 extension; three material weaknesses; board probe of Huang/Megaspeed links.|Next peg = filing date, Nasdaq notice, Taiwan shipments review.|
+|llama.cpp PR 33698 MoE expert streaming from SSD|Home Lab|No. 188|Merged 6 Dec; DeepSeek V4-Flash on DGX Spark 0.89 to 4.5 tok/s.|Next peg = prefill speed/flag follow-up.|
+|Commodore Callback 8020 flip phone|Kit|No. 188|Shipping from 4 Dec, US$399/449/640; browsers and social media blocked; Sailfish OS; Engadget 7.4.|Next peg = FCC grant / US shipping (~23 Jan), Singapore availability.|
+|Breguet Classique 7155 Year of the Goat|Good Life|No. 188|28 pcs, jade and mother-of-pearl marquetry; price CHF 83,500 vs &euro;97,000&ndash;98,600 in press; Sotheby&rsquo;s NY 7 Dec US$33.5m in brief.|Closed unless official/SG price.|
+|Mariah Carey All I Want for Christmas Is You, Hot 100 No. 1 (Dec 2026)|Screen|No. 188|23rd week at No. 1 (chart dated 12 Dec), ends Ella Langley&rsquo;s 30-week run.|Seasonal; one line next December.|
+|RAND media misuse survey (Cantor et al., JAMA Pediatrics 7 Dec)|Family|No. 188|40% misuse, 7% possible disorder, ages 12&ndash;21, n=1,000.|Closed.|
+|Nagata et al. Sleep Health phone logging (626 teens)|Family|No. 188|~50 min after 10pm on school nights; shorter sleep.|Closed.|
+|BJSM vigorous intermittent lifestyle activity and dementia (Peking U)|Fitness|No. 188|4.5 min/day bursts ~half the risk in UK Biobank non-exercisers; Kivimaki reverse-causation sceptic.|Closed.|
+|Jay Chou Carnival II World Tour, National Stadium 8&ndash;10 Jan 2027|Diary|No. 188|S$238&ndash;398; marquee.|Do not re-star.|
+|Sapporo Snow Festival 2027|Diary|No. 188|4&ndash;11 Feb all three sites; marquee.|Do not re-star; hours due by 15 Jan.|
+|Fed raises to 4.00&ndash;4.25% (9 Dec 2026)|Macro|No. 188|12&ndash;0; median 4.6% end-2027; 10-yr fell 9bp to 4.92%.|Developing; next FOMC Jan.|
