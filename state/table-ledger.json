@@ -2896,9 +2896,10 @@
       "venue": "Si Yan Teochew Dining",
       "key": "Si Yan Teochew Dining",
       "runs": [
-        181
+        181,
+        189
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 181 build",
       "note": "opening run — record the peg here"
     },
@@ -3111,9 +3112,39 @@
       "status": "OPEN",
       "checked": "No. 188 build",
       "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Xing Yue Xuan",
+      "key": "Xing Yue Xuan",
+      "runs": [
+        189
+      ],
+      "status": "OPEN",
+      "checked": "No. 189 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Thunder Chicken",
+      "key": "Thunder Chicken",
+      "runs": [
+        189
+      ],
+      "status": "OPEN",
+      "checked": "No. 189 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "The Food Place by Food Republic",
+      "key": "The Food Place by Food Republic",
+      "runs": [
+        189
+      ],
+      "status": "OPEN",
+      "checked": "No. 189 build",
+      "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 189,
+  "barred_for_issue": 190,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3268,10 +3299,7 @@
     "Hawkers’ Street",
     "Makkee Dessert",
     "Watcha Matcha",
-    "Jean-Pierre",
-    "YenneY Express",
-    "88 Desserts",
-    "Auntie Peng Banana Pie",
+    "Si Yan Teochew Dining",
     "Ducoo",
     "Fung Yi Delights",
     "TamJai Mixian",
@@ -3284,6 +3312,9 @@
     "Xian Zhuo Handmade",
     "Botanica",
     "Marumori Cafe",
-    "Niang Lu Guan Guan"
+    "Niang Lu Guan Guan",
+    "Xing Yue Xuan",
+    "Thunder Chicken",
+    "The Food Place by Food Republic"
   ]
 }

@@ -312,7 +312,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Ling’s Patisseries | Ling’s Patisseries | 180 | OPEN | No. 180 build | opening run — record the peg here |
 | Lantine | Lantine | 180 | OPEN | No. 180 build | opening run — record the peg here |
 | BOOSA Gelato | BOOSA Gelato | 181 | OPEN | No. 181 build | opening run — record the peg here |
-| Si Yan Teochew Dining | Si Yan Teochew Dining | 181 | OPEN | No. 181 build | opening run — record the peg here |
+| Si Yan Teochew Dining | Si Yan Teochew Dining | 181, 189 | SPENT | No. 181 build | opening run — record the peg here |
 | Sushi Tachi | Sushi Tachi | 182 | OPEN | No. 182 build | opening run — record the peg here |
 | Somewhere Nice | Somewhere Nice | 182 | OPEN | No. 182 build | opening run — record the peg here |
 | Bao Zhi Lin Dessert | Bao Zhi Lin Dessert | 182 | OPEN | No. 182 build | opening run — record the peg here |
@@ -334,3 +334,6 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Botanica | Botanica | 187 | OPEN | No. 187 build | opening run — record the peg here |
 | Marumori Cafe | Marumori Cafe | 188 | OPEN | No. 188 build | opening run — record the peg here |
 | Niang Lu Guan Guan | Niang Lu Guan Guan | 188 | OPEN | No. 188 build | opening run — record the peg here |
+| Xing Yue Xuan | Xing Yue Xuan | 189 | OPEN | No. 189 build | opening run — record the peg here |
+| Thunder Chicken | Thunder Chicken | 189 | OPEN | No. 189 build | opening run — record the peg here |
+| The Food Place by Food Republic | The Food Place by Food Republic | 189 | OPEN | No. 189 build | opening run — record the peg here |

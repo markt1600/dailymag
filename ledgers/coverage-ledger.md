@@ -1474,3 +1474,25 @@
 |Jay Chou Carnival II World Tour, National Stadium 8&ndash;10 Jan 2027|Diary|No. 188|S$238&ndash;398; marquee.|Do not re-star.|
 |Sapporo Snow Festival 2027|Diary|No. 188|4&ndash;11 Feb all three sites; marquee.|Do not re-star; hours due by 15 Jan.|
 |Fed raises to 4.00&ndash;4.25% (9 Dec 2026)|Macro|No. 188|12&ndash;0; median 4.6% end-2027; 10-yr fell 9bp to 4.92%.|Developing; next FOMC Jan.|
+|Eisenkot government (Israel)|World|No. 189|Knesset confidence vote 58–50, sworn in 10 Dec 2026 (No. 189)|Next peg = a genuine new event or angle.|
+|Lebanon Hezbollah protests / Dahr al-Baidar explosives case|World|No. 189|cabinet postponed 10 Dec, day 10 (No. 189)|Next peg = a genuine new event or angle.|
+|Changi Airport Group cloud breach (1.7m passengers' passport data)|Singapore|No. 189|disclosed 10 Dec 2026, detected 6 Dec; PDPC investigating|Next peg = a genuine new event or angle.|
+|HDB 2027 BTO supply (20,000, 7,400 two-room Flexi)|Singapore|No. 189|announced 10 Dec 2026 (brief)|Next peg = a genuine new event or angle.|
+|Nvidia 10-Q / Huang one-dollar salary|Technology|No. 189|10-Q filed 9 Dec, 8-K pay changes; Dec 2025 grand-jury subpoena disclosed (No. 189)|Next peg = a genuine new event or angle.|
+|Cohere Transcribe 2 (open ASR)|Technology|No. 189|released 7 Dec; independent tests ComputingForGeeks/Kingy (No. 189). Next peg: Home Assistant/Wyoming integration or leaderboard displacement|Next peg = a genuine new event or angle.|
+|Google / Samsung Intelligent Eyewear|Kit/Good Life|No. 189|No. 189 Kit LEAD — on sale US/Korea 10 Dec; Engadget 8.4/10 (Rutherford), 9to5Google review (Li); Korea 16/16 Gentle Monster styles sold out at pre-order (MTN 19 Nov), waits to Mar 2027. Next peg = Singapore launch or second generation with display.|Next peg = a genuine new event or angle.|
+|Czapek Antarctique Mount Erebus Aurum|Kit/Good Life|No. 189|No. 189 Good Life LEAD — last Metalem lamé dials, 10 pcs rose gold, CHF 73,000 ex tax (Monochrome 10 Dec; czapek.com).|Next peg = a genuine new event or angle.|
+|RØDE NTH-50 Wireless|Kit/Good Life|No. 189|No. 189 Kit brief — US$249 from 7 Dec (Mix).|Next peg = a genuine new event or angle.|
+|Fujifilm X-T6|Kit/Good Life|No. 189|No. 189 Kit brief — S$2,999 body / S$3,599 kit, MS Color pre-order to 13 Dec, sale 17 Dec (H304 resolved).|Next peg = a genuine new event or angle.|
+|Seiko Presage Japanese Garden HCB012J1/HCB013J1|Kit/Good Life|No. 189|No. 189 Good Life brief — EUR 570, from 1 Feb 2027.|Next peg = a genuine new event or angle.|
+|Dune: Part Three|Screen|No. 189|Reviews: RT 77% of 137, Metacritic 65 of 41 (10 Dec); opens 18 Dec. Next peg = opening weekend 18–20 Dec.|Next peg = a genuine new event or angle.|
+|Australia under-16 social media ban — first anniversary|Family/Fitness|No. 189|10 Dec 2026 anniversary; no new eSafety figures; AIC parent survey; Singapore tiered plan (No. 189 p12)|Next peg = a genuine new event or angle.|
+|FDA youth antidepressant boxed warning|Family/Fitness|No. 189|Shapira/Nemeroff AJP proposal to remove it, 9 Dec 2026 (No. 189 p13)|Next peg = a genuine new event or angle.|
+|2026 ACC/AHA primary-prevention guideline|Family/Fitness|No. 189|published 10 Dec 2026, Khera chair; 30-year PREVENT, cannabis, CAC (No. 189 p19)|Next peg = a genuine new event or angle.|
+|Pop after Pop: Art around Us (National Gallery Singapore)|Diary|No. 189|opens 11 Dec 2026, ★ marquee No. 189|Next peg = a genuine new event or angle.|
+|Hakone Ekiden 2027 (103rd)|Diary|No. 189|★ Japan marquee No. 189, 2–3 Jan 8am start|Next peg = a genuine new event or angle.|
+|Xing Yue Xuan Chef Kang's Private Kitchen (RWS Weave)|Diary|No. 189|Chef Kang returns, Eatbook 10 Dec; opening run No. 189|Next peg = a genuine new event or angle.|
+|Watering cans (Atelier category)|Atelier|No. 189|No. 189: Haws Warley Fall painted £135 (10-yr) vs HDG £200 (lifetime, dipped after assembly); Negishi Industry Sumida bonsai joro, 3 smiths; Tiffany US$35,000 sceptic; NEA S$200 breeding fine|Next peg = a genuine new event or angle.|
+|Shogi (Rabbit Hole)|Rabbit Hole|No. 189|No. 189 — Fujii's sixth straight Ryuo (Nov 2026); Nishiyama to turn pro 1 Apr 2027; Kuroki Goishiten price ladder ¥1,300–¥588,000; Denryusen first-player ~80%|Next peg = a genuine new event or angle.|
+|Taiwan 四貸同堂 (four loans under one roof) / personal investment loans|Long Read|No. 189|No. 189 Undercurrent after TWSE 120% margin rule (24 Nov) and 7 Dec −5.07%|Next peg = a genuine new event or angle.|
+|US November CPI (10 Dec 2026)|Macro|No. 189|Core +0.24% unrounded; S&amp;P &minus;2.91%; call&rsquo;s core-under-0.2 condition not met.|Developing; December CPI in January.|
