@@ -1,0 +1,230 @@
+{
+ "issue": 190,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Japan's prime minister announced a record ¥66.3 trillion five-year defence plan, a compromise figure that buys only a little more than Kishida's plan once you count in dollars, on the same day a new long-range missile went live on Hokkaido.",
+   "weakest": "Pete Hegseth, the US defence secretary, said on 6 December that Japan must 'pull its weight'; she flies to the G20 in Florida next.",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Mark Carney revealed that Canada has secretly built its first foreign human-intelligence service inside CSIS, partly as a hedge against an unreliable United States, and a 2027 bill will widen what it may spy on.",
+   "weakest": "The Financial Times once reported the White House had weighed expelling Canada from the Five Eyes; it was denied.",
+   "verdict": "pass"
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 5,
+   "says": "From 2028 each working parent gets up to 12 days of paid childcare leave based on how many children aged 12 or under they have, and from 2027 the state repays employers for all childcare leave.",
+   "weakest": "'What we really need is the whole of society to step up,' Indranee said.",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 2,
+   "says": "A good stepladder is defined by its joints and standards, and Hailo's L100 at about €144 is the sensible buy over pricier Zarges or Hasegawa models.",
+   "weakest": "Ladders and step stools are the Atelier's category today, and this page is about what keeps one rigid for decades",
+   "verdict": "rework",
+   "reason": "The opening paragraph describes the page instead of telling me something, and the fifty-thousand-load test comes up four times. Start with a concrete buying verdict for a flat with an HDB ceiling, and cut or explain the test jargon (1,500N, Type IAA).",
+   "fixed": "Re-headed on the HDB buying verdict ('Germany's Hailo L100 three-step reaches a standard HDB ceiling'); fatigue test mentioned once in plain words; 1,500N and Type IAA cut; space used for Hailo's 1963 red-dot mark with Ernest Igl.",
+   "recheck": 3
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 3,
+   "says": "A failed House procedural vote stalled the defence bill that would write China chip-export curbs into law, and the published text turns out softer than earlier drafts on anti-smuggling checks and kill switches.",
+   "weakest": "Held since No. 183, now settled. The text is out, and all three chip bills survive in it; passage is not settled.",
+   "verdict": "pass"
+  },
+  {
+   "page": 8,
+   "desk": "The Home Lab",
+   "keep_reading": 4,
+   "says": "A new US bill, the TRACE Act, would make sites like Hugging Face verify who downloads Chinese-linked or very capable AI models; it has no text yet and little chance this Congress, so for now the sensible step is to keep local copies.",
+   "weakest": "The next Congress sits on 3 January; a bill not passed by then must be introduced again. (repeats paragraph 2)",
+   "verdict": "pass"
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 4,
+   "says": "Huawei's 6.9mm titanium Watch Air goes on sale in Europe at £379.99, and the first reviewer got about four days per charge, short of the five Huawei claims; there is no Singapore price yet.",
+   "weakest": "Held since No. 179, now settled. The Watch Air's price outside China... (repeats the article)",
+   "verdict": "pass"
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 2,
+   "says": "Meze is selling 100 hand-painted marble Empyrean II headphones for US$4,000, roughly US$1,000 more than the standard pair, which sounds identical.",
+   "weakest": "A planar driver moves a thin film with magnets instead of pushing a paper cone, rather than the cone in most headphones.",
+   "verdict": "rework",
+   "reason": "The page makes one point in the dek, the stat box, the last paragraph and the Sceptic. Cut the repeats and use the space for what I don't learn; fix the planar-driver definition.",
+   "fixed": "Repeats cut from dek, stat, coda and Sceptic; planar definition rewritten; added how the finish copies marble veining (Magnetic), what the press photos show, that no source names the painter, What Hi-Fi's 2024 review of the base headphone, a weight stat, and a new Sceptic from What Hi-Fi's criticisms.",
+   "recheck": 4
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 4,
+   "says": "Ozzy Osbourne's final Villa Park concert with Black Sabbath, which raised £140m, is out on disc and film, but the soundtrack keeps only nine songs and the full show waits for an April 2027 deluxe box.",
+   "weakest": "Jason Momoa hosted; Tom Morello was musical director; Ben Wainwright-Pearce directed the film and Tim van Someren the live broadcast.",
+   "verdict": "pass"
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "The 2026 Monitoring the Future survey finds American teens abstaining from alcohol, drugs and nicotine at near-record levels, while daily energy-drink use has risen for five years, to 19% of eighth graders.",
+   "weakest": "Older pupils drink and smoke more, but abstain more than they did: 83 per cent of tenth graders and 70 per cent of twelfth graders...",
+   "verdict": "pass"
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "Albany researchers set the first score thresholds for problem screen use at ages 11 and 12, putting about 35% at risk and 6% at high risk, with the high-risk group showing more anxiety, rule-breaking and falling grades.",
+   "weakest": "The bands lined up with problems: median scores for anxiety and low mood rose from 45 to 51 to 57 across the three groups...",
+   "verdict": "pass"
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "Oil fell about 6% after a House vote on Iran and a change of Israeli leader, bond yields eased, and shares still ended the week down 3.2%, though the EIA suggests a supply glut rather than peace drove the price.",
+   "weakest": "In its trend, bond traders never believed the oil spike would last: ten-year expected inflation sits at 5 per cent of its one-year range",
+   "verdict": "rework",
+   "reason": "Paragraphs 3 to 5 pile up figures without saying what they mean for someone who holds the funds, and lines like 'The regime stands (p15)' assume earlier issues. Explain the junk-bond spread and real yield in a clause each, and cut to the three numbers that matter.",
+   "fixed": "Paragraphs 3-5 cut to three numbers (real yield 2.79%, junk spread 3.76, S&P -3.2% week), each explained in plain words; CFTC, FactSet and dollar figures dropped; regime shorthand replaced by a plain sentence; Brent stat added.",
+   "recheck": 4
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 4,
+   "says": "Shiller's ratio is as high as it was in 2021, but because bonds now pay well after inflation, shares' extra reward over bonds has shrunk to 0.96 points, the thinnest since 2002.",
+   "weakest": "The Dashboard table, ten indicators in two crammed columns that repeat numbers from the text",
+   "verdict": "pass"
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 2,
+   "says": "Copperplate is the pressure-shaded script of old writing books and wedding envelopes, kept alive by a small community centred on the IAMPETH association and its annual conference.",
+   "weakest": "None of this is Shodo, the brush (No. 156), nor fountain pens (No. 84).",
+   "verdict": "rework",
+   "reason": "The headline promises news of a Milwaukee conference but the page is an introduction to the script, and its opening narrates the page. Pick one; cut the asides about the desk itself.",
+   "fixed": "Re-headed on the script ('Copperplate script still draws 1,500 IAMPETH penmen'); opens on copperplate's swelling stroke; Milwaukee reduced to a clause; desk asides and back-issue cross-references cut.",
+   "recheck": 4
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Copperplate nibs cost under three dollars, so a buyer should spend on the holder, and a cheap holder with a well-set flange writes as well as a sold-out US$124.79 hand-turned one.",
+   "weakest": "Vintage boxes trade above that: eBay asking prices seen via search ran to US$7.50 for a single Gillott 601 EF.",
+   "verdict": "pass"
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "Copperplate has three schools and one prestige title, Master Penman, now reached by a judged certificate ladder, and a beginner can start for about US$41, then join a Singapore meet-up and take a class.",
+   "weakest": "The old programme named 15 Master Penmen in fifteen years (third telling of the same fact on this spread)",
+   "verdict": "pass"
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 4,
+   "says": "A Norwegian randomised trial found that a year of structured exercise with some high-intensity sessions cut the time patients spent in atrial fibrillation by about 45%, though the typical gain was small.",
+   "weakest": "Mean AF burden was 3.9 per cent against 7.1 (adjusted difference 3.4 points, 95% CI 0.6-6.2); medians were 0.22 and 0.52 per cent.",
+   "verdict": "pass"
+  },
+  {
+   "page": 20,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "Singapore Airlines will fly the A380 on one daily Hong Kong return over the 2027-28 peak, which makes it the cheapest route for trying Suites at 47,500 miles, but the airline has swapped planes on this route before.",
+   "weakest": "The seat table's garbled header (Cabin / Points / Dec 2027)",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "Changi now sells a trial service that delivers arriving passengers' checked bags to listed hotels the same day, from S$42 a bag, which is useful mainly for dawn arrivals waiting to check in.",
+   "weakest": "The stray Changi / Baggage / Beta label block",
+   "verdict": "pass"
+  },
+  {
+   "page": 22,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "Zao's frost-covered snow monsters are best from late January to February, reached from Singapore via Haneda, the Tsubasa train and a bus; prices are up, and the summit firs are dying.",
+   "weakest": "For skiers, the peak day pass of ¥9,000 compares with a ¥7,650 average across 65 big Japanese resorts and Niseko's ¥13,500 (No. 183)",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "Ginzan Onsen is closing its road to day-trippers' cars this winter and moving them to booked shuttles, so the best way to see the lamp-lit street is to stay the night or take the inn association's tour.",
+   "weakest": "A 12-year-old in secondary school from January pays adult on the Zao ropeway and bus; fares from notes 1, 2, 5 and 6",
+   "verdict": "pass"
+  },
+  {
+   "page": 24,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Sentosa holds a free New Year's Eve countdown on two beaches with Taemin headlining, Tokyo's Tale of Genji exhibition opens on 19 January, and the page lists other holiday and regional events.",
+   "weakest": "Sumo's English site drops the 'for 4 guests' tag from chairs, so they are priced per seat; every day is sold out.",
+   "verdict": "pass"
+  },
+  {
+   "page": 25,
+   "desk": "The Diary",
+   "keep_reading": 2,
+   "says": "A New Orleans restaurant has opened in Katong, and the page also covers a Busan soup chain, a sushi review, a French bistro, two hawker stalls and a Chick-fil-A.",
+   "weakest": "The orphaned label block New Orleans / Korean soup / Sushi / French bistro / Fast food / Hawker / Too new to call",
+   "verdict": "rework",
+   "reason": "Seven venues get equal space, mostly single-sourced, so no recommendation. Commit to Little NOLA as the lead with a verdict or make it a labelled round-up; fix the stray legend; cut the insider held lines.",
+   "fixed": "Little NOLA made the lead with a provisional verdict (jambalaya and pork chop, skip the fried plates; hosted-tasting caveat); other six venues moved to a labelled round-up; orphan tag row and held lines removed; contradictory pull quote replaced after recheck.",
+   "recheck": 4
+  },
+  {
+   "page": 26,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "China's railway now lets buyers refuse a seat in the quiet carriage, now on more than 8,000 trains, whose rules require children not to cry, even as Beijing pays parents to have more children.",
+   "weakest": "That commentary called the opt-out a welcome step that leaves the real gap... unfixed.",
+   "verdict": "pass"
+  },
+  {
+   "page": 27,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "China's booking system seats small children apart from their parents and in quiet cars because it does not know their age, while Taiwan has made whole trains quiet and Japan gives families a car of their own.",
+   "weakest": "China gives the quiet a carriage of their own. Japan gives one to the children. (the pull quote repeats the diagram caption)",
+   "verdict": "pass"
+  },
+  {
+   "page": 28,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Like Britain's 1868 smoking compartments, a sorted carriage starts as a room for one group and ends up flipping the default, and the desk predicts China will offer a family carriage by the end of 2027.",
+   "weakest": "Several European railways have long paired quiet and family cars.",
+   "verdict": "pass"
+  }
+ ]
+}

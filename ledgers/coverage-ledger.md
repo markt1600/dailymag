@@ -3,6 +3,21 @@
 > Tracks DISCRETE / EVERGREEN subjects only (products, releases, awards, named events) to prevent re-covering the same thing without a new peg. NOT for developing situations (those stay in the Issue Log notes). **Working set = the last ~15 issues plus every standing ruling (CLOSED / SATURATED / STANDING); older concluded rows live in `ledgers/coverage-ledger-archive.md`** — both feed `state/coverage-ledger.json`, which is the complete dedup lookup. Move a row to the archive when it ages out un-ruled; a CLOSED/SATURATED row NEVER leaves this file. To reopen a CLOSED subject on a genuinely major new peg, UPDATE ITS ROW here (replace the ruling with the new peg) — the validate gate reads the current row.
 
 |Subject|Type|Last covered|Last peg covered|Status / next peg|
+|Japan FY2027&ndash;31 defence plan (&yen;66.3tn)|World|No. 190|Announced by PM Takaichi 11 Dec 2026; Type-25 missile live at Kamifurano same day; Beijing/Seoul panels.|Next peg = cabinet adoption of the three security documents (by 31 Dec).|
+|Canada foreign intelligence service (Arcturus)|World|No. 190|Carney 10 Dec 2026 at CSIS HQ; recruited 18 months inside CSIS; bill early 2027.|Next peg = the bill.|
+|Singapore enhanced childcare leave (8/10/12 days)|Singapore|No. 190|NPTD/MSF 11 Dec 2026: mandatory 1 Jan 2028; Govt reimburses all childcare leave from 1 Jan 2027.|Next peg = MOM guidance; M&amp;P Reset full recommendations early 2027.|
+|FY2027 NDAA chip curbs (H.R. 11244)|Technology|No. 190|House rejected rule 197&ndash;224, 10 Dec 2026; text 8 Dec read (no kill switch; 15-day notice).|Next peg = Rules Committee 14 Dec; passage.|
+|TRACE Act (model-download KYC)|Home Lab|No. 190|Gottheimer/Moolenaar introduced 9 Dec 2026; no text; OpenFace archive 11 Dec.|Next peg = bill text.|
+|Huawei Watch Air|Kit|No. 190|Global launch Istanbul 10 Dec 2026, &pound;379.99/&euro;429; Gadgeteer ~4 days.|Next peg = Singapore price; long-term test.|
+|Meze Empyrean II Marmura Edition|Good Life|No. 190|On sale 8 Dec 2026, 100 pairs, US$4,000 (+US$1,001 for paint).|Next peg = owner reports; SG stockist.|
+|Ozzy Osbourne <i>Back To The Beginning</i> film &amp; soundtrack|Screen|No. 190|Released 11 Dec 2026 (Mercury Studios); 35-song box 23 Apr 2027.|Next peg = chart debut; the April box.|
+|Monitoring the Future 2026|Family|No. 190|NIH/Michigan 11 Dec 2026: 19% of eighth graders drink an energy drink daily.|Annual; next = Dec 2027.|
+|Domoff problematic-media thresholds (JAMA Netw Open)|Family|No. 190|25 Nov / UAlbany 9 Dec 2026: 35.2% at risk, 6.2% high risk, ages 11&ndash;12.|Covered once.|
+|NEXAF trial (exercise and AF, BMJ)|Fitness|No. 190|BMJ 2 Dec 2026: AF burden 3.9% vs 7.1%.|Covered once.|
+|SIA A380 back on SIN&ndash;HKG|Travel|No. 190|On sale 11 Dec 2026 for 1 Dec 2027&ndash;31 Jan 2028 (Mainly Miles, single-sourced).|Next peg = SIA confirmation / schedule change.|
+|Changi Arrive &amp; Go bag delivery|Travel|No. 190|S$42/78/100 for 1&ndash;3 bags, reported 8 Dec 2026.|Next peg = first user reports.|
+|Sentosa Countdown 2027 (twin beaches, Taemin)|Diary|No. 190|Starred; free, 31 Dec 2026.|Played after 1 Jan.|
+|Tale of Genji, Tokyo National Museum|Diary|No. 190|Starred; 19 Jan&ndash;14 Mar 2027, &yen;2,200 advance.|Do not re-star.|
 |Eisenkot forms Israel&rsquo;s 38th government|World|No. 185|Declared to Herzog 6 Dec 2026, 47-seat minority government backed from outside by Ra&rsquo;am and Joint List; five panels.|Next peg = Knesset confidence vote within 7 days; swearing-in ~9 Dec.|
 |Jikeng tunnel fire, Fujian|World|No. 185|Truck fire 4 Dec 2026, 26 dead, five detained (Xinhua/CCTV via Reuters, Euronews).|Next peg = investigation findings, casualty list.|
 |Standard Chartered digital-banking outage|Singapore|No. 185|Group &lsquo;cybersecurity controls&rsquo; switch-off from 5 Dec 2026, 24h+; MAS following up.|Next peg = MAS action or bank explanation.|

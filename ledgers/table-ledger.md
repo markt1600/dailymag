@@ -304,7 +304,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Binge | Binge | 178 | OPEN | No. 178 build | opening run — record the peg here |
 | The Community Coffee | The Community Coffee | 178 | OPEN | No. 178 build | opening run — record the peg here |
 | Camellia Guizhou Cuisine | Camellia Guizhou Cuisine | 179 | OPEN | No. 179 build | opening run — record the peg here |
-| Chick-fil-A | Chick-fil-A | 179 | OPEN | No. 179 build | opening run — record the peg here |
+| Chick-fil-A | Chick-fil-A | 179, 190 | SPENT | No. 179 build | opening run — record the peg here |
 | OGOG: GO | OGOG: GO | 179 | OPEN | No. 179 build | opening run — record the peg here |
 | Charlie’s Tea | Charlie’s Tea | 179 | OPEN | No. 179 build | opening run — record the peg here |
 | Beauty in The Pot | Beauty in The Pot | 180 | OPEN | No. 180 build | opening run — record the peg here |
@@ -313,11 +313,11 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Lantine | Lantine | 180 | OPEN | No. 180 build | opening run — record the peg here |
 | BOOSA Gelato | BOOSA Gelato | 181 | OPEN | No. 181 build | opening run — record the peg here |
 | Si Yan Teochew Dining | Si Yan Teochew Dining | 181, 189 | SPENT | No. 181 build | opening run — record the peg here |
-| Sushi Tachi | Sushi Tachi | 182 | OPEN | No. 182 build | opening run — record the peg here |
+| Sushi Tachi | Sushi Tachi | 182, 190 | SPENT | No. 182 build | opening run — record the peg here |
 | Somewhere Nice | Somewhere Nice | 182 | OPEN | No. 182 build | opening run — record the peg here |
 | Bao Zhi Lin Dessert | Bao Zhi Lin Dessert | 182 | OPEN | No. 182 build | opening run — record the peg here |
 | Legendary Hong Kong | Legendary Hong Kong | 182 | OPEN | No. 182 build | opening run — record the peg here |
-| Jean-Pierre | Jean-Pierre | 183 | OPEN | No. 183 build | opening run — record the peg here |
+| Jean-Pierre | Jean-Pierre | 183, 190 | SPENT | No. 183 build | opening run — record the peg here |
 | YenneY Express | YenneY Express | 183 | OPEN | No. 183 build | opening run — record the peg here |
 | 88 Desserts | 88 Desserts | 183 | OPEN | No. 183 build | opening run — record the peg here |
 | Auntie Peng Banana Pie | Auntie Peng Banana Pie | 183 | OPEN | No. 183 build | opening run — record the peg here |
@@ -337,3 +337,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Xing Yue Xuan | Xing Yue Xuan | 189 | OPEN | No. 189 build | opening run — record the peg here |
 | Thunder Chicken | Thunder Chicken | 189 | OPEN | No. 189 build | opening run — record the peg here |
 | The Food Place by Food Republic | The Food Place by Food Republic | 189 | OPEN | No. 189 build | opening run — record the peg here |
+| Little NOLA | Little NOLA | 190 | OPEN | No. 190 build | opening run — record the peg here |
+| ANMOK | ANMOK | 190 | OPEN | No. 190 build | opening run — record the peg here |
+| Mr William’s Hojiak Fire | Mr William’s Hojiak Fire | 190 | OPEN | No. 190 build | opening run — record the peg here |
+| Drip & Melt Dessert Bar | Drip & Melt Dessert Bar | 190 | OPEN | No. 190 build | opening run — record the peg here |

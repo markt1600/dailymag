@@ -3,10 +3,6 @@
   "us2y": {
    "readings": [
     {
-     "date": "2025-05-30",
-     "value": 3.89
-    },
-    {
      "date": "2025-06-02",
      "value": 3.94
     },
@@ -1525,6 +1521,10 @@
     {
      "date": "2026-12-08",
      "value": 4.83
+    },
+    {
+     "date": "2026-12-09",
+     "value": 4.78
     }
    ],
    "name": "US 2-year Treasury yield",
@@ -1536,10 +1536,6 @@
   },
   "us10y": {
    "readings": [
-    {
-     "date": "2025-05-30",
-     "value": 4.41
-    },
     {
      "date": "2025-06-02",
      "value": 4.46
@@ -3059,6 +3055,10 @@
     {
      "date": "2026-12-08",
      "value": 5.01
+    },
+    {
+     "date": "2026-12-09",
+     "value": 4.92
     }
    ],
    "name": "US 10-year Treasury yield",
@@ -3070,10 +3070,6 @@
   },
   "real10y": {
    "readings": [
-    {
-     "date": "2025-05-30",
-     "value": 2.07
-    },
     {
      "date": "2025-06-02",
      "value": 2.13
@@ -4593,6 +4589,10 @@
     {
      "date": "2026-12-08",
      "value": 2.88
+    },
+    {
+     "date": "2026-12-09",
+     "value": 2.81
     }
    ],
    "name": "US 10-year real yield (TIPS)",
@@ -4604,10 +4604,6 @@
   },
   "breakeven10": {
    "readings": [
-    {
-     "date": "2025-05-30",
-     "value": 2.34
-    },
     {
      "date": "2025-06-02",
      "value": 2.33
@@ -6131,6 +6127,10 @@
     {
      "date": "2026-12-09",
      "value": 2.11
+    },
+    {
+     "date": "2026-12-10",
+     "value": 2.13
     }
    ],
    "name": "US 10-year breakeven inflation",
@@ -6142,10 +6142,6 @@
   },
   "curve2s10s": {
    "readings": [
-    {
-     "date": "2025-05-30",
-     "value": 0.52
-    },
     {
      "date": "2025-06-02",
      "value": 0.52
@@ -7669,6 +7665,10 @@
     {
      "date": "2026-12-09",
      "value": 0.14
+    },
+    {
+     "date": "2026-12-10",
+     "value": 0.15
     }
    ],
    "name": "US 10-year minus 2-year",
@@ -7680,10 +7680,6 @@
   },
   "termprem10": {
    "readings": [
-    {
-     "date": "2025-05-30",
-     "value": 0.5515
-    },
     {
      "date": "2025-06-02",
      "value": 0.5658
@@ -9521,6 +9517,10 @@
     {
      "date": "2026-12-02",
      "value": 6.738
+    },
+    {
+     "date": "2026-12-09",
+     "value": 6.743
     }
    ],
    "name": "Federal Reserve balance sheet",
@@ -9532,10 +9532,6 @@
   },
   "rrp": {
    "readings": [
-    {
-     "date": "2025-05-30",
-     "value": 315.657
-    },
     {
      "date": "2025-06-02",
      "value": 135.841
@@ -11059,6 +11055,10 @@
     {
      "date": "2026-12-10",
      "value": 2.645
+    },
+    {
+     "date": "2026-12-11",
+     "value": 0.376
     }
    ],
    "name": "Fed overnight reverse repo",
@@ -11385,6 +11385,10 @@
     {
      "date": "2026-12-02",
      "value": 962.7
+    },
+    {
+     "date": "2026-12-09",
+     "value": 867.5
     }
    ],
    "name": "US Treasury General Account",
@@ -11396,10 +11400,6 @@
   },
   "sofr": {
    "readings": [
-    {
-     "date": "2025-05-30",
-     "value": 4.35
-    },
     {
      "date": "2025-06-02",
      "value": 4.35
@@ -12919,6 +12919,10 @@
     {
      "date": "2026-12-09",
      "value": 3.91
+    },
+    {
+     "date": "2026-12-10",
+     "value": 4.15
     }
    ],
    "name": "Secured Overnight Financing Rate",
@@ -12930,10 +12934,6 @@
   },
   "nfci": {
    "readings": [
-    {
-     "date": "2025-05-30",
-     "value": -0.466
-    },
     {
      "date": "2025-06-06",
      "value": -0.476
@@ -13260,10 +13260,6 @@
   },
   "dollar": {
    "readings": [
-    {
-     "date": "2025-05-30",
-     "value": 121.7674
-    },
     {
      "date": "2025-06-02",
      "value": 121.1881
@@ -14786,10 +14782,6 @@
   },
   "hy_oas": {
    "readings": [
-    {
-     "date": "2025-05-30",
-     "value": 3.31
-    },
     {
      "date": "2025-05-31",
      "value": 3.32
@@ -16397,6 +16389,10 @@
     {
      "date": "2026-12-09",
      "value": 3.65
+    },
+    {
+     "date": "2026-12-10",
+     "value": 3.76
     }
    ],
    "name": "US high-yield credit spread",
@@ -16408,10 +16404,6 @@
   },
   "ig_oas": {
    "readings": [
-    {
-     "date": "2025-05-30",
-     "value": 0.91
-    },
     {
      "date": "2025-05-31",
      "value": 0.92
@@ -18019,6 +18011,10 @@
     {
      "date": "2026-12-09",
      "value": 0.95
+    },
+    {
+     "date": "2026-12-10",
+     "value": 0.97
     }
    ],
    "name": "US investment-grade credit spread",
@@ -18030,10 +18026,6 @@
   },
   "vix": {
    "readings": [
-    {
-     "date": "2025-05-30",
-     "value": 18.57
-    },
     {
      "date": "2025-06-02",
      "value": 18.36
@@ -19613,6 +19605,10 @@
     {
      "date": "2026-12-09",
      "value": 20.73
+    },
+    {
+     "date": "2026-12-10",
+     "value": 26.23
     }
    ],
    "name": "VIX equity volatility",
@@ -19772,10 +19768,6 @@
   },
   "unemp": {
    "readings": [
-    {
-     "date": "2025-05-01",
-     "value": 4.3
-    },
     {
      "date": "2025-06-01",
      "value": 4.1
@@ -20184,10 +20176,6 @@
   },
   "brent": {
    "readings": [
-    {
-     "date": "2025-05-30",
-     "value": 64.32
-    },
     {
      "date": "2025-06-02",
      "value": 66.55
@@ -21819,6 +21807,11 @@
      "date": "2026-12-03",
      "value": 29.5,
      "source": "FactSet Earnings Insight 4 Dec 2026 (EarningsInsight_120426.pdf), re-read at source 7 Dec ~21:15 UTC; Butters blog 7 Dec: Q4 bottom-up EPS +1.6% Sep 30-Nov 30 (93.52 to 95.05) vs 5-yr avg -1.9%, 3rd straight quarter of increases; CY2026 EPS 361.95->367.20; CY2027 427.70 (+16.5%); IT sector earnings est +3.7% since 30 Sep while its price -14.4%"
+    },
+    {
+     "date": "2026-12-10",
+     "value": 29.4,
+     "source": "FactSet Earnings Insight 11 Dec 2026 (EarningsInsight_121126.pdf, John Butters), read at source 11 Dec ~21:20 UTC: Q4 2026 blended growth 29.4% (29.2 a week earlier, 27.6 at 30 Sep); Q4 bottom-up EPS 93.52->94.89 (+1.5%) since 30 Sep; CY2026 +34.4%, CY2027 +16.3%; CY26 net margin 15.5% record; IT price -20.8% since 30 Sep while IT Q4 earnings est +3.9%"
     }
    ],
    "name": "S&P 500 blended earnings growth, current quarter",
@@ -21846,6 +21839,11 @@
      "date": "2026-12-03",
      "value": 423.2,
      "source": "FactSet Earnings Insight 4 Dec 2026, re-read 7 Dec: 7,405.98/17.5 computed by the desk; forward EPS +4.8% since 30 Sep per FactSet"
+    },
+    {
+     "date": "2026-12-10",
+     "value": 424.5,
+     "source": "FactSet Earnings Insight 11 Dec 2026 (EarningsInsight_121126.pdf, John Butters), read at source 11 Dec ~21:20 UTC: 7,046.57/16.6 computed by the desk; forward EPS +5.1% since 30 Sep per FactSet"
     }
    ],
    "name": "S&P 500 forward 12-month earnings per share",
@@ -21889,6 +21887,11 @@
      "date": "2026-12-03",
      "value": 17.5,
      "source": "FactSet Earnings Insight 4 Dec 2026, re-read at source 7 Dec ~21:15 UTC: forward P/E 17.5 vs 5-yr 19.7, 10-yr 19.1, 19.0 at 30 Sep; since 30 Sep price -3.2%, forward EPS +4.8%; trailing P/E 23.7"
+    },
+    {
+     "date": "2026-12-10",
+     "value": 16.6,
+     "source": "FactSet Earnings Insight 11 Dec 2026 (EarningsInsight_121126.pdf, John Butters), read at source 11 Dec ~21:20 UTC: forward 12m P/E 16.6 vs 5-yr 19.7, 10-yr 19.1, 19.0 at 30 Sep; since 30 Sep price -7.9%, forward EPS +5.1%; trailing P/E 22.6 (10-yr 23.7); bottom-up target 9,045.40 vs close 7,046.57 on 10 Dec"
     }
    ],
    "name": "S&P 500 forward price/earnings",
@@ -21915,6 +21918,11 @@
      "date": "2026-11-20",
      "value": 36.44,
      "source": "multpl.com Shiller PE, 4:00pm EST Fri 20 Nov close 36.44 (-1.41, -3.73%); read at source"
+    },
+    {
+     "date": "2026-12-03",
+     "value": 38.33,
+     "source": "Robert Shiller's own data file ie_data.xls (shillerdata.com, downloaded and read at source 11 Dec ~21:30 UTC): Dec 2026 CAPE 38.33 on the 3 Dec close 7,405.98 (Nov 38.37, Oct 40.27, Aug 41.09 2026 high; Dec 2016 27.87; Dec 1999 peak 44.20; median since 1881 16.6); Excess CAPE Yield 0.96% Dec (0.75 Oct, lowest since Mar 2002; 2.91 Dec 2016; median since 1881 3.29); multpl.com refused (503/tunnel closed) this run"
     }
    ],
    "name": "Shiller cyclically adjusted P/E",
@@ -21998,6 +22006,11 @@
      "value": -2468.0,
      "source": "CFTC Traders in Financial Futures, futures only (financial_lf.htm), positions 1 Dec 2026 released 4 Dec, UST 10Y NOTE leveraged funds long 600,018 / short 3,068,482 (long +56,553, short -41,899 on week); net -2,468,464 computed by the desk; read at source ~21:20 UTC 4 Dec",
      "issue": 183
+    },
+    {
+     "date": "2026-12-08",
+     "value": -2617.0,
+     "source": "CFTC Traders in Financial Futures, futures only (financial_lf.htm), positions 8 Dec 2026 released 11 Dec, UST 10Y NOTE leveraged funds long 589,601 / short 3,206,986 (long -10,417, short +138,504 on week); net -2,617,385 computed by the desk; open interest 6,314,309; read at source ~21:45 UTC 11 Dec"
     }
    ],
    "name": "Speculative net position, 10-year Treasury futures",
@@ -22184,10 +22197,6 @@
   },
   "usdjpy": {
    "readings": [
-    {
-     "date": "2025-05-30",
-     "value": 144.18
-    },
     {
      "date": "2025-06-02",
      "value": 142.76
@@ -23710,10 +23719,6 @@
   },
   "usdcny": {
    "readings": [
-    {
-     "date": "2025-05-30",
-     "value": 7.1991
-    },
     {
      "date": "2025-06-02",
      "value": 7.1975
@@ -25830,6 +25835,11 @@
      "date": "2026-12-09",
      "value": 181.4,
      "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), read at source 10 Dec ~21:15 UTC: NAV US$181.40 at close 9 Dec (-0.07, -0.04%); London price GBP137.86 at close 10 Dec (-1.54, -1.10%); portfolio data 31 Oct"
+    },
+    {
+     "date": "2026-12-10",
+     "value": 177.38,
+     "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), read at source 11 Dec ~21:35 UTC: NAV US$177.38 at close 10 Dec (-4.01, -2.21%); London price GBP137.76 at close 11 Dec (-0.10, -0.07%); portfolio data 31 Oct (P/E 19.6, US 62.83%)"
     }
    ],
    "name": "VWRA, Vanguard FTSE All-World UCITS ETF, NAV",
@@ -25950,6 +25960,11 @@
      "date": "2026-12-10",
      "value": 0.58,
      "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 10 Dec ~21:15 UTC: 1w +0.5801, 1m -1.0658, 3m -1.9037, 6m -2.5750, YTD -3.5513, 1y -2.9324, 12m div yield 6.84; undated, no price"
+    },
+    {
+     "date": "2026-12-11",
+     "value": 0.81,
+     "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 11 Dec ~21:40 UTC: 1w +0.8130, 1m -0.0440, 3m -0.9077, 6m -2.4627, YTD -3.4400, 1y -3.0240, 12m div yield 6.84; undated, no price"
     }
    ],
    "name": "PIMCO GIS Income Fund, SGD-hedged class, 1-week total return",
@@ -26059,6 +26074,11 @@
      "date": "2026-12-10",
      "value": 3694.0,
      "source": "Kitco spot gold, read at source 10 Dec ~21:10 UTC (NY 16:06): bid 3,692.80 / ask 3,694.80, -138.90 (-3.63%), range 3,691.50-3,842.60, after US November CPI"
+    },
+    {
+     "date": "2026-12-11",
+     "value": 3720.7,
+     "source": "Kitco spot gold, read at source 11 Dec ~21:10 UTC (NY 16:08): bid 3,719.70 / ask 3,721.70, +37.50 (+1.02%), range 3,640.90-3,741.10"
     }
    ],
    "name": "Gold, spot",
@@ -26070,10 +26090,6 @@
   },
   "btc": {
    "readings": [
-    {
-     "date": "2025-05-30",
-     "value": 104645.87
-    },
     {
      "date": "2025-05-31",
      "value": 105697.94
@@ -28304,7 +28320,11 @@
     },
     {
      "date": "2026-12-09",
-     "value": 49704.0
+     "value": 46884.03
+    },
+    {
+     "date": "2026-12-10",
+     "value": 47324.78
     }
    ],
    "name": "Bitcoin, Coinbase",
@@ -28425,6 +28445,11 @@
      "date": "2026-12-10",
      "value": 0.78,
      "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 10 Dec ~21:15 UTC: 1w +0.7830, 1m -0.7705, 3m -1.2941, 6m -1.5277, YTD -1.4490, 1y -0.6374, 12m div yield 6.60; undated, no price"
+    },
+    {
+     "date": "2026-12-11",
+     "value": 0.78,
+     "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 11 Dec ~21:40 UTC: 1w +0.7830, 1m +0.1067, 3m -0.4358, 6m -1.4234, YTD -1.4490, 1y -0.8427, 12m div yield 6.60; undated, no price; 1w and YTD unchanged from 10 Dec read, so NAV may not have updated"
     }
    ],
    "name": "PIMCO GIS Income Fund, USD class, 1-week total return",
@@ -28448,18 +28473,18 @@
    ]
   },
   {
-   "issue": 189,
-   "date": "2026-12-11",
+   "issue": 190,
+   "date": "2026-12-12",
    "regime": "A real-rate shock: the Federal Reserve tightening",
    "since": 162,
    "triggers": [
-    "The 10-year real yield closes below 2.60 per cent by 18 December (2.80 on 10 December, US Treasury)",
-    "The US high-yield credit spread closes above 4.00 points by 31 December (3.65 on 9 December, FRED)",
+    "The 10-year real yield closes below 2.60 per cent by 18 December (2.79 on 11 December, US Treasury)",
+    "The US high-yield credit spread closes above 4.00 points by 31 December (3.76 on 10 December, FRED)",
     "The broad trade-weighted dollar index falls below 122 by 31 December (124.59 on 4 December, FRED)"
    ]
   }
  ],
- "fetched": "2026-12-10T21:03:05Z",
+ "fetched": "2026-12-11T21:03:44Z",
  "fetch_errors": {},
  "holds": {
   "fwd_eps": {
@@ -28467,8 +28492,8 @@
    "reason": "FactSet Earnings Insight 13 Nov states the forward P/E (18.3) and +3.3% EPS change since 30 Sep but no dollar forward EPS level in text; 9 Nov reading 415.82 stands"
   },
   "btc_etf_flows": {
-   "issue": 169,
-   "reason": "Weekly total for 16-20 Nov not yet published: SoSoValue Friday data posts Saturday; The Block 20 Nov (SoSoValue) gives only 19 Nov -582.2m and Nov MTD -3.47bn; Farside returned 403"
+   "issue": 190,
+   "reason": "Week to 11 Dec not yet complete in any named report at ~21:50 UTC 11 Dec: farside.co.uk returned 403 to the sandbox; searches found only the week to 4 Dec (-1.80bn); SoSoValue is script-rendered; read Monday"
   },
   "cftc_ust10": {
    "issue": 178,

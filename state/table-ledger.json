@@ -2816,9 +2816,10 @@
       "venue": "Chick-fil-A",
       "key": "Chick-fil-A",
       "runs": [
-        179
+        179,
+        190
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 179 build",
       "note": "opening run — record the peg here"
     },
@@ -2907,9 +2908,10 @@
       "venue": "Sushi Tachi",
       "key": "Sushi Tachi",
       "runs": [
-        182
+        182,
+        190
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 182 build",
       "note": "opening run — record the peg here"
     },
@@ -2947,9 +2949,10 @@
       "venue": "Jean-Pierre",
       "key": "Jean-Pierre",
       "runs": [
-        183
+        183,
+        190
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 183 build",
       "note": "opening run — record the peg here"
     },
@@ -3142,9 +3145,49 @@
       "status": "OPEN",
       "checked": "No. 189 build",
       "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Little NOLA",
+      "key": "Little NOLA",
+      "runs": [
+        190
+      ],
+      "status": "OPEN",
+      "checked": "No. 190 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "ANMOK",
+      "key": "ANMOK",
+      "runs": [
+        190
+      ],
+      "status": "OPEN",
+      "checked": "No. 190 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Mr William’s Hojiak Fire",
+      "key": "Mr William’s Hojiak Fire",
+      "runs": [
+        190
+      ],
+      "status": "OPEN",
+      "checked": "No. 190 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Drip & Melt Dessert Bar",
+      "key": "Drip & Melt Dessert Bar",
+      "runs": [
+        190
+      ],
+      "status": "OPEN",
+      "checked": "No. 190 build",
+      "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 190,
+  "barred_for_issue": 191,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3299,10 +3342,10 @@
     "Hawkers’ Street",
     "Makkee Dessert",
     "Watcha Matcha",
+    "Chick-fil-A",
     "Si Yan Teochew Dining",
-    "Ducoo",
-    "Fung Yi Delights",
-    "TamJai Mixian",
+    "Sushi Tachi",
+    "Jean-Pierre",
     "Lumu Kitchen & Bar",
     "Brew:33",
     "Goodbye, Alibi",
@@ -3315,6 +3358,10 @@
     "Niang Lu Guan Guan",
     "Xing Yue Xuan",
     "Thunder Chicken",
-    "The Food Place by Food Republic"
+    "The Food Place by Food Republic",
+    "Little NOLA",
+    "ANMOK",
+    "Mr William’s Hojiak Fire",
+    "Drip & Melt Dessert Bar"
   ]
 }
