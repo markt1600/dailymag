@@ -5,7 +5,7 @@ Last fetch: 2026-12-12T21:02:57Z.
 
 ## The Call
 
-**A real-rate shock: the Federal Reserve tightening** — held since No. 162, last stated No. 190 (2026-12-12).
+**A real-rate shock: the Federal Reserve tightening** — held since No. 162, last stated No. 191 (2026-12-13).
 
 What would change it:
 - The 10-year real yield closes below 2.60 per cent by 18 December (2.79 on 11 December, US Treasury)
