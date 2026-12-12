@@ -1,7 +1,7 @@
 # MACRO LEDGER
 
 The Macro Desk's memory. Rendered by `tools/macro_ledger.py` from `state/macro-ledger.json` — do not edit by hand.
-Last fetch: 2026-12-11T21:03:44Z.
+Last fetch: 2026-12-12T21:02:57Z.
 
 ## The Call
 
@@ -20,21 +20,21 @@ What would change it:
 
 | Key | Indicator | Latest | As of | 1 week | 4 weeks | 13 weeks | 1 year | Trend | Source |
 |---|---|---|---|---|---|---|---|---|---|
-| vwra | VWRA, Vanguard FTSE All-World UCITS ETF, NAV (US$) | 177.38 | 2026-12-10 | -7.32 | — | — | — | down 1 week running; 37% of its 1-year range | Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), read at source 11 Dec ~21:35 UTC: NAV US$177.38 at close 10 Dec (-4.01, -2.21%); London price GBP137.76 at close 11 Dec (-0.10, -0.07%); portfolio data 31 Oct (P/E 19.6, US 62.83%) |
-| pimco_income_1w | PIMCO GIS Income Fund, SGD-hedged class, 1-week total return (%) | 0.81 | 2026-12-11 | +1.62 | — | — | — | up 1 week running; at its 1-year high | POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 11 Dec ~21:40 UTC: 1w +0.8130, 1m -0.0440, 3m -0.9077, 6m -2.4627, YTD -3.4400, 1y -3.0240, 12m div yield 6.84; undated, no price |
-| gold | Gold, spot (US$/oz) | 3,721 | 2026-12-11 | -74.40 | — | — | — | down 1 week running; 58% of its 1-year range | Kitco spot gold, read at source 11 Dec ~21:10 UTC (NY 16:08): bid 3,719.70 / ask 3,721.70, +37.50 (+1.02%), range 3,640.90-3,741.10 |
-| btc | Bitcoin, Coinbase (US$) | 47,325 | 2026-12-10 | -5,625 | -23,497 | -29,340 | -43,870 | down 8 weeks running; 8% of its 1-year range | FRED CBBTCUSD |
-| pimco_income_usd_1w | PIMCO GIS Income Fund, USD class, 1-week total return (%) | 0.78 | 2026-12-11 | +1.45 | — | — | — | up 1 week running; at its 1-year high | POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 11 Dec ~21:40 UTC: 1w +0.7830, 1m +0.1067, 3m -0.4358, 6m -1.4234, YTD -1.4490, 1y -0.8427, 12m div yield 6.60; undated, no price; 1w and YTD unchanged from 10 Dec read, so NAV may not have updated |
+| vwra | VWRA, Vanguard FTSE All-World UCITS ETF, NAV (US$) | 176.57 | 2026-12-11 | -5.80 | — | — | — | down 1 week running; 31% of its 1-year range | Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), read at source 12 Dec: NAV US$176.57 at close 11 Dec (-0.81, -0.46%); share class assets US$64.48bn, fund US$90.75bn; portfolio data 31 Oct (Japan 5.94, Taiwan 3.31, UK 3.25, 3,574 stocks) |
+| pimco_income_1w | PIMCO GIS Income Fund, SGD-hedged class, 1-week total return (%) | 0.81 | 2026-12-11 | +1.62 | — | — | — | up 1 week running; at its 1-year high | POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), re-read at source 12 Dec: 1w +0.8130, 1m -0.0440, 3m -0.9077, 6m -2.4627, YTD -3.4400, 1y -3.0240, 12m div yield 6.84; last dividend ex 25 Nov 0.046157; unchanged from 11 Dec read; undated, no price |
+| gold | Gold, spot (US$/oz) | 3,731 | 2026-12-11 | -64.30 | — | — | — | down 1 week running; 61% of its 1-year range | Kitco spot gold, read at source 12 Dec (page stamp 4:07pm EST, Friday close): bid 3,729.80 / ask 3,731.80, +47.60 (+1.29%), range 3,640.90-3,741.10 |
+| btc | Bitcoin, Coinbase (US$) | 47,243 | 2026-12-11 | +4,219 | -20,935 | -30,034 | -44,542 | up 1 week running; 8% of its 1-year range | FRED CBBTCUSD |
+| pimco_income_usd_1w | PIMCO GIS Income Fund, USD class, 1-week total return (%) | 0.78 | 2026-12-11 | +1.45 | — | — | — | up 1 week running; at its 1-year high | POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), re-read at source 12 Dec: 1w +0.7830, 1m +0.1067, 3m -0.4358, 6m -1.4234, YTD -1.4490, 1y -0.8427, 12m div yield 6.60; last dividend ex 25 Nov 0.0496; unchanged from 11 Dec read; undated, no price |
 
 ## Rates
 
 | Key | Indicator | Latest | As of | 1 week | 4 weeks | 13 weeks | 1 year | Trend | Source |
 |---|---|---|---|---|---|---|---|---|---|
-| us2y | US 2-year Treasury yield (%) | 4.78 | 2026-12-09 | -0.08 | +0.05 | +0.35 | +1.17 | down 1 week running; 91% of its 1-year range | FRED DGS2 |
-| us10y | US 10-year Treasury yield (%) | 4.92 | 2026-12-09 | -0.15 | -0.06 | +0.09 | +0.74 | down 1 week running; 71% of its 1-year range | FRED DGS10 |
-| real10y | US 10-year real yield (TIPS) (%) | 2.81 | 2026-12-09 | -0.10 | +0.03 | +0.35 | +0.89 | down 1 week running; 89% of its 1-year range | FRED DFII10 |
-| breakeven10 | US 10-year breakeven inflation (%) | 2.13 | 2026-12-10 | 0.00 | -0.11 | -0.27 | -0.12 | 5% of its 1-year range | FRED T10YIE |
-| curve2s10s | US 10-year minus 2-year (pp) | 0.15 | 2026-12-10 | -0.07 | -0.09 | -0.24 | -0.44 | down 3 weeks running; at its 1-year low | FRED T10Y2Y |
+| us2y | US 2-year Treasury yield (%) | 4.78 | 2026-12-10 | -0.08 | -0.08 | +0.22 | +1.24 | down 1 week running; 91% of its 1-year range | FRED DGS2 |
+| us10y | US 10-year Treasury yield (%) | 4.93 | 2026-12-10 | -0.15 | -0.17 | -0.02 | +0.80 | down 1 week running; 72% of its 1-year range | FRED DGS10 |
+| real10y | US 10-year real yield (TIPS) (%) | 2.80 | 2026-12-10 | -0.15 | -0.06 | +0.25 | +0.92 | down 1 week running; 88% of its 1-year range | FRED DFII10 |
+| breakeven10 | US 10-year breakeven inflation (%) | 2.09 | 2026-12-11 | -0.02 | -0.15 | -0.27 | -0.16 | down 2 weeks running; at its 1-year low | FRED T10YIE |
+| curve2s10s | US 10-year minus 2-year (pp) | 0.14 | 2026-12-11 | -0.08 | -0.13 | -0.19 | -0.48 | down 3 weeks running; at its 1-year low | FRED T10Y2Y |
 | termprem10 | US 10-year term premium (Kim-Wright) (pp) | 0.90 | 2026-12-04 | +0.03 | +0.03 | +0.02 | +0.39 | up 1 week running; 70% of its 1-year range | FRED THREEFYTP10 |
 
 ## Liquidity
@@ -90,8 +90,8 @@ What would change it:
 | cftc_ust10 | Speculative net position, 10-year Treasury futures (thousand contracts) | -2,617 | 2026-12-08 | -149.00 | -315.70 | — | — | down 1 week running | CFTC Traders in Financial Futures, futures only (financial_lf.htm), positions 8 Dec 2026 released 11 Dec, UST 10Y NOTE leveraged funds long 589,601 / short 3,206,986 (long -10,417, short +138,504 on week); net -2,617,385 computed by the desk; open interest 6,314,309; read at source ~21:45 UTC 11 Dec |
 | equity_flows | US equity fund and ETF flows, latest week (US$bn) | 9.60 | 2026-12-02 | +18.24 | -7.83 | — | — | up 1 week running; 91% of its 1-year range | ICI combined estimated flows (ici.org/research/stats/combined_flows), released 9 Dec, week ended 2 Dec, read at source 9 Dec ~21:10 UTC: equity +9,604m (domestic +7,001m, world +2,604m), hybrid -3,465m, total -4,015m; prior week revised equity -8,498m |
 | bond_flows | US bond fund and ETF flows, latest week (US$bn) | -10.23 | 2026-12-02 | -6.01 | -12.59 | — | — | down 1 week running; at its 1-year low | ICI combined flows, released 9 Dec, week ended 2 Dec, read at source 9 Dec ~21:10 UTC: bond -10,230m (taxable -7,233m, muni -2,996m); prior week revised -4,223m |
-| cb_gold | Central-bank net gold purchases, latest month (tonnes) | 40.00 | 2026-10-31 | — | -21.00 | — | — | — | World Gold Council Gold Focus, 'Central bank gold buying marches on in October' (Marissa Salim, 3 Dec 2026), read at source 3 Dec ~21:20 UTC: net 40t in October (Sept 61t); China/PBoC +26t (YTD 129t), Poland +17t (YTD 140t, top), Uzbekistan +7t (YTD 63t); sellers Russia -9t (YTD -72t), Kazakhstan -6t, Turkey -2t (YTD -83t); YTD aggregate not stated (228t to Sept + 40t = 268t computed by the desk) |
-| btc_etf_flows | US spot bitcoin ETF net flows, latest week (US$bn) | -1.80 | 2026-12-04 | -0.16 | -0.52 | — | — | down 1 week running | Farside Investors data as reported by crypto.news (Lawrence Mondal, 5 Dec 09:16 UTC), read at source 5 Dec ~21:20 UTC: Mon 30 Nov -423.5m, Tue -314.4m, Wed +190.2m, Thu -715.6m, Fri -535.7m = -1.80bn; IBIT -1.54bn (Fri -528.4m); cumulative net inflows 49.47bn; TokenPost (5 Dec) and CEO Economy (5 Dec) confirm -1.80bn; farside.co.uk not fetched from the sandbox |
+| cb_gold | Central-bank net gold purchases, latest month (tonnes) | 40.00 | 2026-10-31 | — | -21.00 | +17.00 | — | 77% of its 1-year range | World Gold Council Gold Focus, 'Central bank gold buying marches on in October' (Marissa Salim, 3 Dec 2026), read at source 3 Dec ~21:20 UTC: net 40t in October (Sept 61t); China/PBoC +26t (YTD 129t), Poland +17t (YTD 140t, top), Uzbekistan +7t (YTD 63t); sellers Russia -9t (YTD -72t), Kazakhstan -6t, Turkey -2t (YTD -83t); YTD aggregate not stated (228t to Sept + 40t = 268t computed by the desk) |
+| btc_etf_flows | US spot bitcoin ETF net flows, latest week (US$bn) | 0.57 | 2026-12-11 | +2.37 | +1.64 | — | — | up 1 week running | Farside Investors data as reported by Analytics Insight (Yusuf Islam, 12 Dec 2026), read at source 12 Dec: week ended 11 Dec +571.3m (Mon +214m, Tue +418.2m, Wed +177.1m, Thu+Fri -238m combined); FBTC +606.1m, IBIT +42.2m, GBTC -46.5m, MSBT -47.9m; December first nine sessions -804.2m; daily Mon-Wed confirmed by The Block (SoSoValue, 9 Dec) and Crypto Briefing (10 Dec); farside.co.uk not fetched from the sandbox |
 
 ## Asia
 

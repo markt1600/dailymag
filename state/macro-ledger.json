@@ -1525,6 +1525,10 @@
     {
      "date": "2026-12-09",
      "value": 4.78
+    },
+    {
+     "date": "2026-12-10",
+     "value": 4.78
     }
    ],
    "name": "US 2-year Treasury yield",
@@ -3059,6 +3063,10 @@
     {
      "date": "2026-12-09",
      "value": 4.92
+    },
+    {
+     "date": "2026-12-10",
+     "value": 4.93
     }
    ],
    "name": "US 10-year Treasury yield",
@@ -4593,6 +4601,10 @@
     {
      "date": "2026-12-09",
      "value": 2.81
+    },
+    {
+     "date": "2026-12-10",
+     "value": 2.8
     }
    ],
    "name": "US 10-year real yield (TIPS)",
@@ -6131,6 +6143,10 @@
     {
      "date": "2026-12-10",
      "value": 2.13
+    },
+    {
+     "date": "2026-12-11",
+     "value": 2.09
     }
    ],
    "name": "US 10-year breakeven inflation",
@@ -7669,6 +7685,10 @@
     {
      "date": "2026-12-10",
      "value": 0.15
+    },
+    {
+     "date": "2026-12-11",
+     "value": 0.14
     }
    ],
    "name": "US 10-year minus 2-year",
@@ -14783,10 +14803,6 @@
   "hy_oas": {
    "readings": [
     {
-     "date": "2025-05-31",
-     "value": 3.32
-    },
-    {
      "date": "2025-06-02",
      "value": 3.27
     },
@@ -16404,10 +16420,6 @@
   },
   "ig_oas": {
    "readings": [
-    {
-     "date": "2025-05-31",
-     "value": 0.92
-    },
     {
      "date": "2025-06-02",
      "value": 0.91
@@ -19847,10 +19859,6 @@
   "claims": {
    "readings": [
     {
-     "date": "2025-05-31",
-     "value": 244.0
-    },
-    {
      "date": "2025-06-07",
      "value": 246.0
     },
@@ -22135,6 +22143,46 @@
   "cb_gold": {
    "readings": [
     {
+     "date": "2026-01-31",
+     "value": 5.0,
+     "source": "World Gold Council Gold Focus central-bank statistics index (gold.org/goldhub/gold-focus?category=713), monthly headline net purchase, read at source 12 Dec 2026"
+    },
+    {
+     "date": "2026-02-28",
+     "value": 27.0,
+     "source": "World Gold Council Gold Focus central-bank statistics index (gold.org/goldhub/gold-focus?category=713), monthly headline net purchase, read at source 12 Dec 2026"
+    },
+    {
+     "date": "2026-03-31",
+     "value": -30.0,
+     "source": "World Gold Council Gold Focus central-bank statistics index (gold.org/goldhub/gold-focus?category=713), monthly headline net purchase, read at source 12 Dec 2026"
+    },
+    {
+     "date": "2026-04-30",
+     "value": 17.0,
+     "source": "World Gold Council Gold Focus central-bank statistics index (gold.org/goldhub/gold-focus?category=713), monthly headline net purchase, read at source 12 Dec 2026"
+    },
+    {
+     "date": "2026-05-31",
+     "value": 41.0,
+     "source": "World Gold Council Gold Focus central-bank statistics index (gold.org/goldhub/gold-focus?category=713), monthly headline net purchase, read at source 12 Dec 2026"
+    },
+    {
+     "date": "2026-06-30",
+     "value": 51.0,
+     "source": "World Gold Council Gold Focus central-bank statistics index (gold.org/goldhub/gold-focus?category=713), monthly headline net purchase, read at source 12 Dec 2026"
+    },
+    {
+     "date": "2026-07-31",
+     "value": 23.0,
+     "source": "World Gold Council Gold Focus central-bank statistics index (gold.org/goldhub/gold-focus?category=713), monthly headline net purchase, read at source 12 Dec 2026"
+    },
+    {
+     "date": "2026-08-31",
+     "value": 39.0,
+     "source": "World Gold Council Gold Focus central-bank statistics index (gold.org/goldhub/gold-focus?category=713), monthly headline net purchase, read at source 12 Dec 2026"
+    },
+    {
      "date": "2026-09-30",
      "value": 61.0,
      "source": "World Gold Council Central Bank Gold Statistics September 2026 (Marissa Salim, 4 Nov) remains latest: re-read Gold Focus listing 28 Nov, no October edition; data hub 'as of 30 September'; 61t, highest month of 2026, YTD 228t (-7%)"
@@ -22186,6 +22234,11 @@
      "date": "2026-12-04",
      "value": -1.8,
      "source": "Farside Investors data as reported by crypto.news (Lawrence Mondal, 5 Dec 09:16 UTC), read at source 5 Dec ~21:20 UTC: Mon 30 Nov -423.5m, Tue -314.4m, Wed +190.2m, Thu -715.6m, Fri -535.7m = -1.80bn; IBIT -1.54bn (Fri -528.4m); cumulative net inflows 49.47bn; TokenPost (5 Dec) and CEO Economy (5 Dec) confirm -1.80bn; farside.co.uk not fetched from the sandbox"
+    },
+    {
+     "date": "2026-12-11",
+     "value": 0.5713,
+     "source": "Farside Investors data as reported by Analytics Insight (Yusuf Islam, 12 Dec 2026), read at source 12 Dec: week ended 11 Dec +571.3m (Mon +214m, Tue +418.2m, Wed +177.1m, Thu+Fri -238m combined); FBTC +606.1m, IBIT +42.2m, GBTC -46.5m, MSBT -47.9m; December first nine sessions -804.2m; daily Mon-Wed confirmed by The Block (SoSoValue, 9 Dec) and Crypto Briefing (10 Dec); farside.co.uk not fetched from the sandbox"
     }
    ],
    "name": "US spot bitcoin ETF net flows, latest week",
@@ -25840,6 +25893,11 @@
      "date": "2026-12-10",
      "value": 177.38,
      "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), read at source 11 Dec ~21:35 UTC: NAV US$177.38 at close 10 Dec (-4.01, -2.21%); London price GBP137.76 at close 11 Dec (-0.10, -0.07%); portfolio data 31 Oct (P/E 19.6, US 62.83%)"
+    },
+    {
+     "date": "2026-12-11",
+     "value": 176.57,
+     "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), read at source 12 Dec: NAV US$176.57 at close 11 Dec (-0.81, -0.46%); share class assets US$64.48bn, fund US$90.75bn; portfolio data 31 Oct (Japan 5.94, Taiwan 3.31, UK 3.25, 3,574 stocks)"
     }
    ],
    "name": "VWRA, Vanguard FTSE All-World UCITS ETF, NAV",
@@ -25963,8 +26021,8 @@
     },
     {
      "date": "2026-12-11",
-     "value": 0.81,
-     "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 11 Dec ~21:40 UTC: 1w +0.8130, 1m -0.0440, 3m -0.9077, 6m -2.4627, YTD -3.4400, 1y -3.0240, 12m div yield 6.84; undated, no price"
+     "value": 0.813,
+     "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), re-read at source 12 Dec: 1w +0.8130, 1m -0.0440, 3m -0.9077, 6m -2.4627, YTD -3.4400, 1y -3.0240, 12m div yield 6.84; last dividend ex 25 Nov 0.046157; unchanged from 11 Dec read; undated, no price"
     }
    ],
    "name": "PIMCO GIS Income Fund, SGD-hedged class, 1-week total return",
@@ -26077,8 +26135,8 @@
     },
     {
      "date": "2026-12-11",
-     "value": 3720.7,
-     "source": "Kitco spot gold, read at source 11 Dec ~21:10 UTC (NY 16:08): bid 3,719.70 / ask 3,721.70, +37.50 (+1.02%), range 3,640.90-3,741.10"
+     "value": 3730.8,
+     "source": "Kitco spot gold, read at source 12 Dec (page stamp 4:07pm EST, Friday close): bid 3,729.80 / ask 3,731.80, +47.60 (+1.29%), range 3,640.90-3,741.10"
     }
    ],
    "name": "Gold, spot",
@@ -26090,10 +26148,6 @@
   },
   "btc": {
    "readings": [
-    {
-     "date": "2025-05-31",
-     "value": 105697.94
-    },
     {
      "date": "2025-06-01",
      "value": 105904.94
@@ -28324,7 +28378,11 @@
     },
     {
      "date": "2026-12-10",
-     "value": 47324.78
+     "value": 46934.52
+    },
+    {
+     "date": "2026-12-11",
+     "value": 47242.56
     }
    ],
    "name": "Bitcoin, Coinbase",
@@ -28448,8 +28506,8 @@
     },
     {
      "date": "2026-12-11",
-     "value": 0.78,
-     "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 11 Dec ~21:40 UTC: 1w +0.7830, 1m +0.1067, 3m -0.4358, 6m -1.4234, YTD -1.4490, 1y -0.8427, 12m div yield 6.60; undated, no price; 1w and YTD unchanged from 10 Dec read, so NAV may not have updated"
+     "value": 0.783,
+     "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), re-read at source 12 Dec: 1w +0.7830, 1m +0.1067, 3m -0.4358, 6m -1.4234, YTD -1.4490, 1y -0.8427, 12m div yield 6.60; last dividend ex 25 Nov 0.0496; unchanged from 11 Dec read; undated, no price"
     }
    ],
    "name": "PIMCO GIS Income Fund, USD class, 1-week total return",
@@ -28484,7 +28542,7 @@
    ]
   }
  ],
- "fetched": "2026-12-11T21:03:44Z",
+ "fetched": "2026-12-12T21:02:57Z",
  "fetch_errors": {},
  "holds": {
   "fwd_eps": {
