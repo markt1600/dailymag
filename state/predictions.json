@@ -9896,28 +9896,32 @@
    "desk": "The Macro Desk",
    "claim": "VWRA lean: lower into the Fed and CPI; wrong if NAV above US$186 on 11 Dec (182.37 on 4 Dec)",
    "check_by": "2026-12-13",
-   "outcome": null
+   "outcome": "right",
+   "result": "Graded No. 191 p14: VWRA 176.57 vs 186; 10y 4.88 vs 5.15; gold 3,730.80 vs 3,700; BTC 46,934 vs 50,000"
   },
   {
    "issue": 184,
    "desk": "The Macro Desk",
    "claim": "PIMCO Income lean (SGD-hedged and USD): flat to higher; wrong if the US 10-year closes above 5.15% on 11 Dec (5.02 on 4 Dec)",
    "check_by": "2026-12-13",
-   "outcome": null
+   "outcome": "right",
+   "result": "Graded No. 191 p14: VWRA 176.57 vs 186; 10y 4.88 vs 5.15; gold 3,730.80 vs 3,700; BTC 46,934 vs 50,000"
   },
   {
    "issue": 184,
    "desk": "The Macro Desk",
    "claim": "Gold lean: holds up; wrong if spot below US$3,700 on 11 Dec (3,795.10 on 4 Dec)",
    "check_by": "2026-12-13",
-   "outcome": null
+   "outcome": "right",
+   "result": "Graded No. 191 p14: VWRA 176.57 vs 186; 10y 4.88 vs 5.15; gold 3,730.80 vs 3,700; BTC 46,934 vs 50,000"
   },
   {
    "issue": 184,
    "desk": "The Macro Desk",
    "claim": "Bitcoin lean: no quick recovery; wrong if above US$50,000 on 11 Dec (43,337 Coinbase 21:11 UTC 5 Dec)",
    "check_by": "2026-12-13",
-   "outcome": null
+   "outcome": "right",
+   "result": "Graded No. 191 p14: VWRA 176.57 vs 186; 10y 4.88 vs 5.15; gold 3,730.80 vs 3,700; BTC 46,934 vs 50,000"
   },
   {
    "issue": 184,
@@ -11089,6 +11093,160 @@
    "desk": "The World",
    "claim": "The 3,404-prisoner Russia–Ukraine exchange takes place by 20 Dec 2026",
    "check_by": "2026-12-20",
+   "outcome": null
+  },
+  {
+   "issue": 191,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 191): VWRA steady; wrong on a NAV outside US$172-181 on 18 December (US$176.57 on 11 Dec, Vanguard)",
+   "check_by": "2026-12-19",
+   "outcome": null
+  },
+  {
+   "issue": 191,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 191): PIMCO Income (SGD-hedged and USD classes) higher; wrong if the US 10-year closes above 5.00% on 18 December (4.88 on 11 Dec, Treasury)",
+   "check_by": "2026-12-19",
+   "outcome": null
+  },
+  {
+   "issue": 191,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 191): gold firmer as real yields ease; wrong on a Kitco close below $3,640 by 18 December ($3,730.80 on 11 Dec)",
+   "check_by": "2026-12-19",
+   "outcome": null
+  },
+  {
+   "issue": 191,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 191): bitcoin range-bound; wrong on a close outside $43,000-52,000 by 18 December",
+   "check_by": "2026-12-19",
+   "outcome": null
+  },
+  {
+   "issue": 191,
+   "desk": "The Macro Desk",
+   "claim": "ECB raises its deposit rate to 2.75% on 17 December",
+   "check_by": "2026-12-17",
+   "outcome": null
+  },
+  {
+   "issue": 191,
+   "desk": "The Macro Desk",
+   "claim": "Bank of England raises Bank Rate to 4.25% on 17 December",
+   "check_by": "2026-12-17",
+   "outcome": null
+  },
+  {
+   "issue": 191,
+   "desk": "The Kit",
+   "claim": "Nikon Z70 begins shipping to US/UK buyers on or about 17 Dec; Japan deliveries slip past 25 Dec for some pre-orders",
+   "check_by": "2026-12-28",
+   "outcome": null
+  },
+  {
+   "issue": 191,
+   "desk": "The Home Lab",
+   "claim": "llama.cpp PR 29672 (PTQ1_0) is merged by year-end",
+   "check_by": "2026-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 191,
+   "desk": "Technology",
+   "claim": "Huawei's 2026 annual report shows revenue above 1 trillion yuan",
+   "check_by": "2027-04-15",
+   "outcome": null
+  },
+  {
+   "issue": 191,
+   "desk": "The Long Read",
+   "claim": "Indonesia will not have amended its tax law to exempt sanitary pads from VAT by 30 June 2027; any relief by then comes as a finance-minister (government-borne VAT) regulation or free distribution",
+   "check_by": "2027-06-30",
+   "outcome": null
+  },
+  {
+   "issue": 191,
+   "desk": "The Diary",
+   "claim": "Kingdom Hearts 25th exhibition (Mori Arts Center) shows at least one weekend date sold out on e+ before opening",
+   "check_by": "2027-02-05",
+   "outcome": null
+  },
+  {
+   "issue": 191,
+   "desk": "The Diary",
+   "claim": "YOASOBI's The Kallang page still lists CAT 8 (Restricted View) at S$288",
+   "check_by": "2027-01-15",
+   "outcome": null
+  },
+  {
+   "issue": 191,
+   "desk": "The World",
+   "claim": "Serbia's investigation into the 12 Dec Prva Iskra blast publicly names a cause of accident or negligence, not sabotage, by 31 Mar 2027",
+   "check_by": "2027-03-31",
+   "outcome": null
+  },
+  {
+   "issue": 191,
+   "desk": "The World",
+   "claim": "Malaysia completes fewer than the 6,803 Myanmar returns Anwar announced for December by 31 Dec 2026",
+   "check_by": "2027-01-10",
+   "outcome": null
+  },
+  {
+   "issue": 191,
+   "desk": "Singapore",
+   "claim": "JPJ reports Singapore vehicles actually barred from leaving Malaysia under the 4 Jan rule by 28 Feb 2027",
+   "check_by": "2027-02-28",
+   "outcome": null
+  },
+  {
+   "issue": 191,
+   "desk": "The Family Desk",
+   "claim": "The 2026 NSDUH (released ~mid-2027) shows US adolescent past-year MDE at or below 16%, i.e. no rebound to 2021's ~20%",
+   "check_by": "2027-09-30",
+   "outcome": null
+  },
+  {
+   "issue": 191,
+   "desk": "The Rabbit Hole",
+   "claim": "The APS's next published membership count (as of 31 Mar 2027) is below 20,906",
+   "check_by": "2027-06-30",
+   "outcome": null
+  },
+  {
+   "issue": 191,
+   "desk": "The Rabbit Hole",
+   "claim": "SingPost launches its promised digital resource hub of Singapore national stamps by 31 Jan 2027",
+   "check_by": "2027-01-31",
+   "outcome": null
+  },
+  {
+   "issue": 191,
+   "desk": "Screen & Sound",
+   "claim": "Avengers: Doomsday 3-day US/Canada opening exceeds US$300m",
+   "check_by": "2026-12-21",
+   "outcome": null
+  },
+  {
+   "issue": 191,
+   "desk": "Screen & Sound",
+   "claim": "Avengers: Doomsday beats Spider-Man: Brand New Day's US$360m opening record",
+   "check_by": "2026-12-21",
+   "outcome": null
+  },
+  {
+   "issue": 191,
+   "desk": "The Travel Desk",
+   "claim": "Miyajima's oyster festival is held in February 2027",
+   "check_by": "2027-02-28",
+   "outcome": null
+  },
+  {
+   "issue": 191,
+   "desk": "The Travel Desk",
+   "claim": "Hiroshima Peace Memorial Museum sets a fourth straight annual attendance record in FY2026 (to Mar 2027)",
+   "check_by": "2027-04-30",
    "outcome": null
   }
  ]

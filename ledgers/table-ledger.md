@@ -188,7 +188,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Osteria Da Su | Osteria Da Su | 133, 140 | SPENT | No. 133 build | opening run — record the peg here |
 | Tokyo Onigiri | Tokyo Onigiri | 133, 140 | SPENT | No. 133 build | opening run — record the peg here |
 | Creamie Sippies | Creamie Sippies | 133, 154 | SPENT | No. 133 build | opening run — record the peg here |
-| Tandem Co | Tandem Co | 134 | OPEN | No. 134 build | opening run — record the peg here |
+| Tandem Co | Tandem Co | 134, 191 | SPENT | No. 134 build | opening run — record the peg here |
 | Yogeek | Yogeek | 134, 147 | SPENT | No. 134 build | opening run — record the peg here |
 | Shi Tang by Mahota Kitchen | Shi Tang by Mahota Kitchen | 134 | OPEN | No. 134 build | opening run — record the peg here |
 | Rogs Race | Rogs Race | 134 | OPEN | No. 134 build | opening run — record the peg here |
@@ -264,7 +264,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Peach Blossoms | Peach Blossoms | 162 | OPEN | No. 162 build | opening run — record the peg here |
 | Yaya Lorong | Yaya Lorong | 162 | OPEN | No. 162 build | opening run — record the peg here |
 | Chi Spacca Singapore | Chi Spacca Singapore | 163 | OPEN | No. 163 build | opening run — record the peg here |
-| Hippopotato | Hippopotato | 163 | OPEN | No. 163 build | opening run — record the peg here |
+| Hippopotato | Hippopotato | 163, 191 | SPENT | No. 163 build | opening run — record the peg here |
 | Reference Room Cafe | Reference Room Cafe | 164 | OPEN | No. 164 build | opening run — record the peg here |
 | Kemuri Coffee Co. | Kemuri Coffee Co. | 164 | OPEN | No. 164 build | opening run — record the peg here |
 | Sohaus | Sohaus | 164 | OPEN | No. 164 build | opening run — record the peg here |
@@ -341,3 +341,5 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | ANMOK | ANMOK | 190 | OPEN | No. 190 build | opening run — record the peg here |
 | Mr William’s Hojiak Fire | Mr William’s Hojiak Fire | 190 | OPEN | No. 190 build | opening run — record the peg here |
 | Drip & Melt Dessert Bar | Drip & Melt Dessert Bar | 190 | OPEN | No. 190 build | opening run — record the peg here |
+| Busan Pork Soup | Busan Pork Soup | 191 | OPEN | No. 191 build | opening run — record the peg here |
+| Unlucky Day | Unlucky Day | 191 | OPEN | No. 191 build | opening run — record the peg here |

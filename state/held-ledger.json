@@ -2538,8 +2538,8 @@
       "item": "Bruno Mars National Stadium 13/14/17/18 Apr 2027 and Kenshi Yonezu SIS 29–30 Jan face values (Ticketmaster only, 403)",
       "due": "",
       "status": "OPEN",
-      "checked": "188",
-      "outcome": "Kallang Bruno Mars page still 'To be announced'; Kenshi no prices"
+      "checked": "191",
+      "outcome": "The Kallang: Bruno Mars from $148 only"
     },
     {
       "id": "H232",
@@ -2549,8 +2549,8 @@
       "item": "Sapporo Snow Festival 2027 (4–11 Feb) site hours and Tsudome/Susukino dates (snowfes.com 'to be updated')",
       "due": "2027-01-15",
       "status": "OPEN",
-      "checked": "188",
-      "outcome": "snowfes.com: 4-11 Feb 2027 all three sites incl. Tsudome; hours still 'to be updated'"
+      "checked": "191",
+      "outcome": "Odori to 22:00 under 2027; Tsudome still 2026"
     },
     {
       "id": "H233",
@@ -2714,8 +2714,8 @@
       "item": "Noble Audio Paladin ship date, maker's own page/price (nobleaudio.com 404) and first independent impressions or measurements",
       "due": "",
       "status": "OPEN",
-      "checked": "189",
-      "outcome": "re-checked No. 189; still open"
+      "checked": "191",
+      "outcome": "Paladin US$3,500 sold out direct; no ship date"
     },
     {
       "id": "H248",
@@ -2912,8 +2912,8 @@
       "item": "llama.cpp PR 29672 (PTQ1_0 for Ternary Bonsai) merged or renamed",
       "due": "2026-12-31",
       "status": "OPEN",
-      "checked": "189",
-      "outcome": "re-checked No. 189; still open"
+      "checked": "191",
+      "outcome": "PR 29672 three approvals, still open 12 Dec"
     },
     {
       "id": "H266",
@@ -3331,7 +3331,7 @@
       "due": "2026-12-09",
       "status": "OPEN",
       "checked": "191",
-      "outcome": "Nvidia primary sources read 12 Dec (developer.nvidia.com Nemotron page) do not mention Nemotron 4. Wccftech 1 Dec (read): announced at GTC DC, Nemotron 4 Super 'early 2027', no date; The New Stack 3 Dec (403) reports Nvidia confirmed open weights, licence TBA. No weights on HF yet."
+      "outcome": "Not on Nvidia Hugging Face 12 Dec"
     },
     {
       "id": "H304",
@@ -3781,8 +3781,8 @@
       "item": "Duan et al. JAMA Pediatrics short-video study: viewing-time cut-off for \"high\" (commentators give 120 or 180 min/day) and the 10,048 analysed vs ~18,000 enrolled reported by 24matins — full text (JAMA 403)",
       "due": "",
       "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "checked": "191",
+      "outcome": "Valero Aguayo via SMC: >180 min/day; full text unread"
     },
     {
       "id": "H345",
@@ -4100,8 +4100,8 @@
       "item": "Delta SEA-SIN: exact launch date, flight times and sale date (Delta release 2 Dec says Q4 2027, subject to government approval; Mainly Miles expects sales in January)",
       "due": "2027-01-31",
       "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "checked": "191",
+      "outcome": "Delta still Q4 2027 only"
     },
     {
       "id": "H374",
@@ -4110,9 +4110,9 @@
       "kind": "fact",
       "item": "SIA A350-900ULR New York-only from 1 May 2027 and SFO/LAX swaps — single-sourced (Mainly Miles 2 Dec); confirm via AeroRoutes or SIA",
       "due": "",
-      "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "191",
+      "outcome": "No. 191: SIA A350-900ULR New York-only from 1 May 2027 confirmed by Aviation A2Z (3 Dec) and Mainly Miles; printed p20"
     },
     {
       "id": "H375",
@@ -6236,6 +6236,270 @@
       "status": "OPEN",
       "checked": "191",
       "outcome": ""
+    },
+    {
+      "id": "H568",
+      "since": "191",
+      "desk": "The Macro Desk",
+      "kind": "fact",
+      "item": "3-month SORA level for the PIMCO hedge clause (MAS eservices down; third-party conflict)",
+      "due": "2026-12-15",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H569",
+      "since": "191",
+      "desk": "The Macro Desk",
+      "kind": "date",
+      "item": "WGC November central-bank gold figure (tests the Poland 700t story)",
+      "due": "2027-01-08",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H570",
+      "since": "191",
+      "desk": "The Home Lab",
+      "kind": "fact",
+      "item": "ACE Music V1 Flash first independent benchmark",
+      "due": "2026-12-31",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H571",
+      "since": "191",
+      "desk": "The Kit",
+      "kind": "fact",
+      "item": "Nikon Z70 Singapore S$ price (nikon.com.sg 403)",
+      "due": "2026-12-20",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H572",
+      "since": "191",
+      "desk": "The Long Read",
+      "kind": "fact",
+      "item": "Constitutional Court Ruling 406/PUU-XXIV/2026 full text at mkri.id not read; reasoning printed as reported",
+      "due": "2026-12-20",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H573",
+      "since": "191",
+      "desk": "The Long Read",
+      "kind": "ask",
+      "item": "any 2027 government-borne VAT regulation on sanitary pads, or Prolegnas revision adding the tax law",
+      "due": "",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H574",
+      "since": "191",
+      "desk": "The Diary",
+      "kind": "date",
+      "item": "Grand Sumo March 2027 Osaka seat prices (sale opens 6 Feb)",
+      "due": "2027-02-06",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H575",
+      "since": "191",
+      "desk": "The Diary",
+      "kind": "fact",
+      "item": "Moulin Rouge! MBS price not readable (Base Asia, MBS 503)",
+      "due": "",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H576",
+      "since": "191",
+      "desk": "The World",
+      "kind": "date",
+      "item": "Russia-Ukraine 3,404-prisoner swap date (Kremlin confirmed call only)",
+      "due": "2026-12-20",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H577",
+      "since": "191",
+      "desk": "The World",
+      "kind": "fact",
+      "item": "Baric Prva Iskra final death toll and first-blast time (3.14-3.40am reports)",
+      "due": "2026-12-15",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H578",
+      "since": "191",
+      "desk": "The World",
+      "kind": "fact",
+      "item": "whether any Myanmar deportees from Malaysia are Rohingya",
+      "due": "2026-12-31",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H579",
+      "since": "191",
+      "desk": "Singapore",
+      "kind": "date",
+      "item": "JPJ police-summons phase start date",
+      "due": "2027-01-04",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H580",
+      "since": "191",
+      "desk": "The Family Desk",
+      "kind": "ask",
+      "item": "outside expert reaction to Duchesne & Larose, J Youth Adolesc 2 Dec 2026",
+      "due": "",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H581",
+      "since": "191",
+      "desk": "The Family Desk",
+      "kind": "fact",
+      "item": "2025 NSDUH adolescent MDE 15.1% read at SAMHSA (only secondary)",
+      "due": "2026-12-31",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H582",
+      "since": "191",
+      "desk": "The Rabbit Hole",
+      "kind": "fact",
+      "item": "Buccleuch Block (Siegel, 28 May 2026, est US$5-7.5m) hammer result",
+      "due": "2026-12-20",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H583",
+      "since": "191",
+      "desk": "The Rabbit Hole",
+      "kind": "fact",
+      "item": "whether Sengkang Green Primary's Young Philatelists club started Jan 2026",
+      "due": "2026-12-31",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H584",
+      "since": "191",
+      "desk": "The Rabbit Hole",
+      "kind": "fact",
+      "item": "current RPSL Expert Committee, BPA and Philatelic Foundation fees",
+      "due": "2027-01-15",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H585",
+      "since": "191",
+      "desk": "The Good Life",
+      "kind": "fact",
+      "item": "Ming 37.JA edition size (100 vs 150) and Singapore price/dealer",
+      "due": "2026-12-20",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H586",
+      "since": "191",
+      "desk": "Screen & Sound",
+      "kind": "date",
+      "item": "Avengers: Doomsday review scores and opening weekend",
+      "due": "2026-12-21",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H587",
+      "since": "191",
+      "desk": "Fitness",
+      "kind": "fact",
+      "item": "Jeong et al. BJSM full text (sex split, adjustments, limitations)",
+      "due": "2026-12-31",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H588",
+      "since": "191",
+      "desk": "The Travel Desk",
+      "kind": "fact",
+      "item": "SIA Seattle cut start date 31 Oct vs 1 Nov 2027 — read SIA's own schedule",
+      "due": "2027-01-31",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H589",
+      "since": "191",
+      "desk": "The Travel Desk",
+      "kind": "fact",
+      "item": "Asiana move to Changi T4 row 6 (single source)",
+      "due": "2026-12-17",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H590",
+      "since": "191",
+      "desk": "The Travel Desk",
+      "kind": "fact",
+      "item": "Korean Air December fare rise on 11 US routes (single-sourced Aviation A2Z)",
+      "due": "",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
+    },
+    {
+      "id": "H591",
+      "since": "191",
+      "desk": "The Travel Desk",
+      "kind": "date",
+      "item": "Hiroshima oyster shipments 2026-27 season total",
+      "due": "2027-02-28",
+      "status": "OPEN",
+      "checked": "191",
+      "outcome": ""
     }
   ],
   "open": [
@@ -6339,7 +6603,6 @@
     "H368",
     "H372",
     "H373",
-    "H374",
     "H375",
     "H376",
     "H377",
@@ -6520,6 +6783,30 @@
     "H564",
     "H565",
     "H566",
-    "H567"
+    "H567",
+    "H568",
+    "H569",
+    "H570",
+    "H571",
+    "H572",
+    "H573",
+    "H574",
+    "H575",
+    "H576",
+    "H577",
+    "H578",
+    "H579",
+    "H580",
+    "H581",
+    "H582",
+    "H583",
+    "H584",
+    "H585",
+    "H586",
+    "H587",
+    "H588",
+    "H589",
+    "H590",
+    "H591"
   ]
 }

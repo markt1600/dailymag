@@ -1604,9 +1604,10 @@
       "venue": "Tandem Co",
       "key": "Tandem Co",
       "runs": [
-        134
+        134,
+        191
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 134 build",
       "note": "opening run — record the peg here"
     },
@@ -2405,9 +2406,10 @@
       "venue": "Hippopotato",
       "key": "Hippopotato",
       "runs": [
-        163
+        163,
+        191
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 163 build",
       "note": "opening run — record the peg here"
     },
@@ -3185,9 +3187,29 @@
       "status": "OPEN",
       "checked": "No. 190 build",
       "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Busan Pork Soup",
+      "key": "Busan Pork Soup",
+      "runs": [
+        191
+      ],
+      "status": "OPEN",
+      "checked": "No. 191 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Unlucky Day",
+      "key": "Unlucky Day",
+      "runs": [
+        191
+      ],
+      "status": "OPEN",
+      "checked": "No. 191 build",
+      "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 191,
+  "barred_for_issue": 192,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3290,6 +3312,7 @@
     "Osteria Da Su",
     "Tokyo Onigiri",
     "Creamie Sippies",
+    "Tandem Co",
     "Yogeek",
     "Petra",
     "Saikyo Pasta",
@@ -3331,6 +3354,7 @@
     "Mala Mia",
     "Soi Stories",
     "Casa Vostra",
+    "Hippopotato",
     "Lobang",
     "Stamford Social",
     "Bonchon",
@@ -3346,10 +3370,6 @@
     "Si Yan Teochew Dining",
     "Sushi Tachi",
     "Jean-Pierre",
-    "Lumu Kitchen & Bar",
-    "Brew:33",
-    "Goodbye, Alibi",
-    "Yo-Chi",
     "Far East Fried Chicken",
     "Hot Crush",
     "Xian Zhuo Handmade",
@@ -3362,6 +3382,8 @@
     "Little NOLA",
     "ANMOK",
     "Mr William’s Hojiak Fire",
-    "Drip & Melt Dessert Bar"
+    "Drip & Melt Dessert Bar",
+    "Busan Pork Soup",
+    "Unlucky Day"
   ]
 }

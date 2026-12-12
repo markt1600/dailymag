@@ -3,6 +3,27 @@
 > Tracks DISCRETE / EVERGREEN subjects only (products, releases, awards, named events) to prevent re-covering the same thing without a new peg. NOT for developing situations (those stay in the Issue Log notes). **Working set = the last ~15 issues plus every standing ruling (CLOSED / SATURATED / STANDING); older concluded rows live in `ledgers/coverage-ledger-archive.md`** — both feed `state/coverage-ledger.json`, which is the complete dedup lookup. Move a row to the archive when it ages out un-ruled; a CLOSED/SATURATED row NEVER leaves this file. To reopen a CLOSED subject on a genuinely major new peg, UPDATE ITS ROW here (replace the ruling with the new peg) — the validate gate reads the current row.
 
 |Subject|Type|Last covered|Last peg covered|Status / next peg|
+|Prva Iskra explosives plant blasts, Baric, Serbia|World|No. 191|Explosions 12 Dec 2026: 11 dead, 1,772 sought care (Macut); sabotage not ruled out; Doha/Moscow panels.|Next peg = cause named by investigators; final toll.|
+|Malaysia sea deportations to Myanmar (second round)|World|No. 191|1,450 landed at Yangon 12 Dec on Myanmar navy ships, after ICJ genocide ruling 19 Nov; 14,263 removed since 1 Jan.|Next peg = December total vs Anwar's 6,803; Rohingya question.|
+|JPJ exit bar on Singapore cars with unpaid fines|Singapore|No. 191|Announced 11 Dec 2026, effective 4 Jan 2027; 14,280 summonses, RM4.28m.|Next peg = first cars actually barred; police-summons phase date.|
+|Plant pots (Atelier category)|Atelier|No. 191|Whichford 10-year frost guarantee, Poggi Ugo Pejrone, Yamaaki, Deroma white-label.|Covered once as an Atelier category (atelier ledger gates repeats).|
+|Huawei Ascend AI chip shipments|Technology|No. 191|Xu supplier speech 12 Dec 2026: >1m shipped in 2026; tenfold in five years; Epoch AI sceptic.|Next peg = Ascend 960DT Q1 2027; Huawei 2026 annual report.|
+|ACE Music V1 Flash (open-weight song model)|Home Lab|No. 191|Released 11 Dec 2026; 8GB GPU; licence above US$500k revenue; self-reported scores.|Next peg = independent benchmark.|
+|Nikon Z70|The Kit|No. 191|Covered No. 183 at launch; No. 191: Nikon Japan order-delay notices 10-11 Dec; US/UK ship 17 Dec, US$2,199.95.|Next peg = S$ price; production-unit reviews.|
+|Ming x Jason Anderson 37.JA|Good Life|No. 191|Orders opened 9 Dec 2026, CHF 5,000, 150 pcs (100 blue/30 yellow/20 red), washi dials.|Next peg = owner reports on dial ageing.|
+|Avengers: Doomsday|Screen & Sound|No. 191|Record-opening tracking US$370-400m (Boxoffice Pro); SG opens 17 Dec.|Next peg = reviews 15 Dec; opening weekend 18-20 Dec.|
+|RAND teen depression trend (Breslau, JAMA Psychiatry)|Family|No. 191|Published 2 Dec 2026: MDE among 12-13s 13.8%->8.8% 2021-24; treated share 52.2%, number treated -339k.|Next peg = 2026 NSDUH (mid-2027).|
+|Laval academic self-pressure and social anxiety (Duchesne & Larose)|Family|No. 191|J Youth Adolesc 2 Dec 2026, 456 pupils, no temporal sequence.|No further peg expected.|
+|ECB/BoE/BoJ December rate rises|Macro|No. 191|Previewed No. 191: ECB to 2.75, BoE to 4.25 (17 Dec), BoJ to 1.5 (18 Dec).|Next peg = the decisions 17-18 Dec.|
+|Central-bank gold buying (WGC)|Macro|No. 191|No. 191 Trend: seven months of net buying; Poland hit 700t target early Nov; October 40t.|Next peg = WGC November figure, early Jan.|
+|Stamp collecting (Rabbit Hole hobby)|Rabbit Hole|No. 191|Boston 2026, SG 2027 catalogues, Singapore Philatelic Museum sale, SingPost Young Philatelists.|Covered once as a Rabbit Hole hobby (hobby ledger gates repeats).|
+|BJSM Korean strength-training and fracture cohort (Jeong et al.)|Fitness|No. 191|Published 9 Dec 2026: 2.08m over-50s; hip HR 0.59 with both.|Next peg = full text / coverage.|
+|Singapore Airlines Seattle cut to 4 weekly|Travel|No. 191|NW27 filing 2 Dec: Sunday flight out 31 Oct 2027-5 Feb 2028; Delta arrives Q4 2027.|Next peg = SIA's own schedule; Delta schedule (Jan).|
+|Korean Air absorbs Asiana|Travel|No. 191|17 Dec 2026: OZ751/752 -> KE641/642; Star Alliance exit 16 Dec 23:59 KST; miles 1:1 / 1:0.82.|Next peg = KrisFlyer partner change in practice.|
+|Hiroshima oyster die-off (second season)|Travel|No. 191|Prefecture report 19 Nov: shipments from 2 Nov, 143 of 259 producers; Miyajima festival 2026 cancelled.|Next peg = Feb 2027 festival held or not.|
+|Huayi 2027 (Esplanade)|Diary|No. 191|Starred No. 191: early bird ends 16 Dec; 19-28 Feb; 12 shows from S$32.|Next peg = run.|
+|Kingdom Hearts 25th Anniversary Exhibition, Mori Arts Center|Diary|No. 191|Starred Nos. 177 and 191 (general sale open 3 Dec); 5 Feb-4 Apr, ¥3,200-3,500.|Do not re-star.|
+|Indonesia pajak pembalut (sanitary-pad VAT)|Long Read|No. 191|Constitutional Court Ruling 406/PUU-XXIV/2026, 9 Dec 2026.|Next peg = any PMK relief or Prolegnas revision; call 30 Jun 2027.|
 |Japan FY2027&ndash;31 defence plan (&yen;66.3tn)|World|No. 190|Announced by PM Takaichi 11 Dec 2026; Type-25 missile live at Kamifurano same day; Beijing/Seoul panels.|Next peg = cabinet adoption of the three security documents (by 31 Dec).|
 |Canada foreign intelligence service (Arcturus)|World|No. 190|Carney 10 Dec 2026 at CSIS HQ; recruited 18 months inside CSIS; bill early 2027.|Next peg = the bill.|
 |Singapore enhanced childcare leave (8/10/12 days)|Singapore|No. 190|NPTD/MSF 11 Dec 2026: mandatory 1 Jan 2028; Govt reimburses all childcare leave from 1 Jan 2027.|Next peg = MOM guidance; M&amp;P Reset full recommendations early 2027.|

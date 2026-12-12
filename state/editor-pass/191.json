@@ -1,0 +1,238 @@
+{
+ "issue": 191,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 5,
+   "says": "A state-controlled explosives plant near Belgrade blew up early on Saturday, killing at least eleven and sending 1,772 to hospital, and with Serbia between governments, sabotage is being floated against a history of earlier accidents at the plant.",
+   "weakest": "Hours after Baric, a fire broke out in an unused part of the Zastava TERVO military-vehicle plant in Kragujevac; no one was hurt.",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 3,
+   "says": "Malaysia has shipped a second boatload of about 1,450 Myanmar detainees back to the junta three weeks after the World Court found Myanmar guilty of genocide, and rights groups fear conscription.",
+   "weakest": "the Home Ministry says the operation the Home Ministry says the voyages...",
+   "verdict": "rework",
+   "reason": "The Sceptic box is garbled: a sentence is spliced into itself. Rewrite it cleanly and make clear how the 14,263 routine removals relate to the two sailings.",
+   "fixed": "Sceptic rewritten as clean sentences: the two sailings carried 2,926 of the year's 14,263 removals, about a fifth; the ministry's 'not a refugee transfer program' framed as a faster lane for removals already under way.",
+   "recheck": 4
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 4,
+   "says": "From 4 January Malaysia will stop Singapore cars with unpaid JPJ fines from leaving Johor, which mirrors Singapore's own VEP rule, though Malaysia has made this threat before.",
+   "weakest": "worth RM4.28 million in the standfirst against S$1.33 million in the body",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 3,
+   "says": "Good terracotta pots are made by their clay and kiln, Whichford guarantees its pots against frost for ten years, and in frost-free Singapore the real enemies are salt crust and standing water.",
+   "weakest": "SCDF requires town-council consent and 1.2m clear corridor.",
+   "verdict": "pass"
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 3,
+   "says": "Huawei says it shipped more than a million Ascend AI chips this year, but its chairman admits supply is the constraint, and an outside estimate still puts it years behind Nvidia.",
+   "weakest": "and that Huaweiand that Huawei's sales would pass one trillion yuan...",
+   "verdict": "rework",
+   "reason": "The opening paragraph has a corrupted sentence with duplicated words and broken markup.",
+   "fixed": "Lede repaired: 'and that Huawei's revenue would pass one trillion yuan, about US$150 billion, for the first time'.",
+   "recheck": 4
+  },
+  {
+   "page": 8,
+   "desk": "The Home Lab",
+   "keep_reading": 4,
+   "says": "ACE Music has released a free, open-weight song generator that runs offline on a modest laptop GPU, with good self-reported scores and a licence that caps commercial use at US$500,000 revenue.",
+   "weakest": "Held since No. 183, still open. The Qwen org on Hugging Face still lists only the 35B-A3B among Qwen 4 weights.",
+   "verdict": "pass"
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 4,
+   "says": "Nikon's sports-and-wildlife APS-C Z70 is oversubscribed in Japan, reviewers like it with reservations, and it costs nearly as much as a full-frame Z6 III, so waiting costs nothing.",
+   "weakest": "nikon.com.sg refused this desk on 12 December.",
+   "verdict": "pass"
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 4,
+   "says": "Ming is selling 150 hand-wound watches at CHF 5,000 with dials printed on washi paper from Jason Anderson's paintings, and nobody yet knows how the paper will age.",
+   "weakest": "Aligned, the stepped hands, made for this series, make a skyscraper silhouette...",
+   "verdict": "pass"
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 4,
+   "says": "Avengers: Doomsday is forecast to open at US$370m to US$400m in America and could break the opening record, though the one survey-based forecast is much lower and no critic has seen it yet.",
+   "weakest": "a minute more in Infinity Vision prints, matching Britain's film-classification register.",
+   "verdict": "pass"
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "A RAND study finds major depressive episodes among American teens fell by over a quarter from 2021 to 2024, though part of that may be a rebound from the pandemic peak.",
+   "weakest": "The calm reading: most teenagers, even at the 2021 peak, never had an episode...",
+   "verdict": "pass"
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 3,
+   "says": "A Quebec study found that young teens' self-imposed exam pressure and social anxiety rise and fall together but neither causes the other, while a larger UCL study suggests pressure comes first.",
+   "weakest": "Held since No. 183, the cut-off. In the Tsinghua short-video study...",
+   "verdict": "pass"
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "The ECB, Bank of England and Bank of Japan are expected to raise rates next week after the Fed, but the currencies have not moved because the rises are already priced in.",
+   "weakest": "No. 184's lower lean, due 11 December, was right. Lean: steady...",
+   "verdict": "pass"
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "Central banks have kept buying gold since April regardless of price, but the buying is concentrated in Poland, which has just hit its target, so November's figure could fall.",
+   "weakest": "The Dashboard table, two columns of unlabelled readings with no sentence on what to take from them.",
+   "verdict": "pass"
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 2,
+   "says": "Stamp collecting is a long-lived hobby with a big world show in Boston, prices running from a £149 Penny Black to an US$8.3m record, and a Singapore museum that has closed.",
+   "weakest": "The headline promises 20,017 visitors; the figure never appears in the text, and the standfirst is about something else.",
+   "verdict": "rework",
+   "reason": "Headline, standfirst and opening each point somewhere different; pick one hook, use the headline's number in the body, state the reason for the descent early.",
+   "fixed": "Lede now opens on Boston 2026's 20,017 visitors in eight days; dek rewritten to the show and the price range; Boston details consolidated; new Boston and museum facts added.",
+   "recheck": 3
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "A stamp collector's gear is cheap (tongs, mounts, lamps) and the catalogues are dear, and catalogue value is not what a stamp will sell for.",
+   "weakest": "The cheap blister-pack starter kit gets one line here, because it cannot tell such stamps apart.",
+   "verdict": "pass"
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 2,
+   "says": "SingPost is starting school stamp clubs, collectors split into country, thematic and postal-history camps, and a beginner can start for about US$66 plus a catalogue.",
+   "weakest": "Month one: Lighthouse spade-tip tongs (US$12.95), a 16-page stockbook...",
+   "verdict": "rework",
+   "reason": "The ninety-days list repeats p17's prices and the Sceptic repeats p16; the opening does not say whether the club opened.",
+   "fixed": "Headline and lede now say SingPost chose Sengkang Green for a pilot due January 2026 and that nobody has confirmed it is running; month one cross-refers to p17's US$66 kit; the 1c magenta repeat cut; Sceptic opens on the clubs.",
+   "recheck": 3
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 4,
+   "says": "A Korean cohort of two million over-50s links strength training, especially combined with aerobic work, to fewer fractures, although randomised trials favour walking for bone density.",
+   "weakest": "Held since No. 177, now settled. The NUS exertion study tested 30 and 32 people...",
+   "verdict": "pass"
+  },
+  {
+   "page": 20,
+   "desk": "The Travel Desk",
+   "keep_reading": 3,
+   "says": "Singapore Airlines will cut its Seattle service to four flights a week for three months just as Delta enters the route, possibly because of aircraft refits rather than competition.",
+   "weakest": "The stray labels New route / Points / Q4 2027 floating above the 100% figure.",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "Asiana's Singapore flights become Korean Air on 17 December, which ends KrisFlyer awards on them and sets rules for converting Asiana miles.",
+   "weakest": "Asiana Gold becomes Morning Calm, and its two Diamond tiers become a new Morning Calm Select.",
+   "verdict": "pass"
+  },
+  {
+   "page": 22,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "Hiroshima's Peace Memorial Museum is half as crowded in winter, costs ¥200, and can be reached from Singapore by flying to Fukuoka or Osaka and taking the bullet train.",
+   "weakest": "The yen may firm a little if the Bank of Japan raises rates on 18 December (p14)",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "Hiroshima's oysters are dying off for a second winter, but Miyajima's tide-timed torii, ropeway and eel rice are still worth the trip.",
+   "weakest": "Miyajima's oyster festival is held in February 2027. The Peace Memorial Museum sets a fourth straight annual record...",
+   "verdict": "pass"
+  },
+  {
+   "page": 24,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Esplanade's Huayi early-bird discount ends on Wednesday, and the page lists the winter's concerts and festivals in Singapore and Japan with prices.",
+   "weakest": "Held since No. 178, partly settled: The Kallang's Bruno Mars page now gives a first face value",
+   "verdict": "pass"
+  },
+  {
+   "page": 25,
+   "desk": "The Diary",
+   "keep_reading": 4,
+   "says": "Busan Pork Soup at Alexandra Village makes a sound S$8 lunch (take the collagen bowl, not the tomato), with short verdicts on a Siglap café and a Punggol rosti kiosk.",
+   "weakest": "The orphaned tag list at the foot.",
+   "verdict": "pass"
+  },
+  {
+   "page": 26,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Indonesia's Constitutional Court ruled that only eleven foods count as tax-exempt necessities, so sanitary pads keep their 11% tax unless parliament acts.",
+   "weakest": "The ruling did not settle the question. It moved it from a courtroom to a budget...",
+   "verdict": "pass"
+  },
+  {
+   "page": 27,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "The ministry already waives the tax on new homes by regulation, a cut in the pad tax would probably reach shoppers, and other countries have scrapped similar taxes, sometimes with free provision as well.",
+   "weakest": "The Sunak pull-quote adds little.",
+   "verdict": "pass"
+  },
+  {
+   "page": 28,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Taxes on necessities end when the rule protecting them gives way or a cheaper channel is found, so Indonesia is more likely to give relief by ministerial regulation or free pads than by changing the law before mid-2027.",
+   "weakest": "Pads are needed not only every month but after childbirth, haemorrhage and miscarriage...",
+   "verdict": "pass"
+  },
+  {
+   "page": 29,
+   "desk": "The Reader's Editor",
+   "keep_reading": 2,
+   "says": "The magazine reviews its own production over the past week, mostly in its own internal jargon.",
+   "weakest": "Headline 'one stock opener tripled', when the text says it went from 2 to 20.",
+   "verdict": "rework",
+   "reason": "Assumes the reader knows the book's machinery; headline contradicts the body (2 to 20 is tenfold).",
+   "fixed": "Headline now 'grew tenfold'; lede explains the weekly self-check and what the rules are for; the unconfirmed list and the Macro view's tests glossed in plain words; Megaspeed glossed.",
+   "recheck": 3
+  }
+ ]
+}
