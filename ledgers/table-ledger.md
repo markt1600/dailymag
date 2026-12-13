@@ -343,3 +343,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Drip & Melt Dessert Bar | Drip & Melt Dessert Bar | 190 | OPEN | No. 190 build | opening run — record the peg here |
 | Busan Pork Soup | Busan Pork Soup | 191 | OPEN | No. 191 build | opening run — record the peg here |
 | Unlucky Day | Unlucky Day | 191 | OPEN | No. 191 build | opening run — record the peg here |
+| Fieldnotes | Fieldnotes | 192 | OPEN | No. 192 build | opening run — record the peg here |
+| BŌTO | BŌTO | 192 | OPEN | No. 192 build | opening run — record the peg here |
+| The Daily Fiesta | The Daily Fiesta | 192 | OPEN | No. 192 build | opening run — record the peg here |
+| Canette Wine Club | Canette Wine Club | 192 | OPEN | No. 192 build | opening run — record the peg here |

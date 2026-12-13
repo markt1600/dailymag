@@ -1,0 +1,201 @@
+{
+ "issue": 192,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Trump is hosting a G20 at his own Doral golf resort with a thin three-item agenda, Putin on video, Zelensky and South Africa left out, a Trump-Xi dinner four weeks before their trade truce runs out, and Lawrence Wong attending.",
+   "weakest": "Leaders dine on Monday at Mar-a-Lago, about 112km away, along a closed stretch of Florida's Turnpike",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Belgium's De Wever government fell over about EUR10bn of budget cuts and stays on as caretaker, which matters because Belgium holds the frozen Russian money and EU budget decisions were already slipping.",
+   "weakest": "Europe's timetable had already slipped: on 10 December Antonio Costa moved the 2028-34 budget...",
+   "verdict": "pass"
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 4,
+   "says": "HDB will launch about 20,000 BTO flats in 2027, a record 7,400 of them two-room Flexi, but fewer shorter-wait flats and a small February exercise, while singles still compete at 8.8 applicants a flat.",
+   "weakest": "according to The Straits Times as summarised by kiasu.com.sg",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 3,
+   "says": "A thin, smooth horn shoehorn protects a shoe's heel counter, and Cumbria's Abbeyhorn makes the good ones, including some sold under other brands at higher prices.",
+   "weakest": "Shoehorns are the Atelier's category today, and this page is about what makes one worth owning for life",
+   "verdict": "pass"
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "Under fire in Congress over Megaspeed and chips that reached China, Jensen Huang said Nvidia will lease, not sell, its newest systems to regional clouds and inspect them, and lawmakers were not reassured.",
+   "weakest": "Dan Crenshaw wants the FBI to ask whether Alice Huang was an asset.",
+   "verdict": "pass"
+  },
+  {
+   "page": 8,
+   "desk": "The Home Lab",
+   "keep_reading": 2,
+   "says": "Ideogram released a free image-editing model that runs on one 24GB graphics card and edits one thing without redrawing the rest, but most of the page was specifications I couldn't follow.",
+   "weakest": "Underneath it is a 9.3B-parameter single-stream diffusion transformer of 34 layers...",
+   "verdict": "rework",
+   "reason": "The middle third is a spec dump that assumes a practitioner's vocabulary; cut to what a hobbyist needs and explain Snapback and the licence plainly.",
+   "fixed": "Rewrote the middle in plain words (download sizes, which card, Snapback explained), added a plain licence paragraph and a which-download table, cut Hacker News and llama.cpp; after recheck fixed the dek date (9 December) and removed the licence repeat from the Sceptic.",
+   "recheck": 3
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 4,
+   "says": "Xiaomi's US$419 AI Glasses Pro add a 4K camera, eye tracking and iris payment, but only in China and without independent tests, so for a Singapore buyer they are a curiosity.",
+   "weakest": "The second model came 18 months after the first.",
+   "verdict": "pass"
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 3,
+   "says": "Vacheron has made a permanent green pink-gold skeleton Overseas perpetual calendar, reportedly EUR194,000, built on an old, slow-beating movement that may soon be retired.",
+   "weakest": "Gear Patrol notes buyers get three straps, though T3 doubted most would ever be offered one.",
+   "verdict": "pass"
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 2,
+   "says": "Angel Studios' nativity film Zero A.D. took a weak US box office weekend with US$14m and poor reviews, mostly because the big studios stayed out.",
+   "weakest": "It averaged about US$4,180 a cinema, above forecasts of US$10-15 million.",
+   "verdict": "rework",
+   "reason": "Explains pay-it-forward twice and the empty-calendar point three times; per-cinema vs total forecast does not add up; say whether the film is worth seeing.",
+   "fixed": "Cut the repeats and the mismatched forecast sentence, dropped the 18 December brief, added an 'is it worth seeing' passage with critics and a family warning.",
+   "recheck": 4
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "A large US trial found that recommending the HPV vaccine at nine rather than eleven got many more children fully vaccinated by 13, while Singapore switches its school programme to Gardasil 9 from January.",
+   "weakest": "its text is paywalled and this desk has not read it",
+   "verdict": "pass"
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 3,
+   "says": "An English survey links teen loneliness to schoolwork pressure, weak classmate support and low belonging, which matters as Singapore's 12-year-olds get their secondary postings on 18 December.",
+   "weakest": "A smaller Australian study, in BMC Pediatrics on 11 December, adds a related point...",
+   "verdict": "pass"
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "The US ten-year yield fell in a week when the Fed raised rates, a bet that the economy will slow, while shares fell over 3% and the dollar rose.",
+   "weakest": "What is new is outside America: the ECB and Bank of England decide on Thursday...",
+   "verdict": "pass"
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "The Fed's reverse-repo cushion is almost empty, so the Treasury's account is what will swing year-end funding.",
+   "weakest": "SOFR's one-year high of 4.15 is the rate rise itself...",
+   "verdict": "rework",
+   "reason": "Buried in SOFR spreads and standing repo without explaining how they fit; Inside the Fund box unrelated to liquidity.",
+   "fixed": "Rewrote as two plain stress gauges with dated readings and the two dates to watch; Inside the Fund now ties VWRA's 62.73% US weight to a year-end dollar squeeze; after recheck labelled the Treasury figure as the daily count.",
+   "recheck": 3
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Chess problems are composed puzzles with one surprising key move, with a small, ageing world of composers and solvers whose champion Danila Pavlov solved every problem at three finals this year.",
+   "weakest": "FIDE lists 110 grandmasters of composition since 1972, 42 of them dead, and 40 solving grandmasters.",
+   "verdict": "pass"
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "Chess problemists publish in magazines like Die Schwalbe, check their problems for cooks with free software like Popeye or the EUR200 WinChloe, and learn from a handful of books.",
+   "weakest": "The custom tier is the set: Jaques of London's 1849 edition in a leather casket is GBP6,099",
+   "verdict": "pass"
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 2,
+   "says": "Composers earn titles through points in FIDE's triennial Album, the ideas carry names like Grimshaw and Novotny, and a beginner can start for about GBP40.",
+   "weakest": "Of 110 composition grandmasters, 42 are dead",
+   "verdict": "rework",
+   "reason": "Repeats pages 16-17 and opens with 'this page explains'; give the Sceptic a real argument.",
+   "fixed": "Cut the repeated grandmaster count and Excelsior, reopened on the Album ladder, rewrote the Sceptic on computer authorship and tablebases.",
+   "recheck": 3
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 2,
+   "says": "Australia's exercise scientists say people with type 2 diabetes should combine cardio with weights rather than just walk.",
+   "weakest": "the pull quote repeats a quote already in the text",
+   "verdict": "rework",
+   "reason": "Leaves the reader nothing to do and repeats the GLP-1 line three times.",
+   "fixed": "Removed the repeated pull quote and the GLP-1 line from the dek, added a 'what to do this week' line citing the CDC's 150 minutes plus strength; after recheck softened the Sceptic's 'cannot act' line.",
+   "recheck": 3
+  },
+  {
+   "page": 20,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Coming up worth booking: Tokyo Auto Salon from 15 January, the Singapore Sevens on 30-31 January with a S$359.20 family pass, and a list of shows and exhibitions in Singapore and Japan.",
+   "weakest": "River Vault - Xin Chuan Concert ... price on Eventbrite only",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Diary",
+   "keep_reading": 2,
+   "says": "Fieldnotes' Takashimaya cafe got a favourable paid review, and several other places opened that no one has reviewed properly yet.",
+   "weakest": "No owner or chef is named, and no verdict exists yet...",
+   "verdict": "rework",
+   "reason": "Headline makes the critic the story; back half is price lists; Sceptic is about a different restaurant.",
+   "fixed": "Re-headed on the food, folded three openings into one 'Also new' paragraph, added a what-to-order table, moved the Sceptic onto Fieldnotes; after recheck corrected prices to 'before GST and service' and removed the duplicated one-review point from the Chatter.",
+   "recheck": 3
+  },
+  {
+   "page": 22,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Islamabad police shot and wounded 20 suspects in 18 'encounters' in two days and killed none, a leg-shot practice called 'half fry' that is a milder version of Punjab's lethal staged encounters.",
+   "weakest": "and this essay is about what those eighteen 'encounters' have in common",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Encounter killings spread through Punjab and Sindh with promotions and the army's 'hard state' rhetoric, and police reach for the gun because courts acquit most of the people they charge.",
+   "weakest": "Across Punjab, Al Jazeera's tally of the department's dead ran Lahore 139 encounters...",
+   "verdict": "pass"
+  },
+  {
+   "page": 24,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Uttar Pradesh and Northern Ireland show the leg-shot model before, its defenders cite falling crime, and the law already requires inquiries that aren't happening, so the desk predicts no Islamabad officer will be charged.",
+   "weakest": "HRCP's Farah Zia traces the habit to a culture of impunity for torture in Punjab's police since the 1960s.",
+   "verdict": "pass"
+  }
+ ]
+}
