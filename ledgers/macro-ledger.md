@@ -5,12 +5,12 @@ Last fetch: 2026-12-13T21:03:17Z.
 
 ## The Call
 
-**A real-rate shock: the Federal Reserve tightening** — held since No. 162, last stated No. 191 (2026-12-13).
+**A real-rate shock: the Federal Reserve tightening** — held since No. 162, last stated No. 192 (2026-12-14).
 
 What would change it:
 - The 10-year real yield closes below 2.60 per cent by 18 December (2.79 on 11 December, US Treasury)
 - The US high-yield credit spread closes above 4.00 points by 31 December (3.76 on 10 December, FRED)
-- The broad trade-weighted dollar index falls below 122 by 31 December (124.59 on 4 December, FRED)
+- SOFR prints 4.35 per cent or higher, or standing-repo take-up tops US$74.6bn, on any day through 5 January 2027 (4.15 and US$1m on 10-11 December, New York Fed)
 
 ### Earlier calls
 

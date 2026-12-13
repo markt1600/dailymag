@@ -28523,14 +28523,14 @@
    ]
   },
   {
-   "issue": 191,
-   "date": "2026-12-13",
+   "issue": 192,
+   "date": "2026-12-14",
    "regime": "A real-rate shock: the Federal Reserve tightening",
    "since": 162,
    "triggers": [
     "The 10-year real yield closes below 2.60 per cent by 18 December (2.79 on 11 December, US Treasury)",
     "The US high-yield credit spread closes above 4.00 points by 31 December (3.76 on 10 December, FRED)",
-    "The broad trade-weighted dollar index falls below 122 by 31 December (124.59 on 4 December, FRED)"
+    "SOFR prints 4.35 per cent or higher, or standing-repo take-up tops US$74.6bn, on any day through 5 January 2027 (4.15 and US$1m on 10-11 December, New York Fed)"
    ]
   }
  ],
@@ -28552,6 +28552,10 @@
   "cape": {
    "issue": 183,
    "reason": "multpl.com refused on 4 Dec (WebFetch HTTP 503 on /shiller-pe and /shiller-pe/table/by-month; curl connection failed); shillerdata.com connection failed; gurufocus 403; Yale ie_data.xls downloads but needs xlrd (install blocked). Last read 36.44 at 20 Nov close."
+  },
+  "china_tsf": {
+   "issue": 192,
+   "reason": "PBoC November 2026 financial statistics not yet published: pbc.gov.cn news list (goutongjiaoliu/113456/113469) read 13 Dec ~21:10 UTC, latest item 11 Dec (Party committee meeting, Announcement No. 31); no 11月金融统计数据报告 listed; due ~15 Dec"
   }
  }
 }
