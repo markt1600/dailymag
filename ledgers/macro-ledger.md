@@ -1,7 +1,7 @@
 # MACRO LEDGER
 
 The Macro Desk's memory. Rendered by `tools/macro_ledger.py` from `state/macro-ledger.json` — do not edit by hand.
-Last fetch: 2026-12-12T21:02:57Z.
+Last fetch: 2026-12-13T21:03:17Z.
 
 ## The Call
 
@@ -23,7 +23,7 @@ What would change it:
 | vwra | VWRA, Vanguard FTSE All-World UCITS ETF, NAV (US$) | 176.57 | 2026-12-11 | -5.80 | — | — | — | down 1 week running; 31% of its 1-year range | Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), read at source 12 Dec: NAV US$176.57 at close 11 Dec (-0.81, -0.46%); share class assets US$64.48bn, fund US$90.75bn; portfolio data 31 Oct (Japan 5.94, Taiwan 3.31, UK 3.25, 3,574 stocks) |
 | pimco_income_1w | PIMCO GIS Income Fund, SGD-hedged class, 1-week total return (%) | 0.81 | 2026-12-11 | +1.62 | — | — | — | up 1 week running; at its 1-year high | POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), re-read at source 12 Dec: 1w +0.8130, 1m -0.0440, 3m -0.9077, 6m -2.4627, YTD -3.4400, 1y -3.0240, 12m div yield 6.84; last dividend ex 25 Nov 0.046157; unchanged from 11 Dec read; undated, no price |
 | gold | Gold, spot (US$/oz) | 3,731 | 2026-12-11 | -64.30 | — | — | — | down 1 week running; 61% of its 1-year range | Kitco spot gold, read at source 12 Dec (page stamp 4:07pm EST, Friday close): bid 3,729.80 / ask 3,731.80, +47.60 (+1.29%), range 3,640.90-3,741.10 |
-| btc | Bitcoin, Coinbase (US$) | 47,243 | 2026-12-11 | +4,219 | -20,935 | -30,034 | -44,542 | up 1 week running; 8% of its 1-year range | FRED CBBTCUSD |
+| btc | Bitcoin, Coinbase (US$) | 47,711 | 2026-12-12 | +1,320 | -15,180 | -29,560 | -42,639 | up 1 week running; 9% of its 1-year range | FRED CBBTCUSD |
 | pimco_income_usd_1w | PIMCO GIS Income Fund, USD class, 1-week total return (%) | 0.78 | 2026-12-11 | +1.45 | — | — | — | up 1 week running; at its 1-year high | POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), re-read at source 12 Dec: 1w +0.7830, 1m +0.1067, 3m -0.4358, 6m -1.4234, YTD -1.4490, 1y -0.8427, 12m div yield 6.60; last dividend ex 25 Nov 0.0496; unchanged from 11 Dec read; undated, no price |
 
 ## Rates
