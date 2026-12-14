@@ -1,7 +1,7 @@
 # MACRO LEDGER
 
 The Macro Desk's memory. Rendered by `tools/macro_ledger.py` from `state/macro-ledger.json` — do not edit by hand.
-Last fetch: 2026-12-13T21:03:17Z.
+Last fetch: 2026-12-14T21:03:30Z.
 
 ## The Call
 
@@ -23,7 +23,7 @@ What would change it:
 | vwra | VWRA, Vanguard FTSE All-World UCITS ETF, NAV (US$) | 176.57 | 2026-12-11 | -5.80 | — | — | — | down 1 week running; 31% of its 1-year range | Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), read at source 12 Dec: NAV US$176.57 at close 11 Dec (-0.81, -0.46%); share class assets US$64.48bn, fund US$90.75bn; portfolio data 31 Oct (Japan 5.94, Taiwan 3.31, UK 3.25, 3,574 stocks) |
 | pimco_income_1w | PIMCO GIS Income Fund, SGD-hedged class, 1-week total return (%) | 0.81 | 2026-12-11 | +1.62 | — | — | — | up 1 week running; at its 1-year high | POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), re-read at source 12 Dec: 1w +0.8130, 1m -0.0440, 3m -0.9077, 6m -2.4627, YTD -3.4400, 1y -3.0240, 12m div yield 6.84; last dividend ex 25 Nov 0.046157; unchanged from 11 Dec read; undated, no price |
 | gold | Gold, spot (US$/oz) | 3,731 | 2026-12-11 | -64.30 | — | — | — | down 1 week running; 61% of its 1-year range | Kitco spot gold, read at source 12 Dec (page stamp 4:07pm EST, Friday close): bid 3,729.80 / ask 3,731.80, +47.60 (+1.29%), range 3,640.90-3,741.10 |
-| btc | Bitcoin, Coinbase (US$) | 47,711 | 2026-12-12 | +1,320 | -15,180 | -29,560 | -42,639 | up 1 week running; 9% of its 1-year range | FRED CBBTCUSD |
+| btc | Bitcoin, Coinbase (US$) | 47,724 | 2026-12-13 | +324.85 | -17,064 | -29,081 | -42,602 | up 1 week running; 9% of its 1-year range | FRED CBBTCUSD |
 | pimco_income_usd_1w | PIMCO GIS Income Fund, USD class, 1-week total return (%) | 0.78 | 2026-12-11 | +1.45 | — | — | — | up 1 week running; at its 1-year high | POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), re-read at source 12 Dec: 1w +0.7830, 1m +0.1067, 3m -0.4358, 6m -1.4234, YTD -1.4490, 1y -0.8427, 12m div yield 6.60; last dividend ex 25 Nov 0.0496; unchanged from 11 Dec read; undated, no price |
 
 ## Rates
@@ -42,9 +42,9 @@ What would change it:
 | Key | Indicator | Latest | As of | 1 week | 4 weeks | 13 weeks | 1 year | Trend | Source |
 |---|---|---|---|---|---|---|---|---|---|
 | fed_bs | Federal Reserve balance sheet (US$tn) | 6.74 | 2026-12-09 | +0.01 | -0.02 | +0.00 | +0.21 | up 2 weeks running; 92% of its 1-year range | FRED WALCL |
-| rrp | Fed overnight reverse repo (US$bn) | 0.38 | 2026-12-11 | -0.13 | +0.05 | -4.88 | -2.50 | down 1 week running; at its 1-year low | FRED RRPONTSYD |
+| rrp | Fed overnight reverse repo (US$bn) | 0.33 | 2026-12-14 | -0.36 | +0.15 | -1.09 | -0.51 | down 1 week running; at its 1-year low | FRED RRPONTSYD |
 | tga | US Treasury General Account (US$bn) | 867.50 | 2026-12-09 | -95.20 | -46.90 | -15.80 | -69.70 | down 1 week running; 46% of its 1-year range | FRED WTREGEN |
-| sofr | Secured Overnight Financing Rate (%) | 4.15 | 2026-12-10 | +0.22 | +0.25 | +0.53 | +0.25 | up 1 week running; at its 1-year high | FRED SOFR |
+| sofr | Secured Overnight Financing Rate (%) | 4.13 | 2026-12-11 | +0.22 | +0.23 | +0.51 | +0.47 | up 1 week running; 97% of its 1-year range | FRED SOFR |
 | nfci | Chicago Fed financial conditions (above 0 = tight) (index) | -0.42 | 2026-12-04 | +0.00 | +0.02 | +0.12 | +0.09 | up 15 weeks running; at its 1-year high | FRED NFCI |
 | dollar | Broad trade-weighted US dollar (index) | 124.59 | 2026-12-04 | +0.60 | +2.71 | +6.52 | +3.91 | up 6 weeks running; at its 1-year high | FRED DTWEXBGS |
 
@@ -52,9 +52,9 @@ What would change it:
 
 | Key | Indicator | Latest | As of | 1 week | 4 weeks | 13 weeks | 1 year | Trend | Source |
 |---|---|---|---|---|---|---|---|---|---|
-| hy_oas | US high-yield credit spread (pp) | 3.76 | 2026-12-10 | +0.28 | +0.56 | +1.06 | +0.85 | up 1 week running; at its 1-year high | FRED BAMLH0A0HYM2 |
-| ig_oas | US investment-grade credit spread (pp) | 0.97 | 2026-12-10 | +0.04 | +0.08 | +0.17 | +0.19 | up 1 week running; 92% of its 1-year range | FRED BAMLC0A0CM |
-| vix | VIX equity volatility (index) | 26.23 | 2026-12-10 | +7.77 | +7.53 | +8.39 | +10.46 | up 1 week running; 57% of its 1-year range | FRED VIXCLS |
+| hy_oas | US high-yield credit spread (pp) | 3.80 | 2026-12-11 | +0.25 | +0.57 | +1.15 | +0.92 | up 1 week running; at its 1-year high | FRED BAMLH0A0HYM2 |
+| ig_oas | US investment-grade credit spread (pp) | 0.99 | 2026-12-11 | +0.05 | +0.10 | +0.19 | +0.21 | up 1 week running; at its 1-year high | FRED BAMLC0A0CM |
+| vix | VIX equity volatility (index) | 23.25 | 2026-12-11 | +1.58 | +3.95 | +7.41 | +8.40 | up 1 week running; 44% of its 1-year range | FRED VIXCLS |
 
 ## Inflation
 
