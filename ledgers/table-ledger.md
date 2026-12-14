@@ -231,10 +231,10 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | HANDO | HANDO | 148, 155 | SPENT | No. 148 build | opening run — record the peg here |
 | Nook Coffee | Nook Coffee | 150 | OPEN | No. 150 build | opening run — record the peg here |
 | Yee3 | Yee3 | 150, 157 | SPENT | No. 150 build | opening run — record the peg here |
-| Terumbu by Orang Laut SG | Terumbu by Orang Laut SG | 151 | OPEN | No. 151 build | opening run — record the peg here |
+| Terumbu by Orang Laut SG | Terumbu by Orang Laut SG | 151, 193 | SPENT | No. 151 build | opening run — record the peg here |
 | Sakana Hikaru | Sakana Hikaru | 151 | OPEN | No. 151 build | opening run — record the peg here |
 | Tan Ser Seng Herbal Soup | Tan Ser Seng Herbal Soup | 151, 166 | SPENT | No. 151 build | opening run — record the peg here |
-| Terumbu | Terumbu | 151 | OPEN | No. 151 build | opening run — record the peg here |
+| Terumbu | Terumbu | 151, 193 | SPENT | No. 151 build | opening run — record the peg here |
 | Sushiro | Sushiro | 151 | OPEN | No. 151 build | opening run — record the peg here |
 | PS.Cafe Harding | PS.Cafe Harding | 151 | OPEN | No. 151 build | opening run — record the peg here |
 | SHAO | SHAO | 152, 159 | SPENT | No. 152 build | opening run — record the peg here |
@@ -284,7 +284,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | British Hainan | British Hainan | 172 | OPEN | No. 172 build | opening run — record the peg here |
 | Stamford Social | Stamford Social | 172, 185 | SPENT | No. 172 build | opening run — record the peg here |
 | MUTED Gelato | MUTED Gelato | 172 | OPEN | No. 172 build | opening run — record the peg here |
-| Hot Burg | Hot Burg | 173 | OPEN | No. 173 build | opening run — opened 26 Oct, The Star Vista; Eatbook only |
+| Hot Burg | Hot Burg | 173, 193 | SPENT | No. 173 build | opening run — opened 26 Oct, The Star Vista; Eatbook only |
 | Bonchon | Bonchon | 173, 182 | SPENT | No. 173 build | opening run — ION Orchard return announced for Dec 2026 (DFD 22 Nov) |
 | Hansang Korean Family Restaurant | Hansang Korean Family Restaurant | 173 | OPEN | No. 173 build | opening run — relocated to Great World (DFD 24 Nov) |
 | MODU | MODU | 174, 181 | SPENT | No. 174 build | opening run — record the peg here |
@@ -307,14 +307,14 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Chick-fil-A | Chick-fil-A | 179, 190 | SPENT | No. 179 build | opening run — record the peg here |
 | OGOG: GO | OGOG: GO | 179 | OPEN | No. 179 build | opening run — record the peg here |
 | Charlie’s Tea | Charlie’s Tea | 179 | OPEN | No. 179 build | opening run — record the peg here |
-| Beauty in The Pot | Beauty in The Pot | 180 | OPEN | No. 180 build | opening run — record the peg here |
+| Beauty in The Pot | Beauty in The Pot | 180, 193 | SPENT | No. 180 build | opening run — record the peg here |
 | Pretty Good Club | Pretty Good Club | 180 | OPEN | No. 180 build | opening run — record the peg here |
 | Ling’s Patisseries | Ling’s Patisseries | 180 | OPEN | No. 180 build | opening run — record the peg here |
 | Lantine | Lantine | 180 | OPEN | No. 180 build | opening run — record the peg here |
 | BOOSA Gelato | BOOSA Gelato | 181 | OPEN | No. 181 build | opening run — record the peg here |
 | Si Yan Teochew Dining | Si Yan Teochew Dining | 181, 189 | SPENT | No. 181 build | opening run — record the peg here |
 | Sushi Tachi | Sushi Tachi | 182, 190 | SPENT | No. 182 build | opening run — record the peg here |
-| Somewhere Nice | Somewhere Nice | 182 | OPEN | No. 182 build | opening run — record the peg here |
+| Somewhere Nice | Somewhere Nice | 182, 193 | SPENT | No. 182 build | opening run — record the peg here |
 | Bao Zhi Lin Dessert | Bao Zhi Lin Dessert | 182 | OPEN | No. 182 build | opening run — record the peg here |
 | Legendary Hong Kong | Legendary Hong Kong | 182 | OPEN | No. 182 build | opening run — record the peg here |
 | Jean-Pierre | Jean-Pierre | 183, 190 | SPENT | No. 183 build | opening run — record the peg here |

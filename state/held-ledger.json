@@ -624,8 +624,8 @@
       "item": "YOASOBI CAT 8 price (The Kallang page lists S$288, likely an error)",
       "due": "2026-12-05",
       "status": "OPEN",
-      "checked": "192",
-      "outcome": "Kallang page re-read 13 Dec: CAT 8 still S$288; printed as the Diary sceptic."
+      "checked": "193",
+      "outcome": "The Kallang still lists CAT 8 at S$288 on 14 Dec; only the S$108-498 range printed"
     },
     {
       "id": "H058",
@@ -1987,9 +1987,9 @@
       "kind": "date",
       "item": "USTR Singapore Section 301 (excess capacity): Singapore's formal comment (due 5 Jan 2027), any trade-deal talks, and whether the 20% rate is finalised after the 25 Jan hearings",
       "due": "2027-01-25",
-      "status": "OPEN",
-      "checked": "192",
-      "outcome": "Not due until the 25 Jan 2027 hearings; USTR page unchanged per No. 191's read."
+      "status": "DROPPED",
+      "checked": "193",
+      "outcome": "No. 193: Stale as a running hold; the comment deadline is a date: re-opened as a dated item due 6 Jan 2027"
     },
     {
       "id": "H182",
@@ -2471,9 +2471,9 @@
       "kind": "date",
       "item": "ScootPlus KrisFlyer award rates and start date (SIA notice page 404)",
       "due": "2027-03-31",
-      "status": "OPEN",
-      "checked": "192",
-      "outcome": "Not due until 31 Mar 2027."
+      "status": "DROPPED",
+      "checked": "193",
+      "outcome": "No. 193: ScootPlus awards: SIA says only 'early 2027', rates unpublished; re-opened as a dated item for March 2027"
     },
     {
       "id": "H226",
@@ -2537,9 +2537,9 @@
       "kind": "fact",
       "item": "Bruno Mars National Stadium 13/14/17/18 Apr 2027 and Kenshi Yonezu SIS 29–30 Jan face values (Ticketmaster only, 403)",
       "due": "",
-      "status": "OPEN",
-      "checked": "192",
-      "outcome": "Bruno Mars page still 'from S$148'; Kenshi Yonezu SIS face value unposted (Ticketmaster 403)."
+      "status": "DROPPED",
+      "checked": "193",
+      "outcome": "No. 193: Ticketmaster refuses the desk on both shows and the promoters publish only 'from S$148' (Bruno Mars) after months on sale; the full lists will not get easier to find. Kenshi Yonezu now runs 29 and 30 Jan (Live Nation)"
     },
     {
       "id": "H232",
@@ -2856,9 +2856,9 @@
       "kind": "fact",
       "item": "Taiwan recounts: Yunlin (DPP by 173), Hualien (KMT by 357), Douliu (KMT by 27) — outcomes; and the government's response to Referendum No. 22 on the nuclear-free homeland",
       "due": "2026-12-15",
-      "status": "OPEN",
-      "checked": "192",
-      "outcome": "Yunlin recount upheld DPP, KMT conceded; Hualien recount kept KMT ahead by ~200, annulment suit due by 19 Dec (Focus Taiwan); Douliu unreported."
+      "status": "DROPPED",
+      "checked": "193",
+      "outcome": "No. 193: Yunlin upheld and Chang will not sue (Taipei Times); no Douliu recount report found to 13 Dec; Hualien's 19 Dec suit deadline already tracked"
     },
     {
       "id": "H261",
@@ -2911,9 +2911,9 @@
       "kind": "date",
       "item": "llama.cpp PR 29672 (PTQ1_0 for Ternary Bonsai) merged or renamed",
       "due": "2026-12-31",
-      "status": "OPEN",
-      "checked": "192",
-      "outcome": "PR 29672 open, three approvals (am17an, pwilkin, compilade); awaits ggerganov."
+      "status": "RESOLVED",
+      "checked": "193",
+      "outcome": "No. 193: llama.cpp PR 29672 merged 14 Dec 2026 by pwilkin (commit dc93509), name PTQ1_0 kept; GitHub PR page read at source — p8"
     },
     {
       "id": "H266",
@@ -2922,9 +2922,9 @@
       "kind": "fact",
       "item": "Nature Genetics teenage-depression paper's own case count and loci (preprint 102,428 cases/17 loci vs release 106,000+/56 genes); East Asian hits",
       "due": "",
-      "status": "OPEN",
-      "checked": "181",
-      "outcome": "SMC gives 'more than 100,000' cases, no loci count"
+      "status": "RESOLVED",
+      "checked": "193",
+      "outcome": "No. 193: Grimes et al., Nature Genetics (doi 10.1038/s41588-026-02849-8), abstract via Crossref: 106,684 cases, 451,042 controls; 66 variants at 19 loci across ancestries, 74 at 27 in Europeans; SNP heritability 11.4% — p12"
     },
     {
       "id": "H267",
@@ -3076,9 +3076,9 @@
       "kind": "date",
       "item": "Elekit TU-4523 shipping date and street price",
       "due": "2026-12-15",
-      "status": "OPEN",
-      "checked": "179",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "193",
+      "outcome": "No. 193: EK Japan's PR Times release (via techno-edge.net, 1 Oct 2026, read at source): TU-4523 ships from late October 2026 at 'open price' (no maker price); the US$1,695 figure is a diyAudio user post only, not printed"
     },
     {
       "id": "H281",
@@ -3209,8 +3209,8 @@
       "item": "Insta360 Ace Pro 3 global/Singapore price and first independent review",
       "due": "2027-01-10",
       "status": "OPEN",
-      "checked": "190",
-      "outcome": "Ace Pro 3 China-only; no global price"
+      "checked": "193",
+      "outcome": "Re-checked 14 Dec; still open"
     },
     {
       "id": "H293",
@@ -3330,8 +3330,8 @@
       "item": "Whether Nvidia publishes Nemotron 4 weights",
       "due": "2026-12-09",
       "status": "OPEN",
-      "checked": "192",
-      "outcome": "HF API 13 Dec: newest Nvidia repos 11 Dec, no Nemotron 4."
+      "checked": "193",
+      "outcome": "No Nemotron 4 weights; Nvidia's newest HF repos dated 11 Dec (HF API)"
     },
     {
       "id": "H304",
@@ -3583,8 +3583,8 @@
       "item": "First Form 4 / 8-K filings on the Buffett estate's Berkshire shares",
       "due": "2026-12-10",
       "status": "OPEN",
-      "checked": "192",
-      "outcome": "EDGAR 13 Dec: nothing from Buffett or Berkshire since 19 Nov."
+      "checked": "193",
+      "outcome": "EDGAR checked 14 Dec: nothing after the 17/19 Nov Form 4s and 8-K"
     },
     {
       "id": "H327",
@@ -3836,8 +3836,8 @@
       "item": "Qwen 4 language leakage (Chinese characters in German, French, Russian output; QwenLM/Qwen4 issue #15): fix, updated checkpoint or chat template from Qwen",
       "due": "",
       "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "checked": "193",
+      "outcome": "Qwen4 issue #15 in backlog as enhancement (8 Dec); community LoRA only"
     },
     {
       "id": "H350",
@@ -3847,8 +3847,8 @@
       "item": "Further Qwen 4 open-weight sizes beyond 35B-A3B (e.g. a dense 27B)",
       "due": "2026-12-31",
       "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "checked": "193",
+      "outcome": "No new Qwen 4 sizes since 3 Dec"
     },
     {
       "id": "H351",
@@ -4881,8 +4881,8 @@
       "item": "A. Lange & Sohne Odysseus platinum (250 pieces) price",
       "due": "2027-01-15",
       "status": "OPEN",
-      "checked": "186",
-      "outcome": ""
+      "checked": "193",
+      "outcome": "Re-checked 14 Dec; still open"
     },
     {
       "id": "H445",
@@ -4924,9 +4924,9 @@
       "kind": "date",
       "item": "Knesset confidence vote on Eisenkot's 47-seat government: result and margin",
       "due": "2026-12-14",
-      "status": "OPEN",
-      "checked": "186",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "193",
+      "outcome": "No. 193: Knesset confirmed Eisenkot's government 58-50 on 10 Dec, as printed in No. 189 — p4"
     },
     {
       "id": "H449",
@@ -5221,9 +5221,9 @@
       "kind": "fact",
       "item": "Dune: Part Three critics' scores after 9 Dec embargo",
       "due": "",
-      "status": "OPEN",
-      "checked": "188",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "193",
+      "outcome": "No. 193: Dune: Part Three RT 79% from 170 reviews, Metacritic 68 from 47, read at source 14 Dec — p11"
     },
     {
       "id": "H476",
@@ -5265,9 +5265,9 @@
       "kind": "date",
       "item": "The Food Place by Food Republic, Tanglin Mall: names of the three unnamed mini restaurants and stall prices marked TBD; opens 19 Dec",
       "due": "2026-12-19",
-      "status": "OPEN",
-      "checked": "189",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "193",
+      "outcome": "No. 193: The Food Place by Food Republic is SPENT on the Table Ledger and may not appear in the Table; it cannot be printed"
     },
     {
       "id": "H480",
@@ -5452,9 +5452,9 @@
       "kind": "fact",
       "item": "Dune: Part Three Singapore opening date: Geek Culture says 16 Dec, a search listing attributed to Warner Bros. Singapore says 17 Dec — confirm at a cinema or Warner SG page",
       "due": "",
-      "status": "OPEN",
-      "checked": "189",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "193",
+      "outcome": "No. 193: Dune: Part Three opens in Singapore 16 Dec (Eaglewings Cinematics and InCinemas listings, read 14 Dec); 17 Dec was Malaysia (GSC/TRX) — p11"
     },
     {
       "id": "H497",
@@ -5475,8 +5475,8 @@
       "item": "Changi Airport breach: which passengers and what period the 1.7m records cover, attacker/ransom attribution, and whether the count rises after 'initial checks' (CAG newsroom body did not render; read via ST/AsiaOne)",
       "due": "",
       "status": "OPEN",
-      "checked": "189",
-      "outcome": ""
+      "checked": "193",
+      "outcome": "Nothing new after 12 Dec"
     },
     {
       "id": "H499",
@@ -5629,8 +5629,8 @@
       "item": "Sentosa countdown 2027: transport/Sentosa Express arrangements and Taemin set time (not in SDC releases of 24 Nov and 4 Dec)",
       "due": "2026-12-30",
       "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "checked": "193",
+      "outcome": "Siloso show from 4pm confirmed via Little Big Red Dot; transport and set time still absent"
     },
     {
       "id": "H513",
@@ -5640,8 +5640,8 @@
       "item": "Australian Open 2027 main-draw ground-pass and child prices after early-bird ended 30 Nov (Melbourne Park gives only 'from $49*' and Opening Week A$10/A$5; Ticketmaster not read)",
       "due": "2027-01-08",
       "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "checked": "193",
+      "outcome": "Opening Week 11-16 Jan A$10 adult/A$5 child, children free 11 Jan (Melbourne Park AO 2027 guide); main-draw ground pass still unpublished there"
     },
     {
       "id": "H514",
@@ -5815,9 +5815,9 @@
       "kind": "fact",
       "item": "US spot bitcoin ETF net flows for the week to 11 Dec (Farside 403 to the sandbox; no named report yet at 21:50 UTC 11 Dec) — macro_ledger hold btc_etf_flows No. 190",
       "due": "2026-12-15",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "193",
+      "outcome": "No. 193: Week to 11 Dec +US$571.3m (Farside data via Analytics Insight, 12 Dec), recorded in the Macro Ledger"
     },
     {
       "id": "H530",
@@ -5827,8 +5827,8 @@
       "item": "Official ICE Brent settlement for 11 Dec (printed ~$85 / $84.62 from Trading Economics CFD and Yahoo; Reuters/IEA pages 403); IEA December Oil Market Report figures unread (Cloudflare)",
       "due": "2026-12-14",
       "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "checked": "193",
+      "outcome": "Official ICE settlement still not found"
     },
     {
       "id": "H531",
@@ -5837,9 +5837,9 @@
       "kind": "fact",
       "item": "PIMCO GIS Income E USD class on POEMS: 1-week (+0.7830) and YTD unchanged between 10 and 11 Dec reads — check whether the NAV updated",
       "due": "2026-12-14",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "193",
+      "outcome": "No. 193: POEMS E USD class has updated: YTD now -1.1208 (was -1.4490), 1w +0.7804 — p14"
     },
     {
       "id": "H532",
@@ -5981,8 +5981,8 @@
       "item": "H.R. 11244 NDAA: outcome of House Rules Committee 14 Dec and any Senate action; whether chip provisions (secs 10301-10323) survive into enacted law",
       "due": "2027-01-03",
       "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "checked": "193",
+      "outcome": "Rules Committee listed Mon 14 Dec 4pm ET; outcome after press"
     },
     {
       "id": "H545",
@@ -6167,9 +6167,9 @@
       "kind": "date",
       "item": "Ukraine: whether the 24–26 Dec Christmas pause is agreed, and the prisoner-swap dates (Ushakov 15–16 Dec)",
       "due": "2026-12-24",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "193",
+      "outcome": "No. 193: Russia's Defence Ministry set three 48-hour pauses from 00:01 Moscow time on 24 Dec, 31 Dec and 6 Jan (Interfax-Ukraine, 14 Dec) — p3"
     },
     {
       "id": "H562",
@@ -6245,8 +6245,8 @@
       "item": "3-month SORA level for the PIMCO hedge clause (MAS eservices down; third-party conflict)",
       "due": "2026-12-15",
       "status": "OPEN",
-      "checked": "191",
-      "outcome": ""
+      "checked": "193",
+      "outcome": "MAS SORA page offers a query form only; no value read"
     },
     {
       "id": "H569",
@@ -6278,8 +6278,8 @@
       "item": "Nikon Z70 Singapore S$ price (nikon.com.sg 403)",
       "due": "2026-12-20",
       "status": "OPEN",
-      "checked": "191",
-      "outcome": ""
+      "checked": "193",
+      "outcome": "Re-checked 14 Dec; still open"
     },
     {
       "id": "H572",
@@ -6333,8 +6333,8 @@
       "item": "Russia-Ukraine 3,404-prisoner swap date (Kremlin confirmed call only)",
       "due": "2026-12-20",
       "status": "OPEN",
-      "checked": "191",
-      "outcome": ""
+      "checked": "193",
+      "outcome": "No confirmed date; Ushakov proposed 15-16 Dec (TASS 12 Dec); Trump now says 1,702 each way"
     },
     {
       "id": "H577",
@@ -6343,9 +6343,9 @@
       "kind": "fact",
       "item": "Baric Prva Iskra final death toll and first-blast time (3.14-3.40am reports)",
       "due": "2026-12-15",
-      "status": "OPEN",
-      "checked": "191",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "193",
+      "outcome": "No. 193: Baric/Prva Iskra toll 14 (14th victim Indonesian, per Dacic), 1,727 injured (Latin Times, 14 Dec); first-blast time not found — p4"
     },
     {
       "id": "H578",
@@ -6432,8 +6432,8 @@
       "item": "Ming 37.JA edition size (100 vs 150) and Singapore price/dealer",
       "due": "2026-12-20",
       "status": "OPEN",
-      "checked": "191",
-      "outcome": ""
+      "checked": "193",
+      "outcome": "Edition 150 (100 blue, 30 yellow, 20 red) per Watches by SJX 9 Dec — p10; Singapore dealer/price open"
     },
     {
       "id": "H586",
@@ -6443,8 +6443,8 @@
       "item": "Avengers: Doomsday review scores and opening weekend",
       "due": "2026-12-21",
       "status": "OPEN",
-      "checked": "191",
-      "outcome": ""
+      "checked": "193",
+      "outcome": "Re-checked 14 Dec; still open"
     },
     {
       "id": "H587",
@@ -6454,8 +6454,8 @@
       "item": "Jeong et al. BJSM full text (sex split, adjustments, limitations)",
       "due": "2026-12-31",
       "status": "OPEN",
-      "checked": "191",
-      "outcome": ""
+      "checked": "193",
+      "outcome": "BMJ full text 403; abstract read: HR 0.88 any fracture with muscle-strengthening vs 0.98 aerobic"
     },
     {
       "id": "H588",
@@ -6508,9 +6508,9 @@
       "kind": "date",
       "item": "China November 2026 total social financing (PBoC): not published at 13 Dec; read and record china_tsf within three issues",
       "due": "2026-12-16",
-      "status": "OPEN",
-      "checked": "192",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "193",
+      "outcome": "No. 193: PBoC November 2026 financial statistics, posted 14 Dec 17:00 Beijing, read at source: TSF stock 470.67tn yuan, +7.0% y/y (Oct 7.2) — p14"
     },
     {
       "id": "H593",
@@ -6519,9 +6519,9 @@
       "kind": "fact",
       "item": "Independent expert reaction to Kempe et al., JAMA 2 Dec 2026 (HPV at 9-10): the Stephens & Stockwell (Columbia) editorial text is paywalled; Science News 403",
       "due": "",
-      "status": "OPEN",
-      "checked": "192",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "193",
+      "outcome": "No. 193: Kengo Inagaki (Michigan Medicine; Merck honoraria declared), Healio Perspective 21 Oct 2026: 'compelling evidence'; earlier starts 'will not eliminate vaccine hesitancy or access barriers' — p13"
     },
     {
       "id": "H594",
@@ -6553,8 +6553,8 @@
       "item": "ESSA 2026 type 2 diabetes position statement: exact weekly minutes, sets and intensities (ScienceDirect 403)",
       "due": "",
       "status": "OPEN",
-      "checked": "192",
-      "outcome": ""
+      "checked": "193",
+      "outcome": "ScienceDirect and JSAMS 403 again; no secondary gives the doses"
     },
     {
       "id": "H597",
@@ -6575,8 +6575,8 @@
       "item": "Xiaomi AI Glasses Pro: first scored independent review; weight, IP rating and 4K recording time at source (mi.com 403); any Singapore release",
       "due": "",
       "status": "OPEN",
-      "checked": "192",
-      "outcome": ""
+      "checked": "193",
+      "outcome": "Re-checked 14 Dec; still open"
     },
     {
       "id": "H599",
@@ -6608,8 +6608,8 @@
       "item": "Singapore Art Week 2027 (21-31 Jan) and Light to Night 2027 dates: no primary source (artweek.sg blank)",
       "due": "2027-01-10",
       "status": "OPEN",
-      "checked": "192",
-      "outcome": ""
+      "checked": "193",
+      "outcome": "ART SG 22-24 Jan 2027, VIP 21 Jan (artsg.com, read at source); Art Week 21-31 Jan via NAC release as quoted by Alvinology; artweek.sg still blank"
     },
     {
       "id": "H602",
@@ -6620,6 +6620,171 @@
       "due": "",
       "status": "OPEN",
       "checked": "192",
+      "outcome": ""
+    },
+    {
+      "id": "H603",
+      "since": "193",
+      "desk": "The Travel Desk",
+      "kind": "date",
+      "item": "ScootPlus KrisFlyer award rates and start date (SIA: 'early 2027'; no chart published as of 15 Dec 2026)",
+      "due": "2027-03-31",
+      "status": "OPEN",
+      "checked": "193",
+      "outcome": ""
+    },
+    {
+      "id": "H604",
+      "since": "193",
+      "desk": "Singapore",
+      "kind": "date",
+      "item": "USTR Section 301 (excess capacity) on Singapore: Singapore's formal comment, due 5 Jan 2027 — read the docket",
+      "due": "2027-01-06",
+      "status": "OPEN",
+      "checked": "193",
+      "outcome": ""
+    },
+    {
+      "id": "H605",
+      "since": "193",
+      "desk": "The Diary",
+      "kind": "fact",
+      "item": "Siti Nurhaliza Legacy Bumantara, 10 Apr 2027: S$98-338 from Little Big Red Dot and Business Today only; SISTIC/Fantopia pages unread",
+      "due": "2027-01-15",
+      "status": "OPEN",
+      "checked": "193",
+      "outcome": ""
+    },
+    {
+      "id": "H606",
+      "since": "193",
+      "desk": "The World",
+      "kind": "date",
+      "item": "Doral G20 outcome: communique or chair's statement, and the Xi-Trump dinner of 15 Dec",
+      "due": "2026-12-16",
+      "status": "OPEN",
+      "checked": "193",
+      "outcome": ""
+    },
+    {
+      "id": "H607",
+      "since": "193",
+      "desk": "The World",
+      "kind": "date",
+      "item": "Huining, Gansu earthquake final toll and collapsed-house count (62 dead, 6,300+ houses damaged on 14 Dec)",
+      "due": "2026-12-17",
+      "status": "OPEN",
+      "checked": "193",
+      "outcome": ""
+    },
+    {
+      "id": "H608",
+      "since": "193",
+      "desk": "The Macro Desk",
+      "kind": "fact",
+      "item": "US index closes for Monday 14 Dec (S&P 500, Dow, Nasdaq) — not found at write time; none printed",
+      "due": "2026-12-16",
+      "status": "OPEN",
+      "checked": "193",
+      "outcome": ""
+    },
+    {
+      "id": "H609",
+      "since": "193",
+      "desk": "The Family Desk",
+      "kind": "fact",
+      "item": "Lynott et al., West J Emerg Med (4 Dec): full text for the age breakdown and 12-14 rates (eScholarship PDF failed)",
+      "due": "2026-12-31",
+      "status": "OPEN",
+      "checked": "193",
+      "outcome": ""
+    },
+    {
+      "id": "H610",
+      "since": "193",
+      "desk": "The Family Desk",
+      "kind": "fact",
+      "item": "Ferdinand & Rimfeld, Nature Mental Health: independent expert reaction (none found)",
+      "due": "2026-12-31",
+      "status": "OPEN",
+      "checked": "193",
+      "outcome": ""
+    },
+    {
+      "id": "H611",
+      "since": "193",
+      "desk": "Singapore",
+      "kind": "fact",
+      "item": "Parking.sg breach: who pulled the single plate's history, any police report, and OGP's promised full technical account",
+      "due": "2026-12-21",
+      "status": "OPEN",
+      "checked": "193",
+      "outcome": ""
+    },
+    {
+      "id": "H612",
+      "since": "193",
+      "desk": "Technology",
+      "kind": "fact",
+      "item": "DeepSeek V4.1-Flash parameter count: model card 763B vs Interconnects 550B",
+      "due": "2026-12-22",
+      "status": "OPEN",
+      "checked": "193",
+      "outcome": ""
+    },
+    {
+      "id": "H613",
+      "since": "193",
+      "desk": "The Kit",
+      "kind": "date",
+      "item": "Nothing Ear (note) Singapore price and on-sale date (not in Nothing's SG store, 14 Dec)",
+      "due": "2026-12-31",
+      "status": "OPEN",
+      "checked": "193",
+      "outcome": ""
+    },
+    {
+      "id": "H614",
+      "since": "193",
+      "desk": "The Good Life",
+      "kind": "ask",
+      "item": "C by Romain Gauthier Red Gold: maker confirmation of CHF 85,000 and a Singapore retailer",
+      "due": "",
+      "status": "OPEN",
+      "checked": "193",
+      "outcome": ""
+    },
+    {
+      "id": "H615",
+      "since": "193",
+      "desk": "Screen & Sound",
+      "kind": "date",
+      "item": "Dune: Part Three Singapore opening box office",
+      "due": "2026-12-22",
+      "status": "OPEN",
+      "checked": "193",
+      "outcome": ""
+    },
+    {
+      "id": "H616",
+      "since": "193",
+      "desk": "The Long Read",
+      "kind": "fact",
+      "item": "Hanoi purifier sales jumps (Nguyen Kim 424%, MediaMart 60%): confirm they are 2026 figures, not Dec 2025 re-reported",
+      "due": "2027-01-15",
+      "status": "OPEN",
+      "checked": "193",
+      "outcome": ""
+    },
+    {
+      "id": "H617",
+      "since": "193",
+      "desk": "The Rabbit Hole",
+      "kind": "ask",
+      "item": "Singapore Penjing and Stone Appreciation Society: membership fee and 2027 show date",
+      "due": "",
+      "status": "OPEN",
+      "checked": "193",
       "outcome": ""
     }
   ],
@@ -6641,21 +6806,14 @@
     "H157",
     "H165",
     "H169",
-    "H181",
     "H188",
     "H198",
     "H204",
     "H221",
-    "H225",
-    "H231",
     "H253",
-    "H260",
     "H263",
-    "H265",
-    "H266",
     "H275",
     "H278",
-    "H280",
     "H281",
     "H288",
     "H292",
@@ -6775,7 +6933,6 @@
     "H445",
     "H446",
     "H447",
-    "H448",
     "H449",
     "H451",
     "H452",
@@ -6799,10 +6956,8 @@
     "H472",
     "H473",
     "H474",
-    "H475",
     "H477",
     "H478",
-    "H479",
     "H480",
     "H481",
     "H482",
@@ -6819,7 +6974,6 @@
     "H493",
     "H494",
     "H495",
-    "H496",
     "H497",
     "H498",
     "H499",
@@ -6852,9 +7006,7 @@
     "H526",
     "H527",
     "H528",
-    "H529",
     "H530",
-    "H531",
     "H532",
     "H533",
     "H534",
@@ -6884,7 +7036,6 @@
     "H558",
     "H559",
     "H560",
-    "H561",
     "H562",
     "H563",
     "H564",
@@ -6900,7 +7051,6 @@
     "H574",
     "H575",
     "H576",
-    "H577",
     "H578",
     "H579",
     "H580",
@@ -6915,8 +7065,6 @@
     "H589",
     "H590",
     "H591",
-    "H592",
-    "H593",
     "H594",
     "H595",
     "H596",
@@ -6925,6 +7073,21 @@
     "H599",
     "H600",
     "H601",
-    "H602"
+    "H602",
+    "H603",
+    "H604",
+    "H605",
+    "H606",
+    "H607",
+    "H608",
+    "H609",
+    "H610",
+    "H611",
+    "H612",
+    "H613",
+    "H614",
+    "H615",
+    "H616",
+    "H617"
   ]
 }

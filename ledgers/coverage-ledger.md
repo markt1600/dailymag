@@ -31,8 +31,8 @@
 |Chingay 2027 (19-20 Feb)|Diary|No. 193|star No. 193; 30% early bird to 3 Jan|Next peg = a genuine new event or angle.|
 |Australian Open 2027 Opening Week (11-16 Jan)|Diary|No. 193|star No. 193; A$10 adult/A$5 child, children free 11 Jan|Next peg = a genuine new event or angle.|
 |Terumbu by Orang Laut SG (Chef X, Clarke Quay Central)|Diary|No. 193|Table lead, second run; pop-up to 26 Dec|SPENT on the Table Ledger.|
-|Neckties (Atelier category)|Atelier|No. 193|Drake's GBP175, Marinella EUR250 seven-fold, Shibumi EUR140, Kiton US$490, Sam Hober US$90 seven-fold, Vanda S$190|CLOSED as an Atelier category (covered once).|
-|Suiseki (Rabbit Hole)|Rabbit Hole|No. 193|NB&PM 50th anniversary donation 7 Nov; Laos Garden EUR70+; VSANA glossary June 2026|CLOSED as a Rabbit Hole hobby (covered once).|
+|Neckties (Atelier category)|Atelier|No. 193|Drake's GBP175, Marinella EUR250 seven-fold, Shibumi EUR140, Kiton US$490, Sam Hober US$90 seven-fold, Vanda S$190|Covered once as an Atelier category; never re-run.|
+|Suiseki (Rabbit Hole)|Rabbit Hole|No. 193|NB&PM 50th anniversary donation 7 Nov; Laos Garden EUR70+; VSANA glossary June 2026|Covered once as a Rabbit Hole hobby; never re-run.|
 |Hanoi tron bui weekend migrations|Long Read|No. 193|Undercurrent; VnExpress 5 Dec; IQAir 237 on 1 Dec|Next peg = a genuine new event or angle.|
 |Musalem 'a few more' rises / dollar 21-month high|Macro|No. 193|14 Dec 2026; DXY ~105.95; gold -1.89% to US$3,660; China TSF 7.0%|Developing.|
 |Prva Iskra explosives plant blasts, Baric, Serbia|World|No. 191|Explosions 12 Dec 2026: 11 dead, 1,772 sought care (Macut); sabotage not ruled out; Doha/Moscow panels.|Next peg = cause named by investigators; final toll.|

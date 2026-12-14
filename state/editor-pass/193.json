@@ -1,0 +1,199 @@
+{
+ "issue": 193,
+ "rounds": 3,
+ "reviewer": "fresh subagent, no research context (given only build/book.txt and tools/editor_brief.md)",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Putin told the G20 at Trump's Doral resort by video that Russia never invaded Ukraine, and European leaders rebutted him to his face while Trump announced a short holiday truce and a 1,702-a-side prisoner swap.",
+   "weakest": "Held since No. 190, now settled: ... the swap has no confirmed date. (contradicts the TASS box dating the swap 15-16 December)",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "A shallow, moderate quake in Gansu killed 62 people in poor mud-brick villages in freezing weather, and every figure for the dead comes from the state.",
+   "weakest": "Depth, not size, is what Huining shares with recent killers; Afghanistan's quake of August 2025 struck 8km down and killed more than 2,000.",
+   "verdict": "pass"
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 5,
+   "says": "A login set-up error by the government's own tech team let someone view 47,820 Parking.sg records, including one plate's full history, and the app's banner tells you whether yours was among them.",
+   "weakest": "No Reddit or HardwareZone thread on the Parking.sg breach surfaced to this desk.",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 2,
+   "says": "Good ties are bias-cut silk around a wool lining, and the 'seven-fold' label is mostly marketing, since Sam Hober will fold one for US$90.",
+   "weakest": "Neckties are the Atelier's category today, and this page is about how a good one is built ...",
+   "verdict": "rework",
+   "reason": "The headline promises a case against Kiton's US$490 seven-fold, but the opening paragraph is throat-clearing and Kiton only shows up in the stat and boxes. Lead with the claim that seven folds prove little, and use 'Why it matters' to say why a buyer should care, not to define construction.",
+   "fixed": "Paragraphs 1-2 rewritten to lead with the finding: Kiton's US$490 seven-fold against Sam Hober's US$90 fold, and why the silk and wool lining decide the tie.",
+   "recheck": 3
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 3,
+   "says": "DeepSeek says its new cheap model was trained partly on Huawei's Ascend chips, which would test US export controls, but it gave no split and sceptics think Nvidia did the heavy lifting.",
+   "weakest": "The clue to HuaweiThe tell for Huawei's role isrsquo;s role is a new in-house test...",
+   "verdict": "rework",
+   "reason": "Paragraph four opens with a broken, garbled sentence that stops the reader cold, so fix it. Also cut or explain the House Rules Committee sentence, which comes out of nowhere and assumes the reader is following the defence bill.",
+   "fixed": "Garbled paragraph-four sentence repaired; the House Rules Committee line now explains the committee and the defence bill's chip limits.",
+   "recheck": 4
+  },
+  {
+   "page": 8,
+   "desk": "The Home Lab",
+   "keep_reading": 3,
+   "says": "llama.cpp now accepts PrismML's ternary format, which shrinks a 27B model to 5.93GB, but it only runs on the processor until the CUDA code is merged.",
+   "weakest": "On a GPU today, stay on the Q2_0 file (build b11556 or later ...) or on PrismML's fork ...",
+   "verdict": "pass"
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 4,
+   "says": "Nothing's US$199 note-taking earbuds got mixed first reviews (good case, half-baked software) and can't be bought in Singapore yet.",
+   "weakest": "Reddit refused this desk, so owner reaction is not yet read.",
+   "verdict": "pass"
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 3,
+   "says": "Romain Gauthier now makes its 39.5mm C sports watch entirely in red gold, movement included, for a reported CHF 85,000.",
+   "weakest": "\"Hand-wound\" means there is no rotor: the owner winds it at the crown.",
+   "verdict": "pass"
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 4,
+   "says": "Dune: Part Three opens here on Wednesday, two days ahead of the US and a day before Avengers: Doomsday, with reviews firming at 79% on Rotten Tomatoes.",
+   "weakest": "Geek Culture and Warner Bros. Singapore held an IMAX fan premiere of Dune for more than 300 people on 11 December.",
+   "verdict": "pass"
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "A big English twin study finds a school's official record barely predicts pupils' mental health once genes and family are counted, while what children say about their classrooms matters far more.",
+   "weakest": "The strongest single links at 12 were the share of pupils with special-needs statements (r = 0.14) ...",
+   "verdict": "pass"
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "Child mental-health emergency visits in Illinois fell 13% from 2016 to 2024, though girls' rate now runs well above boys' and care partly moved to specialist hospitals rather than disappearing.",
+   "weakest": "Admissions to general community hospitals fell by 33.7 per cent while admissions to specialist behavioural-health hospitals rose 23.9 per cent ...",
+   "verdict": "pass"
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 4,
+   "says": "A Fed official's talk of more spring rate rises pushed the dollar to a 21-month high, and that, not bond yields, is what knocked gold and squeezes overseas earnings.",
+   "weakest": "The regime this desk has named since No. 162 stands;",
+   "verdict": "pass"
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "Analysts keep raising S&P 500 profit forecasts while prices fall, so the market's valuation multiple has shrunk to 16.6, which the desk reads as dearer money.",
+   "weakest": "Held since No. 162: a tightening Fed keeps real yields high. What would change it, and none is met: ...",
+   "verdict": "rework",
+   "reason": "The Call box and the Dashboard assume I already know the desk's 'real-rate shock' thesis, SOFR, junk spreads and CAPE, and none of them is explained. Say in a sentence what the No. 162 call is, and either define the dashboard terms or cut the table to the four readings the article actually uses.",
+   "fixed": "The Call now opens with a plain sentence on the No. 162 regime and glosses each condition (inflation-adjusted yield, junk-bond spread, SOFR); Dashboard names put in plain words.",
+   "recheck": 3
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Suiseki are natural stones displayed as art on fitted stands, a small, old hobby that came from China and grew up beside bonsai, marked this month by three stones given to Washington's bonsai museum.",
+   "weakest": "The next two pages go down: the stands, trays and dealers, then the words, the rivers, the costs and the doubts.",
+   "verdict": "pass"
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "Buying suiseki means buying a stone, a carved stand and a tray: stands are mostly commissioned or homemade, and trays and stones come second-hand from dealers at prices from EUR50 to a few thousand dollars.",
+   "weakest": "Laos Garden sells Japanese suiseki from EUR70",
+   "verdict": "pass"
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 2,
+   "says": "Suiseki have a vocabulary of scene types and classic source rivers, a starter set costs about EUR250, and the 'found, not made' rule is looser than it claims.",
+   "weakest": "What it really costs: ... US$330 to US$3,850 a stone at 1stDibs, and a bronze doban adds EUR390 to EUR1,800...",
+   "verdict": "rework",
+   "reason": "The costs paragraph, the stat box, Sean Smith's heavy-stand critique and the 'scholar's rocks doubled in a decade' line all repeat page 17 almost word for word. Cut the repeats and give the space to the rivers and the beginner's ninety days. The glossary-revision headline is also a weak hook for the page.",
+   "fixed": "Repeats of p17 cut (costs, stat, Sean Smith critique, scholar's-rocks line); rivers and first ninety days expanded; first recheck scored 2 for a garbled sentence and a weak headline, so the sentence was repaired, the headline and opening rewritten around the river-and-scene idea, and the dek re-anchored; second recheck 3, pass.",
+   "recheck": 3,
+   "recheck_rounds": [
+    2,
+    3
+   ]
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 4,
+   "says": "A genetic study of 1.8 million people suggests lean mass protects against diabetes and stroke in its own right, and that BMI understates the harm of fat in muscular people.",
+   "weakest": "Per standard step of genetically higher lean mass, about 11kg, the odds ratio for type 2 diabetes was 0.83 ...",
+   "verdict": "pass"
+  },
+  {
+   "page": 20,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Chingay 2027 seats are 30% off until 3 January, the Australian Open's cheap Opening Week is A$10, and there's a list of concerts and shows worth booking.",
+   "weakest": "For a short flight with a 12-year-old, the Australian Open's Opening Week, 11-16 January, is the cheap way into Melbourne Park",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Diary",
+   "keep_reading": 4,
+   "says": "A family pop-up at Clarke Quay Central is cooking rare Southern Islander food from a 91-year-old grandmother's recipes until 26 December, with two mall openings as second looks.",
+   "weakest": "Somewhere Nice, Deborah Yeo's grill-and-natural-wine pop-up ... has a blogger's nod but no critic's verdict.",
+   "verdict": "pass"
+  },
+  {
+   "page": 22,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Young Hanoi families are spending and borrowing to escape the smog at weekends, and the essay argues that this exit pulls the loudest complainers out of the city just when they're needed.",
+   "weakest": "The escape route runs straight into the source.",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Hanoi's fine dust is rising, mostly blows in from coal-heavy provinces, and its targets are weak, so Hirschman's exit-and-voice trap fits the families who leave.",
+   "weakest": "Hirschman's parents could leave the school. Hanoi's cannot leave the air; they can only rent cleaner air on Saturdays.",
+   "verdict": "pass"
+  },
+  {
+   "page": 24,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Beijing and London cleaned their air through state action, Delhi shows that escape changes nothing, and the desk predicts that Hanoi will stay above its 2030 ceiling unless a regional body actually closes polluters.",
+   "weakest": "Vietnam has also sold only E10 biofuel petrol since June 2026.",
+   "verdict": "pass"
+  }
+ ]
+}
