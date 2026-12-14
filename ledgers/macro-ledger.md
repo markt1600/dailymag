@@ -5,12 +5,13 @@ Last fetch: 2026-12-14T21:03:30Z.
 
 ## The Call
 
-**A real-rate shock: the Federal Reserve tightening** — held since No. 162, last stated No. 192 (2026-12-14).
+**A real-rate shock: the Federal Reserve tightening** — held since No. 162, last stated No. 193 (2026-12-15).
 
 What would change it:
-- The 10-year real yield closes below 2.60 per cent by 18 December (2.79 on 11 December, US Treasury)
-- The US high-yield credit spread closes above 4.00 points by 31 December (3.76 on 10 December, FRED)
-- SOFR prints 4.35 per cent or higher, or standing-repo take-up tops US$74.6bn, on any day through 5 January 2027 (4.15 and US$1m on 10-11 December, New York Fed)
+- The 10-year real yield closes below 2.60 per cent by 18 December (2.78 on 14 December, US Treasury)
+- The US high-yield credit spread closes above 4.00 points by 31 December (3.80 on 11 December, FRED)
+- SOFR prints 4.35 per cent or higher, or standing-repo take-up tops US$74.6bn, on any day through 5 January 2027 (4.13 on 11 December, New York Fed)
+- FactSet's fourth-quarter bottom-up S&P 500 earnings estimate falls below US$93.52, its 30 September level, by 15 January 2027 (US$94.89 on 10 December)
 
 ### Earlier calls
 
@@ -20,11 +21,11 @@ What would change it:
 
 | Key | Indicator | Latest | As of | 1 week | 4 weeks | 13 weeks | 1 year | Trend | Source |
 |---|---|---|---|---|---|---|---|---|---|
-| vwra | VWRA, Vanguard FTSE All-World UCITS ETF, NAV (US$) | 176.57 | 2026-12-11 | -5.80 | — | — | — | down 1 week running; 31% of its 1-year range | Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), read at source 12 Dec: NAV US$176.57 at close 11 Dec (-0.81, -0.46%); share class assets US$64.48bn, fund US$90.75bn; portfolio data 31 Oct (Japan 5.94, Taiwan 3.31, UK 3.25, 3,574 stocks) |
-| pimco_income_1w | PIMCO GIS Income Fund, SGD-hedged class, 1-week total return (%) | 0.81 | 2026-12-11 | +1.62 | — | — | — | up 1 week running; at its 1-year high | POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), re-read at source 12 Dec: 1w +0.8130, 1m -0.0440, 3m -0.9077, 6m -2.4627, YTD -3.4400, 1y -3.0240, 12m div yield 6.84; last dividend ex 25 Nov 0.046157; unchanged from 11 Dec read; undated, no price |
-| gold | Gold, spot (US$/oz) | 3,731 | 2026-12-11 | -64.30 | — | — | — | down 1 week running; 61% of its 1-year range | Kitco spot gold, read at source 12 Dec (page stamp 4:07pm EST, Friday close): bid 3,729.80 / ask 3,731.80, +47.60 (+1.29%), range 3,640.90-3,741.10 |
+| vwra | VWRA, Vanguard FTSE All-World UCITS ETF, NAV (US$) | 176.57 | 2026-12-11 | -5.80 | — | — | — | down 1 week running; 31% of its 1-year range | Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), re-read at source 14 Dec ~21:15 UTC: NAV US$176.57 at close 11 Dec (-0.81, -0.46%) still the latest; 14 Dec NAV not yet posted; portfolio data 31 Oct (US 62.83, Japan 5.94, P/E 19.6x, 3,574 stocks) |
+| pimco_income_1w | PIMCO GIS Income Fund, SGD-hedged class, 1-week total return (%) | 0.69 | 2026-12-14 | +1.27 | — | — | — | up 1 week running; 96% of its 1-year range | POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 14 Dec ~21:12 UTC: 1w +0.6944, 1m +0.3012, 3m -0.4557, 6m -2.7669, YTD -3.2175, 1y -2.9022, 12m div yield 6.84; undated, no price; figures changed since 12 Dec read (NAV updated) |
+| gold | Gold, spot (US$/oz) | 3,660 | 2026-12-14 | -119.60 | — | — | — | down 1 week running; 39% of its 1-year range | Kitco spot gold, read at source 14 Dec (page stamp 4:05pm EST): bid 3,659.30 / ask 3,661.30, -70.50 (-1.89%), range 3,653.70-3,748.60 |
 | btc | Bitcoin, Coinbase (US$) | 47,724 | 2026-12-13 | +324.85 | -17,064 | -29,081 | -42,602 | up 1 week running; 9% of its 1-year range | FRED CBBTCUSD |
-| pimco_income_usd_1w | PIMCO GIS Income Fund, USD class, 1-week total return (%) | 0.78 | 2026-12-11 | +1.45 | — | — | — | up 1 week running; at its 1-year high | POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), re-read at source 12 Dec: 1w +0.7830, 1m +0.1067, 3m -0.4358, 6m -1.4234, YTD -1.4490, 1y -0.8427, 12m div yield 6.60; last dividend ex 25 Nov 0.0496; unchanged from 11 Dec read; undated, no price |
+| pimco_income_usd_1w | PIMCO GIS Income Fund, USD class, 1-week total return (%) | 0.78 | 2026-12-14 | +1.22 | — | — | — | up 1 week running; at its 1-year high | POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 14 Dec ~21:12 UTC: 1w +0.7804, 1m +0.4400, 3m +0.0044, 6m -1.7199, YTD -1.1208, 1y -0.7177, 12m div yield 6.60; undated, no price; YTD moved from -1.4490 (12 Dec read), so the NAV has updated (resolves H531) |
 
 ## Rates
 
@@ -71,14 +72,14 @@ What would change it:
 | Key | Indicator | Latest | As of | 1 week | 4 weeks | 13 weeks | 1 year | Trend | Source |
 |---|---|---|---|---|---|---|---|---|---|
 | gdpnow | Atlanta Fed GDPNow, current quarter (% saar) | 1.51 | 2026-10-01 | — | — | -1.76 | -2.73 | down 1 week running | FRED GDPNOW |
-| eps_growth | S&P 500 blended earnings growth, current quarter (%) | 29.40 | 2026-12-10 | -0.10 | -2.00 | — | — | down 2 weeks running | FactSet Earnings Insight 11 Dec 2026 (EarningsInsight_121126.pdf, John Butters), read at source 11 Dec ~21:20 UTC: Q4 2026 blended growth 29.4% (29.2 a week earlier, 27.6 at 30 Sep); Q4 bottom-up EPS 93.52->94.89 (+1.5%) since 30 Sep; CY2026 +34.4%, CY2027 +16.3%; CY26 net margin 15.5% record; IT price -20.8% since 30 Sep while IT Q4 earnings est +3.9% |
-| fwd_eps | S&P 500 forward 12-month earnings per share (US$) | 424.50 | 2026-12-10 | +1.30 | +8.68 | — | — | up 2 weeks running | FactSet Earnings Insight 11 Dec 2026 (EarningsInsight_121126.pdf, John Butters), read at source 11 Dec ~21:20 UTC: 7,046.57/16.6 computed by the desk; forward EPS +5.1% since 30 Sep per FactSet |
+| eps_growth | S&P 500 blended earnings growth, current quarter (%) | 29.40 | 2026-12-10 | -0.10 | -2.00 | — | — | down 2 weeks running | FactSet Earnings Insight 11 Dec 2026 (EarningsInsight_121126.pdf, John Butters), re-read at source 14 Dec ~21:10 UTC (latest weekly; next 18 Dec): Q4 2026 est growth 29.4% (27.6 at 30 Sep); Q4 bottom-up EPS +1.5% since 30 Sep (93.52->94.89) vs 5-yr avg -2.3%, 10-yr -2.4%; Q4 guidance 57 positive / 53 negative (52%, 5-yr avg 40%); CY2026 +34.4%, Mag 7 +54.8% vs other 493 +27.7%; CY2027 +16.3%; Q2 2027 +4.0%; CY26 margin 15.5% record |
+| fwd_eps | S&P 500 forward 12-month earnings per share (US$) | 424.50 | 2026-12-10 | +1.30 | +8.68 | — | — | up 2 weeks running | FactSet Earnings Insight 11 Dec 2026, re-read at source 14 Dec ~21:10 UTC: 7,046.57/16.6 computed by the desk; forward 12m EPS +5.1% since 30 Sep while price -7.9% |
 
 ## Valuation
 
 | Key | Indicator | Latest | As of | 1 week | 4 weeks | 13 weeks | 1 year | Trend | Source |
 |---|---|---|---|---|---|---|---|---|---|
-| fwd_pe | S&P 500 forward price/earnings (x) | 16.60 | 2026-12-10 | -0.90 | -1.10 | — | — | down 1 week running | FactSet Earnings Insight 11 Dec 2026 (EarningsInsight_121126.pdf, John Butters), read at source 11 Dec ~21:20 UTC: forward 12m P/E 16.6 vs 5-yr 19.7, 10-yr 19.1, 19.0 at 30 Sep; since 30 Sep price -7.9%, forward EPS +5.1%; trailing P/E 22.6 (10-yr 23.7); bottom-up target 9,045.40 vs close 7,046.57 on 10 Dec |
+| fwd_pe | S&P 500 forward price/earnings (x) | 16.60 | 2026-12-10 | -0.90 | -1.10 | — | — | down 1 week running | FactSet Earnings Insight 11 Dec 2026, re-read at source 14 Dec ~21:10 UTC: forward P/E 16.6 vs 5-yr 19.7, 10-yr 19.1, 19.0 at 30 Sep; trailing 22.6; bottom-up target 9,045.40 (+28.4%); 31 Dec 2025 target 8,016.78 overshot by 13.8% |
 | cape | Shiller cyclically adjusted P/E (x) | 38.33 | 2026-12-03 | +1.89 | — | — | — | — | Robert Shiller's own data file ie_data.xls (shillerdata.com, downloaded and read at source 11 Dec ~21:30 UTC): Dec 2026 CAPE 38.33 on the 3 Dec close 7,405.98 (Nov 38.37, Oct 40.27, Aug 41.09 2026 high; Dec 2016 27.87; Dec 1999 peak 44.20; median since 1881 16.6); Excess CAPE Yield 0.96% Dec (0.75 Oct, lowest since Mar 2002; 2.91 Dec 2016; median since 1881 3.29); multpl.com refused (503/tunnel closed) this run |
 | vwra_us | All-world index: United States weight (%) | 62.73 | 2026-11-30 | — | -0.10 | — | — | — | FTSE Russell factsheet, FTSE All-World Index, data as at 30 Nov 2026 (the index VWRA tracks), read at source 4 Dec ~21:13 UTC: USA 62.73%, Japan 5.89, UK 3.18, Canada 3.03, Taiwan 3.11, China 2.59; 4,197 constituents; dividend yield 1.69%; Technology industry 31.83%. Vanguard VWRA product page still shows 31 Oct portfolio data (US 62.83) on 4 Dec |
 | vwra_top10 | All-world index: top-ten holdings weight (%) | 23.51 | 2026-11-30 | — | -0.03 | — | — | — | FTSE Russell factsheet, FTSE All-World Index, 30 Nov 2026, read at source: top ten 23.51% (Apple 5.08, Microsoft 3.59, Nvidia 3.53, Amazon 2.49, Alphabet A 1.71, TSMC 1.67, Broadcom 1.50, Meta 1.38, Alphabet C 1.38, Tesla 1.20); fund's 31 Oct figure 23.54 with Nvidia 4.55 |
@@ -100,5 +101,5 @@ What would change it:
 | usdjpy | US dollar / Japanese yen (yen) | 160.55 | 2026-12-04 | +1.03 | +2.32 | +4.44 | +5.65 | up 2 weeks running; 70% of its 1-year range | FRED DEXJPUS |
 | usdcny | US dollar / Chinese yuan (yuan) | 6.67 | 2026-12-04 | +0.02 | -0.01 | -0.04 | -0.40 | up 1 week running; 5% of its 1-year range | FRED DEXCHUS |
 | jgb10 | Japan 10-year government bond yield (%) | 2.69 | 2026-12-09 | -0.09 | -0.00 | -0.22 | +0.74 | down 1 week running; 65% of its 1-year range | Japan Ministry of Finance jgbcme.csv, read at source 10 Dec ~21:15 UTC: 10-year 2.694 on 9 Dec (2.720 on 8 Dec, 2.771 on 7 Dec, 3.097 peak 2 Oct); 2-year 1.822, 30-year 3.951, 40-year 4.006 |
-| china_tsf | China total social financing, year on year (%) | 7.20 | 2026-10-31 | — | +0.10 | — | — | — | People's Bank of China October 2026 financial statistics, released 13 Nov, re-confirmed 26 Nov via Guangming Daily (gmw.cn) 13 Nov: stock 469.16tn yuan +7.2% y/y; government bonds 106.41tn +14.4%; RMB loans to real economy 279.31tn +4.6%; M2 +7.1%, M1 +4.4%; October flow 1.15tn; November data due mid-December; PBoC English site not updated since 2025 |
+| china_tsf | China total social financing, year on year (%) | 7.00 | 2026-11-30 | — | -0.20 | — | — | — | People's Bank of China, 2026年11月金融统计数据报告 (pbc.gov.cn 调查统计司, posted 14 Dec 17:00 Beijing), read at source 14 Dec ~21:20 UTC: TSF stock 470.67tn yuan +7.0% y/y (Oct 7.2); RMB loans to real economy 279.39tn +4.5%; govt bonds 107.71tn +14.3%; Jan-Nov TSF flow 30.21tn, 3.18tn less than a year earlier; RMB loans Jan-Nov +11.64tn (households -1.80tn); M2 +7.1%, M1 +4.2% |
 

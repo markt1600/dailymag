@@ -21779,7 +21779,8 @@
     {
      "date": "2026-12-10",
      "value": 29.4,
-     "source": "FactSet Earnings Insight 11 Dec 2026 (EarningsInsight_121126.pdf, John Butters), read at source 11 Dec ~21:20 UTC: Q4 2026 blended growth 29.4% (29.2 a week earlier, 27.6 at 30 Sep); Q4 bottom-up EPS 93.52->94.89 (+1.5%) since 30 Sep; CY2026 +34.4%, CY2027 +16.3%; CY26 net margin 15.5% record; IT price -20.8% since 30 Sep while IT Q4 earnings est +3.9%"
+     "source": "FactSet Earnings Insight 11 Dec 2026 (EarningsInsight_121126.pdf, John Butters), re-read at source 14 Dec ~21:10 UTC (latest weekly; next 18 Dec): Q4 2026 est growth 29.4% (27.6 at 30 Sep); Q4 bottom-up EPS +1.5% since 30 Sep (93.52->94.89) vs 5-yr avg -2.3%, 10-yr -2.4%; Q4 guidance 57 positive / 53 negative (52%, 5-yr avg 40%); CY2026 +34.4%, Mag 7 +54.8% vs other 493 +27.7%; CY2027 +16.3%; Q2 2027 +4.0%; CY26 margin 15.5% record",
+     "issue": 193
     }
    ],
    "name": "S&P 500 blended earnings growth, current quarter",
@@ -21811,7 +21812,8 @@
     {
      "date": "2026-12-10",
      "value": 424.5,
-     "source": "FactSet Earnings Insight 11 Dec 2026 (EarningsInsight_121126.pdf, John Butters), read at source 11 Dec ~21:20 UTC: 7,046.57/16.6 computed by the desk; forward EPS +5.1% since 30 Sep per FactSet"
+     "source": "FactSet Earnings Insight 11 Dec 2026, re-read at source 14 Dec ~21:10 UTC: 7,046.57/16.6 computed by the desk; forward 12m EPS +5.1% since 30 Sep while price -7.9%",
+     "issue": 193
     }
    ],
    "name": "S&P 500 forward 12-month earnings per share",
@@ -21859,7 +21861,8 @@
     {
      "date": "2026-12-10",
      "value": 16.6,
-     "source": "FactSet Earnings Insight 11 Dec 2026 (EarningsInsight_121126.pdf, John Butters), read at source 11 Dec ~21:20 UTC: forward 12m P/E 16.6 vs 5-yr 19.7, 10-yr 19.1, 19.0 at 30 Sep; since 30 Sep price -7.9%, forward EPS +5.1%; trailing P/E 22.6 (10-yr 23.7); bottom-up target 9,045.40 vs close 7,046.57 on 10 Dec"
+     "source": "FactSet Earnings Insight 11 Dec 2026, re-read at source 14 Dec ~21:10 UTC: forward P/E 16.6 vs 5-yr 19.7, 10-yr 19.1, 19.0 at 30 Sep; trailing 22.6; bottom-up target 9,045.40 (+28.4%); 31 Dec 2025 target 8,016.78 overshot by 13.8%",
+     "issue": 193
     }
    ],
    "name": "S&P 500 forward price/earnings",
@@ -25732,6 +25735,12 @@
      "value": 7.2,
      "source": "People's Bank of China October 2026 financial statistics, released 13 Nov, re-confirmed 26 Nov via Guangming Daily (gmw.cn) 13 Nov: stock 469.16tn yuan +7.2% y/y; government bonds 106.41tn +14.4%; RMB loans to real economy 279.31tn +4.6%; M2 +7.1%, M1 +4.4%; October flow 1.15tn; November data due mid-December; PBoC English site not updated since 2025",
      "issue": 175
+    },
+    {
+     "date": "2026-11-30",
+     "value": 7.0,
+     "source": "People's Bank of China, 2026年11月金融统计数据报告 (pbc.gov.cn 调查统计司, posted 14 Dec 17:00 Beijing), read at source 14 Dec ~21:20 UTC: TSF stock 470.67tn yuan +7.0% y/y (Oct 7.2); RMB loans to real economy 279.39tn +4.5%; govt bonds 107.71tn +14.3%; Jan-Nov TSF flow 30.21tn, 3.18tn less than a year earlier; RMB loans Jan-Nov +11.64tn (households -1.80tn); M2 +7.1%, M1 +4.2%",
+     "issue": 193
     }
    ],
    "name": "China total social financing, year on year",
@@ -25849,7 +25858,8 @@
     {
      "date": "2026-12-11",
      "value": 176.57,
-     "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), read at source 12 Dec: NAV US$176.57 at close 11 Dec (-0.81, -0.46%); share class assets US$64.48bn, fund US$90.75bn; portfolio data 31 Oct (Japan 5.94, Taiwan 3.31, UK 3.25, 3,574 stocks)"
+     "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), re-read at source 14 Dec ~21:15 UTC: NAV US$176.57 at close 11 Dec (-0.81, -0.46%) still the latest; 14 Dec NAV not yet posted; portfolio data 31 Oct (US 62.83, Japan 5.94, P/E 19.6x, 3,574 stocks)",
+     "issue": 193
     }
    ],
    "name": "VWRA, Vanguard FTSE All-World UCITS ETF, NAV",
@@ -25975,6 +25985,12 @@
      "date": "2026-12-11",
      "value": 0.813,
      "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), re-read at source 12 Dec: 1w +0.8130, 1m -0.0440, 3m -0.9077, 6m -2.4627, YTD -3.4400, 1y -3.0240, 12m div yield 6.84; last dividend ex 25 Nov 0.046157; unchanged from 11 Dec read; undated, no price"
+    },
+    {
+     "date": "2026-12-14",
+     "value": 0.6944,
+     "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 14 Dec ~21:12 UTC: 1w +0.6944, 1m +0.3012, 3m -0.4557, 6m -2.7669, YTD -3.2175, 1y -2.9022, 12m div yield 6.84; undated, no price; figures changed since 12 Dec read (NAV updated)",
+     "issue": 193
     }
    ],
    "name": "PIMCO GIS Income Fund, SGD-hedged class, 1-week total return",
@@ -26089,6 +26105,12 @@
      "date": "2026-12-11",
      "value": 3730.8,
      "source": "Kitco spot gold, read at source 12 Dec (page stamp 4:07pm EST, Friday close): bid 3,729.80 / ask 3,731.80, +47.60 (+1.29%), range 3,640.90-3,741.10"
+    },
+    {
+     "date": "2026-12-14",
+     "value": 3660.3,
+     "source": "Kitco spot gold, read at source 14 Dec (page stamp 4:05pm EST): bid 3,659.30 / ask 3,661.30, -70.50 (-1.89%), range 3,653.70-3,748.60",
+     "issue": 193
     }
    ],
    "name": "Gold, spot",
@@ -28460,6 +28482,12 @@
      "date": "2026-12-11",
      "value": 0.783,
      "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), re-read at source 12 Dec: 1w +0.7830, 1m +0.1067, 3m -0.4358, 6m -1.4234, YTD -1.4490, 1y -0.8427, 12m div yield 6.60; last dividend ex 25 Nov 0.0496; unchanged from 11 Dec read; undated, no price"
+    },
+    {
+     "date": "2026-12-14",
+     "value": 0.7804,
+     "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 14 Dec ~21:12 UTC: 1w +0.7804, 1m +0.4400, 3m +0.0044, 6m -1.7199, YTD -1.1208, 1y -0.7177, 12m div yield 6.60; undated, no price; YTD moved from -1.4490 (12 Dec read), so the NAV has updated (resolves H531)",
+     "issue": 193
     }
    ],
    "name": "PIMCO GIS Income Fund, USD class, 1-week total return",
@@ -28483,14 +28511,15 @@
    ]
   },
   {
-   "issue": 192,
-   "date": "2026-12-14",
+   "issue": 193,
+   "date": "2026-12-15",
    "regime": "A real-rate shock: the Federal Reserve tightening",
    "since": 162,
    "triggers": [
-    "The 10-year real yield closes below 2.60 per cent by 18 December (2.79 on 11 December, US Treasury)",
-    "The US high-yield credit spread closes above 4.00 points by 31 December (3.76 on 10 December, FRED)",
-    "SOFR prints 4.35 per cent or higher, or standing-repo take-up tops US$74.6bn, on any day through 5 January 2027 (4.15 and US$1m on 10-11 December, New York Fed)"
+    "The 10-year real yield closes below 2.60 per cent by 18 December (2.78 on 14 December, US Treasury)",
+    "The US high-yield credit spread closes above 4.00 points by 31 December (3.80 on 11 December, FRED)",
+    "SOFR prints 4.35 per cent or higher, or standing-repo take-up tops US$74.6bn, on any day through 5 January 2027 (4.13 on 11 December, New York Fed)",
+    "FactSet's fourth-quarter bottom-up S&P 500 earnings estimate falls below US$93.52, its 30 September level, by 15 January 2027 (US$94.89 on 10 December)"
    ]
   }
  ],
