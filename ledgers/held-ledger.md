@@ -302,7 +302,7 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H257 | 178 | The Home Lab | fact | Independent (non-ISTA) quality or speed test of ISTA GSQ-RCO Inkling 2 Mini IQ3_S vs Unsloth Q4_K_M; status of llama.cpp reasoning-loop regression reported in discussion 9 |  | DROPPED | 189 | No. 189: ISTA's Inkling quants superseded by its Qwen4 work (No. 187); no independent test likely |
 | H258 | 178 | Technology | fact | Fitch Ratings' APAC data-centre report quoted by AFP 27-28 Nov: primary text |  | DROPPED | 189 | No. 189: Fitch APAC data-centre report not public on fitchratings.com without login; the AFP-quoted figures were never reprinted |
 | H259 | 178 | The World | date | Spain: final provisional count (100%), overseas-ballot (CERA) changes 4–7 Dec, and whether Vox votes for Feijóo's investiture or joins government; date of the investiture vote after Congress meets 23 Dec | 2026-12-23 | DROPPED | 189 | No. 189: Spain's final count and CERA changes: the result stood and the desk has moved on; no reprint planned. |
-| H260 | 178 | The World | fact | Taiwan recounts: Yunlin (DPP by 173), Hualien (KMT by 357), Douliu (KMT by 27) — outcomes; and the government's response to Referendum No. 22 on the nuclear-free homeland | 2026-12-15 | OPEN | 192 | Yunlin recount upheld DPP, KMT conceded; Hualien recount kept KMT ahead by ~200, annulment suit due by 19 Dec (Focus Taiwan); Douliu unreported. |
+| H260 | 178 | The World | fact | Taiwan recounts: Yunlin (DPP by 173), Hualien (KMT by 357), Douliu (KMT by 27) — outcomes; and the government's response to Referendum No. 22 on the nuclear-free homeland | 2026-12-15 | DROPPED | 193 | No. 193: Yunlin upheld and Chang will not sue (Taipei Times); no Douliu recount report found to 13 Dec; Hualien's 19 Dec suit deadline already tracked |
 | H261 | 178 | The World | fact | OPEC+ 29 Nov: formal statement on Q1 2027 targets and the capacity-review timetable (Reuters unnamed sources only; opec.org refused) |  | DROPPED | 189 | No. 189: OPEC+ 29 Nov statement superseded by later market coverage; not a story the desk will return to. |
 | H262 | 178 | The Rabbit Hole | fact | HDB 'Keeping killer litter away' page: exact penalty and items-outside-window rule (hdb.gov.sg refused the desk) |  | DROPPED | 192 | No. 192: hdb.gov.sg page unread since No. 178; the litter rule was a side note in an archived Rabbit Hole, not worth a fourteenth issue. |
 | H263 | 179 | Singapore | ask | GovTech post-incident report on the 13 Nov 22-hour government Outlook outage (from H009) |  | OPEN | 179 |  |
@@ -368,7 +368,7 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H323 | 181 | The Diary | fact | ENHYPEN Singapore booking fee |  | OPEN | 181 |  |
 | H324 | 181 | The Diary | fact | Genji exhibition prices at Tokyo National Museum's own site | 2027-01-10 | RESOLVED | 190 | No. 190: Same as H435: Genji exhibition prices read at genjiten.jp (official site of the TNM exhibition): ¥2,400 general on the day, ¥2,200 advance. |
 | H325 | 181 | Screen & Sound | fact | Spotify Wrapped 2026 Singapore top artists/songs lists |  | OPEN | 189 | re-checked No. 189; still open |
-| H326 | 181 | The World | date | First Form 4 / 8-K filings on the Buffett estate's Berkshire shares | 2026-12-10 | OPEN | 192 | EDGAR 13 Dec: nothing from Buffett or Berkshire since 19 Nov. |
+| H326 | 181 | The World | date | First Form 4 / 8-K filings on the Buffett estate's Berkshire shares | 2026-12-10 | OPEN | 193 | EDGAR checked 14 Dec: nothing after the 17/19 Nov Form 4s and 8-K |
 | H327 | 181 | The World | date | Whether Poland's 10-50km no-fly zone over Ukraine takes effect without NATO consensus | 2027-01-31 | OPEN | 190 | No decree confirmed |
 | H328 | 181 | Singapore | fact | SIA's SGX filing on the S$1.21bn Air India commitment: tranche schedule read at source (SGX refused) |  | OPEN | 181 |  |
 | H329 | 182 | The Atelier | ask | Ask Audio-Technica and AlphaTheta press offices which turntables Hanpin builds for them (from H025) |  | OPEN | 182 |  |
@@ -490,7 +490,7 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H445 | 186 | Screen & Sound | date | 84th Golden Globes, 10 Jan: does The Odyssey win Best Motion Picture - Drama | 2027-01-11 | OPEN | 186 |  |
 | H446 | 186 | Technology | date | Taiwan MOEA tighter advanced-chip export controls: draft text and effective date | 2026-12-31 | OPEN | 186 |  |
 | H447 | 186 | Technology | date | Lutnick Senate testimony on AI-chip export enforcement, 17 Dec (single-sourced) | 2026-12-17 | OPEN | 186 |  |
-| H448 | 186 | The World | date | Knesset confidence vote on Eisenkot's 47-seat government: result and margin | 2026-12-14 | OPEN | 186 |  |
+| H448 | 186 | The World | date | Knesset confidence vote on Eisenkot's 47-seat government: result and margin | 2026-12-14 | RESOLVED | 193 | No. 193: Knesset confirmed Eisenkot's government 58-50 on 10 Dec, as printed in No. 189 — p4 |
 | H449 | 186 | The World | fact | Qassam Brigades successor to Nafez Sbeih, and any US or Board of Peace reaction |  | OPEN | 186 |  |
 | H450 | 187 | Technology | date | Nvidia fiscal Q3 10-Q: filed on EDGAR after the 4 Dec NT 10-Q (due ~9 Dec)? | 2026-12-10 | RESOLVED | 189 | No. 189: Filed: Nvidia 10-Q for quarter ended 25 Oct 2026 accepted on EDGAR 21:41 UTC 9 Dec (4:41pm ET), accession 0001045810-26-000101, inside the 12b-25 window; with 8-K Item 5.02 the same evening (SEC EDGAR, read at source) |
 | H451 | 187 | Technology | fact | Any MAS/Singapore government statement on Megaspeed International Pte Ltd after the 8 Dec superseding indictment |  | OPEN | 187 |  |
@@ -571,9 +571,9 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H526 | 190 | The Long Read | fact | JR Central family-car counts for the 2022–23 and 2023–24 New Year peaks not found; chart starts at 2024–25 (48) |  | OPEN | 190 |  |
 | H527 | 190 | The Long Read | fact | THSRC four-month survey (95% support, 90%+ satisfaction, reported ~1 Feb 2026) not read at source; not printed |  | OPEN | 190 |  |
 | H528 | 190 | The Long Read | ask | Whether 12306 opt-out uptake or any quiet-car complaint statistics are published by China State Railway | 2027-02-28 | OPEN | 190 |  |
-| H529 | 190 | The Macro Desk | fact | US spot bitcoin ETF net flows for the week to 11 Dec (Farside 403 to the sandbox; no named report yet at 21:50 UTC 11 Dec) — macro_ledger hold btc_etf_flows No. 190 | 2026-12-15 | OPEN | 190 |  |
-| H530 | 190 | The Macro Desk | fact | Official ICE Brent settlement for 11 Dec (printed ~$85 / $84.62 from Trading Economics CFD and Yahoo; Reuters/IEA pages 403); IEA December Oil Market Report figures unread (Cloudflare) | 2026-12-14 | OPEN | 190 |  |
-| H531 | 190 | The Macro Desk | fact | PIMCO GIS Income E USD class on POEMS: 1-week (+0.7830) and YTD unchanged between 10 and 11 Dec reads — check whether the NAV updated | 2026-12-14 | OPEN | 190 |  |
+| H529 | 190 | The Macro Desk | fact | US spot bitcoin ETF net flows for the week to 11 Dec (Farside 403 to the sandbox; no named report yet at 21:50 UTC 11 Dec) — macro_ledger hold btc_etf_flows No. 190 | 2026-12-15 | RESOLVED | 193 | No. 193: Week to 11 Dec +US$571.3m (Farside data via Analytics Insight, 12 Dec), recorded in the Macro Ledger |
+| H530 | 190 | The Macro Desk | fact | Official ICE Brent settlement for 11 Dec (printed ~$85 / $84.62 from Trading Economics CFD and Yahoo; Reuters/IEA pages 403); IEA December Oil Market Report figures unread (Cloudflare) | 2026-12-14 | OPEN | 193 | Official ICE settlement still not found |
+| H531 | 190 | The Macro Desk | fact | PIMCO GIS Income E USD class on POEMS: 1-week (+0.7830) and YTD unchanged between 10 and 11 Dec reads — check whether the NAV updated | 2026-12-14 | RESOLVED | 193 | No. 193: POEMS E USD class has updated: YTD now -1.1208 (was -1.4490), 1w +0.7804 — p14 |
 | H532 | 190 | The Rabbit Hole | fact | r/Calligraphy subscriber count and owner threads on oblique-holder regret (reddit refused the desk, No. 190) |  | OPEN | 190 |  |
 | H533 | 190 | The Rabbit Hole | fact | Schin Loong's birthplace (brief suggested Singapore-born; her own site says only Las Vegas-based, exhibited in Singapore) — unverified, not printed |  | OPEN | 190 |  |
 | H534 | 190 | The Rabbit Hole | ask | Beginners' Table (Dorothy Lim-Chew): is it still meeting every two months in 2026, and where? Last confirmed ST 23 Aug 2024 |  | OPEN | 190 |  |
@@ -603,14 +603,14 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H558 | 190 | The World | fact | Russia's promised 'countermeasures' to the Type-25 deployment at Camp Kamifurano, Hokkaido: what, if anything, Moscow does | 2027-01-15 | OPEN | 190 |  |
 | H559 | 190 | The World | fact | Tokyo Shimbun editorial (9 Dec) on the defence build-up: read the original (printed only via Xinhua) |  | OPEN | 190 |  |
 | H560 | 190 | The World | fact | Canada's foreign intelligence service: independence review timing — Al Jazeera says 4–5 years, CNN (via Men's Journal) says 18-month review; also any Conservative statement read at source (cbc.ca refused) |  | OPEN | 190 |  |
-| H561 | 190 | The World | date | Ukraine: whether the 24–26 Dec Christmas pause is agreed, and the prisoner-swap dates (Ushakov 15–16 Dec) | 2026-12-24 | OPEN | 190 |  |
+| H561 | 190 | The World | date | Ukraine: whether the 24–26 Dec Christmas pause is agreed, and the prisoner-swap dates (Ushakov 15–16 Dec) | 2026-12-24 | RESOLVED | 193 | No. 193: Russia's Defence Ministry set three 48-hour pauses from 00:01 Moscow time on 24 Dec, 31 Dec and 6 Jan (Interfax-Ukraine, 14 Dec) — p3 |
 | H562 | 191 | The Kit | ask | Huawei Singapore PR: will the Mate X8 launch in Singapore, when, and at what S$ price? (SG site does not list it as of 12 Dec; Mate X7 came at S$2,398) |  | OPEN | 191 |  |
 | H563 | 191 | The Diary | ask | Nozawa Onsen Tourism Association: 2027 Dosojin Fire Festival (15 Jan) timetable and whether entry is again limited to ticket holders staying in the village (2026 page still up) | 2027-01-08 | OPEN | 191 |  |
 | H564 | 191 | Singapore | ask | CASE (Panel secretariat) / MTI: send the full Consumer Protection Review Panel report with all seven recommendations, and when will the government respond (reported as Q1 2027)? |  | OPEN | 191 |  |
 | H565 | 191 | The Rabbit Hole | ask | FIGB press office (federbridge.it): send the 21 Oct ruling on Bocchi/Gandoglia (text, sanction, appeal status); only source is Bridge.com |  | OPEN | 191 |  |
 | H566 | 191 | The Diary | ask | Ticketmaster SG / Live Nation SG: face-value price tiers for KATSEYE (10 Feb 2027) and Freya Skye (14 Feb 2027) Singapore shows |  | OPEN | 191 |  |
 | H567 | 191 | The Table | ask | Ducoo (Tampines, opened 12 Dec): read hours, closed days and menu prices off the board on a visit, or ask the stall via Instagram |  | OPEN | 191 |  |
-| H568 | 191 | The Macro Desk | fact | 3-month SORA level for the PIMCO hedge clause (MAS eservices down; third-party conflict) | 2026-12-15 | OPEN | 191 |  |
+| H568 | 191 | The Macro Desk | fact | 3-month SORA level for the PIMCO hedge clause (MAS eservices down; third-party conflict) | 2026-12-15 | OPEN | 193 | MAS SORA page offers a query form only; no value read |
 | H569 | 191 | The Macro Desk | date | WGC November central-bank gold figure (tests the Poland 700t story) | 2027-01-08 | OPEN | 191 |  |
 | H570 | 191 | The Home Lab | fact | ACE Music V1 Flash first independent benchmark | 2026-12-31 | OPEN | 191 |  |
 | H571 | 191 | The Kit | fact | Nikon Z70 Singapore S$ price (nikon.com.sg 403) | 2026-12-20 | OPEN | 191 |  |
@@ -618,8 +618,8 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H573 | 191 | The Long Read | ask | any 2027 government-borne VAT regulation on sanitary pads, or Prolegnas revision adding the tax law |  | OPEN | 191 |  |
 | H574 | 191 | The Diary | date | Grand Sumo March 2027 Osaka seat prices (sale opens 6 Feb) | 2027-02-06 | OPEN | 191 |  |
 | H575 | 191 | The Diary | fact | Moulin Rouge! MBS price not readable (Base Asia, MBS 503) |  | OPEN | 191 |  |
-| H576 | 191 | The World | date | Russia-Ukraine 3,404-prisoner swap date (Kremlin confirmed call only) | 2026-12-20 | OPEN | 191 |  |
-| H577 | 191 | The World | fact | Baric Prva Iskra final death toll and first-blast time (3.14-3.40am reports) | 2026-12-15 | OPEN | 191 |  |
+| H576 | 191 | The World | date | Russia-Ukraine 3,404-prisoner swap date (Kremlin confirmed call only) | 2026-12-20 | OPEN | 193 | No confirmed date; Ushakov proposed 15-16 Dec (TASS 12 Dec); Trump now says 1,702 each way |
+| H577 | 191 | The World | fact | Baric Prva Iskra final death toll and first-blast time (3.14-3.40am reports) | 2026-12-15 | RESOLVED | 193 | No. 193: Baric/Prva Iskra toll 14 (14th victim Indonesian, per Dacic), 1,727 injured (Latin Times, 14 Dec); first-blast time not found — p4 |
 | H578 | 191 | The World | fact | whether any Myanmar deportees from Malaysia are Rohingya | 2026-12-31 | OPEN | 191 |  |
 | H579 | 191 | Singapore | date | JPJ police-summons phase start date | 2027-01-04 | OPEN | 191 |  |
 | H580 | 191 | The Family Desk | ask | outside expert reaction to Duchesne & Larose, J Youth Adolesc 2 Dec 2026 |  | OPEN | 191 |  |
@@ -634,7 +634,7 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H589 | 191 | The Travel Desk | fact | Asiana move to Changi T4 row 6 (single source) | 2026-12-17 | OPEN | 191 |  |
 | H590 | 191 | The Travel Desk | fact | Korean Air December fare rise on 11 US routes (single-sourced Aviation A2Z) |  | OPEN | 191 |  |
 | H591 | 191 | The Travel Desk | date | Hiroshima oyster shipments 2026-27 season total | 2027-02-28 | OPEN | 191 |  |
-| H592 | 192 | The Macro Desk | date | China November 2026 total social financing (PBoC): not published at 13 Dec; read and record china_tsf within three issues | 2026-12-16 | OPEN | 192 |  |
+| H592 | 192 | The Macro Desk | date | China November 2026 total social financing (PBoC): not published at 13 Dec; read and record china_tsf within three issues | 2026-12-16 | RESOLVED | 193 | No. 193: PBoC November 2026 financial statistics, posted 14 Dec 17:00 Beijing, read at source: TSF stock 470.67tn yuan, +7.0% y/y (Oct 7.2) — p14 |
 | H593 | 192 | The Family Desk | fact | Independent expert reaction to Kempe et al., JAMA 2 Dec 2026 (HPV at 9-10): the Stephens & Stockwell (Columbia) editorial text is paywalled; Science News 403 |  | OPEN | 192 |  |
 | H594 | 192 | The Family Desk | fact | Singapore school HPV uptake among Sec 1 girls (MOH 2022 '>90%'; SMJ 2023 80.6-87.3%) - snippets only, MIMS 403 |  | OPEN | 192 |  |
 | H595 | 192 | The World | date | EU 2028-34 budget and EUR45bn Ukraine loan for 2027: outcome of the rescheduled late-January 2027 European Council | 2027-01-31 | OPEN | 192 |  |
@@ -648,3 +648,6 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H603 | 193 | The Travel Desk | date | ScootPlus KrisFlyer award rates and start date (SIA: 'early 2027'; no chart published as of 15 Dec 2026) | 2027-03-31 | OPEN | 193 |  |
 | H604 | 193 | Singapore | date | USTR Section 301 (excess capacity) on Singapore: Singapore's formal comment, due 5 Jan 2027 — read the docket | 2027-01-06 | OPEN | 193 |  |
 | H605 | 193 | The Diary | fact | Siti Nurhaliza Legacy Bumantara, 10 Apr 2027: S$98-338 from Little Big Red Dot and Business Today only; SISTIC/Fantopia pages unread | 2027-01-15 | OPEN | 193 |  |
+| H606 | 193 | The World | date | Doral G20 outcome: communique or chair's statement, and the Xi-Trump dinner of 15 Dec | 2026-12-16 | OPEN | 193 |  |
+| H607 | 193 | The World | date | Huining, Gansu earthquake final toll and collapsed-house count (62 dead, 6,300+ houses damaged on 14 Dec) | 2026-12-17 | OPEN | 193 |  |
+| H608 | 193 | The Macro Desk | fact | US index closes for Monday 14 Dec (S&P 500, Dow, Nasdaq) — not found at write time; none printed | 2026-12-16 | OPEN | 193 |  |
