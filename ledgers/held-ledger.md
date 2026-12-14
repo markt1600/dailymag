@@ -658,3 +658,5 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H613 | 193 | The Kit | date | Nothing Ear (note) Singapore price and on-sale date (not in Nothing's SG store, 14 Dec) | 2026-12-31 | OPEN | 193 |  |
 | H614 | 193 | The Good Life | ask | C by Romain Gauthier Red Gold: maker confirmation of CHF 85,000 and a Singapore retailer |  | OPEN | 193 |  |
 | H615 | 193 | Screen & Sound | date | Dune: Part Three Singapore opening box office | 2026-12-22 | OPEN | 193 |  |
+| H616 | 193 | The Long Read | fact | Hanoi purifier sales jumps (Nguyen Kim 424%, MediaMart 60%): confirm they are 2026 figures, not Dec 2025 re-reported | 2027-01-15 | OPEN | 193 |  |
+| H617 | 193 | The Rabbit Hole | ask | Singapore Penjing and Stone Appreciation Society: membership fee and 2027 show date |  | OPEN | 193 |  |

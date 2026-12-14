@@ -10315,28 +10315,28 @@
    "desk": "The Macro Desk",
    "claim": "Lean (No. 186): VWRA lower into the Fed; wrong if the NAV is above US$185 on 15 December (US$182.37 on 4 Dec)",
    "check_by": "2026-12-15",
-   "outcome": null
+   "outcome": "RIGHT (provisional, No. 193 p2): VWRA 176.57 (11 Dec NAV), 10y 4.86, gold 3,660, BTC 46,355 on 14 Dec — all inside their lines; Saturday Scoreboard confirms"
   },
   {
    "issue": 186,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 186): PIMCO Income (SGD-hedged and USD classes) steady; wrong if the US 10-year yield is above 5.15% on 15 December (about 5.00 on 7 Dec)",
    "check_by": "2026-12-15",
-   "outcome": null
+   "outcome": "RIGHT (provisional, No. 193 p2): VWRA 176.57 (11 Dec NAV), 10y 4.86, gold 3,660, BTC 46,355 on 14 Dec — all inside their lines; Saturday Scoreboard confirms"
   },
   {
    "issue": 186,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 186): gold holds US$3,650-3,900 through the Fed; wrong on a Kitco close outside that band by 15 December (US$3,779.90 on 7 Dec)",
    "check_by": "2026-12-15",
-   "outcome": null
+   "outcome": "RIGHT (provisional, No. 193 p2): VWRA 176.57 (11 Dec NAV), 10y 4.86, gold 3,660, BTC 46,355 on 14 Dec — all inside their lines; Saturday Scoreboard confirms"
   },
   {
    "issue": 186,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 186): bitcoin no sustained rally; wrong if above US$52,000 on 15 December (Coinbase US$47,666 on 7 Dec)",
    "check_by": "2026-12-15",
-   "outcome": null
+   "outcome": "RIGHT (provisional, No. 193 p2): VWRA 176.57 (11 Dec NAV), 10y 4.86, gold 3,660, BTC 46,355 on 14 Dec — all inside their lines; Saturday Scoreboard confirms"
   },
   {
    "issue": 186,
@@ -11352,6 +11352,132 @@
    "desk": "The Home Lab",
    "claim": "llama.cpp PR 29672 (PTQ1_0 ternary) is merged by 31 Jan 2027",
    "check_by": "2027-01-31",
+   "outcome": null
+  },
+  {
+   "issue": 193,
+   "desk": "The World",
+   "claim": "The Russia-Ukraine swap of 1,702 prisoners each way takes place by 20 December",
+   "check_by": "2026-12-20",
+   "outcome": null
+  },
+  {
+   "issue": 193,
+   "desk": "The World",
+   "claim": "Moscow's first holiday pause runs 48 hours, ending 00:01 on 26 December, not the three days Trump described",
+   "check_by": "2026-12-26",
+   "outcome": null
+  },
+  {
+   "issue": 193,
+   "desk": "The World",
+   "claim": "The Huining, Gansu earthquake toll stays within 62-80 at the final count",
+   "check_by": "2026-12-21",
+   "outcome": null
+  },
+  {
+   "issue": 193,
+   "desk": "Singapore",
+   "claim": "Open Government Products publishes its promised full technical account of the Parking.sg breach by 21 December",
+   "check_by": "2026-12-21",
+   "outcome": null
+  },
+  {
+   "issue": 193,
+   "desk": "The Home Lab",
+   "claim": "llama.cpp CUDA PR 29676 (PTQ1_0) is still unmerged on 31 December",
+   "check_by": "2026-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 193,
+   "desk": "Screen & Sound",
+   "claim": "Avengers: Doomsday opens near US$300m domestic / US$876m worldwide and Dune: Part Three near US$90m / US$195m (Deadline's sources' forecasts, as printed)",
+   "check_by": "2026-12-21",
+   "outcome": null
+  },
+  {
+   "issue": 193,
+   "desk": "The Diary",
+   "claim": "Terumbu by Orang Laut SG's Chef X pop-up ends on 26 December as listed",
+   "check_by": "2026-12-27",
+   "outcome": null
+  },
+  {
+   "issue": 193,
+   "desk": "The Diary",
+   "claim": "Chingay 2027's 30% early-bird ends 3 January and the PAssion 20% discount applies from 4 January",
+   "check_by": "2027-01-04",
+   "outcome": null
+  },
+  {
+   "issue": 193,
+   "desk": "The Rabbit Hole",
+   "claim": "Kyoto's 52nd Gafu-ten runs 8-10 January 2027 at 1,200 yen with a New Year market",
+   "check_by": "2027-01-10",
+   "outcome": null
+  },
+  {
+   "issue": 193,
+   "desk": "The Rabbit Hole",
+   "claim": "Tokyo's 64th masterpiece suiseki show opens in February 2027 beside Kokufu",
+   "check_by": "2027-02-28",
+   "outcome": null
+  },
+  {
+   "issue": 193,
+   "desk": "The Long Read",
+   "claim": "IQAir's 2026 annual report puts Hanoi's 2026 PM2.5 average above 40 micrograms per cubic metre",
+   "check_by": "2027-03-31",
+   "outcome": null
+  },
+  {
+   "issue": 193,
+   "desk": "The Long Read",
+   "claim": "IQAir logs Hanoi above 200 at least once before Tet (6 February 2027)",
+   "check_by": "2027-02-06",
+   "outcome": null
+  },
+  {
+   "issue": 193,
+   "desk": "The Long Read",
+   "claim": "Hanoi's 1 January 2027 ban on petrol delivery and ride-hailing motorbikes in Hoan Kiem and Cua Nam starts on time but with exemptions",
+   "check_by": "2027-01-15",
+   "outcome": null
+  },
+  {
+   "issue": 193,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 193): VWRA flat to lower; wrong on a NAV above US$180 by 22 December (US$176.57 on 11 Dec)",
+   "check_by": "2026-12-22",
+   "outcome": null
+  },
+  {
+   "issue": 193,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 193): PIMCO Income (both classes) a small gain; wrong if the US 10-year closes above 5.00% by 22 December (4.86 on 14 Dec)",
+   "check_by": "2026-12-22",
+   "outcome": null
+  },
+  {
+   "issue": 193,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 193): gold soft; wrong on a Kitco close above US$3,750 by 22 December (US$3,660 on 14 Dec)",
+   "check_by": "2026-12-22",
+   "outcome": null
+  },
+  {
+   "issue": 193,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 193): bitcoin below US$49,000; wrong on a daily Coinbase close above it by 22 December (US$46,355 on 14 Dec)",
+   "check_by": "2026-12-22",
+   "outcome": null
+  },
+  {
+   "issue": 193,
+   "desk": "The Macro Desk",
+   "claim": "Call condition (No. 193): FactSet's Q4 bottom-up S&P 500 EPS estimate falls below US$93.52 by 15 January 2027 (US$94.89 on 10 Dec) - would change the real-rate-shock call",
+   "check_by": "2027-01-15",
    "outcome": null
   }
  ]

@@ -16,6 +16,25 @@
 |Kent school loneliness study (HBSC 2022)|Family|No. 192|CAMH online 27 Oct, release 1 Dec 2026; OR pressure 1.89, classmates 1.55, belonging 1.49.|Spent.|
 |ESSA type 2 diabetes exercise position statement|Fitness|No. 192|J Sci Med Sport online 16 Nov; publicised 10-11 Dec 2026; doses held.|Next peg = full-text doses.|
 |Tokyo Auto Salon 2027|Diary|No. 192|★ 15-17 Jan 2027, Makuhari Messe, ¥3,000-4,000.|Spent after the show.|
+|Putin's G20 video address at Doral and the holiday truces|World|No. 193|14 Dec 2026: 'not a matter of an invasion'; Merz/Macron/von der Leyen replies; three 48-hour pauses from 24 Dec, 31 Dec, 6 Jan; swap 1,702 a side|Developing; communique and Xi dinner 15-16 Dec.|
+|Huining, Gansu earthquake (M5.8 CENC / 5.4 USGS)|World|No. 193|14 Dec 2026: 62 dead, 6,300+ houses damaged|Next peg = a genuine new event or angle.|
+|Parking.sg breach (47,820 records)|Singapore|No. 193|12 Dec, disclosed 14 Dec by Open Government Products; 13-minute window, one plate's full history|Next peg = OGP technical account or PDPC action.|
+|DeepSeek V4.1-Flash-1214 (Nvidia + Ascend 950DT training)|Technology|No. 193|released 14 Dec 2026; Ascend kernel bench 50.0 to 65.3%; 763B per card|Next peg = a genuine new event or angle.|
+|llama.cpp PTQ1_0 ternary format (PR 29672)|Home Lab|No. 193|merged 14 Dec 2026 (H265 settled); CUDA PR 29676 open; Ternary Bonsai 2.5 27B 5.93GB|Next peg = CUDA merge.|
+|Nothing Ear (note)|Kit/Good Life|No. 193|first reviews 14 Dec (Engadget 7.5, TechRadar 4.5/5); US$199, on sale 15 Dec; not in SG store|Next peg = Singapore price.|
+|C by Romain Gauthier Red Gold (MON00545)|Kit/Good Life|No. 193|Good Life LEAD; CHF 85,000 reported (Monochrome)|Next peg = a genuine new event or angle.|
+|Dune: Part Three|Screen|No. 193|SG opening 16 Dec (H496 settled); RT 79% of 170, MC 68 of 47|Next peg = opening weekend 18-20 Dec.|
+|Avengers: Doomsday|Screen|No. 193|LA premiere 14 Dec; SG 17 Dec; reviews embargoed to 16 Dec 7am SGT|Next peg = reviews and opening weekend.|
+|Ferdinand & Rimfeld, Nature Mental Health (school records and teen mental health)|Family|No. 193|online 3 Dec, release 14 Dec; 0.3% at age 12 vs pupils' ratings 21.8%|Next peg = a genuine new event or angle.|
+|Lynott/Feinglass WestJEM (Illinois youth mental-health hospital use 2016-24)|Family|No. 193|4 Dec, release 11 Dec; -13.4%, girls +43%|Next peg = a genuine new event or angle.|
+|Copenhagen fat-free mass genetics (European Heart Journal)|Fitness|No. 193|release 8 Dec 2026; OR 0.81-0.83 T2D per ~11kg lean mass|Next peg = a muscle-sparing weight-loss trial.|
+|Chingay 2027 (19-20 Feb)|Diary|No. 193|star No. 193; 30% early bird to 3 Jan|Next peg = a genuine new event or angle.|
+|Australian Open 2027 Opening Week (11-16 Jan)|Diary|No. 193|star No. 193; A$10 adult/A$5 child, children free 11 Jan|Next peg = a genuine new event or angle.|
+|Terumbu by Orang Laut SG (Chef X, Clarke Quay Central)|Diary|No. 193|Table lead, second run; pop-up to 26 Dec|SPENT on the Table Ledger.|
+|Neckties (Atelier category)|Atelier|No. 193|Drake's GBP175, Marinella EUR250 seven-fold, Shibumi EUR140, Kiton US$490, Sam Hober US$90 seven-fold, Vanda S$190|CLOSED as an Atelier category (covered once).|
+|Suiseki (Rabbit Hole)|Rabbit Hole|No. 193|NB&PM 50th anniversary donation 7 Nov; Laos Garden EUR70+; VSANA glossary June 2026|CLOSED as a Rabbit Hole hobby (covered once).|
+|Hanoi tron bui weekend migrations|Long Read|No. 193|Undercurrent; VnExpress 5 Dec; IQAir 237 on 1 Dec|Next peg = a genuine new event or angle.|
+|Musalem 'a few more' rises / dollar 21-month high|Macro|No. 193|14 Dec 2026; DXY ~105.95; gold -1.89% to US$3,660; China TSF 7.0%|Developing.|
 |Prva Iskra explosives plant blasts, Baric, Serbia|World|No. 191|Explosions 12 Dec 2026: 11 dead, 1,772 sought care (Macut); sabotage not ruled out; Doha/Moscow panels.|Next peg = cause named by investigators; final toll.|
 |Malaysia sea deportations to Myanmar (second round)|World|No. 191|1,450 landed at Yangon 12 Dec on Myanmar navy ships, after ICJ genocide ruling 19 Nov; 14,263 removed since 1 Jan.|Next peg = December total vs Anwar's 6,803; Rohingya question.|
 |JPJ exit bar on Singapore cars with unpaid fines|Singapore|No. 191|Announced 11 Dec 2026, effective 4 Jan 2027; 14,280 summonses, RM4.28m.|Next peg = first cars actually barred; police-summons phase date.|
