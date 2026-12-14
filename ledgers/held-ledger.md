@@ -334,7 +334,7 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H289 | 180 | Singapore | fact | MHA 2025 death-penalty survey full release (2,001 respondents?) read at MHA; whether 76.9% mandatory figure was first aired in March 2026 (Malay Mail 403) |  | DROPPED | 189 | No. 189: MHA death-penalty survey (No. 180) story passed; no desk will reprint the figure |
 | H290 | 180 | Technology | date | Huang House transcript release and what Teter (2 Dec) and Huang at Senate Banking (3 Dec) disclose | 2026-12-04 | RESOLVED | 183 | No. 183: Huang's 3 Dec Senate testimony printed No. 182 (CNBC, NBC); House transcript not released as of 4 Dec, re-held as a new item |
 | H291 | 180 | The Home Lab | fact | Qwen 4 open weights: first Qwen-org Hugging Face model card (size, licence) |  | RESOLVED | 183 | No. 183: Qwen4-35B-A3B on the Qwen Hugging Face org, public 4 Dec 2026: 35B total, 3B active, plus 20B n-gram table and 2B MTP head; Apache 2.0 (model card, HF API). Printed p8 No. 183 |
-| H292 | 180 | The Kit | date | Insta360 Ace Pro 3 global/Singapore price and first independent review | 2027-01-10 | OPEN | 190 | Ace Pro 3 China-only; no global price |
+| H292 | 180 | The Kit | date | Insta360 Ace Pro 3 global/Singapore price and first independent review | 2027-01-10 | OPEN | 193 | Re-checked 14 Dec; still open |
 | H293 | 180 | The Good Life | ask | Alain Silberstein 40th set: US$/S$ price at Revolution Singapore |  | OPEN | 180 |  |
 | H294 | 180 | The Family Desk | fact | Twenge J Adolesc Health boredom paper: effect sizes (Elsevier 403) |  | OPEN | 180 |  |
 | H295 | 180 | The Rabbit Hole | ask | Puzzled Pint Singapore: current venue/organiser (Instagram @gardencitypuzzleclub only) |  | OPEN | 180 |  |
@@ -486,7 +486,7 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H441 | 186 | The Long Read | date | DOF or IMF estimate of revenue lost to the P10,000 de minimis exemption | 2027-03-31 | OPEN | 186 |  |
 | H442 | 186 | The Rabbit Hole | ask | Singapore typewriter shops Vintage Empire and Type8ar: still trading, current prices (printed from 2022-23 reporting) |  | OPEN | 186 |  |
 | H443 | 186 | The Kit | date | Dyson CameraJet Singapore stock and S$ price after the US return | 2026-12-21 | OPEN | 186 |  |
-| H444 | 186 | The Good Life | date | A. Lange & Sohne Odysseus platinum (250 pieces) price | 2027-01-15 | OPEN | 186 |  |
+| H444 | 186 | The Good Life | date | A. Lange & Sohne Odysseus platinum (250 pieces) price | 2027-01-15 | OPEN | 193 | Re-checked 14 Dec; still open |
 | H445 | 186 | Screen & Sound | date | 84th Golden Globes, 10 Jan: does The Odyssey win Best Motion Picture - Drama | 2027-01-11 | OPEN | 186 |  |
 | H446 | 186 | Technology | date | Taiwan MOEA tighter advanced-chip export controls: draft text and effective date | 2026-12-31 | OPEN | 186 |  |
 | H447 | 186 | Technology | date | Lutnick Senate testimony on AI-chip export enforcement, 17 Dec (single-sourced) | 2026-12-17 | OPEN | 186 |  |
@@ -517,7 +517,7 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H472 | 188 | The Good Life | fact | Breguet 7155 Year of the Goat official price (CHF 83,500 vs €97,000/€98,600 in press) and Singapore price |  | OPEN | 188 |  |
 | H473 | 188 | The Kit | date | Commodore Callback FCC grant and US shipping | 2027-01-23 | OPEN | 188 |  |
 | H474 | 188 | Fitness | fact | BJSM 8 Dec activity-bursts dementia study: analysed cohort size (103,684 single-sourced to BMJ release) |  | OPEN | 188 |  |
-| H475 | 188 | Screen & Sound | fact | Dune: Part Three critics' scores after 9 Dec embargo |  | OPEN | 188 |  |
+| H475 | 188 | Screen & Sound | fact | Dune: Part Three critics' scores after 9 Dec embargo |  | RESOLVED | 193 | No. 193: Dune: Part Three RT 79% from 170 reviews, Metacritic 68 from 47, read at source 14 Dec — p11 |
 | H476 | 188 | The Family Desk | date | MOE confirmation of Secondary 1 posting results date (18 Dec) | 2026-12-18 | DROPPED | 188 | No. 188: Duplicate of H267 |
 | H477 | 188 | Singapore | date | RWS laundering case: court 16 Dec; any GRA action against RWS | 2026-12-16 | OPEN | 188 |  |
 | H478 | 189 | The Table | fact | Chef Kang (Ang Song Kang) at Xing Yue Xuan, RWS: confirmation from JUMBO Group or a second outlet, and how often he cooks there (Eatbook 10 Dec only) |  | OPEN | 189 |  |
@@ -538,7 +538,7 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H493 | 189 | The Macro Desk | fact | Final 10 Dec closing levels for the S&P 500/Dow/Nasdaq printed from the Yahoo Finance ticker bar; confirm against an AP 'How major US stock indexes fared' wrap or exchange data |  | OPEN | 189 |  |
 | H494 | 189 | The Rabbit Hole | ask | Singapore shogi: current meeting schedule of the Japanese Association Singapore shogi group (Keiichi Abe) and any 2027 Japan Creative Centre workshop dates — sg.emb-japan.go.jp refused the desk; last listing 2023 |  | OPEN | 189 |  |
 | H495 | 189 | The Rabbit Hole | fact | r/shogi subscriber count and a current 81Dojo registered-user figure (reddit refused; 81Dojo's ~100,000 is a Jan 2020 Wikipedia figure) |  | OPEN | 189 |  |
-| H496 | 189 | Screen & Sound | fact | Dune: Part Three Singapore opening date: Geek Culture says 16 Dec, a search listing attributed to Warner Bros. Singapore says 17 Dec — confirm at a cinema or Warner SG page |  | OPEN | 189 |  |
+| H496 | 189 | Screen & Sound | fact | Dune: Part Three Singapore opening date: Geek Culture says 16 Dec, a search listing attributed to Warner Bros. Singapore says 17 Dec — confirm at a cinema or Warner SG page |  | RESOLVED | 193 | No. 193: Dune: Part Three opens in Singapore 16 Dec (Eaglewings Cinematics and InCinemas listings, read 14 Dec); 17 Dec was Malaysia (GSC/TRX) — p11 |
 | H497 | 189 | Screen & Sound | date | Dune: Part Three opening weekend (US, 18–20 Dec) against the single-sourced US$100m+ tracker estimate | 2026-12-21 | OPEN | 189 |  |
 | H498 | 189 | Singapore | fact | Changi Airport breach: which passengers and what period the 1.7m records cover, attacker/ransom attribution, and whether the count rises after 'initial checks' (CAG newsroom body did not render; read via ST/AsiaOne) |  | OPEN | 193 | Nothing new after 12 Dec |
 | H499 | 189 | Singapore | date | PDPC decision or CAG update on the Changi Airport passport-data breach (detected 6 Dec 2026) | 2027-01-15 | OPEN | 189 |  |
@@ -613,7 +613,7 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H568 | 191 | The Macro Desk | fact | 3-month SORA level for the PIMCO hedge clause (MAS eservices down; third-party conflict) | 2026-12-15 | OPEN | 193 | MAS SORA page offers a query form only; no value read |
 | H569 | 191 | The Macro Desk | date | WGC November central-bank gold figure (tests the Poland 700t story) | 2027-01-08 | OPEN | 191 |  |
 | H570 | 191 | The Home Lab | fact | ACE Music V1 Flash first independent benchmark | 2026-12-31 | OPEN | 191 |  |
-| H571 | 191 | The Kit | fact | Nikon Z70 Singapore S$ price (nikon.com.sg 403) | 2026-12-20 | OPEN | 191 |  |
+| H571 | 191 | The Kit | fact | Nikon Z70 Singapore S$ price (nikon.com.sg 403) | 2026-12-20 | OPEN | 193 | Re-checked 14 Dec; still open |
 | H572 | 191 | The Long Read | fact | Constitutional Court Ruling 406/PUU-XXIV/2026 full text at mkri.id not read; reasoning printed as reported | 2026-12-20 | OPEN | 191 |  |
 | H573 | 191 | The Long Read | ask | any 2027 government-borne VAT regulation on sanitary pads, or Prolegnas revision adding the tax law |  | OPEN | 191 |  |
 | H574 | 191 | The Diary | date | Grand Sumo March 2027 Osaka seat prices (sale opens 6 Feb) | 2027-02-06 | OPEN | 191 |  |
@@ -627,8 +627,8 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H582 | 191 | The Rabbit Hole | fact | Buccleuch Block (Siegel, 28 May 2026, est US$5-7.5m) hammer result | 2026-12-20 | OPEN | 191 |  |
 | H583 | 191 | The Rabbit Hole | fact | whether Sengkang Green Primary's Young Philatelists club started Jan 2026 | 2026-12-31 | OPEN | 191 |  |
 | H584 | 191 | The Rabbit Hole | fact | current RPSL Expert Committee, BPA and Philatelic Foundation fees | 2027-01-15 | OPEN | 191 |  |
-| H585 | 191 | The Good Life | fact | Ming 37.JA edition size (100 vs 150) and Singapore price/dealer | 2026-12-20 | OPEN | 191 |  |
-| H586 | 191 | Screen & Sound | date | Avengers: Doomsday review scores and opening weekend | 2026-12-21 | OPEN | 191 |  |
+| H585 | 191 | The Good Life | fact | Ming 37.JA edition size (100 vs 150) and Singapore price/dealer | 2026-12-20 | OPEN | 193 | Edition 150 (100 blue, 30 yellow, 20 red) per Watches by SJX 9 Dec — p10; Singapore dealer/price open |
+| H586 | 191 | Screen & Sound | date | Avengers: Doomsday review scores and opening weekend | 2026-12-21 | OPEN | 193 | Re-checked 14 Dec; still open |
 | H587 | 191 | Fitness | fact | Jeong et al. BJSM full text (sex split, adjustments, limitations) | 2026-12-31 | OPEN | 193 | BMJ full text 403; abstract read: HR 0.88 any fracture with muscle-strengthening vs 0.98 aerobic |
 | H588 | 191 | The Travel Desk | fact | SIA Seattle cut start date 31 Oct vs 1 Nov 2027 — read SIA's own schedule | 2027-01-31 | OPEN | 191 |  |
 | H589 | 191 | The Travel Desk | fact | Asiana move to Changi T4 row 6 (single source) | 2026-12-17 | OPEN | 191 |  |
@@ -640,7 +640,7 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H595 | 192 | The World | date | EU 2028-34 budget and EUR45bn Ukraine loan for 2027: outcome of the rescheduled late-January 2027 European Council | 2027-01-31 | OPEN | 192 |  |
 | H596 | 192 | Fitness | fact | ESSA 2026 type 2 diabetes position statement: exact weekly minutes, sets and intensities (ScienceDirect 403) |  | OPEN | 193 | ScienceDirect and JSAMS 403 again; no secondary gives the doses |
 | H597 | 192 | The Good Life | ask | Vacheron Constantin 4300V/220R-H190 price: Monochrome's EUR194,000 single-sourced; any S$ price |  | OPEN | 192 |  |
-| H598 | 192 | The Kit | fact | Xiaomi AI Glasses Pro: first scored independent review; weight, IP rating and 4K recording time at source (mi.com 403); any Singapore release |  | OPEN | 192 |  |
+| H598 | 192 | The Kit | fact | Xiaomi AI Glasses Pro: first scored independent review; weight, IP rating and 4K recording time at source (mi.com 403); any Singapore release |  | OPEN | 193 | Re-checked 14 Dec; still open |
 | H599 | 192 | Technology | fact | Nvidia's definition of 'regional cloud provider' and lease terms for Vera Rubin; full text of Huang's 10 Dec statement (BGov paywall) |  | OPEN | 192 |  |
 | H600 | 192 | Singapore | fact | HDB 9 Dec 2026 release on 2027 BTO supply (20,000 flats, 7,400 2-room Flexi, 3,800 SWT): primary text unread (hdb.gov.sg 403); Chee's verbatim on singles age 35 |  | OPEN | 192 |  |
 | H601 | 192 | The Diary | fact | Singapore Art Week 2027 (21-31 Jan) and Light to Night 2027 dates: no primary source (artweek.sg blank) | 2027-01-10 | OPEN | 193 | ART SG 22-24 Jan 2027, VIP 21 Jan (artsg.com, read at source); Art Week 21-31 Jan via NAC release as quoted by Alvinology; artweek.sg still blank |
@@ -655,3 +655,6 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H610 | 193 | The Family Desk | fact | Ferdinand & Rimfeld, Nature Mental Health: independent expert reaction (none found) | 2026-12-31 | OPEN | 193 |  |
 | H611 | 193 | Singapore | fact | Parking.sg breach: who pulled the single plate's history, any police report, and OGP's promised full technical account | 2026-12-21 | OPEN | 193 |  |
 | H612 | 193 | Technology | fact | DeepSeek V4.1-Flash parameter count: model card 763B vs Interconnects 550B | 2026-12-22 | OPEN | 193 |  |
+| H613 | 193 | The Kit | date | Nothing Ear (note) Singapore price and on-sale date (not in Nothing's SG store, 14 Dec) | 2026-12-31 | OPEN | 193 |  |
+| H614 | 193 | The Good Life | ask | C by Romain Gauthier Red Gold: maker confirmation of CHF 85,000 and a Singapore retailer |  | OPEN | 193 |  |
+| H615 | 193 | Screen & Sound | date | Dune: Part Three Singapore opening box office | 2026-12-22 | OPEN | 193 |  |
