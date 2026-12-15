@@ -2199,9 +2199,10 @@
       "venue": "The Hokkien Mee Club",
       "key": "The Hokkien Mee Club",
       "runs": [
-        156
+        156,
+        194
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 156 build",
       "note": "opening run — record the peg here"
     },
@@ -2209,9 +2210,10 @@
       "venue": "ODD Ramen & Diner",
       "key": "ODD Ramen & Diner",
       "runs": [
-        156
+        156,
+        194
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 156 build",
       "note": "opening run — record the peg here"
     },
@@ -3077,9 +3079,10 @@
       "venue": "Hot Crush",
       "key": "Hot Crush",
       "runs": [
-        187
+        187,
+        194
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 187 build",
       "note": "opening run — record the peg here"
     },
@@ -3252,9 +3255,19 @@
       "status": "OPEN",
       "checked": "No. 192 build",
       "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Reference Room",
+      "key": "Reference Room",
+      "runs": [
+        194
+      ],
+      "status": "OPEN",
+      "checked": "No. 194 build",
+      "note": "second run of the venue logged as Reference Room Cafe (No. 164); peg: open, watches from S$5,000, F ZINE 2 Dec — editor to merge rows (SPENT after this run)"
     }
   ],
-  "barred_for_issue": 194,
+  "barred_for_issue": 195,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3392,6 +3405,8 @@
     "Woodsmen by Cut Butchery",
     "Warmhouse Nasi Lemak",
     "HanBroth",
+    "The Hokkien Mee Club",
+    "ODD Ramen & Diner",
     "Greenwood Fish Market",
     "Earworm",
     "JJAN",
@@ -3420,8 +3435,7 @@
     "Sushi Tachi",
     "Somewhere Nice",
     "Jean-Pierre",
-    "Marumori Cafe",
-    "Niang Lu Guan Guan",
+    "Hot Crush",
     "Xing Yue Xuan",
     "Thunder Chicken",
     "The Food Place by Food Republic",
@@ -3434,6 +3448,7 @@
     "Fieldnotes",
     "BŌTO",
     "The Daily Fiesta",
-    "Canette Wine Club"
+    "Canette Wine Club",
+    "Reference Room"
   ]
 }

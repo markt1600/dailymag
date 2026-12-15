@@ -1,0 +1,198 @@
+{
+ "issue": 194,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context (given only build/book.txt and tools/editor_brief.md)",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "The G20 at Trump's Doral resort ended with a declaration that 19 members and 17 guests signed and Brazil refused, so it is not a joint statement, and it drops climate and Ukraine and renames AI \"Super Intelligence\" for its host.",
+   "weakest": "\"Held since No. 193, now settled: the summit produced a declaration, not a consensus communiqué...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Four more bodies have been found in a state-owned coal mine in West Bengal that a private contractor was working, at least 51 men are still trapped 340m down, and a union says it warned of the danger two days before the blast.",
+   "weakest": "\"Adhikari has declined to call the four bodies deaths until doctors certify them\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 4,
+   "says": "Singapore's international commercial court has ordered Chemi-Con to pay Dyson about £95m because a Japanese plant cleaned a capacitor bath weekly instead of daily without telling Dyson, and Chemi-Con is appealing.",
+   "weakest": "\"Reddit and HardwareZone refused this desk, so no owner threads were read.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 3,
+   "says": "When you buy a bathrobe, the cloth's weight and weave matter more than the country on the label, and in Singapore's humidity a light waffle, gauze or thin terry robe beats a heavy hotel robe.",
+   "weakest": "The headline \"Frette sells a Turkish-made velour robe for US$275\"",
+   "verdict": "rework",
+   "reason": "Headline and opening lead on Frette's country of origin while the page is a weight-and-weave guide for a humid climate; Frette point made twice; 'grail' unexplained until paragraph four.",
+   "fixed": "Re-headed 'Light waffle robes beat hotel terry in Singapore's humidity'; lede now on weight and drying; Frette moved to the makers paragraph once; Sceptic rewritten on heaviness and list prices.",
+   "recheck": 4
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "Nvidia has stopped shipping to China even the weaker AI chips that US rules still allow, two days before senators press Commerce Secretary Lutnick to revoke the remaining licences.",
+   "weakest": "\"On the desk's reading, a halt of chips China's regulator discourages buys cover before Thursday.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 8,
+   "desk": "Technology",
+   "keep_reading": 3,
+   "says": "Open-IOV, a free open-source tool, lets one consumer Nvidia GeForce card be split between several virtual machines with almost no loss of speed, but nobody has independently tested it yet.",
+   "weakest": "The benchmark paragraph (\"memory bandwidth 842.2 against 837.7 GB/s...\")",
+   "verdict": "pass"
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 4,
+   "says": "Apple held back two Apple Watch features that listen to the people around the wearer after US state privacy regulators started asking questions, but both are already in the next beta, so they are delayed, not dropped.",
+   "weakest": "The \"0\" stat box",
+   "verdict": "pass"
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 3,
+   "says": "Bell & Ross's 250-piece BR-03 Astro Moon, S$7,000 in Singapore, puts a photographed Moon at the centre of a planet-hand watch built on an ordinary Sellita movement, which makes it a design object rather than fine watchmaking.",
+   "weakest": "The pull quote about the short minute hand, which repeats the paragraph above it",
+   "verdict": "pass"
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 3,
+   "says": "Critics' first reactions to Marvel's US$400m Avengers: Doomsday range from \"worst MCU film\" to \"ambitious swing\", it opens in Singapore on Thursday, and there are no full reviews yet.",
+   "weakest": "\"Doomsday in Singapore. It opens here on Thursday 17 December, a day before America...\"",
+   "verdict": "rework",
+   "reason": "Singapore opening told four times; Ehrlich quoted twice; the unlicensed Jacob & Co watch is off the film's story.",
+   "fixed": "Cut the Singapore brief and tag; Sceptic no longer requotes Ehrlich; Jacob & Co paragraph replaced with the Downey consensus; pull replaced so the Colangelo line appears once.",
+   "recheck": 4
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "Britain's regulatory watchdog accepted that something must be done but rated the evidence for the under-16 social-media ban not fit for purpose, because the government never weighed switching off risky features instead; the ban still takes effect in May 2027.",
+   "weakest": "\"On Britain's under-16 ban, Gemma Erskine of Pinsent Masons, citing an Australian survey...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 3,
+   "says": "A Würzburg study found that a surprise like or dislike moves young people's self-esteem most, with the effect peaking near age 20 rather than in the tween years, so what a child expects matters as much as what she gets.",
+   "weakest": "\"What is out of Britain's ban...\" which repeats the previous page",
+   "verdict": "pass"
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "US factory and producer prices are rising fastest since 2022 and the New York Fed's Williams expects more rate rises, while bond markets bet that falling oil will bring inflation down.",
+   "weakest": "\"The regime this desk has named since No. 162 stands...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "US core inflation has risen to 2.9 per cent while the bond market's ten-year inflation forecast has fallen to 2.07, and the desk reads that as a bet on oil.",
+   "weakest": "The Call box",
+   "verdict": "rework",
+   "reason": "Restates p14's argument and figures; the Call box assumes knowledge of No. 162 and FactSet's estimate.",
+   "fixed": "Re-angled the Trend on the March 2027 base effect (oil's March 2026 spike dropping out) against sticky core; removed repeated figures from the prose; Call box rewritten in plain words with each signal explained.",
+   "recheck": 4
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Competitive memory sports runs on a learnable technique, the memory palace, not on a gifted brain; Asia has dominated for a decade, and the sport is split between two world championships, one just held in Vietnam and one in Bali this week.",
+   "weakest": "\"The 2026 individual champion in Vietnam had not been named in any source this desk could read.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 2,
+   "says": "The sport trains online through Memory League at US$25 a year, the kit is little more than a timer and some decks, and serious players build personal number and card systems of up to 2,652 images.",
+   "weakest": "\"elected its 2026 board with a winning tally of 27 votes\"",
+   "verdict": "rework",
+   "reason": "Headline and deck lead with trivia instead of the systems athletes build; repeats p16 on the split and the digital Vietnam event.",
+   "fixed": "Re-headed on the image systems (Major, PAO, 1,000/10,000 images, 2,652 card pairs); cut the board election and the Vietnam/split repeats; kit and league moved behind the systems.",
+   "recheck": 4
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Singapore has a small national memory championship, and a Neuron study suggests half an hour a day for six weeks moves novices toward the champions; the page gives a 90-day plan aimed at memorising a deck in two minutes.",
+   "weakest": "\"since 2013 the grandmaster title has gone to the top five... a threshold later texts put at 5,500\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 4,
+   "says": "In a small randomised UNSW trial, women around 45 who lifted twice a week for 12 weeks gained a little muscle and a lot of leg strength but lost no fat and saw no change in bone or blood markers.",
+   "weakest": "\"Too much exercise. A Cell Metabolism paper...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 20,
+   "desk": "The Diary",
+   "keep_reading": 4,
+   "says": "Book the Makoto Shinkai film concert at the Star Theatre on 13 February (S$88–228); for a photography family, Yokohama's CP+ camera show (25–28 February) is free with pre-registration, and the page lists other dates in Singapore and the region.",
+   "weakest": "\"Moulin Rouge! ... on sale; prices not read\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Reference Room on Tras Street is a new café that sells vintage watches from S$5,000 beside S$14 tiramisu, and the page adds short notes on three other new places to eat.",
+   "weakest": "\"Held since No. 164, now settled: it is open.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 22,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Thailand will now tax liquid \"dietary supplements\" of 100ml or more like soft drinks, because makers had re-registered vitamin drinks as supplements to escape the sugar levy.",
+   "weakest": "Paragraph five, which repeats paragraph two's explanation",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Thailand's sugar tax did cut sugar in drinks but pushed the industry into vitamin and functional drinks that often failed their label claims, and Japan's beer brackets and Britain's milk exemption show the same pattern.",
+   "weakest": "\"In the first three days, beer volumes rose 19.5 per cent...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 24,
+   "desk": "The Long Read",
+   "keep_reading": 3,
+   "says": "Thailand's new rule draws fresh lines of its own (under 100ml, juice added), and the Excise Department is now taxing what a product is rather than what the regulator registered it as, but the affected market is small.",
+   "weakest": "\"It is also an argument the rest of this book keeps making...\"",
+   "verdict": "rework",
+   "reason": "Restates the category thesis from p22-23, then again in the Threads box and Last Word.",
+   "fixed": "Cut the 'rest of this book' paragraph, the Japan recap and the Threads box; added the Excise Department's May 2025 salt-tax study as the next line; ends on the new lines and the what-to-watch list; duplicate 347bn stat replaced.",
+   "recheck": 4
+  }
+ ]
+}

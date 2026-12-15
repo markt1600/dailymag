@@ -244,8 +244,8 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Warmhouse Nasi Lemak | Warmhouse Nasi Lemak | 155, 171 | SPENT | No. 155 build | opening run — record the peg here |
 | Menya Saku | Menya Saku | 155 | OPEN | No. 155 build | opening run — record the peg here |
 | HanBroth | HanBroth | 156, 169 | SPENT | No. 156 build | opening run — record the peg here |
-| The Hokkien Mee Club | The Hokkien Mee Club | 156 | OPEN | No. 156 build | opening run — record the peg here |
-| ODD Ramen & Diner | ODD Ramen & Diner | 156 | OPEN | No. 156 build | opening run — record the peg here |
+| The Hokkien Mee Club | The Hokkien Mee Club | 156, 194 | SPENT | No. 156 build | opening run — record the peg here |
+| ODD Ramen & Diner | ODD Ramen & Diner | 156, 194 | SPENT | No. 156 build | opening run — record the peg here |
 | Greenwood Fish Market | Greenwood Fish Market | 156, 166 | SPENT | No. 156 build | opening run — record the peg here |
 | Earworm | Earworm | 156, 163 | SPENT | No. 156 build | opening run — record the peg here |
 | JJAN | JJAN | 157, 164 | SPENT | No. 157 build | opening run — record the peg here |
@@ -329,7 +329,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Goodbye, Alibi | Goodbye, Alibi | 185 | OPEN | No. 185 build | opening run — record the peg here |
 | Yo-Chi | Yo-Chi | 185 | OPEN | No. 185 build | opening run — record the peg here |
 | Far East Fried Chicken | Far East Fried Chicken | 187 | OPEN | No. 187 build | opening run — record the peg here |
-| Hot Crush | Hot Crush | 187 | OPEN | No. 187 build | opening run — record the peg here |
+| Hot Crush | Hot Crush | 187, 194 | SPENT | No. 187 build | opening run — record the peg here |
 | Xian Zhuo Handmade | Xian Zhuo Handmade | 187 | OPEN | No. 187 build | opening run — record the peg here |
 | Botanica | Botanica | 187 | OPEN | No. 187 build | opening run — record the peg here |
 | Marumori Cafe | Marumori Cafe | 188 | OPEN | No. 188 build | opening run — record the peg here |
@@ -347,3 +347,4 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | BŌTO | BŌTO | 192 | OPEN | No. 192 build | opening run — record the peg here |
 | The Daily Fiesta | The Daily Fiesta | 192 | OPEN | No. 192 build | opening run — record the peg here |
 | Canette Wine Club | Canette Wine Club | 192 | OPEN | No. 192 build | opening run — record the peg here |
+| Reference Room | Reference Room | 194 | OPEN | No. 194 build | second run of the venue logged as Reference Room Cafe (No. 164); peg: open, watches from S$5,000, F ZINE 2 Dec — editor to merge rows (SPENT after this run) |

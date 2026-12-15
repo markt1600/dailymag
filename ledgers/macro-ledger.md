@@ -5,12 +5,12 @@ Last fetch: 2026-12-15T21:02:54Z.
 
 ## The Call
 
-**A real-rate shock: the Federal Reserve tightening** — held since No. 162, last stated No. 193 (2026-12-15).
+**A real-rate shock: the Federal Reserve tightening** — held since No. 162, last stated No. 194 (2026-12-16).
 
 What would change it:
-- The 10-year real yield closes below 2.60 per cent by 18 December (2.78 on 14 December, US Treasury)
-- The US high-yield credit spread closes above 4.00 points by 31 December (3.80 on 11 December, FRED)
-- SOFR prints 4.35 per cent or higher, or standing-repo take-up tops US$74.6bn, on any day through 5 January 2027 (4.13 on 11 December, New York Fed)
+- The 10-year real yield closes below 2.60 per cent by 18 December (2.77 on 15 December, US Treasury)
+- The US high-yield credit spread closes above 4.00 points by 31 December (3.85 on 14 December, FRED)
+- SOFR prints 4.35 per cent or higher, or standing-repo take-up tops US$74.6bn, on any day through 5 January 2027 (4.14 on 14 December, New York Fed)
 - FactSet's fourth-quarter bottom-up S&P 500 earnings estimate falls below US$93.52, its 30 September level, by 15 January 2027 (US$94.89 on 10 December)
 
 ### Earlier calls
@@ -21,11 +21,11 @@ What would change it:
 
 | Key | Indicator | Latest | As of | 1 week | 4 weeks | 13 weeks | 1 year | Trend | Source |
 |---|---|---|---|---|---|---|---|---|---|
-| vwra | VWRA, Vanguard FTSE All-World UCITS ETF, NAV (US$) | 176.57 | 2026-12-11 | -5.80 | — | — | — | down 1 week running; 31% of its 1-year range | Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), re-read at source 14 Dec ~21:15 UTC: NAV US$176.57 at close 11 Dec (-0.81, -0.46%) still the latest; 14 Dec NAV not yet posted; portfolio data 31 Oct (US 62.83, Japan 5.94, P/E 19.6x, 3,574 stocks) |
-| pimco_income_1w | PIMCO GIS Income Fund, SGD-hedged class, 1-week total return (%) | 0.69 | 2026-12-14 | +1.27 | — | — | — | up 1 week running; 96% of its 1-year range | POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 14 Dec ~21:12 UTC: 1w +0.6944, 1m +0.3012, 3m -0.4557, 6m -2.7669, YTD -3.2175, 1y -2.9022, 12m div yield 6.84; undated, no price; figures changed since 12 Dec read (NAV updated) |
-| gold | Gold, spot (US$/oz) | 3,660 | 2026-12-14 | -119.60 | — | — | — | down 1 week running; 39% of its 1-year range | Kitco spot gold, read at source 14 Dec (page stamp 4:05pm EST): bid 3,659.30 / ask 3,661.30, -70.50 (-1.89%), range 3,653.70-3,748.60 |
+| vwra | VWRA, Vanguard FTSE All-World UCITS ETF, NAV (US$) | 175.24 | 2026-12-14 | -5.59 | -9.53 | — | — | down 2 weeks running; 19% of its 1-year range | Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), read at source 15 Dec ~21:10 UTC: NAV US$175.24 at close 14 Dec (-1.33, -0.75%); 15 Dec NAV not yet posted |
+| pimco_income_1w | PIMCO GIS Income Fund, SGD-hedged class, 1-week total return (%) | 0.81 | 2026-12-15 | +1.27 | +2.85 | — | — | up 1 week running; at its 1-year high | POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 15 Dec ~21:10 UTC: 1w +0.8093, 1m +1.4626, 3m -0.0017, 6m -2.6488, YTD -2.9951, 1y -2.5771, 12m div yield 6.84; undated, no price; ex-div 25 Nov SGD 0.046157 |
+| gold | Gold, spot (US$/oz) | 3,707 | 2026-12-15 | -51.70 | -146.20 | — | — | down 1 week running; 53% of its 1-year range | Kitco spot gold, read at source 15 Dec, page stamp 4:10pm EST: bid 3,705.80 / ask 3,707.80, +40.90 (+1.12%), range 3,652.40-3,727.50 |
 | btc | Bitcoin, Coinbase (US$) | 45,515 | 2026-12-14 | -1,769 | -19,023 | -32,685 | -42,945 | down 8 weeks running; 5% of its 1-year range | FRED CBBTCUSD |
-| pimco_income_usd_1w | PIMCO GIS Income Fund, USD class, 1-week total return (%) | 0.78 | 2026-12-14 | +1.22 | — | — | — | up 1 week running; at its 1-year high | POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 14 Dec ~21:12 UTC: 1w +0.7804, 1m +0.4400, 3m +0.0044, 6m -1.7199, YTD -1.1208, 1y -0.7177, 12m div yield 6.60; undated, no price; YTD moved from -1.4490 (12 Dec read), so the NAV has updated (resolves H531) |
+| pimco_income_usd_1w | PIMCO GIS Income Fund, USD class, 1-week total return (%) | 0.89 | 2026-12-15 | +1.33 | +2.75 | — | — | up 1 week running; at its 1-year high | POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 15 Dec ~21:10 UTC: 1w +0.8909, 1m +1.5600, 3m +0.5539, 6m -1.6060, YTD -0.9021, 1y -0.2924, 12m div yield 6.60; undated, no price |
 
 ## Rates
 

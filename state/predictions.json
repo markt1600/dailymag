@@ -10398,28 +10398,32 @@
    "desk": "The Macro Desk",
    "claim": "Lean (No. 187): VWRA NAV flat to lower; wrong if above US$183 on 16 December (US$180.83 on 7 Dec)",
    "check_by": "2026-12-16",
-   "outcome": null
+   "outcome": "right",
+   "result": "VWRA NAV US$175.24 on 14 Dec, under US$183 (Vanguard); graded No. 194"
   },
   {
    "issue": 187,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 187): PIMCO Income (both classes) another small loss over the week; wrong if the US 10-year closes below 4.85%",
    "check_by": "2026-12-16",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "US 10-year closed 4.84% on 15 Dec (Treasury), below 4.85; both classes gained ~0.8% on the week (POEMS); graded No. 194"
   },
   {
    "issue": 187,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 187): gold drifts toward $3,700 after a Fed rise; wrong on a close above $3,825 by 16 December ($3,758 on 8 Dec)",
    "check_by": "2026-12-16",
-   "outcome": null
+   "outcome": "right",
+   "result": "Kitco spot US$3,707 on 15 Dec, near 3,700 and under 3,825; graded No. 194"
   },
   {
    "issue": 187,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 187): bitcoin stays between $43,000 and $52,750; wrong on a close outside by 16 December ($47,462 on 8 Dec)",
    "check_by": "2026-12-16",
-   "outcome": null
+   "outcome": "right",
+   "result": "Coinbase US$45,320 on 15 Dec, inside 43,000-52,750; graded No. 194"
   },
   {
    "issue": 187,
@@ -11296,7 +11300,8 @@
    "desk": "The World",
    "claim": "The Doral G20 ends without a consensus leaders' declaration signed by all attendees (CFR's Crebo-Rediker expectation)",
    "check_by": "2026-12-16",
-   "outcome": null
+   "outcome": "right",
+   "result": "White House Doral Declaration 15 Dec endorsed by 19 members, Brazil refused; DPA: not an official joint G20 declaration; graded No. 194"
   },
   {
    "issue": 192,
@@ -11478,6 +11483,76 @@
    "desk": "The Macro Desk",
    "claim": "Call condition (No. 193): FactSet's Q4 bottom-up S&P 500 EPS estimate falls below US$93.52 by 15 January 2027 (US$94.89 on 10 Dec) - would change the real-rate-shock call",
    "check_by": "2027-01-15",
+   "outcome": null
+  },
+  {
+   "issue": 194,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 194): VWRA NAV flat to lower; wrong if above US$178 by 23 December (US$175.24 on 14 Dec)",
+   "check_by": "2026-12-23",
+   "outcome": null
+  },
+  {
+   "issue": 194,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 194): PIMCO Income (both classes) a small gain over the week; wrong if the US 10-year closes above 4.95% by 23 December (4.84 on 15 Dec)",
+   "check_by": "2026-12-23",
+   "outcome": null
+  },
+  {
+   "issue": 194,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 194): gold firm; wrong on a close below US$3,650 by 23 December (US$3,707 on 15 Dec)",
+   "check_by": "2026-12-23",
+   "outcome": null
+  },
+  {
+   "issue": 194,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 194): bitcoin lower; wrong on a close above US$48,000 by 23 December (US$45,320 on 15 Dec)",
+   "check_by": "2026-12-23",
+   "outcome": null
+  },
+  {
+   "issue": 194,
+   "desk": "The Long Read",
+   "claim": "Thailand publishes the liquid-dietary-supplement excise rates in the Royal Gazette with an effective date by 31 March 2027",
+   "check_by": "2027-03-31",
+   "outcome": null
+  },
+  {
+   "issue": 194,
+   "desk": "The Long Read",
+   "claim": "A major Thai brand (Osotspa/C-vitt, Carabao/Woody or similar) launches a liquid supplement under 100ml or a juice-added reformulation by 30 June 2027",
+   "check_by": "2027-06-30",
+   "outcome": null
+  },
+  {
+   "issue": 194,
+   "desk": "The Long Read",
+   "claim": "Thailand's Excise Department proposes taxing another health-labelled format (sub-100ml shots, jelly drinks, powders) by 31 December 2027",
+   "check_by": "2027-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 194,
+   "desk": "Screen & Sound",
+   "claim": "Avengers: Doomsday Rotten Tomatoes critics score settles below 70% within a week of opening (first reactions split)",
+   "check_by": "2026-12-23",
+   "outcome": null
+  },
+  {
+   "issue": 194,
+   "desk": "Singapore",
+   "claim": "Singapore Chemi-Con appeal: the Court of Appeal does not reduce the ~GBP95m Dyson award below GBP80m (check when decided)",
+   "check_by": "2027-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 194,
+   "desk": "The Kit",
+   "claim": "Apple ships Siri Recap and Live Rewind in a public (non-beta) watchOS release by 31 March 2027",
+   "check_by": "2027-03-31",
    "outcome": null
   }
  ]
