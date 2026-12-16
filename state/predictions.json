@@ -10506,28 +10506,32 @@
    "desk": "The Macro Desk",
    "claim": "Lean (No. 188): VWRA flat to lower over the week; wrong if NAV above US$184 on 16 Dec (181.47 on 8 Dec)",
    "check_by": "2026-12-17",
-   "outcome": null
+   "outcome": "right",
+   "result": "VWRA NAV US$173.10 on 15 Dec, under US$184 (graded No. 195)"
   },
   {
    "issue": 188,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 188): PIMCO Income small gain as yields ease; wrong if US 10-year closes above 5.05% on 16 Dec (4.92 on 9 Dec)",
    "check_by": "2026-12-17",
-   "outcome": null
+   "outcome": "right",
+   "result": "10-year 4.90 on 16 Dec, under 5.05; S$-hedged class +1.04% over a week (graded No. 195)"
   },
   {
    "issue": 188,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 188): gold holds above US$3,800; wrong on a close below US$3,760 by 16 Dec (3,842 on 9 Dec)",
    "check_by": "2026-12-17",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Gold closed US$3,654 on 16 Dec, below US$3,760 (graded No. 195)"
   },
   {
    "issue": 188,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 188): bitcoin gives back part of its bounce; wrong on a close above US$54,000 by 16 Dec (50,161 on 9 Dec)",
    "check_by": "2026-12-17",
-   "outcome": null
+   "outcome": "right",
+   "result": "Bitcoin US$43,765 on 16 Dec, under US$54,000 (graded No. 195)"
   },
   {
    "issue": 188,
@@ -11552,6 +11556,83 @@
    "issue": 194,
    "desk": "The Kit",
    "claim": "Apple ships Siri Recap and Live Rewind in a public (non-beta) watchOS release by 31 March 2027",
+   "check_by": "2027-03-31",
+   "outcome": null
+  },
+  {
+   "issue": 195,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 195): VWRA flat to slightly higher; wrong on a NAV close below US$170 by 22 Dec (173.10 on 15 Dec)",
+   "check_by": "2026-12-23",
+   "outcome": null
+  },
+  {
+   "issue": 195,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 195): PIMCO Income flat to slightly lower; wrong if the US 10-year closes below 4.75 by 22 Dec (4.90 on 16 Dec)",
+   "check_by": "2026-12-23",
+   "outcome": null
+  },
+  {
+   "issue": 195,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 195): gold sideways to lower; wrong on a close above US$3,750 by 22 Dec (3,654 on 16 Dec)",
+   "check_by": "2026-12-23",
+   "outcome": null
+  },
+  {
+   "issue": 195,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 195): bitcoin lower; wrong on a close above US$46,100 by 22 Dec (43,765 on 16 Dec)",
+   "check_by": "2026-12-23",
+   "outcome": null
+  },
+  {
+   "issue": 195,
+   "desk": "The Macro Desk",
+   "claim": "Call condition (new, No. 195): the Fed's excess bond premium for December 2026 prints above 0.00 (-0.07 in November)",
+   "check_by": "2027-01-08",
+   "outcome": null
+  },
+  {
+   "issue": 195,
+   "desk": "The Long Read",
+   "claim": "Maharashtra's 30 Oct ban on fodder leaving the state is not withdrawn by 30 Jun 2027",
+   "check_by": "2027-06-30",
+   "outcome": null
+  },
+  {
+   "issue": 195,
+   "desk": "The Long Read",
+   "claim": "Maharashtra opens government cattle camps (chara chhavani) in at least one district by 31 Mar 2027",
+   "check_by": "2027-03-31",
+   "outcome": null
+  },
+  {
+   "issue": 195,
+   "desk": "The Long Read",
+   "claim": "A neighbouring state (Karnataka likeliest) bans fodder crossing its border by 31 Mar 2027",
+   "check_by": "2027-03-31",
+   "outcome": null
+  },
+  {
+   "issue": 195,
+   "desk": "Screen & Sound",
+   "claim": "Avengers: Doomsday opens above US$385m in North America on 18-20 Dec despite a rotten score",
+   "check_by": "2026-12-21",
+   "outcome": null
+  },
+  {
+   "issue": 195,
+   "desk": "Technology",
+   "claim": "At least one defendant moves to dismiss the four-state AI suit in D.R.I. by 31 Jan 2027",
+   "check_by": "2027-01-31",
+   "outcome": null
+  },
+  {
+   "issue": 195,
+   "desk": "The Good Life",
+   "claim": "Seiko does not announce further Star Time 'The Moment' production beyond 705 pieces by 31 Mar 2027",
    "check_by": "2027-03-31",
    "outcome": null
   }

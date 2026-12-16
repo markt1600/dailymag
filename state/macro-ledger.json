@@ -22070,6 +22070,11 @@
      "date": "2026-12-02",
      "value": 9.604,
      "source": "ICI combined estimated flows (ici.org/research/stats/combined_flows), released 9 Dec, week ended 2 Dec, read at source 9 Dec ~21:10 UTC: equity +9,604m (domestic +7,001m, world +2,604m), hybrid -3,465m, total -4,015m; prior week revised equity -8,498m"
+    },
+    {
+     "date": "2026-12-09",
+     "value": -3.03,
+     "source": "ICI combined estimated flows (ici.org/research/stats/combined_flows), released 16 Dec, week ended 9 Dec, read at source 16 Dec ~21:25 UTC: equity -3,033m (domestic +1,792m, world -4,825m), hybrid -4,106m, commodity +627m, total -11,153m; prior week revised equity +9,644m"
     }
    ],
    "name": "US equity fund and ETF flows, latest week",
@@ -22126,6 +22131,11 @@
      "date": "2026-12-02",
      "value": -10.23,
      "source": "ICI combined flows, released 9 Dec, week ended 2 Dec, read at source 9 Dec ~21:10 UTC: bond -10,230m (taxable -7,233m, muni -2,996m); prior week revised -4,223m"
+    },
+    {
+     "date": "2026-12-09",
+     "value": -4.64,
+     "source": "ICI combined flows, released 16 Dec, week ended 9 Dec, read at source 16 Dec ~21:25 UTC: bond -4,641m (taxable -2,723m, muni -1,918m); prior week revised -10,233m"
     }
    ],
    "name": "US bond fund and ETF flows, latest week",
@@ -25921,6 +25931,11 @@
      "date": "2026-12-14",
      "value": 175.24,
      "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), read at source 15 Dec ~21:10 UTC: NAV US$175.24 at close 14 Dec (-1.33, -0.75%); 15 Dec NAV not yet posted"
+    },
+    {
+     "date": "2026-12-15",
+     "value": 173.1,
+     "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), read at source 16 Dec ~21:20 UTC: NAV US$173.10 (173.1034) at close 15 Dec (-2.13, -1.22%); 14 Dec 175.2366; 16 Dec NAV not yet posted; portfolio data now 30 Nov (US 62.86% vs benchmark 62.73)"
     }
    ],
    "name": "VWRA, Vanguard FTSE All-World UCITS ETF, NAV",
@@ -26057,6 +26072,11 @@
      "date": "2026-12-15",
      "value": 0.81,
      "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 15 Dec ~21:10 UTC: 1w +0.8093, 1m +1.4626, 3m -0.0017, 6m -2.6488, YTD -2.9951, 1y -2.5771, 12m div yield 6.84; undated, no price; ex-div 25 Nov SGD 0.046157"
+    },
+    {
+     "date": "2026-12-16",
+     "value": 1.04,
+     "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 16 Dec ~21:20 UTC: 1w +1.0417, 1m +1.5790, 3m +0.3395, 6m -2.8522, YTD -2.8838, 1y -2.5674, 12m div yield 6.84; undated, no price; ex-div 25 Nov SGD 0.046157"
     }
    ],
    "name": "PIMCO GIS Income Fund, SGD-hedged class, 1-week total return",
@@ -26182,6 +26202,11 @@
      "date": "2026-12-15",
      "value": 3706.8,
      "source": "Kitco spot gold, read at source 15 Dec, page stamp 4:10pm EST: bid 3,705.80 / ask 3,707.80, +40.90 (+1.12%), range 3,652.40-3,727.50"
+    },
+    {
+     "date": "2026-12-16",
+     "value": 3654.0,
+     "source": "Kitco spot gold (kitco.com/charts/gold), read at source 16 Dec, page stamp 4:09pm EST: bid 3,653.80, -49.00 (-1.32%), range 3,612.80-3,706.80"
     }
    ],
    "name": "Gold, spot",
@@ -28564,6 +28589,11 @@
      "date": "2026-12-15",
      "value": 0.89,
      "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 15 Dec ~21:10 UTC: 1w +0.8909, 1m +1.5600, 3m +0.5539, 6m -1.6060, YTD -0.9021, 1y -0.2924, 12m div yield 6.60; undated, no price"
+    },
+    {
+     "date": "2026-12-16",
+     "value": 1.11,
+     "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 16 Dec ~21:20 UTC: 1w +1.1148, 1m +1.6721, 3m +0.8851, 6m -1.8072, YTD -0.7927, 1y -0.3882, 12m div yield 6.60; undated, no price; ex-div 25 Nov USD 0.0496"
     }
    ],
    "name": "PIMCO GIS Income Fund, USD class, 1-week total return",
@@ -28587,15 +28617,15 @@
    ]
   },
   {
-   "issue": 194,
-   "date": "2026-12-16",
+   "issue": 195,
+   "date": "2026-12-17",
    "regime": "A real-rate shock: the Federal Reserve tightening",
    "since": 162,
    "triggers": [
-    "The 10-year real yield closes below 2.60 per cent by 18 December (2.77 on 15 December, US Treasury)",
-    "The US high-yield credit spread closes above 4.00 points by 31 December (3.85 on 14 December, FRED)",
-    "SOFR prints 4.35 per cent or higher, or standing-repo take-up tops US$74.6bn, on any day through 5 January 2027 (4.14 on 14 December, New York Fed)",
-    "FactSet's fourth-quarter bottom-up S&P 500 earnings estimate falls below US$93.52, its 30 September level, by 15 January 2027 (US$94.89 on 10 December)"
+    "The US high-yield credit spread closes above 4.00 points by 31 December (3.91 on 15 December, FRED)",
+    "SOFR prints 4.35 per cent or higher, or standing-repo take-up tops US$74.6bn, on any day through 5 January 2027 (4.20 on 15 December, New York Fed)",
+    "FactSet's fourth-quarter bottom-up S&P 500 earnings estimate falls below US$93.52, its 30 September level, by 15 January 2027 (US$94.89 on 10 December)",
+    "The Federal Reserve's excess bond premium for December 2026 prints above 0.00 (-0.07 in November)"
    ]
   }
  ],
