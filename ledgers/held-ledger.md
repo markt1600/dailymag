@@ -353,12 +353,12 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H308 | 181 | The Atelier | fact | Whether Lai Yih makes for New Balance (search snippet only) | 2026-12-17 | DROPPED | 189 | No. 189: Running-shoe category covered once (No. 181); no future Atelier page will revisit the Lai Yih/New Balance question, and no primary disclosure was found. |
 | H309 | 181 | The Atelier | ask | Key Power Sports running range and S$ prices |  | OPEN | 181 |  |
 | H310 | 181 | The Rabbit Hole | ask | Any climbing-shoe resoler in Singapore |  | OPEN | 181 |  |
-| H311 | 181 | The Rabbit Hole | fact | r/bouldering and r/climbing subscriber counts (reddit refused) |  | OPEN | 181 |  |
-| H312 | 181 | The Rabbit Hole | fact | Boulder Movement, boulder+ and Boulder World current rates (hosts unreachable) |  | OPEN | 181 |  |
+| H311 | 181 | The Rabbit Hole | fact | r/bouldering and r/climbing subscriber counts (reddit refused) |  | DROPPED | 195 | No. 195: Bouldering ran once (No. 181) and the once-only rule bars a return; reddit still refuses the sandbox, and no desk will print these counts |
+| H312 | 181 | The Rabbit Hole | fact | Boulder Movement, boulder+ and Boulder World current rates (hosts unreachable) |  | DROPPED | 195 | No. 195: Bouldering (No. 181) is Covered and will not run again; gym rates are not a figure any later desk will print |
 | H313 | 181 | The Rabbit Hole | date | Tokyo Boulder World Cup 9-11 Apr 2027 on World Climbing's own calendar (Lacrux only) | 2026-12-07 | RESOLVED | 187 | No. 187: World Climbing event page lists World Climbing Series Tokyo 2027, Boulder, 9-11 Apr 2027, venue TBA (worldclimbing.com) |
 | H314 | 181 | The Long Read | date | Kyrgyzstan energy-drink law in force 1 Jan 2027, and whether it keeps the consumption ban | 2027-01-05 | DROPPED | 189 | No. 189: Undercurrent subject closed; no reprint venue |
 | H315 | 181 | The Long Read | fact | EEC, Russian or Kazakh objection to Kyrgyz Resolution 791 import ban | 2027-01-15 | DROPPED | 189 | No. 189: Undercurrent subject closed; no reprint venue |
-| H316 | 181 | The Long Read | date | Kyrgyz energy-drink import ban renewed when it lapses ~8 Jun 2027 | 2027-06-10 | OPEN | 181 |  |
+| H316 | 181 | The Long Read | date | Kyrgyz energy-drink import ban renewed when it lapses ~8 Jun 2027 | 2027-06-10 | DROPPED | 195 | No. 195: The Kyrgyz energy-drink Undercurrent (No. 181) is closed under the once-only rule; a June 2027 renewal is outside any desk's beat |
 | H317 | 181 | The Family Desk | fact | Alexander twin screen-time paper (Addictive Behaviors): full text and a second outlet |  | OPEN | 181 |  |
 | H318 | 181 | The Family Desk | fact | Hampton & Hales Sage Open: effect sizes (Sage refused) |  | OPEN | 181 |  |
 | H319 | 181 | Screen & Sound | date | Golden Globe nominations, 7 Dec | 2026-12-08 | RESOLVED | 188 | No. 188: Golden Globe nominations announced 7 Dec (Delevingne, Colter): The Odyssey leads with nine; The Invite and La Bola Negra seven each; Beef leads TV with five; ceremony 10 Jan 2027, CBS, host Nikki Glaser. Source: NPR via WUNC, 7 Dec |

@@ -1,7 +1,7 @@
 # MACRO LEDGER
 
 The Macro Desk's memory. Rendered by `tools/macro_ledger.py` from `state/macro-ledger.json` — do not edit by hand.
-Last fetch: 2026-12-15T21:02:54Z.
+Last fetch: 2026-12-16T21:02:53Z.
 
 ## The Call
 
@@ -24,18 +24,18 @@ What would change it:
 | vwra | VWRA, Vanguard FTSE All-World UCITS ETF, NAV (US$) | 175.24 | 2026-12-14 | -5.59 | -9.53 | — | — | down 2 weeks running; 19% of its 1-year range | Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk), read at source 15 Dec ~21:10 UTC: NAV US$175.24 at close 14 Dec (-1.33, -0.75%); 15 Dec NAV not yet posted |
 | pimco_income_1w | PIMCO GIS Income Fund, SGD-hedged class, 1-week total return (%) | 0.81 | 2026-12-15 | +1.27 | +2.85 | — | — | up 1 week running; at its 1-year high | POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 15 Dec ~21:10 UTC: 1w +0.8093, 1m +1.4626, 3m -0.0017, 6m -2.6488, YTD -2.9951, 1y -2.5771, 12m div yield 6.84; undated, no price; ex-div 25 Nov SGD 0.046157 |
 | gold | Gold, spot (US$/oz) | 3,707 | 2026-12-15 | -51.70 | -146.20 | — | — | down 1 week running; 53% of its 1-year range | Kitco spot gold, read at source 15 Dec, page stamp 4:10pm EST: bid 3,705.80 / ask 3,707.80, +40.90 (+1.12%), range 3,652.40-3,727.50 |
-| btc | Bitcoin, Coinbase (US$) | 45,515 | 2026-12-14 | -1,769 | -19,023 | -32,685 | -42,945 | down 8 weeks running; 5% of its 1-year range | FRED CBBTCUSD |
+| btc | Bitcoin, Coinbase (US$) | 44,471 | 2026-12-15 | -5,968 | -20,134 | -31,185 | -41,479 | down 2 weeks running; 3% of its 1-year range | FRED CBBTCUSD |
 | pimco_income_usd_1w | PIMCO GIS Income Fund, USD class, 1-week total return (%) | 0.89 | 2026-12-15 | +1.33 | +2.75 | — | — | up 1 week running; at its 1-year high | POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 15 Dec ~21:10 UTC: 1w +0.8909, 1m +1.5600, 3m +0.5539, 6m -1.6060, YTD -0.9021, 1y -0.2924, 12m div yield 6.60; undated, no price |
 
 ## Rates
 
 | Key | Indicator | Latest | As of | 1 week | 4 weeks | 13 weeks | 1 year | Trend | Source |
 |---|---|---|---|---|---|---|---|---|---|
-| us2y | US 2-year Treasury yield (%) | 4.74 | 2026-12-11 | -0.05 | -0.14 | +0.11 | +1.22 | down 1 week running; 88% of its 1-year range | FRED DGS2 |
-| us10y | US 10-year Treasury yield (%) | 4.88 | 2026-12-11 | -0.13 | -0.27 | -0.08 | +0.74 | down 1 week running; 68% of its 1-year range | FRED DGS10 |
-| real10y | US 10-year real yield (TIPS) (%) | 2.79 | 2026-12-11 | -0.11 | -0.12 | +0.19 | +0.90 | down 1 week running; 87% of its 1-year range | FRED DFII10 |
-| breakeven10 | US 10-year breakeven inflation (%) | 2.08 | 2026-12-14 | -0.04 | -0.12 | -0.29 | -0.18 | down 2 weeks running; at its 1-year low | FRED T10YIE |
-| curve2s10s | US 10-year minus 2-year (pp) | 0.14 | 2026-12-14 | -0.08 | -0.15 | -0.18 | -0.53 | down 1 week running; at its 1-year low | FRED T10Y2Y |
+| us2y | US 2-year Treasury yield (%) | 4.72 | 2026-12-14 | -0.07 | -0.11 | +0.07 | +1.20 | down 1 week running; 87% of its 1-year range | FRED DGS2 |
+| us10y | US 10-year Treasury yield (%) | 4.86 | 2026-12-14 | -0.15 | -0.26 | -0.11 | +0.67 | down 1 week running; 66% of its 1-year range | FRED DGS10 |
+| real10y | US 10-year real yield (TIPS) (%) | 2.78 | 2026-12-14 | -0.11 | -0.14 | +0.18 | +0.85 | down 1 week running; 86% of its 1-year range | FRED DFII10 |
+| breakeven10 | US 10-year breakeven inflation (%) | 2.07 | 2026-12-15 | -0.06 | -0.14 | -0.31 | -0.18 | down 2 weeks running; at its 1-year low | FRED T10YIE |
+| curve2s10s | US 10-year minus 2-year (pp) | 0.17 | 2026-12-15 | -0.01 | -0.13 | -0.16 | -0.50 | down 4 weeks running; 5% of its 1-year range | FRED T10Y2Y |
 | termprem10 | US 10-year term premium (Kim-Wright) (pp) | 0.85 | 2026-12-11 | -0.06 | -0.14 | -0.11 | +0.29 | down 1 week running; 61% of its 1-year range | FRED THREEFYTP10 |
 
 ## Liquidity
@@ -43,19 +43,19 @@ What would change it:
 | Key | Indicator | Latest | As of | 1 week | 4 weeks | 13 weeks | 1 year | Trend | Source |
 |---|---|---|---|---|---|---|---|---|---|
 | fed_bs | Federal Reserve balance sheet (US$tn) | 6.74 | 2026-12-09 | +0.01 | -0.02 | +0.00 | +0.21 | up 2 weeks running; 92% of its 1-year range | FRED WALCL |
-| rrp | Fed overnight reverse repo (US$bn) | 0.33 | 2026-12-15 | -0.15 | -0.02 | -0.37 | -2.27 | down 2 weeks running; at its 1-year low | FRED RRPONTSYD |
+| rrp | Fed overnight reverse repo (US$bn) | 9.87 | 2026-12-16 | +9.59 | +9.54 | +4.50 | +8.32 | up 1 week running; 9% of its 1-year range | FRED RRPONTSYD |
 | tga | US Treasury General Account (US$bn) | 867.50 | 2026-12-09 | -95.20 | -46.90 | -15.80 | -69.70 | down 1 week running; 46% of its 1-year range | FRED WTREGEN |
-| sofr | Secured Overnight Financing Rate (%) | 4.14 | 2026-12-14 | +0.23 | +0.21 | +0.52 | +0.47 | up 1 week running; at its 1-year high | FRED SOFR |
-| nfci | Chicago Fed financial conditions (above 0 = tight) (index) | -0.42 | 2026-12-04 | +0.00 | +0.02 | +0.12 | +0.09 | up 15 weeks running; at its 1-year high | FRED NFCI |
+| sofr | Secured Overnight Financing Rate (%) | 4.20 | 2026-12-15 | +0.29 | +0.28 | +0.56 | +0.45 | up 1 week running; at its 1-year high | FRED SOFR |
+| nfci | Chicago Fed financial conditions (above 0 = tight) (index) | -0.43 | 2026-12-11 | -0.00 | 0.00 | +0.10 | +0.08 | down 2 weeks running; 95% of its 1-year range | FRED NFCI |
 | dollar | Broad trade-weighted US dollar (index) | 125.16 | 2026-12-11 | +0.57 | +2.51 | +6.95 | +5.18 | up 7 weeks running; at its 1-year high | FRED DTWEXBGS |
 
 ## Credit
 
 | Key | Indicator | Latest | As of | 1 week | 4 weeks | 13 weeks | 1 year | Trend | Source |
 |---|---|---|---|---|---|---|---|---|---|
-| hy_oas | US high-yield credit spread (pp) | 3.85 | 2026-12-14 | +0.22 | +0.51 | +1.14 | +0.94 | up 2 weeks running; at its 1-year high | FRED BAMLH0A0HYM2 |
-| ig_oas | US investment-grade credit spread (pp) | 1.01 | 2026-12-14 | +0.05 | +0.11 | +0.21 | +0.21 | up 1 week running; at its 1-year high | FRED BAMLC0A0CM |
-| vix | VIX equity volatility (index) | 24.61 | 2026-12-14 | +1.35 | +1.70 | +7.51 | +8.87 | up 2 weeks running; 50% of its 1-year range | FRED VIXCLS |
+| hy_oas | US high-yield credit spread (pp) | 3.91 | 2026-12-15 | +0.31 | +0.48 | +1.15 | +1.00 | up 2 weeks running; at its 1-year high | FRED BAMLH0A0HYM2 |
+| ig_oas | US investment-grade credit spread (pp) | 1.03 | 2026-12-15 | +0.08 | +0.11 | +0.23 | +0.23 | up 1 week running; at its 1-year high | FRED BAMLC0A0CM |
+| vix | VIX equity volatility (index) | 25.40 | 2026-12-15 | +3.57 | -0.06 | +8.20 | +8.90 | up 2 weeks running; 53% of its 1-year range | FRED VIXCLS |
 
 ## Inflation
 
@@ -65,13 +65,13 @@ What would change it:
 | core_cpi_yoy | US core consumer prices, year on year (%) | 2.93 | 2026-11-01 | — | — | +0.48 | +0.33 | at its 1-year high | FRED CPILFESL |
 | unemp | US unemployment rate (%) | 4.00 | 2026-11-01 | — | -0.10 | -0.10 | -0.50 | at its 1-year low | FRED UNRATE |
 | claims | US initial jobless claims (thousand) | 193.00 | 2026-12-05 | +12.00 | -9.00 | -14.00 | -23.00 | up 1 week running; 22% of its 1-year range | FRED ICSA |
-| brent | Brent crude, spot (US$) | 101.36 | 2026-12-08 | +3.08 | +11.20 | -4.76 | +38.06 | up 2 weeks running; 53% of its 1-year range | FRED DCOILBRENTEU |
+| brent | Brent crude, spot (US$) | 83.33 | 2026-12-15 | -18.03 | -9.61 | -47.47 | +21.78 | down 1 week running; 30% of its 1-year range | FRED DCOILBRENTEU |
 
 ## Growth
 
 | Key | Indicator | Latest | As of | 1 week | 4 weeks | 13 weeks | 1 year | Trend | Source |
 |---|---|---|---|---|---|---|---|---|---|
-| gdpnow | Atlanta Fed GDPNow, current quarter (% saar) | 1.51 | 2026-10-01 | — | — | -1.76 | -2.73 | down 1 week running | FRED GDPNOW |
+| gdpnow | Atlanta Fed GDPNow, current quarter (% saar) | 1.66 | 2026-10-01 | — | — | -1.61 | -2.58 | down 1 week running | FRED GDPNOW |
 | eps_growth | S&P 500 blended earnings growth, current quarter (%) | 29.40 | 2026-12-10 | -0.10 | -2.00 | — | — | down 2 weeks running | FactSet Earnings Insight 11 Dec 2026 (EarningsInsight_121126.pdf, John Butters), re-read at source 14 Dec ~21:10 UTC (latest weekly; next 18 Dec): Q4 2026 est growth 29.4% (27.6 at 30 Sep); Q4 bottom-up EPS +1.5% since 30 Sep (93.52->94.89) vs 5-yr avg -2.3%, 10-yr -2.4%; Q4 guidance 57 positive / 53 negative (52%, 5-yr avg 40%); CY2026 +34.4%, Mag 7 +54.8% vs other 493 +27.7%; CY2027 +16.3%; Q2 2027 +4.0%; CY26 margin 15.5% record |
 | fwd_eps | S&P 500 forward 12-month earnings per share (US$) | 424.50 | 2026-12-10 | +1.30 | +8.68 | — | — | up 2 weeks running | FactSet Earnings Insight 11 Dec 2026, re-read at source 14 Dec ~21:10 UTC: 7,046.57/16.6 computed by the desk; forward 12m EPS +5.1% since 30 Sep while price -7.9% |
 
