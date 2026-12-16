@@ -370,7 +370,7 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H325 | 181 | Screen & Sound | fact | Spotify Wrapped 2026 Singapore top artists/songs lists |  | OPEN | 189 | re-checked No. 189; still open |
 | H326 | 181 | The World | date | First Form 4 / 8-K filings on the Buffett estate's Berkshire shares | 2026-12-10 | OPEN | 193 | EDGAR checked 14 Dec: nothing after the 17/19 Nov Form 4s and 8-K |
 | H327 | 181 | The World | date | Whether Poland's 10-50km no-fly zone over Ukraine takes effect without NATO consensus | 2027-01-31 | OPEN | 190 | No decree confirmed |
-| H328 | 181 | Singapore | fact | SIA's SGX filing on the S$1.21bn Air India commitment: tranche schedule read at source (SGX refused) |  | OPEN | 181 |  |
+| H328 | 181 | Singapore | fact | SIA's SGX filing on the S$1.21bn Air India commitment: tranche schedule read at source (SGX refused) |  | DROPPED | 195 | No. 195: No dated tranche schedule is reported anywhere; secondary reports say tranches are tied to approvals and Air India's plan, so the filing likely has none |
 | H329 | 182 | The Atelier | ask | Ask Audio-Technica and AlphaTheta press offices which turntables Hanpin builds for them (from H025) |  | OPEN | 182 |  |
 | H330 | 182 | The World | date | Copernicus official November 2026 bulletin confirming the 2.05C anomaly (newsroom analyses of ERA5 only) | 2026-12-10 | RESOLVED | 189 | No. 189: Copernicus C3S bulletin 'Surface air temperature for November 2026' confirms 2.05°C above 1850–1900, first month over 2°C, 15 days above 2°C (12 consecutive 19–30 Nov); 12-month mean 1.55°C; ~75% chance 2026 beats 2024. climate.copernicus.eu, read at source 11 Dec. Printed p4. |
 | H331 | 182 | The World | fact | Bargny pirogue toll: IOM or Mauritanian confirmation (estimates 50 to 224 dead; IOM recorded 4) |  | OPEN | 182 |  |
@@ -519,7 +519,7 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H474 | 188 | Fitness | fact | BJSM 8 Dec activity-bursts dementia study: analysed cohort size (103,684 single-sourced to BMJ release) |  | OPEN | 188 |  |
 | H475 | 188 | Screen & Sound | fact | Dune: Part Three critics' scores after 9 Dec embargo |  | RESOLVED | 193 | No. 193: Dune: Part Three RT 79% from 170 reviews, Metacritic 68 from 47, read at source 14 Dec — p11 |
 | H476 | 188 | The Family Desk | date | MOE confirmation of Secondary 1 posting results date (18 Dec) | 2026-12-18 | DROPPED | 188 | No. 188: Duplicate of H267 |
-| H477 | 188 | Singapore | date | RWS laundering case: court 16 Dec; any GRA action against RWS | 2026-12-16 | OPEN | 194 | RWS case charged 9 Dec; 16 Dec hearing not yet held at build; no GRA statement |
+| H477 | 188 | Singapore | date | RWS laundering case: court 16 Dec; any GRA action against RWS | 2026-12-16 | OPEN | 195 | no report of the 16 Dec mention; CNA/ST blocked |
 | H478 | 189 | The Table | fact | Chef Kang (Ang Song Kang) at Xing Yue Xuan, RWS: confirmation from JUMBO Group or a second outlet, and how often he cooks there (Eatbook 10 Dec only) |  | OPEN | 189 |  |
 | H479 | 189 | The Table | date | The Food Place by Food Republic, Tanglin Mall: names of the three unnamed mini restaurants and stall prices marked TBD; opens 19 Dec | 2026-12-19 | DROPPED | 193 | No. 193: The Food Place by Food Republic is SPENT on the Table Ledger and may not appear in the Table; it cannot be printed |
 | H480 | 189 | The Diary | fact | Comic Market 109 (29–31 Dec) wristband price — not on comiket.co.jp front page |  | OPEN | 189 |  |
@@ -541,7 +541,7 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H496 | 189 | Screen & Sound | fact | Dune: Part Three Singapore opening date: Geek Culture says 16 Dec, a search listing attributed to Warner Bros. Singapore says 17 Dec — confirm at a cinema or Warner SG page |  | RESOLVED | 193 | No. 193: Dune: Part Three opens in Singapore 16 Dec (Eaglewings Cinematics and InCinemas listings, read 14 Dec); 17 Dec was Malaysia (GSC/TRX) — p11 |
 | H497 | 189 | Screen & Sound | date | Dune: Part Three opening weekend (US, 18–20 Dec) against the single-sourced US$100m+ tracker estimate | 2026-12-21 | OPEN | 189 |  |
 | H498 | 189 | Singapore | fact | Changi Airport breach: which passengers and what period the 1.7m records cover, attacker/ransom attribution, and whether the count rises after 'initial checks' (CAG newsroom body did not render; read via ST/AsiaOne) |  | OPEN | 193 | Nothing new after 12 Dec |
-| H499 | 189 | Singapore | date | PDPC decision or CAG update on the Changi Airport passport-data breach (detected 6 Dec 2026) | 2027-01-15 | OPEN | 189 |  |
+| H499 | 189 | Singapore | date | PDPC decision or CAG update on the Changi Airport passport-data breach (detected 6 Dec 2026) | 2027-01-15 | OPEN | 195 | CAG 15 Dec: flights before 1 Aug only; no PDPC decision |
 | H500 | 189 | Technology | date | BIS remote-access rule (91 FR 74970): first licence decision or application guidance for data centres; existing sites' window closes ~17 Feb 2027 (replaces H135/H184) | 2027-02-17 | OPEN | 194 | Federal Register: no follow-up guidance; comments close 19 Jan 2027 |
 | H501 | 189 | Technology | fact | Nvidia Taiwan export-control review: self-report filed and any fine amount (10-Q of 9 Dec says 'reasonably possible and could be material') |  | OPEN | 189 |  |
 | H502 | 189 | Technology | date | Nemotron 4 Super weights on Hugging Face (Nvidia: early 2027) | 2027-02-28 | OPEN | 194 | no Nemotron 4 weights on HF, 15 Dec |
@@ -642,7 +642,7 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H597 | 192 | The Good Life | ask | Vacheron Constantin 4300V/220R-H190 price: Monochrome's EUR194,000 single-sourced; any S$ price |  | OPEN | 192 |  |
 | H598 | 192 | The Kit | fact | Xiaomi AI Glasses Pro: first scored independent review; weight, IP rating and 4K recording time at source (mi.com 403); any Singapore release |  | OPEN | 193 | Re-checked 14 Dec; still open |
 | H599 | 192 | Technology | fact | Nvidia's definition of 'regional cloud provider' and lease terms for Vera Rubin; full text of Huang's 10 Dec statement (BGov paywall) |  | OPEN | 192 |  |
-| H600 | 192 | Singapore | fact | HDB 9 Dec 2026 release on 2027 BTO supply (20,000 flats, 7,400 2-room Flexi, 3,800 SWT): primary text unread (hdb.gov.sg 403); Chee's verbatim on singles age 35 |  | OPEN | 192 |  |
+| H600 | 192 | Singapore | fact | HDB 9 Dec 2026 release on 2027 BTO supply (20,000 flats, 7,400 2-room Flexi, 3,800 SWT): primary text unread (hdb.gov.sg 403); Chee's verbatim on singles age 35 |  | RESOLVED | 195 | No. 195: HDB's own release of 9 Dec 2026 confirms ~20,000 BTO flats in 2027 (hdb.gov.sg); the 7,400/3,800 splits remain press-sourced |
 | H601 | 192 | The Diary | fact | Singapore Art Week 2027 (21-31 Jan) and Light to Night 2027 dates: no primary source (artweek.sg blank) | 2027-01-10 | OPEN | 193 | ART SG 22-24 Jan 2027, VIP 21 Jan (artsg.com, read at source); Art Week 21-31 Jan via NAC release as quoted by Alvinology; artweek.sg still blank |
 | H602 | 192 | The Table | fact | Camellia Guizhou Cuisine: first independent unpaid review (DanielFoodDiary piece sponsored; SETHLUI photos from Instagram) |  | OPEN | 192 |  |
 | H603 | 193 | The Travel Desk | date | ScootPlus KrisFlyer award rates and start date (SIA: 'early 2027'; no chart published as of 15 Dec 2026) | 2027-03-31 | OPEN | 193 |  |
@@ -667,7 +667,7 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H622 | 194 | Technology | fact | Nvidia confirmation (or denial) of the Reuters-reported China shipment halt of L20/RTX Pro 5000/6000D |  | OPEN | 194 |  |
 | H623 | 194 | The Home Lab | fact | Independent reproduction of Open-IOV-RS benchmarks on RTX 3090/5090 |  | OPEN | 194 |  |
 | H624 | 194 | The Kit | date | Siri Recap / Live Rewind public release date, and whether Siri Recap gains an audible alert | 2027-01-31 | OPEN | 194 |  |
-| H625 | 194 | Singapore | date | Singapore Chemi-Con's appeal to the Court of Appeal against the Dyson award: hearing date and outcome | 2027-03-31 | OPEN | 194 |  |
+| H625 | 194 | Singapore | date | Singapore Chemi-Con's appeal to the Court of Appeal against the Dyson award: hearing date and outcome | 2027-03-31 | OPEN | 195 | appeal filed 15 Oct; no hearing date |
 | H626 | 194 | The Family Desk | date | DCMS response to the RPC red rating; any revised impact assessment for the under-16 regulations | 2027-01-31 | OPEN | 194 |  |
 | H627 | 194 | The Family Desk | ask | Independent expert reaction to the Wurzburg Nature Communications self-esteem study (none found; Scimex 403) |  | OPEN | 194 |  |
 | H628 | 194 | The Rabbit Hole | fact | 2026 WMSC individual world champion (Ho Chi Minh City, 11-13 Dec) - not named in any source read |  | OPEN | 194 |  |
