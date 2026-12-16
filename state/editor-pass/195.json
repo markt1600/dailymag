@@ -1,0 +1,198 @@
+{
+ "issue": 195,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Brazil, Canada and Mexico agreed at Trump's own G20 summit to cooperate and meet yearly, which signals they are hedging against Washington, though the agreement cuts no tariffs and Mexico has played it down.",
+   "weakest": "\"Held since No. 194, now settled: Xi Jinping's dinner with Trump produced... an American offer 'to export more chips to China'\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Sudan's army bombed a paramilitary training camp near Nyala in Darfur, and the reported toll of 150 or more comes only from the army's side in a war that has displaced 13 million people.",
+   "weakest": "\"Yemen. ... Venezuela's acting president, Delcy Rodríguez, announced pardons for more than 1,000 prisoners.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 3,
+   "says": "Lawrence Wong signed a non-binding economic framework with Canada in Ottawa, a modest step whose real trade lever is the ASEAN–Canada deal still to be signed.",
+   "weakest": "\"none of the texts, nor either side's readout, had been published when this page closed, so the framework's signing rests on one line from Ottawa.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 3,
+   "says": "Pegs and drying racks fail at their joints and springs in Singapore's damp, so the peg to buy is Pincinox's one-piece steel peg, which has no crevice for rust.",
+   "weakest": "\"Laundry drying racks and clothes pegs fail at their joints, and this page is about the steel, the springs and the makers...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "Four US states have sued ten American and Chinese AI labs under old nuisance and hazard law, asking a court to halt risky models until they are tested and to reserve 10 per cent of each lab's computing for safety.",
+   "weakest": "\"On Hacker News the filing drew two points by evening; an open letter defending open-weight models drew 1,140 the same day.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 8,
+   "desk": "Technology",
+   "keep_reading": 2,
+   "says": "Unsloth has made DeepSeek's newest model run on a 64GB machine by leaving its lookup table on the drive, at some cost in accuracy, and one test rates it about as good as Claude Sonnet at coding.",
+   "weakest": "\"Unsloth's guide splits it into a 552B backbone and a 196B 'Engram' table, which settles the parameter puzzle...\"",
+   "verdict": "rework",
+   "reason": "From the third paragraph on, the page is build names, quantisation codes and llama.cpp versions it never explains, and it settles a 'parameter puzzle' from an earlier issue. Say in plain words what a home user gives up at each memory size and cut the code names down to the table.",
+   "fixed": "Third paragraph rewritten in plain words: what a home user gives up at each memory size (88.5% vs 94.5% same-next-word agreement), code names moved to the table, the parameter-puzzle callback cut.",
+   "recheck": 3
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 4,
+   "says": "Ring's US$999.99 wheeled security robot goes on sale in America; patrolling on a schedule needs a subscription, it raises the usual Ring privacy questions, and it is not sold in Illinois or Canada.",
+   "weakest": "\"A fixed camera sees one room. A camera that moves sees all of them.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 3,
+   "says": "Seiko sold out a 705-piece, ¥1.1 million steel version of the watch it gave Shohei Ohtani, which it had earlier called one-of-a-kind and not for sale.",
+   "weakest": "\"Seiko sold the story of a watch made for one person, then sold the watch.\"",
+   "verdict": "rework",
+   "reason": "The page makes the same point three times. The Sceptic should argue something new or be cut.",
+   "fixed": "Sceptic rewritten on new ground (what the online 'sold out' flag covers, pay-in-January/deliver-in-March, legibility); the repeated line and the duplicate caveat brief removed.",
+   "recheck": 3
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 4,
+   "says": "Avengers: Doomsday is the first Avengers film with a rotten critics' score, but pre-sales still point to a record American opening.",
+   "weakest": "\"Held since No. 191, now settled: the scores are in; the opening weekend is not.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 3,
+   "says": "England will ban sales of high-caffeine energy drinks to under-16s from April 2027 because one can is over the safe caffeine level for a 12-year-old, though the evidence of harm is observational.",
+   "weakest": "The Chatter box, which repeats the consultation figures already in the body.",
+   "verdict": "rework",
+   "reason": "The Chatter box repeats the body's consultation figures, and the 'one can' point appears three times.",
+   "fixed": "Consultation and age-18 material moved out of the body into the Chatter, which now argues 16 against 18; the repeated pull quote cut.",
+   "recheck": 3
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "A small Iowa study that measured, rather than asked about, teenagers' sleep and phone use found that short and irregular sleep tracked their mental-health symptoms and social-media time did not.",
+   "weakest": "\"Effect sizes are behind the journal's wall, which refused this desk.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "November's US retail figures showed shoppers still spending outside petrol while factories slipped, and bond yields and the dollar rose on the bet that the Fed will keep raising rates.",
+   "weakest": "\"The regime called here since No. 162, a real-rate shock, stands: money stays dear.\"",
+   "verdict": "rework",
+   "reason": "Headline says sales stall while the body says shoppers keep spending; the standing call is referred to but never explained.",
+   "fixed": "Headline changed to 'US shoppers keep spending outside petrol; Treasury yields climb'; the real-rate call explained in plain words where it first appears.",
+   "recheck": 4
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "The extra interest that riskier US companies pay to borrow is at its highest since April 2025, concentrated in AI-related borrowers, though still low by historical standards.",
+   "weakest": "The Call box's list of SOFR, FactSet and excess-bond-premium thresholds.",
+   "verdict": "rework",
+   "reason": "The Call box and dashboard bury the reader in jargon without explaining it.",
+   "fixed": "Call box rewritten in plain English with each condition glossed; dashboard labels simplified ('Bond nerves gauge', 'Hedge-fund bond bets'). The ten-indicator dashboard itself is a standing gated fixture and stays.",
+   "recheck": 3
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Tsuba, the guards of Japanese swords, are a small and serious collecting field with two traditions, iron and soft metal, and a certification ladder, and a beginner can start for a few hundred dollars.",
+   "weakest": "\"It was better than I expected from the DTI 2026 catalogue,\" Curran wrote.",
+   "verdict": "pass"
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "Tsuba prices rise with the grade of NBTHK certificate, from about ¥15,000 for unpapered iron to ¥12.5 million for a top-graded set, and the weak yen makes them cheaper for Singaporeans.",
+   "weakest": "The Ladder box giving a Hozon Owari at ¥145,000 when the text prices Owari at ¥75,000.",
+   "verdict": "pass"
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "In Singapore an iron tsuba needs dry storage and a light touch, new guards are barely made any more, a first year costs about S$1,500–3,000, and the Asian Civilisations Museum holds a guard with a hidden gold crucifix.",
+   "weakest": "\"Robert Haynes wrote in 2005 that Japanese books had 'added less and less' to fittings knowledge\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 4,
+   "says": "A meta-analysis finds extra sets stop adding strength after about two hard sets per session and size after about eleven sets per muscle.",
+   "weakest": "\"The method is a Bayesian meta-regression...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 20,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Book early for the Final Fantasy exhibition in Ueno and YOASOBI at the National Stadium, plus a calendar of events in Singapore and Japan.",
+   "weakest": "\"AnimeJapan · 2027 — INTEX Osaka · prices not yet read\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "PS.Cafe's co-founder has opened 1910 Bistro in a Botanic Gardens bungalow, too new to review, plus BOOSA Gelato and a halal Nasty Cookie.",
+   "weakest": "\"Eatbook's headline says Fort Canning, the address says otherwise.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 22,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "In a severe drought, Maharashtra has banned fodder leaving the state and districts have turned away Rajasthan's Raika shepherds, with lambs dying at the district lines.",
+   "weakest": "\"Karnataka had declared 177 of its 240 taluks in drought by 22 September...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "The ban breaks a stubble-for-manure trade between herders and farmers, and is driven partly by local Dhangar politics and a loosely drafted order.",
+   "weakest": "\"2026 is, by the United Nations' designation, the International Year of Rangelands and Pastoralists.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 24,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "The grazing ban repeats India's 1960s food zones; there is a real case for rationing, but the ban decides who goes without, and Jalgaon's corridor shows another option existed.",
+   "weakest": "\"The Western press has not found this story...\"",
+   "verdict": "pass"
+  }
+ ]
+}

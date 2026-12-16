@@ -628,7 +628,7 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H583 | 191 | The Rabbit Hole | fact | whether Sengkang Green Primary's Young Philatelists club started Jan 2026 | 2026-12-31 | OPEN | 191 |  |
 | H584 | 191 | The Rabbit Hole | fact | current RPSL Expert Committee, BPA and Philatelic Foundation fees | 2027-01-15 | OPEN | 191 |  |
 | H585 | 191 | The Good Life | fact | Ming 37.JA edition size (100 vs 150) and Singapore price/dealer | 2026-12-20 | OPEN | 193 | Edition 150 (100 blue, 30 yellow, 20 red) per Watches by SJX 9 Dec — p10; Singapore dealer/price open |
-| H586 | 191 | Screen & Sound | date | Avengers: Doomsday review scores and opening weekend | 2026-12-21 | OPEN | 195 | Scores in: RT 45% (163), MC 41 (43), 16 Dec; opening weekend due 20-21 Dec |
+| H586 | 191 | Screen & Sound | date | Avengers: Doomsday review scores and opening weekend | 2026-12-21 | DROPPED | 195 | No. 195: Scores settled (RT 45%, MC 41); the opening weekend is reopened as a new date item |
 | H587 | 191 | Fitness | fact | Jeong et al. BJSM full text (sex split, adjustments, limitations) | 2026-12-31 | OPEN | 193 | BMJ full text 403; abstract read: HR 0.88 any fracture with muscle-strengthening vs 0.98 aerobic |
 | H588 | 191 | The Travel Desk | fact | SIA Seattle cut start date 31 Oct vs 1 Nov 2027 — read SIA's own schedule | 2027-01-31 | OPEN | 191 |  |
 | H589 | 191 | The Travel Desk | fact | Asiana move to Changi T4 row 6 (single source) | 2026-12-17 | OPEN | 191 |  |
@@ -677,3 +677,16 @@ after Due), `ask` (needs a human). Status: `OPEN`, `RESOLVED`, `DROPPED`.
 | H632 | 194 | The Long Read | date | Thailand liquid-supplement excise: Royal Gazette notice and effective date | 2027-03-31 | OPEN | 194 |  |
 | H633 | 194 | The Macro Desk | date | Avengers-free: VWRA NAV for 15 Dec (not posted at build) | 2026-12-17 | DROPPED | 194 | No. 194: Entered with a typo; re-opened as the next item. |
 | H634 | 194 | The Macro Desk | date | VWRA NAV for 15 Dec (not posted at build time) | 2026-12-17 | RESOLVED | 195 | No. 195: VWRA NAV US$173.10 at close 15 Dec (Vanguard product page) |
+| H635 | 195 | Singapore | fact | Canada-Singapore Economic Partnership Framework: text, and the supply-chain, sustainable-finance and quantum agreements (only GAC's one line confirms the signing) |  | OPEN | 195 |  |
+| H636 | 195 | Singapore | fact | MAS Survey of Professional Forecasters Dec 2026 medians read at the MAS PDF (Bernama only) |  | OPEN | 195 |  |
+| H637 | 195 | Singapore | date | November NODX (Enterprise Singapore, due ~17 Dec) | 2026-12-17 | OPEN | 195 |  |
+| H638 | 195 | The World | date | US-China trade truce: extended or lapsed by 10 Jan 2027 | 2027-01-10 | OPEN | 195 |  |
+| H639 | 195 | The World | fact | Brazil-Canada-Mexico trilateral joint statement text (Itamaraty/SRE/PMO) read at a primary source |  | OPEN | 195 |  |
+| H640 | 195 | The World | fact | Nyala strike toll from an independent source (UN, MSF or monitors) |  | OPEN | 195 |  |
+| H641 | 195 | Technology | fact | New York AG investigation of Nvidia: scope, statute, subpoenas (WSJ/NYT headlines only) |  | OPEN | 195 |  |
+| H642 | 195 | Technology | date | Rhode Island multistate AI suit: defendants' responses or motion to dismiss | 2027-01-31 | OPEN | 195 |  |
+| H643 | 195 | The Home Lab | fact | First owner-measured tok/s for DeepSeek-V4.1-Flash-1214 on one consumer GPU |  | OPEN | 195 |  |
+| H644 | 195 | The Family Desk | fact | Iowa JCPP sleep/social-media paper (Lott et al.): effect sizes (Wiley refused) |  | OPEN | 195 |  |
+| H645 | 195 | The Family Desk | fact | Singapore rules on energy-drink sales to children, if any |  | OPEN | 195 |  |
+| H646 | 195 | Fitness | fact | Remmert et al. Sports Medicine: number of studies and participants (paywalled) |  | OPEN | 195 |  |
+| H647 | 195 | Screen & Sound | date | Avengers: Doomsday North American opening weekend (18-20 Dec) against US$385-420m tracking | 2026-12-21 | OPEN | 195 |  |

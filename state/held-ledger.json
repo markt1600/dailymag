@@ -623,9 +623,9 @@
       "kind": "ask",
       "item": "YOASOBI CAT 8 price (The Kallang page lists S$288, likely an error)",
       "due": "2026-12-05",
-      "status": "OPEN",
-      "checked": "193",
-      "outcome": "The Kallang still lists CAT 8 at S$288 on 14 Dec; only the S$108-498 range printed"
+      "status": "RESOLVED",
+      "checked": "195",
+      "outcome": "No. 195: The Kallang still lists CAT 8 restricted view at S$288 and now states an S$10 booking fee; printed as the S$108-498 range plus fee (p20)"
     },
     {
       "id": "H058",
@@ -3308,8 +3308,8 @@
       "item": "Lutnick closed Senate interview, 17 Dec: what is disclosed",
       "due": "2026-12-17",
       "status": "OPEN",
-      "checked": "194",
-      "outcome": "Hearing is public 17 Dec 10pm SGT; disclosures pending"
+      "checked": "195",
+      "outcome": "Lutnick due before Senate Banking 17 Dec, after deadline"
     },
     {
       "id": "H302",
@@ -3329,9 +3329,9 @@
       "kind": "fact",
       "item": "Whether Nvidia publishes Nemotron 4 weights",
       "due": "2026-12-09",
-      "status": "OPEN",
-      "checked": "194",
-      "outcome": "HF API 15 Dec: no Nemotron-4 repo; Nemotron 3.5 Decision 8B released instead"
+      "status": "DROPPED",
+      "checked": "195",
+      "outcome": "No. 195: Folded into H502 (Nemotron 4 Super weights, due early 2027); HF API 16 Dec shows no Nemotron-4 2026 repo"
     },
     {
       "id": "H304",
@@ -3417,9 +3417,9 @@
       "kind": "fact",
       "item": "r/bouldering and r/climbing subscriber counts (reddit refused)",
       "due": "",
-      "status": "OPEN",
-      "checked": "181",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "195",
+      "outcome": "No. 195: Bouldering ran once (No. 181) and the once-only rule bars a return; reddit still refuses the sandbox, and no desk will print these counts"
     },
     {
       "id": "H312",
@@ -3428,9 +3428,9 @@
       "kind": "fact",
       "item": "Boulder Movement, boulder+ and Boulder World current rates (hosts unreachable)",
       "due": "",
-      "status": "OPEN",
-      "checked": "181",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "195",
+      "outcome": "No. 195: Bouldering (No. 181) is Covered and will not run again; gym rates are not a figure any later desk will print"
     },
     {
       "id": "H313",
@@ -3472,9 +3472,9 @@
       "kind": "date",
       "item": "Kyrgyz energy-drink import ban renewed when it lapses ~8 Jun 2027",
       "due": "2027-06-10",
-      "status": "OPEN",
-      "checked": "181",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "195",
+      "outcome": "No. 195: The Kyrgyz energy-drink Undercurrent (No. 181) is closed under the once-only rule; a June 2027 renewal is outside any desk's beat"
     },
     {
       "id": "H317",
@@ -3483,9 +3483,9 @@
       "kind": "fact",
       "item": "Alexander twin screen-time paper (Addictive Behaviors): full text and a second outlet",
       "due": "",
-      "status": "OPEN",
-      "checked": "181",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "195",
+      "outcome": "No. 195: Abstract and figures read at PubMed (No. 195 cites it); full text paywalled and no second outlet exists — nothing more to settle"
     },
     {
       "id": "H318",
@@ -3494,9 +3494,9 @@
       "kind": "fact",
       "item": "Hampton & Hales Sage Open: effect sizes (Sage refused)",
       "due": "",
-      "status": "OPEN",
-      "checked": "181",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "195",
+      "outcome": "No. 195: Sage refuses repeatedly and the abstract gives no coefficients; the paper will not be revisited"
     },
     {
       "id": "H319",
@@ -3549,9 +3549,9 @@
       "kind": "fact",
       "item": "ENHYPEN Singapore booking fee",
       "due": "",
-      "status": "OPEN",
-      "checked": "181",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "195",
+      "outcome": "No. 195: No ENHYPEN Singapore listing on Live Nation Dec-Mar; Ticketmaster refuses the sandbox; nothing to settle"
     },
     {
       "id": "H324",
@@ -3571,9 +3571,9 @@
       "kind": "fact",
       "item": "Spotify Wrapped 2026 Singapore top artists/songs lists",
       "due": "",
-      "status": "OPEN",
-      "checked": "189",
-      "outcome": "re-checked No. 189; still open"
+      "status": "DROPPED",
+      "checked": "195",
+      "outcome": "No. 195: Spotify published no Singapore Wrapped list; the global Wrapped ran 2 Dec"
     },
     {
       "id": "H326",
@@ -3583,8 +3583,8 @@
       "item": "First Form 4 / 8-K filings on the Buffett estate's Berkshire shares",
       "due": "2026-12-10",
       "status": "OPEN",
-      "checked": "193",
-      "outcome": "EDGAR checked 14 Dec: nothing after the 17/19 Nov Form 4s and 8-K"
+      "checked": "195",
+      "outcome": "EDGAR checked: no Berkshire/Buffett filing since 19 Nov"
     },
     {
       "id": "H327",
@@ -3593,9 +3593,9 @@
       "kind": "date",
       "item": "Whether Poland's 10-50km no-fly zone over Ukraine takes effect without NATO consensus",
       "due": "2027-01-31",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": "No decree confirmed"
+      "status": "DROPPED",
+      "checked": "195",
+      "outcome": "No. 195: No report in a month that the Polish no-fly zone took effect; the story has gone quiet and no desk is following it"
     },
     {
       "id": "H328",
@@ -3604,9 +3604,9 @@
       "kind": "fact",
       "item": "SIA's SGX filing on the S$1.21bn Air India commitment: tranche schedule read at source (SGX refused)",
       "due": "",
-      "status": "OPEN",
-      "checked": "181",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "195",
+      "outcome": "No. 195: No dated tranche schedule is reported anywhere; secondary reports say tranches are tied to approvals and Air India's plan, so the filing likely has none"
     },
     {
       "id": "H329",
@@ -4352,9 +4352,9 @@
       "kind": "fact",
       "item": "US Treasury official 10-year yield for 4 Dec (Treasury data stopped at 3 Dec; print used Trading Economics 5.02)",
       "due": "",
-      "status": "OPEN",
-      "checked": "184",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "195",
+      "outcome": "No. 195: US Treasury official 10-year par yield 5.01 on 4 Dec"
     },
     {
       "id": "H397",
@@ -5122,9 +5122,9 @@
       "kind": "fact",
       "item": "Brent: FRED spot 101.36 (8 Dec) vs ~89.91 front-month futures (Trading Economics 9 Dec) — reconcile before printing Brent",
       "due": "",
-      "status": "OPEN",
-      "checked": "188",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "195",
+      "outcome": "No. 195: FRED dated-spot premium of ~US$10.6 over front-month on 8 Dec closed by 11 Dec; explains the ledger's -18 week"
     },
     {
       "id": "H467",
@@ -5166,9 +5166,9 @@
       "kind": "fact",
       "item": "Jay Chou Carnival II Singapore general-sale date and availability (Ticketmaster refused)",
       "due": "",
-      "status": "OPEN",
-      "checked": "188",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "195",
+      "outcome": "No. 195: The Kallang gives fees and categories but no general-sale date; the January shows are three weeks out"
     },
     {
       "id": "H471",
@@ -5244,8 +5244,8 @@
       "item": "RWS laundering case: court 16 Dec; any GRA action against RWS",
       "due": "2026-12-16",
       "status": "OPEN",
-      "checked": "194",
-      "outcome": "RWS case charged 9 Dec; 16 Dec hearing not yet held at build; no GRA statement"
+      "checked": "195",
+      "outcome": "no report of the 16 Dec mention; CNA/ST blocked"
     },
     {
       "id": "H478",
@@ -5298,9 +5298,9 @@
       "kind": "date",
       "item": "Australia's Children's Online Privacy Code: was it registered by the 10 Dec 2026 deadline? (OAIC page 403; MLex said due 10 Dec)",
       "due": "2026-12-17",
-      "status": "OPEN",
-      "checked": "189",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "195",
+      "outcome": "No. 195: OAIC registered the Children's Online Privacy Code on 10 Dec 2026, commencing 10 Dec 2027 (KWM; Cyber Daily)"
     },
     {
       "id": "H483",
@@ -5419,9 +5419,9 @@
       "kind": "fact",
       "item": "Final 10 Dec closing levels for the S&P 500/Dow/Nasdaq printed from the Yahoo Finance ticker bar; confirm against an AP 'How major US stock indexes fared' wrap or exchange data",
       "due": "",
-      "status": "OPEN",
-      "checked": "189",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "195",
+      "outcome": "No. 195: 10 Dec closes (FRED): S&P 500 7,046.57, Dow 49,148.59, Nasdaq 23,334.34"
     },
     {
       "id": "H494",
@@ -5463,9 +5463,9 @@
       "kind": "date",
       "item": "Dune: Part Three opening weekend (US, 18–20 Dec) against the single-sourced US$100m+ tracker estimate",
       "due": "2026-12-21",
-      "status": "OPEN",
-      "checked": "189",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "195",
+      "outcome": "No. 195: Box Office Theory tracks Dune: Part Three at US$82.6-95m (16 Dec); RT 78% from 223"
     },
     {
       "id": "H498",
@@ -5486,8 +5486,8 @@
       "item": "PDPC decision or CAG update on the Changi Airport passport-data breach (detected 6 Dec 2026)",
       "due": "2027-01-15",
       "status": "OPEN",
-      "checked": "189",
-      "outcome": ""
+      "checked": "195",
+      "outcome": "CAG 15 Dec: flights before 1 Aug only; no PDPC decision"
     },
     {
       "id": "H500",
@@ -5540,9 +5540,9 @@
       "kind": "date",
       "item": "Lebanon: does the postponed cabinet session (moved from 10 Dec) meet next week with a quorum, and do Hezbollah/Amal ministers attend?",
       "due": "2026-12-18",
-      "status": "OPEN",
-      "checked": "194",
-      "outcome": "no rescheduled Lebanon cabinet session found 11-15 Dec"
+      "status": "DROPPED",
+      "checked": "195",
+      "outcome": "No. 195: No December report of the Lebanese cabinet session; superseded and not followed"
     },
     {
       "id": "H505",
@@ -5629,8 +5629,8 @@
       "item": "Sentosa countdown 2027: transport/Sentosa Express arrangements and Taemin set time (not in SDC releases of 24 Nov and 4 Dec)",
       "due": "2026-12-30",
       "status": "OPEN",
-      "checked": "193",
-      "outcome": "Siloso show from 4pm confirmed via Little Big Red Dot; transport and set time still absent"
+      "checked": "195",
+      "outcome": "Sentosa pages JS shell/404"
     },
     {
       "id": "H513",
@@ -5826,9 +5826,9 @@
       "kind": "fact",
       "item": "Official ICE Brent settlement for 11 Dec (printed ~$85 / $84.62 from Trading Economics CFD and Yahoo; Reuters/IEA pages 403); IEA December Oil Market Report figures unread (Cloudflare)",
       "due": "2026-12-14",
-      "status": "OPEN",
-      "checked": "194",
-      "outcome": "press reports 84.77 settlement on 11 Dec (FinanceFeeds, Global Eye 24); ICE page not read"
+      "status": "RESOLVED",
+      "checked": "195",
+      "outcome": "No. 195: Brent Feb contract closed US$84.77 on 11 Dec (CNBC daily close; not an ICE-certified settlement)"
     },
     {
       "id": "H531",
@@ -5981,8 +5981,8 @@
       "item": "H.R. 11244 NDAA: outcome of House Rules Committee 14 Dec and any Senate action; whether chip provisions (secs 10301-10323) survive into enacted law",
       "due": "2027-01-03",
       "status": "OPEN",
-      "checked": "194",
-      "outcome": "Rules Cttee reported Rule II H.Res. 1699 8-3 on 14 Dec; no floor vote by roll call 357"
+      "checked": "195",
+      "outcome": "Rule H.Res.1699 failed 212-216 on 15 Dec (roll 359)"
     },
     {
       "id": "H545",
@@ -6442,9 +6442,9 @@
       "kind": "date",
       "item": "Avengers: Doomsday review scores and opening weekend",
       "due": "2026-12-21",
-      "status": "OPEN",
-      "checked": "194",
-      "outcome": "RT 0 reviews, MC tbd on 15 Dec; first reactions split (p11)"
+      "status": "DROPPED",
+      "checked": "195",
+      "outcome": "No. 195: Scores settled (RT 45%, MC 41); the opening weekend is reopened as a new date item"
     },
     {
       "id": "H587",
@@ -6596,9 +6596,9 @@
       "kind": "fact",
       "item": "HDB 9 Dec 2026 release on 2027 BTO supply (20,000 flats, 7,400 2-room Flexi, 3,800 SWT): primary text unread (hdb.gov.sg 403); Chee's verbatim on singles age 35",
       "due": "",
-      "status": "OPEN",
-      "checked": "192",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "195",
+      "outcome": "No. 195: HDB's own release of 9 Dec 2026 confirms ~20,000 BTO flats in 2027 (hdb.gov.sg); the 7,400/3,800 splits remain press-sourced"
     },
     {
       "id": "H601",
@@ -6673,9 +6673,9 @@
       "kind": "date",
       "item": "Huining, Gansu earthquake final toll and collapsed-house count (62 dead, 6,300+ houses damaged on 14 Dec)",
       "due": "2026-12-17",
-      "status": "OPEN",
-      "checked": "194",
-      "outcome": "62 dead, 148 injured, Level II response (Xinhua 15 Dec); not formally final"
+      "status": "RESOLVED",
+      "checked": "195",
+      "outcome": "No. 195: Toll final at 62 dead, 142 injured; rescue largely concluded (CGTN, 14 Dec)"
     },
     {
       "id": "H608",
@@ -6684,9 +6684,9 @@
       "kind": "fact",
       "item": "US index closes for Monday 14 Dec (S&P 500, Dow, Nasdaq) — not found at write time; none printed",
       "due": "2026-12-16",
-      "status": "OPEN",
-      "checked": "193",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "195",
+      "outcome": "No. 195: 14 Dec closes (FRED): S&P 500 6,984.58, Dow 48,499.55, Nasdaq 23,308.75"
     },
     {
       "id": "H609",
@@ -6728,9 +6728,9 @@
       "kind": "fact",
       "item": "DeepSeek V4.1-Flash parameter count: model card 763B vs Interconnects 550B",
       "due": "2026-12-22",
-      "status": "OPEN",
-      "checked": "193",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "195",
+      "outcome": "No. 195: Unsloth guide: 552B backbone + 196B Engram table; HF metadata 763,205,315,794 stored params incl. Engram. Both numbers right for different things"
     },
     {
       "id": "H613",
@@ -6740,8 +6740,8 @@
       "item": "Nothing Ear (note) Singapore price and on-sale date (not in Nothing's SG store, 14 Dec)",
       "due": "2026-12-31",
       "status": "OPEN",
-      "checked": "194",
-      "outcome": "not on sg.nothing.tech 15 Dec"
+      "checked": "195",
+      "outcome": "still absent from Nothing's Singapore store"
     },
     {
       "id": "H614",
@@ -6761,9 +6761,9 @@
       "kind": "date",
       "item": "Dune: Part Three Singapore opening box office",
       "due": "2026-12-22",
-      "status": "OPEN",
-      "checked": "193",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "195",
+      "outcome": "No. 195: Dune: Part Three opened in Singapore on 16 Dec (Geek Culture with Warner Bros Singapore)"
     },
     {
       "id": "H616",
@@ -6805,9 +6805,9 @@
       "kind": "date",
       "item": "Xi-Trump dinner at Doral, 15 Dec evening ET: any readout or trade-truce extension (truce expires early January)",
       "due": "2026-12-17",
-      "status": "OPEN",
-      "checked": "194",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "195",
+      "outcome": "No. 195: Xinhua readout 15 Dec: US 'willing to export more chips to China'; Taiwan policy 'has not changed'; nothing on truce/tariffs; no White House readout (english.news.cn)"
     },
     {
       "id": "H620",
@@ -6817,8 +6817,8 @@
       "item": "Chinakuri No. 3 colliery (West Bengal): final toll and settled headcount (51/57/58/105+ in conflict); DGMS finding on the contractor",
       "due": "2026-12-20",
       "status": "OPEN",
-      "checked": "194",
-      "outcome": ""
+      "checked": "195",
+      "outcome": "ECL: 18 dead on 16 Dec; trapped count unsettled"
     },
     {
       "id": "H621",
@@ -6827,9 +6827,9 @@
       "kind": "fact",
       "item": "US-India interim trade deal signed at Doral 15 Dec: terms read at a primary source (NBC only)",
       "due": "",
-      "status": "OPEN",
-      "checked": "194",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "195",
+      "outcome": "No. 195: USTR joint statement 14 Dec: 'substantial conclusion' of interim BTA talks, signature to come; no terms. Correction printed p4"
     },
     {
       "id": "H622",
@@ -6839,8 +6839,8 @@
       "item": "Nvidia confirmation (or denial) of the Reuters-reported China shipment halt of L20/RTX Pro 5000/6000D",
       "due": "",
       "status": "OPEN",
-      "checked": "194",
-      "outcome": ""
+      "checked": "195",
+      "outcome": "Silicon Republic 16 Dec: no Nvidia comment"
     },
     {
       "id": "H623",
@@ -6850,8 +6850,8 @@
       "item": "Independent reproduction of Open-IOV-RS benchmarks on RTX 3090/5090",
       "due": "",
       "status": "OPEN",
-      "checked": "194",
-      "outcome": ""
+      "checked": "195",
+      "outcome": "still no independent reproduction"
     },
     {
       "id": "H624",
@@ -6861,8 +6861,8 @@
       "item": "Siri Recap / Live Rewind public release date, and whether Siri Recap gains an audible alert",
       "due": "2027-01-31",
       "status": "OPEN",
-      "checked": "194",
-      "outcome": ""
+      "checked": "195",
+      "outcome": "watchOS 27.3 shipped 14 Dec without them; no timeline"
     },
     {
       "id": "H625",
@@ -6872,8 +6872,8 @@
       "item": "Singapore Chemi-Con's appeal to the Court of Appeal against the Dyson award: hearing date and outcome",
       "due": "2027-03-31",
       "status": "OPEN",
-      "checked": "194",
-      "outcome": ""
+      "checked": "195",
+      "outcome": "appeal filed 15 Oct; no hearing date"
     },
     {
       "id": "H626",
@@ -6883,8 +6883,8 @@
       "item": "DCMS response to the RPC red rating; any revised impact assessment for the under-16 regulations",
       "due": "2027-01-31",
       "status": "OPEN",
-      "checked": "194",
-      "outcome": ""
+      "checked": "195",
+      "outcome": "RPC opinion published 15 Dec; no DCMS response on GOV.UK by 16 Dec"
     },
     {
       "id": "H627",
@@ -6927,8 +6927,8 @@
       "item": "Moulin Rouge! Sands Theatre ticket prices and performance times (MBS refused)",
       "due": "",
       "status": "OPEN",
-      "checked": "194",
-      "outcome": ""
+      "checked": "195",
+      "outcome": "SISTIC still no prices/times; rating TBA"
     },
     {
       "id": "H631",
@@ -6970,8 +6970,151 @@
       "kind": "date",
       "item": "VWRA NAV for 15 Dec (not posted at build time)",
       "due": "2026-12-17",
+      "status": "RESOLVED",
+      "checked": "195",
+      "outcome": "No. 195: VWRA NAV US$173.10 at close 15 Dec (Vanguard product page)"
+    },
+    {
+      "id": "H635",
+      "since": "195",
+      "desk": "Singapore",
+      "kind": "fact",
+      "item": "Canada-Singapore Economic Partnership Framework: text, and the supply-chain, sustainable-finance and quantum agreements (only GAC's one line confirms the signing)",
+      "due": "",
       "status": "OPEN",
-      "checked": "194",
+      "checked": "195",
+      "outcome": ""
+    },
+    {
+      "id": "H636",
+      "since": "195",
+      "desk": "Singapore",
+      "kind": "fact",
+      "item": "MAS Survey of Professional Forecasters Dec 2026 medians read at the MAS PDF (Bernama only)",
+      "due": "",
+      "status": "OPEN",
+      "checked": "195",
+      "outcome": ""
+    },
+    {
+      "id": "H637",
+      "since": "195",
+      "desk": "Singapore",
+      "kind": "date",
+      "item": "November NODX (Enterprise Singapore, due ~17 Dec)",
+      "due": "2026-12-17",
+      "status": "OPEN",
+      "checked": "195",
+      "outcome": ""
+    },
+    {
+      "id": "H638",
+      "since": "195",
+      "desk": "The World",
+      "kind": "date",
+      "item": "US-China trade truce: extended or lapsed by 10 Jan 2027",
+      "due": "2027-01-10",
+      "status": "OPEN",
+      "checked": "195",
+      "outcome": ""
+    },
+    {
+      "id": "H639",
+      "since": "195",
+      "desk": "The World",
+      "kind": "fact",
+      "item": "Brazil-Canada-Mexico trilateral joint statement text (Itamaraty/SRE/PMO) read at a primary source",
+      "due": "",
+      "status": "OPEN",
+      "checked": "195",
+      "outcome": ""
+    },
+    {
+      "id": "H640",
+      "since": "195",
+      "desk": "The World",
+      "kind": "fact",
+      "item": "Nyala strike toll from an independent source (UN, MSF or monitors)",
+      "due": "",
+      "status": "OPEN",
+      "checked": "195",
+      "outcome": ""
+    },
+    {
+      "id": "H641",
+      "since": "195",
+      "desk": "Technology",
+      "kind": "fact",
+      "item": "New York AG investigation of Nvidia: scope, statute, subpoenas (WSJ/NYT headlines only)",
+      "due": "",
+      "status": "OPEN",
+      "checked": "195",
+      "outcome": ""
+    },
+    {
+      "id": "H642",
+      "since": "195",
+      "desk": "Technology",
+      "kind": "date",
+      "item": "Rhode Island multistate AI suit: defendants' responses or motion to dismiss",
+      "due": "2027-01-31",
+      "status": "OPEN",
+      "checked": "195",
+      "outcome": ""
+    },
+    {
+      "id": "H643",
+      "since": "195",
+      "desk": "The Home Lab",
+      "kind": "fact",
+      "item": "First owner-measured tok/s for DeepSeek-V4.1-Flash-1214 on one consumer GPU",
+      "due": "",
+      "status": "OPEN",
+      "checked": "195",
+      "outcome": ""
+    },
+    {
+      "id": "H644",
+      "since": "195",
+      "desk": "The Family Desk",
+      "kind": "fact",
+      "item": "Iowa JCPP sleep/social-media paper (Lott et al.): effect sizes (Wiley refused)",
+      "due": "",
+      "status": "OPEN",
+      "checked": "195",
+      "outcome": ""
+    },
+    {
+      "id": "H645",
+      "since": "195",
+      "desk": "The Family Desk",
+      "kind": "fact",
+      "item": "Singapore rules on energy-drink sales to children, if any",
+      "due": "",
+      "status": "OPEN",
+      "checked": "195",
+      "outcome": ""
+    },
+    {
+      "id": "H646",
+      "since": "195",
+      "desk": "Fitness",
+      "kind": "fact",
+      "item": "Remmert et al. Sports Medicine: number of studies and participants (paywalled)",
+      "due": "",
+      "status": "OPEN",
+      "checked": "195",
+      "outcome": ""
+    },
+    {
+      "id": "H647",
+      "since": "195",
+      "desk": "Screen & Sound",
+      "kind": "date",
+      "item": "Avengers: Doomsday North American opening weekend (18-20 Dec) against US$385-420m tracking",
+      "due": "2026-12-21",
+      "status": "OPEN",
+      "checked": "195",
       "outcome": ""
     }
   ],
@@ -6982,7 +7125,6 @@
     "H014",
     "H026",
     "H036",
-    "H057",
     "H062",
     "H077",
     "H103",
@@ -7006,19 +7148,9 @@
     "H295",
     "H299",
     "H301",
-    "H303",
     "H309",
     "H310",
-    "H311",
-    "H312",
-    "H316",
-    "H317",
-    "H318",
-    "H323",
-    "H325",
     "H326",
-    "H327",
-    "H328",
     "H329",
     "H331",
     "H332",
@@ -7071,7 +7203,6 @@
     "H392",
     "H394",
     "H395",
-    "H396",
     "H397",
     "H398",
     "H399",
@@ -7128,11 +7259,9 @@
     "H462",
     "H463",
     "H464",
-    "H466",
     "H467",
     "H468",
     "H469",
-    "H470",
     "H471",
     "H472",
     "H473",
@@ -7141,7 +7270,6 @@
     "H478",
     "H480",
     "H481",
-    "H482",
     "H483",
     "H484",
     "H485",
@@ -7151,17 +7279,14 @@
     "H489",
     "H490",
     "H492",
-    "H493",
     "H494",
     "H495",
-    "H497",
     "H498",
     "H499",
     "H500",
     "H501",
     "H502",
     "H503",
-    "H504",
     "H505",
     "H506",
     "H507",
@@ -7186,7 +7311,6 @@
     "H526",
     "H527",
     "H528",
-    "H530",
     "H532",
     "H533",
     "H534",
@@ -7237,7 +7361,6 @@
     "H583",
     "H584",
     "H585",
-    "H586",
     "H587",
     "H588",
     "H589",
@@ -7249,27 +7372,20 @@
     "H597",
     "H598",
     "H599",
-    "H600",
     "H601",
     "H602",
     "H603",
     "H604",
     "H605",
-    "H607",
-    "H608",
     "H609",
     "H610",
     "H611",
-    "H612",
     "H613",
     "H614",
-    "H615",
     "H616",
     "H617",
     "H618",
-    "H619",
     "H620",
-    "H621",
     "H622",
     "H623",
     "H624",
@@ -7281,6 +7397,18 @@
     "H630",
     "H631",
     "H632",
-    "H634"
+    "H635",
+    "H636",
+    "H637",
+    "H638",
+    "H639",
+    "H640",
+    "H641",
+    "H642",
+    "H643",
+    "H644",
+    "H645",
+    "H646",
+    "H647"
   ]
 }

@@ -311,7 +311,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Pretty Good Club | Pretty Good Club | 180 | OPEN | No. 180 build | opening run — record the peg here |
 | Ling’s Patisseries | Ling’s Patisseries | 180 | OPEN | No. 180 build | opening run — record the peg here |
 | Lantine | Lantine | 180 | OPEN | No. 180 build | opening run — record the peg here |
-| BOOSA Gelato | BOOSA Gelato | 181 | OPEN | No. 181 build | opening run — record the peg here |
+| BOOSA Gelato | BOOSA Gelato | 181, 195 | SPENT | No. 181 build | opening run — record the peg here |
 | Si Yan Teochew Dining | Si Yan Teochew Dining | 181, 189 | SPENT | No. 181 build | opening run — record the peg here |
 | Sushi Tachi | Sushi Tachi | 182, 190 | SPENT | No. 182 build | opening run — record the peg here |
 | Somewhere Nice | Somewhere Nice | 182, 193 | SPENT | No. 182 build | opening run — record the peg here |
@@ -348,3 +348,5 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | The Daily Fiesta | The Daily Fiesta | 192 | OPEN | No. 192 build | opening run — record the peg here |
 | Canette Wine Club | Canette Wine Club | 192 | OPEN | No. 192 build | opening run — record the peg here |
 | Reference Room | Reference Room | 194 | OPEN | No. 194 build | second run of the venue logged as Reference Room Cafe (No. 164); peg: open, watches from S$5,000, F ZINE 2 Dec — editor to merge rows (SPENT after this run) |
+| 1910 Bistro | 1910 Bistro | 195 | OPEN | No. 195 build | opening run — record the peg here |
+| Nasty Cookie | Nasty Cookie | 195 | OPEN | No. 195 build | opening run — record the peg here |

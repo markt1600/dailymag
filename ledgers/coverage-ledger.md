@@ -1580,3 +1580,13 @@
 |Shogi (Rabbit Hole)|Rabbit Hole|No. 189|No. 189 — Fujii's sixth straight Ryuo (Nov 2026); Nishiyama to turn pro 1 Apr 2027; Kuroki Goishiten price ladder ¥1,300–¥588,000; Denryusen first-player ~80%|Next peg = a genuine new event or angle.|
 |Taiwan 四貸同堂 (four loans under one roof) / personal investment loans|Long Read|No. 189|No. 189 Undercurrent after TWSE 120% margin rule (24 Nov) and 7 Dec −5.07%|Next peg = a genuine new event or angle.|
 |US November CPI (10 Dec 2026)|Macro|No. 189|Core +0.24% unrounded; S&amp;P &minus;2.91%; call&rsquo;s core-under-0.2 condition not met.|Developing; December CPI in January.|
+|Brazil-Canada-Mexico trilateral framework (Doral, 15 Dec 2026)|World|No. 195|No. 195 lead; six areas, yearly summits from 2027; Canada-Brazil FTA talks; Sheinbaum: not against the US|Next peg = joint statement text, first ministerial or summit.|
+|Four-state AI suit (RI, NM, NH, KY v ten labs, D.R.I., 16 Dec 2026)|Technology|No. 195|No. 195 lead; injunction sought, 10% compute for safety|Next peg = motion to dismiss or hearing.|
+|DeepSeek-V4.1-Flash-1214 at home (Unsloth GGUFs, Engram on SSD)|Home Lab|No. 195|No. 195; 64GB IQ1_S; Requesty 87.6%|Next peg = owner-measured tok/s on one consumer GPU.|
+|Ring Rover Cam (US$999.99)|Kit|No. 195|No. 195; ship date 16 Dec; not to Illinois/Canada|Next peg = first independent review.|
+|Seiko Star Time "The Moment" HHM001J (705 pcs, ¥1.1m)|Good Life|No. 195|No. 195; reservations 16 Dec; online store sold out; delivery 31 Mar 2027|Next peg = delivery or secondary-market prices.|
+|Avengers: Doomsday reviews (RT 45%, MC 41)|Screen|No. 195|No. 195 (scores); 194 (first reactions)|Next peg = opening weekend 18-20 Dec.|
+|England under-16 energy-drink ban (final IA 16 Dec 2026)|Family|No. 195|No. 195; from 6 Apr 2027; 150mg/l|Next peg = regulations laid.|
+|Remmert et al. per-session volume (Sports Medicine, 8 Dec 2026)|Fitness|No. 195|No. 195 lead|Next peg = a genuine new event or angle.|
+|1910 Bistro (1 Cluny Rd), BOOSA Gelato, Nasty Cookie Tampines|Table|No. 195|See table-ledger.md|Table ledger governs.|
+|Final Fantasy 40th Anniversary Exhibition (TNM, 8 Jan-4 Apr 2027)|Diary|No. 195 (★)|No. 195 starred|Do not re-star without a new peg.|

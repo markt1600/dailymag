@@ -2895,9 +2895,10 @@
       "venue": "BOOSA Gelato",
       "key": "BOOSA Gelato",
       "runs": [
-        181
+        181,
+        195
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 181 build",
       "note": "opening run — record the peg here"
     },
@@ -3265,9 +3266,29 @@
       "status": "OPEN",
       "checked": "No. 194 build",
       "note": "second run of the venue logged as Reference Room Cafe (No. 164); peg: open, watches from S$5,000, F ZINE 2 Dec — editor to merge rows (SPENT after this run)"
+    },
+    {
+      "venue": "1910 Bistro",
+      "key": "1910 Bistro",
+      "runs": [
+        195
+      ],
+      "status": "OPEN",
+      "checked": "No. 195 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Nasty Cookie",
+      "key": "Nasty Cookie",
+      "runs": [
+        195
+      ],
+      "status": "OPEN",
+      "checked": "No. 195 build",
+      "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 195,
+  "barred_for_issue": 196,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3431,14 +3452,12 @@
     "Watcha Matcha",
     "Chick-fil-A",
     "Beauty in The Pot",
+    "BOOSA Gelato",
     "Si Yan Teochew Dining",
     "Sushi Tachi",
     "Somewhere Nice",
     "Jean-Pierre",
     "Hot Crush",
-    "Xing Yue Xuan",
-    "Thunder Chicken",
-    "The Food Place by Food Republic",
     "Little NOLA",
     "ANMOK",
     "Mr William’s Hojiak Fire",
@@ -3449,6 +3468,8 @@
     "BŌTO",
     "The Daily Fiesta",
     "Canette Wine Club",
-    "Reference Room"
+    "Reference Room",
+    "1910 Bistro",
+    "Nasty Cookie"
   ]
 }
