@@ -3,16 +3,16 @@
  "issue": 196,
  "date": "18 December 2026",
  "isoDate": "2026-12-18",
- "builtAt": "2026-12-18T05:39:00+08:00",
+ "builtAt": "2026-12-18T05:42:15+08:00",
  "startedAt": "2026-12-18T05:02:34+08:00",
- "buildMinutes": 36,
- "buildTokens": 57177682,
+ "buildMinutes": 40,
+ "buildTokens": 65549871,
  "buildTokenBreakdown": {
-  "input": 753284,
-  "cached": 56113266,
-  "output": 311132
+  "input": 841911,
+  "cached": 64386929,
+  "output": 321031
  },
- "buildCostUSD": 40.54,
+ "buildCostUSD": 45.48,
  "buildModel": "claude-opus-5-5",
  "pages": 25,
  "qa": "pass",
