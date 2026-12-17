@@ -1,0 +1,220 @@
+{
+ "issue": 196,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "The Philippine Senate convicted Vice-President Sara Duterte 15 to 4 for hiding 817 million pesos in assets, removing her and ending her run as 2028 front-runner, though she argues 16 votes were needed.",
+   "weakest": "The Sceptic: 'have asked the Supreme Court, which dismissed their petitions 9–5 ... to restore 16' — I cannot tell whether the challenge is live or already lost.",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "An Israeli shell fired into fog with a mis-entered muzzle velocity overshot by 1,440 metres and killed four Nepali UN peacekeepers on the Golan, and the Security Council renewed the force the next day.",
+   "weakest": "'The same day two Rwandan peacekeepers died in a road accident in Juba.'",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 4,
+   "says": "Singapore's November factory exports grew 28.3 per cent, well short of forecasts, because last year's one-off S$3.2 billion pharma surge dropped out while chip and disk exports to Korea and Taiwan boomed.",
+   "weakest": "'Reddit refused this desk.'",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 2,
+   "says": "Expensive cool boxes like Yeti's buy mostly a tough shell and a logo from contract factories, and in Singapore shade and foam thickness matter more than the brand.",
+   "weakest": "The fourth paragraph, which crams oven test rules, Engel's swing motor, seven factory countries, four brands' moulding sites, three price tiers and care tips into one block.",
+   "verdict": "rework",
+   "reason": "The opening paragraph describes what the page covers instead of telling me the news (Yeti's own admission) and why I should care, and the deck's 'US$375 Tundra 65, 117' is garbled. Lead with the Igloo-beats-Yeti finding and the contract-maker admission, then split the catalogue paragraph into a buying guide.",
+   "fixed": "Lede now carries Yeti's annual-report admission and the Igloo-v-Tundra result; dek fixed; catalogue paragraph split into construction and testing paragraphs plus a tiered buying-guide strip.",
+   "recheck": 4,
+   "recheck_note": "Addressed: the opening now gives the news (Yeti's admission and the Igloo result) and why it matters, the deck is no longer garbled, and the catalogue paragraph has become a clear tiered buying guide."
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "Lutnick told senators the Singapore-based Megaspeed's chief will be indicted soon for smuggling Nvidia chips to China and blamed colleagues for the delay in blacklisting it, while the attorney general declined to back him.",
+   "weakest": "'Held since No. 181, now settled: ... No. 186's call that he would testify that day is right.'",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 8,
+   "desk": "The Home Lab",
+   "keep_reading": 2,
+   "says": "Mistral released a large but efficient open model, Nano, that hobbyists got running on home GPUs and Macs within hours, though its licence is restrictive and its benchmarks are untested.",
+   "weakest": "The table caption 'B70 rows at 8KB70 rows at 32K context.ndash;32K context.' and the paragraph on pull requests #35028 and #35025.",
+   "verdict": "rework",
+   "reason": "After a clear opening, the fourth paragraph and the table assume I know llama.cpp, Vulkan, MXFP4, speculative decoding and why unmerged pull requests matter. Say in one plain sentence what a reader with a Mac would need to do today, and fix the corrupted table caption.",
+   "fixed": "Every trade term glossed in plain words where first used; a plain 'what a Mac or PC owner can do today' sentence added; corrupted table caption fixed.",
+   "recheck": 4,
+   "recheck_note": "Addressed: the jargon is explained in plain words, a new sentence tells a Mac or PC owner what they can do today, and the table caption is fixed; the benchmark paragraph is still heavy going but readable."
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 4,
+   "says": "8BitDo is taking pre-orders for a US$199.99 retro keyboard and mouse styled by Apple's 1980s designer Hartmut Esslinger, which ships in January and does not support the Mac.",
+   "weakest": "'Gizmodo found it ironic that a company from Shenzhen dresses a keyboard in American car chrome.'",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 4,
+   "says": "Rudis Sylva has shrunk its twin meshed-balance watch to a wearable 39.4mm in an eight-piece CHF 85,000 edition, though its accuracy claims are the maker's own.",
+   "weakest": "'Monochrome expects further versions in other case metals.'",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 4,
+   "says": "Avengers: Doomsday took US$101 million on its first overseas day despite bad reviews, but US forecasts for this weekend have been cut.",
+   "weakest": "The third paragraph's market-by-market list, which the table below then repeats.",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "Secondary 1 postings come out at 9am today, and families who want a different school have two appeal routes with short deadlines set by each school.",
+   "weakest": "The Sceptic's opener 'Don't be alarmist about the posting.'",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "A Minnesota study suggests a brief video call with a parent still eases 11- to 15-year-olds' stress response, contrary to the same lab's earlier finding that the effect fades with puberty, though the evidence is weak.",
+   "weakest": "The 'Also on the desk' item on home screen rules at 3, 5 and 9.",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "The ECB raised rates, the Bank of England held by one vote and Japan is expected to raise today, as energy-driven inflation pushes central banks to tighten.",
+   "weakest": "'The regime called here since No. 162 stands.'",
+   "verdict": "rework",
+   "reason": "The back half is written for someone who has followed the desk's past calls: 'No. 191', 'the regime since No. 162', 'No. 189's four leans ... all four right' and 'The call's real-yield test' are never explained. Replace them with one plain sentence on what the desk thinks and why, and introduce the Iran-war energy shock rather than assuming it.",
+   "fixed": "Callbacks rewritten in plain words (what was forecast, whether right); the standing view stated in one sentence; the Iran-war energy shock given context.",
+   "recheck": 4,
+   "recheck_note": "Addressed: the Iran energy shock is introduced, the desk's view is stated plainly without issue numbers, and the old leans are spelled out, so a new reader can follow the back half."
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "Japan's bond yields have doubled since 2025 but the yen keeps falling because rates remain below inflation and US yields rose too.",
+   "weakest": "The box 'The Call · A Real-Rate Shock, Held Since No. 162', with its SOFR, FactSet and junk-spread tests.",
+   "verdict": "rework",
+   "reason": "It repeats page 14 (the 1.5 per cent expectation, the yen at 161.5, the 2 per cent median for 2027), the China credit paragraph and the US real-rate Call box are about something other than Japan, and the Call box assumes knowledge never supplied. Keep it to Japan and the yen and say once what the reader's fund loses.",
+   "fixed": "Repeats of p14 removed; China cut to one line serving the yen argument; the fund's yen loss stated once; The Call opens with a plain-words gloss of the standing view and each condition. The Call itself stays on p15: it is a mandatory standing piece of the Trend page (gated by validate.py), and it states the desk-wide regime by design.",
+   "recheck": 3,
+   "recheck_note": "Partly addressed: the repeats of page 14 are gone and China now serves the yen argument, but the Call box, still headed 'Held Since No. 162', is about US rates rather than Japan and should move to page 14 or be cut."
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Hakone's sliding-panel secret boxes have just been named an official Japanese traditional craft, and the page explains how they work, how they are priced by number of moves and who makes the collectible ones.",
+   "weakest": "'Boxes are a minority there: of the 66 entries in this year's puzzle design competition ... one is classed as a puzzle box.'",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "Collectible puzzle boxes run from ¥7,000 at Hatajuku to ¥77,000 new from the Karakuri group, US$7,500 for Western editions and ¥485,000 asked on resale.",
+   "weakest": "The second paragraph, a run of a dozen titles and prices that reads like a shop listing.",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 2,
+   "says": "A beginner should buy a few cheap boxes, keep them out of Singapore's humidity, avoid unsigned imitations and visit Hatajuku, and the Karakuri Club reopens on 12 January.",
+   "weakest": "Headline 'Karakuri Club opens its 2027 renewals on 12 January', already stated on page 17.",
+   "verdict": "rework",
+   "reason": "The headline and opening paragraph repeat page 17's club news and the Christmas-box detail, so the first paragraph tells me nothing new. Lead with the useful part, the humidity warning and the starter path, and cut filler such as the dormant Singapore blog.",
+   "fixed": "New kicker, headline, dek and opening on humidity care and the starter path; the repeat of p17's club news and the dormant-blog filler cut; refilled with sourced Hatajuku material.",
+   "recheck": 4,
+   "recheck_note": "Addressed: the page now opens on the humidity warning and the starter path rather than repeating page 17's club news, and the filler is gone; only the Chatter box on Christmas boxes still leans back to the club."
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 4,
+   "says": "A huge nine-year trial found that mailing older women exercise advice barely changed their activity and did not prevent heart disease, which shows that advice fails, not exercise.",
+   "weakest": "The Sceptic says Generation 100 failed to cut deaths, while the body and the 'To try' box hold it up as the model to copy.",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 20,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "The page picks a Le Petit Prince show in Tokyo and the Attack on Titan musical in Singapore and lists concerts and exhibitions to book through March.",
+   "weakest": "Listings that give no price, such as 'prices not on the promoter's page' and 'Ticketmaster refused this desk'.",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 21,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Chef Kang's name is now on JUMBO's Sentosa Cantonese restaurant, but nobody has reviewed his cooking there yet, and Kushi in MacPherson and a new Saizeriya are the cheaper options.",
+   "weakest": "'Held since No. 189, now settled: the restaurant's own site and menu, both JUMBO's, confirm him.'",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 22,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "New Zealanders gave NZ$13.6 million on Givealittle this year for medical care, 43 per cent of the platform's total, largely to buy drugs that the state buyer Pharmac does not fund.",
+   "weakest": "The regional trivia: 'Southlanders gave the largest average gift, nearly NZ$105, and Tasman followed at NZ$93'.",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 23,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "New Zealand's accident scheme covers injury but not illness, so sick people crowdfund in an unequal queue, while Pharmac spends far less on medicines than the OECD average.",
+   "weakest": "'In Wardell's sample, infants were 4 per cent of campaigns but drew the highest average monthly income of any group.'",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 24,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "New Zealand once ended charity medicine, and now the state is folding crowdfunding into its welfare system as a second door to drugs, which a bigger Pharmac budget would only partly close.",
+   "weakest": "'No NYT, BBC, Reuters or FT feature on Givealittle's health ledger turned up in this desk's search.'",
+   "verdict": "pass",
+   "reason": ""
+  }
+ ]
+}

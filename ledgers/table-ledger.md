@@ -334,7 +334,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Botanica | Botanica | 187 | OPEN | No. 187 build | opening run — record the peg here |
 | Marumori Cafe | Marumori Cafe | 188 | OPEN | No. 188 build | opening run — record the peg here |
 | Niang Lu Guan Guan | Niang Lu Guan Guan | 188 | OPEN | No. 188 build | opening run — record the peg here |
-| Xing Yue Xuan | Xing Yue Xuan | 189 | OPEN | No. 189 build | opening run — record the peg here |
+| Xing Yue Xuan | Xing Yue Xuan | 189, 196 | SPENT | No. 189 build | opening run — record the peg here |
 | Thunder Chicken | Thunder Chicken | 189 | OPEN | No. 189 build | opening run — record the peg here |
 | The Food Place by Food Republic | The Food Place by Food Republic | 189 | OPEN | No. 189 build | opening run — record the peg here |
 | Little NOLA | Little NOLA | 190 | OPEN | No. 190 build | opening run — record the peg here |
@@ -350,3 +350,5 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Reference Room | Reference Room | 194 | OPEN | No. 194 build | second run of the venue logged as Reference Room Cafe (No. 164); peg: open, watches from S$5,000, F ZINE 2 Dec — editor to merge rows (SPENT after this run) |
 | 1910 Bistro | 1910 Bistro | 195 | OPEN | No. 195 build | opening run — record the peg here |
 | Nasty Cookie | Nasty Cookie | 195 | OPEN | No. 195 build | opening run — record the peg here |
+| Kushi Japanese Dining | Kushi Japanese Dining | 196 | OPEN | No. 196 build | opening run: MacPherson buffet S$54.90, HungryGoWhere review 14 Dec |
+| Saizeriya | Saizeriya | 196 | OPEN | No. 196 build | opening run: Tiong Bahru Plaza outlet opened 17 Dec, S$9 lunch sets (single-sourced) |

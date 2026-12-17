@@ -1590,3 +1590,25 @@
 |Remmert et al. per-session volume (Sports Medicine, 8 Dec 2026)|Fitness|No. 195|No. 195 lead|Next peg = a genuine new event or angle.|
 |1910 Bistro (1 Cluny Rd), BOOSA Gelato, Nasty Cookie Tampines|Table|No. 195|See table-ledger.md|Table ledger governs.|
 |Final Fantasy 40th Anniversary Exhibition (TNM, 8 Jan-4 Apr 2027)|Diary|No. 195 (★)|No. 195 starred|Do not re-star without a new peg.|
+|Sara Duterte impeachment conviction (Philippine Senate, 15&ndash;4&ndash;1, 17 Dec 2026)|World|No. 196|No. 196 lead|Next peg = Supreme Court ruling on the 16-vote motion; Marcos&rsquo;s VP nominee.|
+|Israeli shell kills four Nepali UNDOF peacekeepers, Golan (16 Dec 2026)|World|No. 196|No. 196 p4|Next peg = IDF committee or UN findings.|
+|Singapore November 2026 NODX (+28.3%)|Singapore|No. 196|No. 196 lead|Next peg = December data ~17 Jan; full-year vs 30&ndash;32% forecast.|
+|Cool boxes &amp; insulated coolers (Atelier category)|Atelier|No. 196|No. 196|Covered ONCE &mdash; atelier-ledger governs.|
+|Lutnick Senate Banking hearing on Megaspeed / export enforcement (17 Dec 2026)|Technology|No. 196|No. 196 lead|Next peg = indictments; chip-disable rule.|
+|Mistral 5 Nano and Flash open-weight preview (17 Dec 2026)|Home Lab|No. 196|No. 196 lead|Next peg = llama.cpp merge; final weights; independent evals.|
+|TSMC Brazos County, Texas 2nm fab (~US$22.6bn)|Technology|No. 196|brief|Next peg = groundbreaking or production date.|
+|8BitDo Riviera keyboard and mouse (Hartmut Esslinger, US$199.99)|Kit|No. 196|No. 196 lead|Next peg = ships 25 Jan; first review; SG price.|
+|Hasselblad XCD 65mm F1.7 E|Kit|No. 196|brief|Next peg = review or SG price.|
+|Rudis Sylva RS27 (39.4mm Harmonious Oscillator, 8 pcs, CHF 85,000)|Good Life|No. 196|No. 196 lead|Next peg = hands-on; other metals.|
+|Longines Master Collection Year of the Goat|Good Life|No. 196|brief|Next peg = none expected.|
+|Avengers: Doomsday international opening day (US$101.3m)|Screen|No. 196|No. 196 lead (delta on 191, 194, 195)|Next peg = US opening weekend 21 Dec (H647).|
+|99th Academy Awards shortlists (15 Dec 2026)|Screen|No. 196|brief|Next peg = nominations 21 Jan.|
+|2026 Secondary 1 posting results (9am 18 Dec), appeals|Family|No. 196|No. 196 lead|Next peg = cut-off points; appeal outcomes in Jan.|
+|Minnesota parental-buffering study (Psychoneuroendocrinology, 8 Dec 2026)|Family|No. 196|No. 196 p13 lead|Next peg = expert reaction.|
+|ECB December 2026 rise to 2.75%; BoE hold 5&ndash;4|Macro|No. 196|No. 196 lead|Next peg = BoJ 18 Dec; January meetings.|
+|Hakone-Odawara karakuri zaiku traditional-craft designation; Japanese puzzle boxes (Rabbit Hole)|Rabbit Hole|No. 196|No. 196|Covered ONCE &mdash; hobby-ledger governs.|
+|WHISH trial (JAMA Cardiology, 16 Dec 2026)|Fitness|No. 196|No. 196 lead|Next peg = a genuine new event or angle.|
+|Le Petit Prince 80th, Tokyo City View (to 14 Feb 2027)|Diary|No. 196 (&#9733;)|No. 196 starred|Do not re-star without a new peg.|
+|Attack on Titan: The Musical, Sands Theatre (15 Apr&ndash;2 May 2027)|Diary|No. 196 (&#9733;)|No. 196 starred|Do not re-star without a new peg.|
+|Xing Yue Xuan (second run, now SPENT), Kushi Japanese Dining, Saizeriya Tiong Bahru Plaza|Table|No. 196|See table-ledger.md|Table ledger governs.|
+|Givealittle health crowdfunding, New Zealand (Undercurrent)|Long Read|No. 196|No. 196|undercurrent-ledger governs.|

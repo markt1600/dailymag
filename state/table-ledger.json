@@ -3131,9 +3131,10 @@
       "venue": "Xing Yue Xuan",
       "key": "Xing Yue Xuan",
       "runs": [
-        189
+        189,
+        196
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 189 build",
       "note": "opening run — record the peg here"
     },
@@ -3286,9 +3287,29 @@
       "status": "OPEN",
       "checked": "No. 195 build",
       "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Kushi Japanese Dining",
+      "key": "Kushi Japanese Dining",
+      "runs": [
+        196
+      ],
+      "status": "OPEN",
+      "checked": "No. 196 build",
+      "note": "opening run: MacPherson buffet S$54.90, HungryGoWhere review 14 Dec"
+    },
+    {
+      "venue": "Saizeriya",
+      "key": "Saizeriya",
+      "runs": [
+        196
+      ],
+      "status": "OPEN",
+      "checked": "No. 196 build",
+      "note": "opening run: Tiong Bahru Plaza outlet opened 17 Dec, S$9 lunch sets (single-sourced)"
     }
   ],
-  "barred_for_issue": 196,
+  "barred_for_issue": 197,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3458,10 +3479,7 @@
     "Somewhere Nice",
     "Jean-Pierre",
     "Hot Crush",
-    "Little NOLA",
-    "ANMOK",
-    "Mr William’s Hojiak Fire",
-    "Drip & Melt Dessert Bar",
+    "Xing Yue Xuan",
     "Busan Pork Soup",
     "Unlucky Day",
     "Fieldnotes",
@@ -3470,6 +3488,8 @@
     "Canette Wine Club",
     "Reference Room",
     "1910 Bistro",
-    "Nasty Cookie"
+    "Nasty Cookie",
+    "Kushi Japanese Dining",
+    "Saizeriya"
   ]
 }
