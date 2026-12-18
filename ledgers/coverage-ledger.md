@@ -3,6 +3,23 @@
 > Tracks DISCRETE / EVERGREEN subjects only (products, releases, awards, named events) to prevent re-covering the same thing without a new peg. NOT for developing situations (those stay in the Issue Log notes). **Working set = the last ~15 issues plus every standing ruling (CLOSED / SATURATED / STANDING); older concluded rows live in `ledgers/coverage-ledger-archive.md`** — both feed `state/coverage-ledger.json`, which is the complete dedup lookup. Move a row to the archive when it ages out un-ruled; a CLOSED/SATURATED row NEVER leaves this file. To reopen a CLOSED subject on a genuinely major new peg, UPDATE ITS ROW here (replace the ruling with the new peg) — the validate gate reads the current row.
 
 |Subject|Type|Last covered|Last peg covered|Status / next peg|
+|Iran tanker strikes 16&ndash;17 Dec (IRGC &ldquo;new phase&rdquo;)|World|No. 197|Reuters: 8 tankers in 24h, most since Feb; Singapore-flag Navig8 Prestige JKB hit (Riviera only); Lilac sank off Djibouti; Brent +3.6% to $86.18.|Next peg = MPA statement; strait traffic data.|
+|UN Secretary-General selection (11th straw poll)|World|No. 197|16 Dec: Grynspan 10/2, Nusseibeh 8/1, Grossi 8/3; UK lone P5 holdout on Nusseibeh; Guterres term ends 31 Dec; caretaker likely.|Next peg = 12th poll or caretaker named.|
+|Instarem Amaze card closure|Singapore|No. 197|Nium closes consumer business 31 Jan 2027; frozen since 2 Dec; ~30,000 refunded; MAS orders root-cause probe.|Next peg = MAS findings/action.|
+|US Entity List additions, 18 Dec (47 entities, 13 Singapore)|Technology|No. 197|FR 2026-26009: Megaspeed Indonesia, Aolani, ZData, Novagate; FDPR only on the &ldquo;evasive&rdquo; group; Van Hollen 7 vs 494.|Next peg = Singapore government response; indictments.|
+|Mistral 5 Nano on consumer GPUs (llama.cpp #35028; chonk.cpp)|Home Lab|No. 197|Merged 17 Dec; GGUF 53.38GB; chonk.cpp 107.9 tok/s on RTX 3090 (single owner) vs 28 stock.|Next peg = chonk PR #35101 merged; RTX 5090 figures; long-context checks.|
+|FiiO DM11 portable CD player|The Kit|No. 197|Launched 7 Dec; US$149/&euro;139.90 worldwide Jan 2027; 263.5g; CS43198; rips to USB.|Next peg = SG price; first full review.|
+|Moritz Grossmann Corner Stone Jade (12 pcs)|Good Life|No. 197|Monochrome 16 Dec: &euro;35,700 ex tax; Burmese jadeite; Cal. 102.3; provenance question.|Next peg = SG price; sourcing statement.|
+|Avengers: Doomsday US previews|Screen|No. 197|US$72m Thursday previews (record, via Deadline); RT 40%, MC 38; Disney guides ~US$310m.|Next peg = actual opening weekend (20&ndash;21 Dec).|
+|Hope for Britain: primary-age smartphone guidance|Family|No. 197|17 Dec plan: consult on no smartphones for primary-age; social-media 16 from spring 2027; Ofcom 56%&rarr;83%.|Next peg = consultation launch; January screen guidance.|
+|OxWell online victimisation study (Hashemi et al., ECAP)|Family|No. 197|32,102 pupils; 39.4% victimised; group-chat exclusion 23%; self-harm OR 4.79.|Next peg = independent expert reaction.|
+|Guo et al. Cell Metabolism excessive-exercise J-curve|Fitness|No. 197|EPDR1 / muscle acidification; bicarbonate in mice; human thresholds unread.|Next peg = full text numbers.|
+|SIA Dubai restart (SQ494/495)|Travel|No. 197|Cancelled to 30 Apr; 1 May 2027 on 777-300ER (Mainly Miles reading SIA).|Next peg = SIA confirmation; Riyadh launch 28 Mar.|
+|KrisFlyer Spontaneous Escapes January 2027|Travel|No. 197|30% off 130 routes; Seoul/Osaka/Fukuoka Y 17,850; book by 31 Dec.|Closed after 31 Dec.|
+|Korean Air&ndash;Asiana integration|Travel|No. 197|One airline 17 Dec; miles 1:1/1:0.82; KrisFlyer partnership ends on Asiana routes.|Next peg = fare moves on SIN&ndash;ICN.|
+|PACX Nights / Marina Bay Countdown 2027|Diary|No. 197 (&#9733;)|Free festival 23&ndash;31 Dec; fireworks from 10.30pm with livestream.|Do not re-star.|
+|Comic Market 109|Diary|No. 197 (&#9733;)|29&ndash;31 Dec; e-ticket &yen;1,331; child &le;15 free.|Do not re-star.|
+|Miki City burial ban (Undercurrent)|Long Read|No. 197|No. 197|undercurrent-ledger governs.|
 |Doral Declaration (G20 outcome)|World|No. 194|15 Dec 2026: 19 members + 17 guests (incl. Singapore) endorse; Brazil refuses, so no joint G20 text; AI renamed "Super Intelligence"; no climate, no Ukraine; UK hosts 2027.|Next peg = Xi&ndash;Trump dinner readout; UK presidency agenda.|
 |Chinakuri No. 3 colliery blast (West Bengal)|World|No. 194|13 Dec 2026 blast; 5 confirmed dead by 15 Dec; 51&ndash;105+ trapped ~340m down; contractor IMPPL; union warning 11 Dec.|Next peg = final toll; DGMS finding.|
 |Dyson v Singapore Chemi-Con (SICC)|Singapore|No. 194|[2026] SGHC(I) 21, released 14 Dec: ~&pound;95m (Nippon Chemi-Con: &pound;92.7m); Yonezawa bath cleaning daily&rarr;weekly; appeal filed 15 Oct.|Next peg = Court of Appeal.|

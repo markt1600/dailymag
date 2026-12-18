@@ -1,0 +1,253 @@
+{
+ "issue": 197,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Iran hit at least eight Gulf tankers in one day, a Singapore-flagged ship among them, as the Guards claimed new control of Hormuz and oil rose.",
+   "weakest": "Also on the desk — Pezeshkian: \"More than 75% of our trade went through maritime routes...\" (repeats the CGTN box's 'opening new trade routes')",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "The Security Council failed for the eleventh time to pick Guterres's successor, and with two weeks left a caretaker looks likely.",
+   "weakest": "\"The poll had been delayed in the hope that leaders would settle it at the Doral G20 (No. 194); they did not.\"",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 3,
+   "says": "Instarem is shutting its Amaze travel card for good after a 16-day freeze, refunds go via PayNow, and MAS is still looking into it.",
+   "weakest": "The 'MAS Forecasters · December Survey Medians' table",
+   "verdict": "rework",
+   "reason": "A full table of MAS economists' GDP and inflation forecasts takes up the bottom of a page about a dead travel card and has nothing to do with it. Cut it or move it, and give the space to what Amaze users should switch to.",
+   "fixed": "Replaced the MAS forecasts table with a replacement-card table for Amaze users; forecasts kept as a one-line brief.",
+   "recheck": 4
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 2,
+   "says": "Peet's boot dryer is the buy-once pick for wet Singapore shoes but runs on 120 volts, and there is also something about umbrella stands with drip trays.",
+   "weakest": "Headline: \"Peet's 25-year boot dryer runs on 120 volts, not Singapore's 230\"",
+   "verdict": "rework",
+   "reason": "The page recommends a dryer that won't plug into a Singapore wall and never says what to do about it (a transformer? the Multi? a 230V alternative?), so I finished it with no answer. Umbrella stands get two sentences and then turn up in the tier table, so the page reads like two half-pieces.",
+   "fixed": "Added a 'what should a Singapore owner buy' paragraph answering the voltage problem (trees/rotation, Peet with step-down transformer, or local 230V dryer with heat off); stand folded in.",
+   "recheck": 4
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 3,
+   "says": "Washington blacklisted 47 chip-trading firms, 13 of them under Singapore, after senators complained that hardly any had been added this year.",
+   "weakest": "\"On Hacker News the CNBC story drew one point and no comments, against 1,634 points for Mistral's model the same week\"",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 8,
+   "desk": "Technology",
+   "keep_reading": 2,
+   "says": "A hobbyist got Mistral's big new AI model running fast on an old gaming graphics card, roughly four times quicker than the standard software.",
+   "weakest": "\"MXFP4 at 53.38GB, Q2_K at 44.22GB ... 98.1 per cent top-1 agreement, mean KLD 0.00211\"",
+   "verdict": "rework",
+   "reason": "The middle of the page is written for llama.cpp developers: PR numbers, GGUF, MXFP4/Q2_K, KLD, pinned RAM, 'Flash on CUDA'. None of it is explained. Either explain what a general reader needs to try this at home (what hardware, what it costs, how good it is) or cut it.",
+   "fixed": "Rewrote paragraphs three and four in plain words (download sizes, how the trick works, 20x reading pace); de-jargoned the Sceptic.",
+   "recheck": 3
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 4,
+   "says": "FiiO's small round DM11 CD player goes on sale worldwide in January for US$149 with swappable batteries and a rip-to-USB button, riding a revival in CD sales.",
+   "weakest": "\"Owner forums are empty until January, and Reddit refused this desk.\"",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 4,
+   "says": "Moritz Grossmann has made twelve rectangular watches with Burmese jade dials at €35,700, and the jade's origin raises a Myanmar sanctions question.",
+   "weakest": "\"Vanguart Orb: a white ceramic and titanium flying tourbillon, introduced by Monochrome this week.\"",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 4,
+   "says": "Avengers: Doomsday set a preview-night record despite the worst Marvel reviews yet, but Disney expects a weekend below the opening record.",
+   "weakest": "\"The split is 44 points: critics 40, ticket buyers 84.\" (already shown in the text and the table)",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "Britain's new ten-year plan will advise against smartphones for primary-age children, which is advice rather than law, just as Singapore children start secondary school.",
+   "weakest": "\"Singapore set out its own tiered approach to children's devices in No. 189.\"",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "A big survey of English teenagers found the commonest online harm is being left out of group chats, and it is linked to self-harm and loneliness.",
+   "weakest": "Also on the desk — \"Growing up fast: in the Dunedin cohort, a faster childhood ... growth spurt\"",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "The Bank of Japan raised rates to 1.5 per cent and promised more, yet the yen weakened and US shares rallied.",
+   "weakest": "\"The Macro Ledger puts the Japanese yield 0.40 short of the 3.10 that would change this desk's view (p15).\"",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "By forecast earnings US shares look cheap and by Shiller's ten-year measure they look very expensive, and the gap is a bet on profit margins.",
+   "weakest": "\"The chart is Shiller's: 27.3 in 2006, 15.4 after the 2008 crash, 27.9 in 2016, 38.3 at the end of 2021...\"",
+   "verdict": "rework",
+   "reason": "The text reads the chart back number by number, and the dashboard repeats the 16.9/19.1/38.33 figures a third time. 'The Call' is written in house shorthand (thresholds, dates, numbers in brackets) that a reader can't use without old issues. Say once what the two measures mean for someone holding VWRA, and cut the repetition.",
+   "fixed": "Cut the chart readback, added the VWRA-holder verdict, rewrote The Call in plain words with levels and dates.",
+   "recheck": 3
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 5,
+   "says": "Paper marbling floats paint on a thickened bath and lifts it off as a one-off print, a craft that runs from 12th-century Japan through Ottoman ebru to a small Singapore class.",
+   "weakest": "\"Fuat Başar's fifty-year retrospective, Fuadname, closed in Ankara in April.\"",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Marbling gear is cheap except for the tray and combs, and the bath (lambda carrageenan, mixed overnight, spoils in days) is where beginners fail.",
+   "weakest": "Headline: \"Galen Berry sells a full paper-marbling kit for US$141\" (the kit is never mentioned on this page; it is on p18)",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "Marbling patterns build on one another from the stone pattern up, the community is small and scattered, and here is a twelve-week plan for learning it.",
+   "weakest": "The Sceptic · \"Paper Marbling's Thin Community\" (restates the community paragraph above it)",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 4,
+   "says": "A Chinese study finds the very heaviest exercise may speed ageing through a muscle protein (shown in mice), while new South African data again show moderate activity and grip strength protect against death.",
+   "weakest": "\"Held since No. 183, now part-settled: the mechanism is as reported; the human numbers stay open.\"",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 20,
+   "desk": "The Travel Desk",
+   "keep_reading": 2,
+   "says": "Singapore Airlines has put off restarting Dubai flights again, to 1 May on a bigger plane, and is going back to the Gulf through Riyadh and Jeddah first.",
+   "weakest": "\"This is the route's eighth new restart date ... 1 June, 3 August, 24 October, 1 December, 28 February, 27 March and now 1 May.\"",
+   "verdict": "rework",
+   "reason": "The count is a mess. The headline number says eighth, the list has seven dates, the Sceptic is titled 'Ninth Dubai Date' and says seven were abandoned, and one of the seven turns out to be an advisory error. Settle on one count and say it once. The KrisFlyer award rates and fuel levy in paragraph four belong on p21.",
+   "fixed": "Settled the count (five dates dropped, 1 May the sixth real one) across text, stat, table and Sceptic; moved KrisFlyer detail off the page.",
+   "recheck": 4
+  },
+  {
+   "page": 21,
+   "desk": "The Travel Desk",
+   "keep_reading": 3,
+   "says": "KrisFlyer's January sale cuts award seats by 30 per cent on 130 routes, including Seoul for 17,850 miles, but you can't change the bookings.",
+   "weakest": "\"Two corrections to this desk's running lines. The Johor Bahru–Singapore RTS Link ... And Delta's Seattle–Singapore route...\"",
+   "verdict": "rework",
+   "reason": "The fourth paragraph drops the sale for RTS Link and Delta corrections that have nothing to do with it. Move those to an aside and use the space to say which January dates and routes are actually worth booking.",
+   "fixed": "Moved RTS Link and Delta corrections to briefs; new paragraph on which seats and dates are worth booking.",
+   "recheck": 4
+  },
+  {
+   "page": 22,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "Korean Air has absorbed Asiana, so KrisFlyer members lose a Star Alliance option to Seoul and Asiana miles convert at a loss.",
+   "weakest": "\"Seoul's summer Grand Tour, from Seochon, still stands; this is the winter and the new.\"",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 23,
+   "desk": "The Travel Desk",
+   "keep_reading": 5,
+   "says": "Winter Seoul is a cheap, cold, sunny four-night break: a one-dollar ice rink, lanterns on the stream, snowy palaces and free museums.",
+   "weakest": "\"the Gwanghwamun market runs into early January, its sources disagreeing on the date.\"",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 24,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Free PACX Nights lead into the Marina Bay countdown, Comiket in Tokyo admits children free, and here is a holiday calendar for Singapore and Japan.",
+   "weakest": "\"Singapore Indoor Stadium, 8pm · price unread · Ticketmaster refused\"",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 25,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "bb.q Chicken's first Singapore counter at VivoCity is cheap, good only for the Golden Fried, and gives away Felix photocards, and two more openings are too new to judge.",
+   "weakest": "\"Middleclass printed S$7.50 for two pieces, Eatbook S$7.90.\"",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 26,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Miki, a small town in Hyōgo, wants to ban burial although it has had one in thirty years, part of a town-by-town closing of Japan to Muslim burial.",
+   "weakest": "\"Its foreign population has risen about three and a half times in ten years, to 3,125, or 4.4 per cent.\"",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 27,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Japan buried only 90 people last year while emptying record numbers of family graves, and each town that refuses a Muslim cemetery pushes the problem to the next.",
+   "weakest": "\"The collection had 42 shares: a local story, not yet a national one.\"",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 28,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Japan banned cremation in 1873 and dropped the ban within two years, so the cremation 'custom' Miki defends is recent, and the country needs a national rule.",
+   "weakest": "The Calls box (\"Adult burials for fiscal 2026 stay under 120 ... no Western major features Japan's burial bans by 31 March\")",
+   "verdict": "pass",
+   "reason": ""
+  }
+ ]
+}

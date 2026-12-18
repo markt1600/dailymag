@@ -85,7 +85,10 @@
    "desk": "The Long Read",
    "claim": "By 30 Nov 2026, a major Western outlet (NYT/BBC/Reuters/FT) runs a dedicated feature framing China's lower-tier YOUNG consumers as a confident engine that inverts the deflation narrative",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "No NYT/BBC/Reuters/FT feature on lower-tier young consumers inverting the deflation story found by 30 Nov (one web search; only SCMP, China Daily, Sixth Tone, PwC turned up)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 61,
@@ -143,35 +146,50 @@
    "desk": "The Long Read",
    "claim": "By 30 Nov 2026, a major Western outlet (NYT/BBC/Reuters/FT/Economist) runs the identity story — Japan renaming its seasons / the word niki — not just heat deaths",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "No NYT/BBC/Reuters/FT/Economist piece on Japan's 'niki' two-seasons identity story found by 30 Nov (one web search; only Japan Times, Straits Times, SoraNews24, mostly 2023-25)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 67,
    "desk": "The Long Read",
    "claim": "By ~30 Nov 2026 a major Western outlet (NYT/BBC/Reuters/FT/Economist) runs the INDUSTRIAL story of Vietnam's state-backed idol/concert economy (not a concert review), reaching for the Korea/Hallyu analogy",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "No NYT/BBC/Reuters/FT/Economist industrial feature on Vietnam's idol/concert economy found by 30 Nov (one web search; Fortune 16 Jun and Vietnamese outlets only)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 68,
    "desk": "The Long Read",
    "claim": "India's astrology-app 'GodTech' industry (AstroTalk et al.) gets a mainstream Western feature (FT/Reuters/NYT/BBC/Bloomberg) by 30 Nov 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "No FT/Reuters/NYT/BBC/Bloomberg feature on India's astrology apps (AstroTalk) found by 30 Nov (one web search; Indian trade press, Open, The Revealer only)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 69,
    "desk": "Long Read",
    "claim": "Under-radar test: no NYT/BBC/Reuters/FT/Bloomberg feature on Indonesia's 'sound horeg' economy by ~30 Nov",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "No NYT/BBC/Reuters/FT/Bloomberg feature on sound horeg found by 30 Nov (one web search; only SCMP, Jakarta Post, Fulcrum, AFP pics via Arab News)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 70,
    "desk": "Long Read",
    "claim": "Under-radar test: no NYT/BBC/Reuters/FT/Bloomberg/Economist feature on Korea's 'jjantech'/Geoji 'Beggar Map' by ~30 Nov",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "No NYT/BBC/Reuters/FT/Bloomberg/Economist feature on jjantech/Geoji Map found by 30 Nov (one web search; SCMP, Korea Times, Kyunghyang only)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 72,
@@ -2521,7 +2539,10 @@
    "desk": "The Long Read",
    "claim": "A Western major (NYT/BBC/Reuters/FT/Economist/Guardian) runs a feature on Vanuatu's kava domestic-supply squeeze within 10 weeks",
    "check_by": "2026-12-15",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "No Western-major feature on Vanuatu's kava domestic squeeze found by 15 Dec (one web search; only older RNZ pieces 2015-25)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 124,
@@ -2629,7 +2650,10 @@
    "desk": "The Long Read",
    "claim": "A Western major (NYT/BBC/Reuters/FT/Economist/Guardian) runs a feature on Thailand's AiPASS within 10 weeks",
    "check_by": "2026-12-16",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "No NYT/BBC/Reuters/FT/Economist/Guardian feature on AiPASS found by 16 Dec (one web search; Nation Thailand, Thaiger, Thai PBS, trade sites only)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 125,
@@ -4099,7 +4123,10 @@
    "desk": "The Macro Desk",
    "claim": "Regime call: higher-for-longer with a hawkish front end, a flat dollar and an intact risk appetite persists",
    "check_by": "2026-12-15",
-   "outcome": null
+   "outcome": "right",
+   "result": "Fed raised to 4.00-4.25 on 9 Dec; regime held to 15 Dec",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 140,
@@ -4113,7 +4140,10 @@
    "desk": "Screen & Sound",
    "claim": "Street Fighter does not reach the ~$205m worldwide break-even estimate",
    "check_by": "2026-12-15",
-   "outcome": null
+   "outcome": "right",
+   "result": "Street Fighter (2026) worldwide US$102.6m (domestic $59.6m to 3 Dec, intl $43.0m to 14 Dec), half the ~US$205m break-even (the-numbers.com/movie/Street-Fighter-(2026))",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 140,
@@ -4170,7 +4200,10 @@
    "desk": "Singapore",
    "claim": "No company is fined or sued under Singapore's Transboundary Haze Pollution Act before the November 2026 parliamentary sitting closes",
    "check_by": "2026-12-15",
-   "outcome": null
+   "outcome": "right",
+   "result": "No fine or suit under the Haze Act reported: No. 154 Singapore ran the S$2m->S$20m amendment on an Act 'that has never fined anyone in twelve years'; nothing contrary in Nos. 155-196",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 141,
@@ -4293,7 +4326,10 @@
    "desk": "The Kit",
    "claim": "Sigma or its Singapore distributor publishes a Singapore-dollar price for the fp2 by 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Sigma fp2 Singapore price S$2,888 printed in No. 160 (Kit), 12 Nov",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 142,
@@ -4321,7 +4357,10 @@
    "desk": "The Long Read",
    "claim": "No feature on China's electricity-retailer insolvencies appears in the NYT, BBC, Reuters, FT, Economist, WSJ, Washington Post or Guardian by 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "No feature on China's electricity-retailer losses/insolvencies in the eight named outlets found by 30 Nov (one web search; Caixin, Yicai, 36Kr, Mysteel only)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 142,
@@ -4913,7 +4952,10 @@
    "desk": "The Diary",
    "claim": "The January 2027 Tokyo Hatsu Basho sells out within one week of its 5 December advance sale opening",
    "check_by": "2026-12-15",
-   "outcome": null
+   "outcome": "right",
+   "result": "sumo.pia.jp/en/sumo01.jsp read 11 Dec: all January dates sold out on the English site, within a week of the 5 Dec on-sale (held H341, No. 190; No. 196 dropped Hatsu Basho as sold out)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 146,
@@ -5061,7 +5103,10 @@
    "desk": "The Diary",
    "claim": "Tickets for the January 2027 Hatsu Basho sell out within one week of the 5 December advance sale",
    "check_by": "2026-12-15",
-   "outcome": null
+   "outcome": "right",
+   "result": "sumo.pia.jp/en/sumo01.jsp read 11 Dec: all January dates sold out on the English site, within a week of the 5 Dec on-sale (held H341, No. 190; No. 196 dropped Hatsu Basho as sold out)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 147,
@@ -5401,7 +5446,10 @@
    "desk": "Technology",
    "claim": "Anthropic files an S-1/A disclosing the aggregate compute commitment",
    "check_by": "2026-12-15",
-   "outcome": null
+   "outcome": "right",
+   "result": "Anthropic S-1/A disclosed US$895.4bn of compute commitments to 2045 (No. 152 Tech, 3 Nov)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 151,
@@ -5567,7 +5615,10 @@
    "desk": "The Kit",
    "claim": "XREAL publishes a battery-life figure for the Aura",
    "check_by": "2026-12-15",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "xreal.com/fr/aura (read 18 Dec) gives only the puck's 4,455mAh/34.84Wh, no hours; Android Authority review (28 Nov) cites no XREAL battery-life figure",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 152,
@@ -5643,7 +5694,10 @@
    "desk": "The Table",
    "claim": "Any of the four November Singapore openings (SHAO Dempsey, Mr. CHEESECAKE, BFF, Bomul Samgyetang Scotts Square) gets a published review",
    "check_by": "2026-12-15",
-   "outcome": null
+   "outcome": "right",
+   "result": "Mr. CHEESECAKE and SHAO @ Dempsey ran as verdict runs on published reviews in No. 159 (The Table, 11 Nov)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 152,
@@ -5843,7 +5897,10 @@
    "desk": "The World",
    "claim": "Indonesian prosecutors file formal charges against Listyo Sigit Prabowo (or release him) over the alleged wiretapping",
    "check_by": "2026-12-15",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "No formal charge or release by 15 Dec found: case still at SPDP stage with 32 AGO prosecutors reviewing (justisio.com, 25 Nov); no December P21/indictment report in one web search (provisional)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 154,
@@ -5997,7 +6054,10 @@
    "desk": "The Home Lab",
    "claim": "Samsung extends the 15 December 2026 SmartThings cut-off or makes the Developer Plan available in markets where it is not currently sold",
    "check_by": "2026-12-16",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "No extension or new markets: SmartThings staff post of 4 Nov still says the integration stops after 15 Dec; no later staff post found (community.smartthings.com/t/311942, read 18 Dec) (provisional)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 155,
@@ -6493,7 +6553,10 @@
    "desk": "Technology",
    "claim": "TSMC's November 2026 revenue comes in at or above NT$572bn, the run-rate its own Q4 guidance requires",
    "check_by": "2026-12-15",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "TSMC November revenue NT$561.91bn, below the NT$572bn run-rate (pr.tsmc.com/english/news/3361, 10 Dec)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 159,
@@ -6527,7 +6590,10 @@
    "desk": "The Home Lab",
    "claim": "Samsung names a SmartThings subscription price before the 15 December 2026 paywall date",
    "check_by": "2026-12-15",
-   "outcome": null
+   "outcome": "right",
+   "result": "Samsung named the price itself: 'a $4.99 a month plan for non-commercial, individual developers' (community.smartthings.com/t/309947), before the 15 Dec date",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 159,
@@ -6769,14 +6835,20 @@
    "desk": "The Diary",
    "claim": "Gardens by the Bay publishes a Flower Dome admission figure for the Christmas Train Show by 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Flower Dome Christmas Train Show admission printed at S$12/S$8 in No. 162 (13 Nov), named and dated in No. 163",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 161,
    "desk": "The Diary",
    "claim": "January's Hatsu Basho sells out every day within a week of the 5 December on-sale",
    "check_by": "2026-12-13",
-   "outcome": null
+   "outcome": "right",
+   "result": "sumo.pia.jp/en/sumo01.jsp read 11 Dec: all January dates sold out on the English site, within a week of the 5 Dec on-sale (held H341, No. 190; No. 196 dropped Hatsu Basho as sold out)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 161,
@@ -6824,7 +6896,10 @@
    "desk": "The Macro Desk",
    "claim": "The Bank of Japan raises its policy rate above 1.25% at the 17-18 December 2026 meeting",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "BoJ raised to 1.5%, 7-2, on 18 Dec (BoJ statement)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 162,
@@ -6854,7 +6929,10 @@
    "desk": "Technology",
    "claim": "The cheapest in-stock 64GB DDR5 kit at Scan.co.uk is above GBP 1,000 on 15 December 2026 (it was GBP 839.99 on 14 November)",
    "check_by": "2026-12-15",
-   "outcome": null
+   "outcome": "right",
+   "result": "Cheapest in-stock 64GB DDR5 kit at Scan was GBP 1,204.49 (Corsair Vengeance 6400 CL32), read 18 Dec not 15 Dec, page partly read (scan.co.uk 64GB DDR5 kits) - provisional",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 162,
@@ -6934,7 +7012,10 @@
    "desk": "The Family Desk",
    "claim": "MOE publishes S1 posting results on Friday 18 December 2026 as its posting page tentatively states",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "MOE S1 Posting page (updated 11 Dec, no longer tentative): results 9am Fri 18 Dec via S1 Portal and SMS (moe.gov.sg/secondary/s1-posting; held H267, No. 190; No. 196 Family ran 'S1 postings 9am today')",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 162,
@@ -7808,7 +7889,10 @@
    "desk": "The Family Desk",
    "claim": "MOE releases S1 posting results on Friday 18 December (tentative)",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "MOE S1 Posting page (updated 11 Dec, no longer tentative): results 9am Fri 18 Dec via S1 Portal and SMS (moe.gov.sg/secondary/s1-posting; held H267, No. 190; No. 196 Family ran 'S1 postings 9am today')",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 167,
@@ -7936,7 +8020,10 @@
    "desk": "The Family Desk",
    "claim": "MOE/SEAB confirm S1 posting results on or near 18 Dec",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "MOE S1 Posting page (updated 11 Dec, no longer tentative): results 9am Fri 18 Dec via S1 Portal and SMS (moe.gov.sg/secondary/s1-posting; held H267, No. 190; No. 196 Family ran 'S1 postings 9am today')",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 168,
@@ -7998,7 +8085,10 @@
    "desk": "The Family Desk",
    "claim": "MOE confirms S1 posting results for Friday 18 December 2026",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "MOE S1 Posting page (updated 11 Dec, no longer tentative): results 9am Fri 18 Dec via S1 Portal and SMS (moe.gov.sg/secondary/s1-posting; held H267, No. 190; No. 196 Family ran 'S1 postings 9am today')",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 169,
@@ -8546,7 +8636,10 @@
    "desk": "The World",
    "claim": "No ship owner, flag state or insurer confirms a mine strike on any of the three tankers the IRGC claimed on 23 November",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "right",
+   "result": "UKMTO logged the three 23 Nov ships as hit by 'unidentified projectiles', not mines; no owner, flag or insurer confirmed a mine (held H121, No. 174 p4)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 173,
@@ -8712,7 +8805,10 @@
    "desk": "The Family Desk",
    "claim": "SEAB/MOE confirm Secondary 1 posting results for Friday 18 December 2026 without moving the date",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "MOE S1 Posting page (updated 11 Dec, no longer tentative): results 9am Fri 18 Dec via S1 Portal and SMS (moe.gov.sg/secondary/s1-posting; held H267, No. 190; No. 196 Family ran 'S1 postings 9am today')",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 175,
@@ -8750,7 +8846,10 @@
    "desk": "The Long Read",
    "claim": "Netflix does not offer Jo Bachay Hain Sang Samait Lo in India at launch",
    "check_by": "2026-12-15",
-   "outcome": null
+   "outcome": "right",
+   "result": "Netflix's global premiere was 4 Dec; the series is not streaming in India and was pulled from the India slate (Filmibeat citing India Today) - single-sourced, no Netflix statement",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 175,
@@ -8889,7 +8988,10 @@
    "desk": "The Family Desk",
    "claim": "SEAB still gives S1 posting results only 'tentatively' for Friday 18 December",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "MOE's S1 Posting page was updated 11 Dec to a firm 9am Fri 18 Dec release, no longer tentative (held H267, No. 190)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 176,
@@ -9016,7 +9118,10 @@
    "desk": "The World",
    "claim": "No EU budget deal at the 17–18 December summit that includes all 27 states in the €45bn Ukraine loan",
    "check_by": "2026-12-19",
-   "outcome": null
+   "outcome": "right",
+   "result": "No deal at the summit: the 17-18 Dec Council shrank to a 16 Dec EU-India dinner and the budget and EUR45bn loan moved to late Jan 2027 (held H215, No. 192; Al Jazeera, EUobserver)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 177,
@@ -9321,7 +9426,10 @@
    "desk": "The Macro Desk",
    "claim": "Call condition: the junk-bond spread closes above 4.0 points by 11 Dec (3.68 on 27 Nov) — growth scare, not rate shock",
    "check_by": "2026-12-11",
-   "outcome": null
+   "outcome": "right",
+   "result": "Not triggered: HY spread under 4.0 to 11 Dec (FRED); call held",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 179,
@@ -9366,7 +9474,10 @@
    "desk": "The Family Desk",
    "claim": "MOE releases Secondary 1 posting results on 18 Dec 2026",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "MOE S1 Posting page (updated 11 Dec, no longer tentative): results 9am Fri 18 Dec via S1 Portal and SMS (moe.gov.sg/secondary/s1-posting; held H267, No. 190; No. 196 Family ran 'S1 postings 9am today')",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 179,
@@ -9462,7 +9573,10 @@
    "desk": "The Macro Desk",
    "claim": "Call stands: 10-year real yield not below 2.60% by 11 Dec; Fed raises on 9 Dec; HY spread not above 4.0 by 11 Dec",
    "check_by": "2026-12-11",
-   "outcome": null
+   "outcome": "right",
+   "result": "Real yield 2.79 on 11 Dec, Fed raised 9 Dec, HY under 4.0 (Treasury, Fed, FRED)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 180,
@@ -9580,7 +9694,10 @@
    "desk": "The Macro Desk",
    "claim": "Call condition: US high-yield spread closes above 4.0 points by 11 Dec (3.51 on 1 Dec)",
    "check_by": "2026-12-11",
-   "outcome": null
+   "outcome": "right",
+   "result": "Not triggered: HY spread under 4.0 to 11 Dec (FRED); call held",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 181,
@@ -9696,7 +9813,10 @@
    "desk": "The Macro Desk",
    "claim": "BoJ raises its policy rate to 1.5% at the 17-18 Dec meeting (priced ~93%)",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "BoJ raised to 1.5%, 7-2, on 18 Dec (BoJ statement)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 182,
@@ -9762,7 +9882,10 @@
    "desk": "The Family Desk",
    "claim": "MOE releases Secondary 1 posting results on Friday 18 December 2026 as tentatively scheduled (S1 Portal and SMS from 9am)",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "MOE S1 Posting page (updated 11 Dec, no longer tentative): results 9am Fri 18 Dec via S1 Portal and SMS (moe.gov.sg/secondary/s1-posting; held H267, No. 190; No. 196 Family ran 'S1 postings 9am today')",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 183,
@@ -9833,14 +9956,20 @@
    "desk": "The Macro Desk",
    "claim": "The Call changes if the US 10-year real yield closes below 2.60 per cent by 18 December (2.95 on 3 Dec)",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "Not triggered: 10-yr real yield low 2.77 (15 Dec), 2.84 on 18 Dec (Treasury); call held",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 183,
    "desk": "The Macro Desk",
    "claim": "The Call changes (to a growth scare) if the ICE BofA US high-yield spread closes above 4.0 points by 18 December (3.48 on 3 Dec)",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "Not triggered: HY spread peaked 3.91 on 15 Dec, 3.71 on 17 Dec (FRED); call held",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 183,
@@ -9938,14 +10067,20 @@
    "desk": "The Macro Desk",
    "claim": "Call condition: the 10-year real yield closes below 2.60% by 18 December (2.95 on 3 Dec)",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "Not triggered: 10-yr real yield low 2.77 (15 Dec), 2.84 on 18 Dec (Treasury); call held",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 184,
    "desk": "The Macro Desk",
    "claim": "Call condition: the high-yield spread closes above 4.0 points by 18 December (3.48 on 3 Dec)",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "Not triggered: HY spread peaked 3.91 on 15 Dec, 3.71 on 17 Dec (FRED); call held",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 184,
@@ -9982,7 +10117,10 @@
    "desk": "The World",
    "claim": "If Eisenkot declares a government, a Knesset confidence vote is held within a week",
    "check_by": "2026-12-14",
-   "outcome": null
+   "outcome": "right",
+   "result": "Eisenkot declared a 47-seat government on 6 Dec (No. 185 p3); the Knesset voted 58-50 on 10 Dec, inside a week (No. 189 p3)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 184,
@@ -10175,7 +10313,10 @@
    "desk": "The World",
    "claim": "The Knesset approves Eisenkot's government in a confidence vote by 14 December",
    "check_by": "2026-12-14",
-   "outcome": null
+   "outcome": "right",
+   "result": "Knesset voted 58-50 on Thu 10 Dec to swear in Eisenkot's government (No. 189 p3; Times of Israel; held H460/H448)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 185,
@@ -10203,14 +10344,20 @@
    "desk": "The Good Life",
    "claim": "Phillips New York XV December sale total exceeds June's US$75.8m",
    "check_by": "2026-12-14",
-   "outcome": null
+   "outcome": "right",
+   "result": "Phillips NY XV total US$110,110,445 incl. premium, all 196 lots sold, vs June's US$75.8m (Haute Time 8 Dec; held H422, No. 187)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 185,
    "desk": "Screen & Sound",
    "claim": "Don Toliver's NITROUS debuts at No. 1 on the Billboard 200 dated 19 December",
    "check_by": "2026-12-16",
-   "outcome": null
+   "outcome": "right",
+   "result": "NITROUS debuted at No. 1 on the Billboard 200 dated 19 Dec with 207,000 units (ratingsgamemusic.com 13 Dec, citing Billboard/Luminate)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 185,
@@ -10245,7 +10392,10 @@
    "desk": "Technology",
    "claim": "Lutnick testifies to the Senate on AI-chip export enforcement on 17 Dec 2026 (single-sourced date)",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "Lutnick testified at a public Senate Banking hearing on 17 Dec (held H301/H447; No. 196 p7; NBC, CNBC, AP)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 186,
@@ -10266,7 +10416,10 @@
    "desk": "The World",
    "claim": "The Knesset holds the confidence vote on Gadi Eisenkot's government by 14 December 2026 (Kan: possibly Thursday 10 Dec).",
    "check_by": "2026-12-14",
-   "outcome": null
+   "outcome": "right",
+   "result": "Knesset voted 58-50 on Thu 10 Dec to swear in Eisenkot's government (No. 189 p3; Times of Israel; held H460/H448)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 186,
@@ -10353,7 +10506,10 @@
    "desk": "The Macro Desk",
    "claim": "Call condition (No. 186): the US 10-year real yield closes below 2.60% by 18 December (2.95 on 3 Dec) would change the call",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "Not triggered: 10-yr real yield low 2.77 (15 Dec), 2.84 on 18 Dec (Treasury); call held",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 186,
@@ -10538,7 +10694,10 @@
    "desk": "The Macro Desk",
    "claim": "Call condition (No. 188): US 10-year real yield closes below 2.60% by 18 Dec would change the call (2.81 on 9 Dec)",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "Not triggered: 10-yr real yield low 2.77 (15 Dec), 2.84 on 18 Dec (Treasury); call held",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 188,
@@ -10590,14 +10749,20 @@
    "desk": "Screen & Sound",
    "claim": "Mariah Carey's 'All I Want for Christmas Is You' holds No. 1 on the Hot 100 dated 19 Dec",
    "check_by": "2026-12-15",
-   "outcome": null
+   "outcome": "right",
+   "result": "'All I Want for Christmas Is You' is No. 1 on the Hot 100 dated 19 Dec, also No. 1 the week before (ca.billboard.com/charts/hot-100, read 18 Dec)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 188,
    "desk": "The Family Desk",
    "claim": "MOE releases Secondary 1 posting results on Friday 18 Dec as tentatively scheduled",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "MOE S1 Posting page (updated 11 Dec, no longer tentative): results 9am Fri 18 Dec via S1 Portal and SMS (moe.gov.sg/secondary/s1-posting; held H267, No. 190; No. 196 Family ran 'S1 postings 9am today')",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 188,
@@ -10632,7 +10797,10 @@
    "desk": "The Table",
    "claim": "Xing Yue Xuan's full Chef Kang menu (20 more dishes) is served from 14 December as Eatbook reported",
    "check_by": "2026-12-17",
-   "outcome": null
+   "outcome": "right",
+   "result": "JUMBO's own site now titles it 'Xing Yue Xuan Chef Kang's Private Kitchen' with Chef Kang's a la carte menu (xingyuexuan.com.sg, read 17 Dec; No. 196 p21); the '20 more dishes' count and the 14 Dec start date not separately confirmed - provisional",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 189,
@@ -10688,28 +10856,40 @@
    "desk": "The Macro Desk",
    "claim": "Lean (No. 189): VWRA lower; wrong if the NAV is above US$181.40 on 17 December",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "VWRA NAV 178.24 on 17 Dec, under 181.40 (Vanguard)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 189,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 189): PIMCO Income (SGD-hedged and USD classes) steady; wrong if the US 10-year Treasury yield closes above 5.05% on 17 December (4.93 on 10 Dec)",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "10-yr 4.99 on 17 Dec, under 5.05 (Treasury)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 189,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 189): gold steadies; wrong on a Kitco close below $3,600 by 17 December ($3,694 on 10 Dec)",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "Kitco low close 3,654 (16 Dec), above 3,600",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 189,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 189): bitcoin lower; wrong on a close above $51,000 by 17 December (Coinbase $47,355, 21:07 UTC 10 Dec)",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "Bitcoin max close 47,606, under 51,000 (Coinbase)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 189,
@@ -10723,7 +10903,10 @@
    "desk": "The Macro Desk",
    "claim": "The Bank of Japan raises its policy rate to 1.5% on 18 December 2026",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "BoJ raised to 1.5%, 7-2, on 18 Dec (BoJ statement)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 189,
@@ -10779,7 +10962,10 @@
    "desk": "The World",
    "claim": "Lebanon's cabinet meets with a quorum in the week of 14 December, after the 10 December postponement",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "No report of a quorate Lebanese cabinet session in the week of 14 Dec (held H504 dropped No. 195; graded wrong, provisional, in No. 196)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 190,
@@ -10828,7 +11014,10 @@
    "desk": "The Family Desk",
    "claim": "MOE releases Secondary 1 posting results at 9am on Friday 18 December 2026 via the S1 Portal and SMS",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "MOE S1 Posting page (updated 11 Dec, no longer tentative): results 9am Fri 18 Dec via S1 Portal and SMS (moe.gov.sg/secondary/s1-posting; held H267, No. 190; No. 196 Family ran 'S1 postings 9am today')",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 190,
@@ -10877,7 +11066,10 @@
    "desk": "The Kit",
    "claim": "Huawei Watch Air on sale in Turkey from 16 December 2026 at 22,999 lira",
    "check_by": "2026-12-17",
-   "outcome": null
+   "outcome": "right",
+   "result": "Watch Air on sale in Turkey 16 Dec from 22,999 TL via Huawei's online store (tamindir.com review; held H274, No. 190)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 190,
@@ -10905,35 +11097,50 @@
    "desk": "The Macro Desk",
    "claim": "Lean (No. 190): VWRA steadies; wrong if the NAV is below US$174 on 18 December (US$177.38 on 10 Dec, Vanguard)",
    "check_by": "2026-12-19",
-   "outcome": null
+   "outcome": "right",
+   "result": "VWRA NAV 178.24 on 17 Dec; London 180.86 on 18 Dec; above 174 (provisional on 18 Dec NAV)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 190,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 190): PIMCO Income (SGD-hedged and USD classes) higher; wrong if the US 10-year Treasury yield closes above 5.00% on 18 December (4.88 on 11 Dec, Treasury)",
    "check_by": "2026-12-19",
-   "outcome": null
+   "outcome": "push",
+   "result": "Stop not hit (10-yr 4.98 on 18 Dec) but the fund did not rise: S$-hedged -0.12% on the week (POEMS)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 190,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 190): gold firmer as real yields ease; wrong on a Kitco close below $3,640 by 18 December ($3,720.70 on 11 Dec)",
    "check_by": "2026-12-19",
-   "outcome": null
+   "outcome": "push",
+   "result": "Stop not hit (Kitco low close 3,646.80) but gold fell 2.3% on the week, not firmer",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 190,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 190): bitcoin lower; wrong on a close above $51,000 by 18 December (Coinbase $46,728, 21:13 UTC 11 Dec)",
    "check_by": "2026-12-19",
-   "outcome": null
+   "outcome": "right",
+   "result": "Bitcoin 45,496 on 18 Dec, under 51,000 (Coinbase)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 190,
    "desk": "The Macro Desk",
    "claim": "Call condition (No. 190, restated): the 10-year real yield closes below 2.60% by 18 December would change the real-rate-shock call (2.79 on 11 Dec, US Treasury)",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "Not triggered: 10-yr real yield low 2.77 (15 Dec), 2.84 on 18 Dec (Treasury); call held",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 190,
@@ -10975,7 +11182,10 @@
    "desk": "Screen & Sound",
    "claim": "Ozzy Osbourne & Black Sabbath's Back To The Beginning enters the UK Official Albums Chart top 10 in the chart dated 18 Dec 2026",
    "check_by": "2026-12-19",
-   "outcome": null
+   "outcome": "right",
+   "result": "Back To The Beginning - Live entered the Official Albums Chart at No. 6 in the chart dated 18-24 Dec (officialcharts.com/charts/albums-chart, read 18 Dec)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 190,
@@ -11115,35 +11325,50 @@
    "desk": "The Macro Desk",
    "claim": "Lean (No. 191): PIMCO Income (SGD-hedged and USD classes) higher; wrong if the US 10-year closes above 5.00% on 18 December (4.88 on 11 Dec, Treasury)",
    "check_by": "2026-12-19",
-   "outcome": null
+   "outcome": "push",
+   "result": "Stop not hit (10-yr 4.98 on 18 Dec) but the fund did not rise: S$-hedged -0.12% on the week (POEMS)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 191,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 191): gold firmer as real yields ease; wrong on a Kitco close below $3,640 by 18 December ($3,730.80 on 11 Dec)",
    "check_by": "2026-12-19",
-   "outcome": null
+   "outcome": "push",
+   "result": "Stop not hit (Kitco low close 3,646.80) but gold fell 2.3% on the week, not firmer",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 191,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 191): bitcoin range-bound; wrong on a close outside $43,000-52,000 by 18 December",
    "check_by": "2026-12-19",
-   "outcome": null
+   "outcome": "right",
+   "result": "Bitcoin closes 43,982-47,606, inside 43,000-52,000 (Coinbase)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 191,
    "desk": "The Macro Desk",
    "claim": "ECB raises its deposit rate to 2.75% on 17 December",
    "check_by": "2026-12-17",
-   "outcome": null
+   "outcome": "right",
+   "result": "ECB deposit rate 2.75% from 23 Dec (ECB)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 191,
    "desk": "The Macro Desk",
    "claim": "Bank of England raises Bank Rate to 4.25% on 17 December",
    "check_by": "2026-12-17",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "BoE held 4.00% by 5-4 (BoE minutes)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 191,
@@ -11269,14 +11494,20 @@
    "desk": "The Macro Desk",
    "claim": "Lean: PIMCO GIS Income shows a small positive week; wrong if the US 10-year closes above 5.00% by 18 Dec",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "push",
+   "result": "Stop not hit (10-yr 4.98 on 18 Dec) but the fund did not rise: S$-hedged -0.12% on the week (POEMS)",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 192,
    "desk": "The Macro Desk",
    "claim": "Lean: gold (Kitco spot) does not close above US$3,800 by 18 Dec (3,731 on 11 Dec)",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "right",
+   "result": "Kitco max close 3,730.80, under 3,800",
+   "graded": "2026-12-19",
+   "gradedIn": 197
   },
   {
    "issue": 192,
@@ -11781,6 +12012,139 @@
    "desk": "The Home Lab",
    "claim": "llama.cpp merges Mistral 5 support (PR #35028 or successor) by 17 Jan 2027",
    "check_by": "2027-01-17",
+   "outcome": null
+  },
+  {
+   "issue": 197,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 197): VWRA steady; wrong on a NAV outside US$174-186 on 24 December (178.24 on 17 Dec, Vanguard)",
+   "check_by": "2026-12-26",
+   "outcome": null
+  },
+  {
+   "issue": 197,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 197): PIMCO Income (S$-hedged and US$ classes) flat; wrong if the US 10-year closes above 5.10% or below 4.85% by 24 December (4.98 on 18 Dec)",
+   "check_by": "2026-12-26",
+   "outcome": null
+  },
+  {
+   "issue": 197,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 197): gold lower; wrong on a Kitco close above US$3,720 by 24 December (3,646.80 on 18 Dec)",
+   "check_by": "2026-12-26",
+   "outcome": null
+  },
+  {
+   "issue": 197,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 197): bitcoin lower; wrong on a close above US$49,000 by 24 December (Coinbase 45,496, 21:11 UTC 18 Dec)",
+   "check_by": "2026-12-26",
+   "outcome": null
+  },
+  {
+   "issue": 197,
+   "desk": "The Macro Desk",
+   "claim": "Call condition (new, No. 197): S&P 500 forward P/E back above 18.5 by 31 Jan 2027 with the 10-year real yield still above 2.60 would change the call (16.9 and 2.84)",
+   "check_by": "2027-01-31",
+   "outcome": null
+  },
+  {
+   "issue": 197,
+   "desk": "The Macro Desk",
+   "claim": "Call condition (No. 197): junk-bond spread closes above 4.00 by 31 Dec 2026 (3.71 on 17 Dec)",
+   "check_by": "2026-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 197,
+   "desk": "The Long Read",
+   "claim": "Miki City's burial-ban ordinance passes unamended and takes effect by 1 Apr 2027",
+   "check_by": "2027-04-01",
+   "outcome": null
+  },
+  {
+   "issue": 197,
+   "desk": "The Long Read",
+   "claim": "Japan publishes its 129-authority burial survey by 31 Mar 2027 but issues no national burial guideline by 30 Sep 2027",
+   "check_by": "2027-09-30",
+   "outcome": null
+  },
+  {
+   "issue": 197,
+   "desk": "The Long Read",
+   "claim": "Sanseito's cremation-in-principle bill is tabled in 2027 and not enacted by 31 Dec 2027",
+   "check_by": "2027-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 197,
+   "desk": "The Long Read",
+   "claim": "Another municipality outside Hyogo adopts a burial ban in principle by 31 Dec 2027",
+   "check_by": "2027-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 197,
+   "desk": "The Long Read",
+   "claim": "Japan's FY2026 adult body burials (published ~Oct 2027) stay below 120",
+   "check_by": "2027-11-30",
+   "outcome": null
+  },
+  {
+   "issue": 197,
+   "desk": "The Long Read",
+   "claim": "No NYT/BBC/Reuters/FT/Economist/Bloomberg/Guardian feature on Japan's municipal burial bans by 31 Mar 2027",
+   "check_by": "2027-03-31",
+   "outcome": null
+  },
+  {
+   "issue": 197,
+   "desk": "Screen & Sound",
+   "claim": "Avengers: Doomsday's North American opening weekend (18-20 Dec) comes in below the US$360m record",
+   "check_by": "2026-12-21",
+   "outcome": null
+  },
+  {
+   "issue": 197,
+   "desk": "The World",
+   "claim": "No Secretary-General is appointed by the General Assembly before 1 Jan 2027; a caretaker or acting arrangement starts the year",
+   "check_by": "2027-01-02",
+   "outcome": null
+  },
+  {
+   "issue": 197,
+   "desk": "Technology",
+   "claim": "No indictment of Megaspeed's Alice Huang or Kang Wei is unsealed by 15 Jan 2027",
+   "check_by": "2027-01-15",
+   "outcome": null
+  },
+  {
+   "issue": 197,
+   "desk": "Singapore",
+   "claim": "MAS announces regulatory action against Nium/Instarem over the December outage by 31 Mar 2027",
+   "check_by": "2027-03-31",
+   "outcome": null
+  },
+  {
+   "issue": 197,
+   "desk": "The Travel Desk",
+   "claim": "SIA's Dubai route (SQ494/495) actually restarts on 1 May 2027 without a further postponement",
+   "check_by": "2027-05-01",
+   "outcome": null
+  },
+  {
+   "issue": 197,
+   "desk": "The Kit",
+   "claim": "FiiO DM11 is on sale outside China by 31 Jan 2027 at US$139.99-149",
+   "check_by": "2027-01-31",
+   "outcome": null
+  },
+  {
+   "issue": 197,
+   "desk": "The Table",
+   "claim": "bb.q Chicken VivoCity gets its first unpaid (non-media-tasting) review by 31 Jan 2027",
+   "check_by": "2027-01-31",
    "outcome": null
   }
  ]

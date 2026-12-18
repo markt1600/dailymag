@@ -2551,9 +2551,10 @@
       "venue": "BB.Q Chicken",
       "key": "BB.Q Chicken",
       "runs": [
-        168
+        168,
+        197
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 168 build",
       "note": "opening run — record the peg here"
     },
@@ -3307,9 +3308,29 @@
       "status": "OPEN",
       "checked": "No. 196 build",
       "note": "opening run: Tiong Bahru Plaza outlet opened 17 Dec, S$9 lunch sets (single-sourced)"
+    },
+    {
+      "venue": "YAYAYA",
+      "key": "YAYAYA",
+      "runs": [
+        197
+      ],
+      "status": "OPEN",
+      "checked": "No. 197 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Sip Sip",
+      "key": "Sip Sip",
+      "runs": [
+        197
+      ],
+      "status": "OPEN",
+      "checked": "No. 197 build",
+      "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 197,
+  "barred_for_issue": 198,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3459,6 +3480,7 @@
     "Soi Stories",
     "Casa Vostra",
     "Hippopotato",
+    "BB.Q Chicken",
     "Lobang",
     "Stamford Social",
     "Hot Burg",
@@ -3480,8 +3502,6 @@
     "Jean-Pierre",
     "Hot Crush",
     "Xing Yue Xuan",
-    "Busan Pork Soup",
-    "Unlucky Day",
     "Fieldnotes",
     "BŌTO",
     "The Daily Fiesta",
@@ -3490,6 +3510,8 @@
     "1910 Bistro",
     "Nasty Cookie",
     "Kushi Japanese Dining",
-    "Saizeriya"
+    "Saizeriya",
+    "YAYAYA",
+    "Sip Sip"
   ]
 }

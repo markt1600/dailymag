@@ -3692,9 +3692,9 @@
       "kind": "fact",
       "item": "Kettlebell Kings competition bell construction, tolerance and price (kettlebellkings.com HTTP 402 to this desk, 4 Dec 2026)",
       "due": "",
-      "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: Re-tried 19 Dec: kettlebellkings.com returns HTTP 402 to the sandbox again; the kettlebell Atelier ran in No. 183 and will not be revisited — no longer matters."
     },
     {
       "id": "H337",
@@ -3703,9 +3703,9 @@
       "kind": "fact",
       "item": "Dragon Door RKC kettlebell current price and country of casting (dragondoor.com HTTP 402; BarBend US$118.75 dated Nov 2024 printed instead)",
       "due": "",
-      "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: Re-tried 19 Dec: dragondoor.com HTTP 429; the No. 183 kettlebell Atelier is closed — no longer matters."
     },
     {
       "id": "H338",
@@ -3725,9 +3725,9 @@
       "kind": "fact",
       "item": "Which foundries cast Rogue's imported Ductile and Competition kettlebells, and where (Rogue pages say only \"Made in USA: No\")",
       "due": "",
-      "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: Re-tried 19 Dec: Rogue's competition-bell page now 404s and names no foundry; Atelier (No. 183) closed — no longer matters."
     },
     {
       "id": "H340",
@@ -3780,9 +3780,9 @@
       "kind": "fact",
       "item": "Duan et al. JAMA Pediatrics short-video study: viewing-time cut-off for \"high\" (commentators give 120 or 180 min/day) and the 10,048 analysed vs ~18,000 enrolled reported by 24matins — full text (JAMA 403)",
       "due": "",
-      "status": "OPEN",
-      "checked": "191",
-      "outcome": "Valero Aguayo via SMC: >180 min/day; full text unread"
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: STALE 14 issues: Duan JAMA Pediatrics cut-off never published by commentators; Family Desk has moved on."
     },
     {
       "id": "H345",
@@ -3802,9 +3802,9 @@
       "kind": "fact",
       "item": "Guo et al. Cell Metab 2 Dec 2026 (excessive exercise, EPDR1, muscle acidification): full text (cell.com 403) — where 'excessive' begins in THPA/UK Biobank, marathon cohort size, bicarbonate dose; second outlet",
       "due": "",
-      "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "197",
+      "outcome": "No. 197: Guo et al. Cell Metab abstract read via Europe PMC: J-curve in human cohorts, EPDR1 mechanism and bicarbonate in mice; human thresholds still unread (paywall); printed p19"
     },
     {
       "id": "H347",
@@ -3813,9 +3813,9 @@
       "kind": "fact",
       "item": "Vacheron Constantin Acanthus Leaves (9700C/000G-204C): minute repeater activated by slide on left caseband (Monochrome, VC spec as relayed) or by the bezel (SJX)? Check VC press kit PDF",
       "due": "",
-      "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: STALE: Acanthus Leaves mechanism detail; unique piece, no further coverage; Good Life moved on."
     },
     {
       "id": "H348",
@@ -3835,9 +3835,9 @@
       "kind": "fact",
       "item": "Qwen 4 language leakage (Chinese characters in German, French, Russian output; QwenLM/Qwen4 issue #15): fix, updated checkpoint or chat template from Qwen",
       "due": "",
-      "status": "OPEN",
-      "checked": "193",
-      "outcome": "Qwen4 issue #15 in backlog as enhancement (8 Dec); community LoRA only"
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: STALE: Qwen 4 leakage issue superseded by later Qwen releases; no longer matters."
     },
     {
       "id": "H350",
@@ -3846,9 +3846,9 @@
       "kind": "date",
       "item": "Further Qwen 4 open-weight sizes beyond 35B-A3B (e.g. a dense 27B)",
       "due": "2026-12-31",
-      "status": "OPEN",
-      "checked": "193",
-      "outcome": "No new Qwen 4 sizes since 3 Dec"
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: STALE: further Qwen 4 sizes overtaken by later model news; Home Lab moved on."
     },
     {
       "id": "H351",
@@ -3868,9 +3868,9 @@
       "kind": "date",
       "item": "Nikon Z70 Singapore S$ price and availability (nikon.com.sg returned 403 on 5 Dec SGT)",
       "due": "2026-12-20",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": "No SG price published"
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: Duplicate of H571 (Nikon Z70 S$ price); carried there."
     },
     {
       "id": "H353",
@@ -3890,9 +3890,9 @@
       "kind": "fact",
       "item": "Gontor Men of Fajr video (Yeni Safak, 4 Dec): date filmed and headcount not given",
       "due": "",
-      "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: STALE: Gontor video details unrecoverable; Undercurrent (No. 183) closed."
     },
     {
       "id": "H355",
@@ -3901,9 +3901,9 @@
       "kind": "fact",
       "item": "Tiznit, Morocco: local authorities halted a Fajr children's group for lack of permit (single-sourced to Harakatuna, 30 Nov)",
       "due": "",
-      "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: STALE: Tiznit single-sourced claim; Undercurrent closed, not returning."
     },
     {
       "id": "H356",
@@ -3912,9 +3912,9 @@
       "kind": "fact",
       "item": "Aksi 112 (11 Feb 2017) Istiqlal dawn-prayer crowd: 'over 200,000' from Wikipedia only; Tirto refused (403); no police count found",
       "due": "",
-      "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: STALE: Aksi 212 crowd figure; Undercurrent closed, not returning."
     },
     {
       "id": "H357",
@@ -3923,9 +3923,9 @@
       "kind": "fact",
       "item": "Probolinggo dawn pocket money: daily attendance numbers since Sep 2026 (Radar Bromo gives only the 50/day cap)",
       "due": "",
-      "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: STALE: Probolinggo attendance never published; Undercurrent closed."
     },
     {
       "id": "H358",
@@ -3967,9 +3967,9 @@
       "kind": "fact",
       "item": "r/kendo subscriber count and owner threads on bogu regret and carbon shinai (reddit refused the desk, No. 183)",
       "due": "",
-      "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: STALE: reddit refuses the sandbox; kendo Rabbit Hole (No. 183) closed."
     },
     {
       "id": "H362",
@@ -3978,9 +3978,9 @@
       "kind": "fact",
       "item": "Current OnePA HealthierSG kendo beginner course fees (S$120-130 and S$200-210 seen in search listings; course pages returned 404, No. 183)",
       "due": "",
-      "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: STALE: OnePA fee pages unreadable; kendo Rabbit Hole closed."
     },
     {
       "id": "H363",
@@ -3989,9 +3989,9 @@
       "kind": "fact",
       "item": "Hasegawa carbon shinai: current AJKF/FIK approval wording at a primary source and current price (only E-Bogu category text and a Bushizo interview read, No. 183)",
       "due": "",
-      "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: STALE: carbon shinai approval; kendo Rabbit Hole closed."
     },
     {
       "id": "H364",
@@ -4044,9 +4044,9 @@
       "kind": "fact",
       "item": "METI's 4 Dec statement on Indonesian electricity imports at a primary source (not in METI newsroom; read via AsiaOne and Mothership); Aurora Energy Research 19-27 US cent delivered-cost estimate and BloombergNEF (Felix Kosasih) 20-22 cent expectation (Edge Singapore and Jakarta Post refused)",
       "due": "",
-      "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: STALE: METI 4 Dec statement never located; story passed."
     },
     {
       "id": "H369",
@@ -4088,9 +4088,9 @@
       "kind": "fact",
       "item": "House committees' transcripts of Huang (1 Dec) and Teter (2 Dec) transcribed interviews: release and content",
       "due": "",
-      "status": "OPEN",
-      "checked": "184",
-      "outcome": "re-checked by desk, still open"
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: STALE: Huang/Teter transcripts not released in 14 issues; H394 tracks Teter; no longer worth carrying."
     },
     {
       "id": "H373",
@@ -4099,9 +4099,9 @@
       "kind": "date",
       "item": "Delta SEA-SIN: exact launch date, flight times and sale date (Delta release 2 Dec says Q4 2027, subject to government approval; Mainly Miles expects sales in January)",
       "due": "2027-01-31",
-      "status": "OPEN",
-      "checked": "191",
-      "outcome": "Delta still Q4 2027 only"
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: Duplicate of H555 (Delta SEA–SIN launch date); carried there."
     },
     {
       "id": "H374",
@@ -4121,9 +4121,9 @@
       "kind": "fact",
       "item": "Niseko United actual opening day 2026-27 (scheduled 28 Nov; snow report 4 Dec read, opening not confirmed at source) and Shin Mori-no Gondola phase-1 opening date",
       "due": "",
-      "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: STALE: Niseko opening day long past; Travel Desk moved on."
     },
     {
       "id": "H376",
@@ -4132,9 +4132,9 @@
       "kind": "fact",
       "item": "Mercure Niseko Resort (East Hirafu, 176 rooms) opening date and rates — only via Deep Arrival citing Accor/Travel Extra",
       "due": "",
-      "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: STALE: Mercure Niseko opening detail; Travel Desk moved on."
     },
     {
       "id": "H377",
@@ -4143,9 +4143,9 @@
       "kind": "fact",
       "item": "Furano ski school 2026-27 prices at source (FISS / Furano Snow School pages carried none; printed Snowthere's figures)",
       "due": "",
-      "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: STALE: Furano ski-school prices; Travel Desk moved on."
     },
     {
       "id": "H378",
@@ -4154,9 +4154,9 @@
       "kind": "fact",
       "item": "Sarov VNIIEF blast (3 Dec): names/roles of the five dead, cause beyond 'self-detonation of a gunpowder charge', any IAEA follow-up",
       "due": "",
-      "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: STALE: Sarov blast victims never named by Rosatom; story passed."
     },
     {
       "id": "H379",
@@ -4165,9 +4165,9 @@
       "kind": "date",
       "item": "Venezuela: whether Edmundo González's 2024 arrest warrant is formally withdrawn or he is pardoned; whether Rodríguez's 1 Dec pardons (no names or numbers) are published",
       "due": "2026-12-31",
-      "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: STALE: Venezuela warrant question; no reporting in 14 issues, story passed."
     },
     {
       "id": "H380",
@@ -4176,9 +4176,9 @@
       "kind": "fact",
       "item": "Venezuela: whether the 2024 law barring office to politicians who called for foreign sanctions is actually repealed (Jorge Rodríguez, Nov 2026)",
       "due": "",
-      "status": "OPEN",
-      "checked": "183",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: STALE: Venezuela sanctions-law question; story passed."
     },
     {
       "id": "H381",
@@ -4430,8 +4430,8 @@
       "item": "Fares for the SIA/Malaysia Airlines earlier-flight switch, and RTS Link fares",
       "due": "",
       "status": "OPEN",
-      "checked": "184",
-      "outcome": ""
+      "checked": "197",
+      "outcome": "RTS Link opens Feb 2027 per 2 Oct joint statement; fares unannounced"
     },
     {
       "id": "H404",
@@ -5244,8 +5244,8 @@
       "item": "RWS laundering case: court 16 Dec; any GRA action against RWS",
       "due": "2026-12-16",
       "status": "OPEN",
-      "checked": "196",
-      "outcome": "No report of the 16 Dec mention found; GRA pages JS-only"
+      "checked": "197",
+      "outcome": "No report found of the 16 Dec hearing"
     },
     {
       "id": "H478",
@@ -5276,9 +5276,9 @@
       "kind": "fact",
       "item": "Comic Market 109 (29–31 Dec) wristband price — not on comiket.co.jp front page",
       "due": "",
-      "status": "OPEN",
-      "checked": "189",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "197",
+      "outcome": "No. 197: Comiket 109 AM wristband ¥1,210 in stores / ¥1,331 eplus e-ticket; PM ¥440, ¥1,000 on site (comiket.co.jp C109 ticket page, read 18 Dec); printed p24"
     },
     {
       "id": "H481",
@@ -5408,9 +5408,9 @@
       "kind": "date",
       "item": "Bank of Japan 17–18 Dec decision: rate (1.25% → 1.5% expected by 70 of 70 in Reuters poll), vote and dissents, read at boj.or.jp",
       "due": "2026-12-18",
-      "status": "OPEN",
-      "checked": "194",
-      "outcome": "Reuters poll: 70 of 70 expect 1.25->1.50 on 18 Dec"
+      "status": "RESOLVED",
+      "checked": "197",
+      "outcome": "No. 197: BoJ raised to 1.5% by 7-2 on 18 Dec, effective 21 Dec (BoJ statement, read); printed p14"
     },
     {
       "id": "H493",
@@ -5474,9 +5474,9 @@
       "kind": "fact",
       "item": "Changi Airport breach: which passengers and what period the 1.7m records cover, attacker/ransom attribution, and whether the count rises after 'initial checks' (CAG newsroom body did not render; read via ST/AsiaOne)",
       "due": "",
-      "status": "OPEN",
-      "checked": "193",
-      "outcome": "Nothing new after 12 Dec"
+      "status": "DROPPED",
+      "checked": "197",
+      "outcome": "No. 197: Changi breach details never published in 8 issues; Singapore desk moved on; reopen only on a PDPC decision (H499 carries it)"
     },
     {
       "id": "H499",
@@ -6102,8 +6102,8 @@
       "item": "Delta SEA–SIN launch date, flight times and sale date (H373 carried; Mainly Miles 6 Dec expects January sale)",
       "due": "2027-01-31",
       "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "checked": "197",
+      "outcome": "Delta still 'Q4 2027' (newsroom, 18 Dec)"
     },
     {
       "id": "H556",
@@ -6113,8 +6113,8 @@
       "item": "Swiss Travel Pass 2027 price table (H212 carried; SBB page read 11 Dec still 'valid until 31 December 2026')",
       "due": "2027-01-02",
       "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "checked": "197",
+      "outcome": "SBB 403, MySwitzerland 406"
     },
     {
       "id": "H557",
@@ -6542,8 +6542,8 @@
       "item": "EU 2028-34 budget and EUR45bn Ukraine loan for 2027: outcome of the rescheduled late-January 2027 European Council",
       "due": "2027-01-31",
       "status": "OPEN",
-      "checked": "192",
-      "outcome": ""
+      "checked": "197",
+      "outcome": "EU summit deferred MFF/loan to 21-22 Jan special council"
     },
     {
       "id": "H596",
@@ -6630,8 +6630,8 @@
       "item": "ScootPlus KrisFlyer award rates and start date (SIA: 'early 2027'; no chart published as of 15 Dec 2026)",
       "due": "2027-03-31",
       "status": "OPEN",
-      "checked": "193",
-      "outcome": ""
+      "checked": "197",
+      "outcome": "No ScootPlus award chart; 'early 2027'"
     },
     {
       "id": "H604",
@@ -6817,8 +6817,8 @@
       "item": "Chinakuri No. 3 colliery (West Bengal): final toll and settled headcount (51/57/58/105+ in conflict); DGMS finding on the contractor",
       "due": "2026-12-20",
       "status": "OPEN",
-      "checked": "195",
-      "outcome": "ECL: 18 dead on 16 Dec; trapped count unsettled"
+      "checked": "197",
+      "outcome": "Chinakuri toll 42 on 18 Dec, ~20 still missing; not final"
     },
     {
       "id": "H621",
@@ -6992,9 +6992,9 @@
       "kind": "fact",
       "item": "MAS Survey of Professional Forecasters Dec 2026 medians read at the MAS PDF (Bernama only)",
       "due": "",
-      "status": "OPEN",
-      "checked": "195",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "197",
+      "outcome": "No. 197: MAS SPF Dec 2026: 2026 GDP 6.0%, 2027 3.8%, CPI 1.9/1.9, core 1.7/1.9, NODX +34.8%, AI bubble risk 87.5% (MAS PDF, read at source); printed p5"
     },
     {
       "id": "H637",
@@ -7015,8 +7015,8 @@
       "item": "US-China trade truce: extended or lapsed by 10 Jan 2027",
       "due": "2027-01-10",
       "status": "OPEN",
-      "checked": "195",
-      "outcome": ""
+      "checked": "197",
+      "outcome": "Truce still expires 10 Jan; no extension"
     },
     {
       "id": "H639",
@@ -7070,8 +7070,8 @@
       "item": "First owner-measured tok/s for DeepSeek-V4.1-Flash-1214 on one consumer GPU",
       "due": "",
       "status": "OPEN",
-      "checked": "195",
-      "outcome": ""
+      "checked": "197",
+      "outcome": "Only developer figures (27 tok/s RTX 5090) so far"
     },
     {
       "id": "H644",
@@ -7114,8 +7114,8 @@
       "item": "Avengers: Doomsday North American opening weekend (18-20 Dec) against US$385-420m tracking",
       "due": "2026-12-21",
       "status": "OPEN",
-      "checked": "195",
-      "outcome": ""
+      "checked": "197",
+      "outcome": "Previews US$72m record; weekend estimate due 20 Dec"
     },
     {
       "id": "H648",
@@ -7212,9 +7212,9 @@
       "kind": "date",
       "item": "Bank of Japan 18 Dec decision and Ueda's guidance; Japan November CPI (grade Nos. 162, 182, 189 predictions)",
       "due": "2026-12-18",
-      "status": "OPEN",
-      "checked": "196",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "197",
+      "outcome": "No. 197: BoJ 1.5% 7-2, Ueda 'no preset idea' on pace; Japan Nov core CPI 2.6% (Stat Bureau, read); printed p14"
     },
     {
       "id": "H657",
@@ -7301,8 +7301,8 @@
       "item": "Commerce rule requiring smuggled chips be disable-able (Lutnick: within a month)",
       "due": "2027-01-17",
       "status": "OPEN",
-      "checked": "196",
-      "outcome": ""
+      "checked": "197",
+      "outcome": "Rule not among 18 Dec Federal Register filings"
     },
     {
       "id": "H665",
@@ -7312,8 +7312,8 @@
       "item": "Indictment of Megaspeed's Alice Huang and Kang Wei",
       "due": "2027-01-31",
       "status": "OPEN",
-      "checked": "196",
-      "outcome": ""
+      "checked": "197",
+      "outcome": "No indictment by 18 Dec night"
     },
     {
       "id": "H666",
@@ -7322,9 +7322,9 @@
       "kind": "date",
       "item": "llama.cpp merges Mistral 5 support (PR #35028); Nano and Flash leave preview",
       "due": "2027-01-17",
-      "status": "OPEN",
-      "checked": "196",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "197",
+      "outcome": "No. 197: llama.cpp merged Mistral 5 Nano/Flash support in PR #35028 on 17 Dec; official GGUFs 18 Dec (GitHub, read); models still preview; printed p8"
     },
     {
       "id": "H667",
@@ -7334,8 +7334,8 @@
       "item": "Supreme Court ruling on the motion to restore a 16-vote threshold in the Duterte conviction",
       "due": "2027-01-31",
       "status": "OPEN",
-      "checked": "196",
-      "outcome": ""
+      "checked": "197",
+      "outcome": "SC on recess to January; motion for reconsideration pending; Duterte camp weighing certiorari"
     },
     {
       "id": "H668",
@@ -7345,8 +7345,8 @@
       "item": "Marcos's vice-presidential nominee and the congressional confirmation vote",
       "due": "2027-01-15",
       "status": "OPEN",
-      "checked": "196",
-      "outcome": ""
+      "checked": "197",
+      "outcome": "No VP nominee yet; Marcos 'in the coming days' (17 Dec)"
     },
     {
       "id": "H669",
@@ -7356,7 +7356,172 @@
       "item": "IDF and UN investigations into the UNDOF post deaths on the Golan",
       "due": "",
       "status": "OPEN",
-      "checked": "196",
+      "checked": "197",
+      "outcome": "Both inquiries open, no conclusions"
+    },
+    {
+      "id": "H670",
+      "since": "197",
+      "desk": "The World",
+      "kind": "date",
+      "item": "Secretary-General: twelfth straw poll or caretaker appointment before 1 Jan; who is named",
+      "due": "2027-01-02",
+      "status": "OPEN",
+      "checked": "197",
+      "outcome": ""
+    },
+    {
+      "id": "H671",
+      "since": "197",
+      "desk": "Technology",
+      "kind": "fact",
+      "item": "Singapore MTI/MHA response to the 13 Singapore Entity List entries of 18 Dec",
+      "due": "",
+      "status": "OPEN",
+      "checked": "197",
+      "outcome": ""
+    },
+    {
+      "id": "H672",
+      "since": "197",
+      "desk": "Singapore",
+      "kind": "date",
+      "item": "MAS root-cause findings on Nium/Instarem and any regulatory action",
+      "due": "2027-03-31",
+      "status": "OPEN",
+      "checked": "197",
+      "outcome": ""
+    },
+    {
+      "id": "H673",
+      "since": "197",
+      "desk": "The Travel Desk",
+      "kind": "fact",
+      "item": "SIA's own advisory confirming SQ494/495 cancelled to 30 Apr and 1 May restart (404 on 18 Dec)",
+      "due": "",
+      "status": "OPEN",
+      "checked": "197",
+      "outcome": ""
+    },
+    {
+      "id": "H674",
+      "since": "197",
+      "desk": "The Travel Desk",
+      "kind": "fact",
+      "item": "Gwanghwamun Market end date (2 Jan vs 10 Jan conflict)",
+      "due": "",
+      "status": "OPEN",
+      "checked": "197",
+      "outcome": ""
+    },
+    {
+      "id": "H675",
+      "since": "197",
+      "desk": "The Travel Desk",
+      "kind": "fact",
+      "item": "Yongpyong/High1 2026-27 season dates and lift prices (site 503)",
+      "due": "",
+      "status": "OPEN",
+      "checked": "197",
+      "outcome": ""
+    },
+    {
+      "id": "H676",
+      "since": "197",
+      "desk": "The Long Read",
+      "kind": "date",
+      "item": "Miki City council vote on the burial ordinance: date and result",
+      "due": "2026-12-25",
+      "status": "OPEN",
+      "checked": "197",
+      "outcome": ""
+    },
+    {
+      "id": "H677",
+      "since": "197",
+      "desk": "The Long Read",
+      "kind": "date",
+      "item": "Sanseito cremation-in-principle bill text and sponsors",
+      "due": "2027-03-31",
+      "status": "OPEN",
+      "checked": "197",
+      "outcome": ""
+    },
+    {
+      "id": "H678",
+      "since": "197",
+      "desk": "The Long Read",
+      "kind": "fact",
+      "item": "Tanada 420,000 Muslim estimate read at the primary PDF (525 on 18 Dec)",
+      "due": "",
+      "status": "OPEN",
+      "checked": "197",
+      "outcome": ""
+    },
+    {
+      "id": "H679",
+      "since": "197",
+      "desk": "The Kit",
+      "kind": "date",
+      "item": "FiiO DM11 Singapore price and retailer",
+      "due": "2027-01-31",
+      "status": "OPEN",
+      "checked": "197",
+      "outcome": ""
+    },
+    {
+      "id": "H680",
+      "since": "197",
+      "desk": "The Good Life",
+      "kind": "ask",
+      "item": "Moritz Grossmann Corner Stone Jade: jade sourcing statement and S$ price",
+      "due": "",
+      "status": "OPEN",
+      "checked": "197",
+      "outcome": ""
+    },
+    {
+      "id": "H681",
+      "since": "197",
+      "desk": "The Diary",
+      "kind": "fact",
+      "item": "Face values for Kenshi Yonezu, Freya Skye and Disney On Ice SG (Ticketmaster 403)",
+      "due": "",
+      "status": "OPEN",
+      "checked": "197",
+      "outcome": ""
+    },
+    {
+      "id": "H682",
+      "since": "197",
+      "desk": "The Table",
+      "kind": "fact",
+      "item": "YAYAYA Orchard Plaza prices and first independent review",
+      "due": "",
+      "status": "OPEN",
+      "checked": "197",
+      "outcome": ""
+    },
+    {
+      "id": "H683",
+      "since": "197",
+      "desk": "Fitness",
+      "kind": "fact",
+      "item": "Guo et al. human volume threshold and effect sizes from the full text",
+      "due": "",
+      "status": "OPEN",
+      "checked": "197",
+      "outcome": ""
+    },
+    {
+      "id": "H684",
+      "since": "197",
+      "desk": "The Macro Desk",
+      "kind": "date",
+      "item": "VWRA 18 Dec NAV to grade Nos. 191/192 leans (near US$180)",
+      "due": "2026-12-21",
+      "status": "OPEN",
+      "checked": "197",
       "outcome": ""
     }
   ],
@@ -7392,38 +7557,13 @@
     "H309",
     "H310",
     "H329",
-    "H336",
-    "H337",
     "H338",
-    "H339",
     "H340",
-    "H344",
     "H345",
-    "H346",
-    "H347",
     "H348",
-    "H349",
-    "H350",
     "H351",
-    "H352",
-    "H354",
-    "H355",
-    "H356",
-    "H357",
-    "H361",
-    "H362",
-    "H363",
     "H364",
     "H367",
-    "H368",
-    "H372",
-    "H373",
-    "H375",
-    "H376",
-    "H377",
-    "H378",
-    "H379",
-    "H380",
     "H381",
     "H382",
     "H383",
@@ -7501,7 +7641,6 @@
     "H473",
     "H474",
     "H477",
-    "H480",
     "H481",
     "H483",
     "H484",
@@ -7511,10 +7650,8 @@
     "H488",
     "H489",
     "H490",
-    "H492",
     "H494",
     "H495",
-    "H498",
     "H499",
     "H500",
     "H501",
@@ -7630,7 +7767,6 @@
     "H631",
     "H632",
     "H635",
-    "H636",
     "H638",
     "H639",
     "H640",
@@ -7649,7 +7785,6 @@
     "H653",
     "H654",
     "H655",
-    "H656",
     "H657",
     "H658",
     "H659",
@@ -7659,9 +7794,23 @@
     "H663",
     "H664",
     "H665",
-    "H666",
     "H667",
     "H668",
-    "H669"
+    "H669",
+    "H670",
+    "H671",
+    "H672",
+    "H673",
+    "H674",
+    "H675",
+    "H676",
+    "H677",
+    "H678",
+    "H679",
+    "H680",
+    "H681",
+    "H682",
+    "H683",
+    "H684"
   ]
 }

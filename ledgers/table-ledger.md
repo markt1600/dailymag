@@ -278,7 +278,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Bagel Chef | Bagel Chef | 167 | OPEN | No. 167 build | opening run — record the peg here |
 | Pugners Dining | Pugners Dining | 168 | OPEN | No. 168 build | opening run — record the peg here |
 | Sagye Lite | Sagye Lite | 168 | OPEN | No. 168 build | opening run — record the peg here |
-| BB.Q Chicken | BB.Q Chicken | 168 | OPEN | No. 168 build | opening run — record the peg here |
+| BB.Q Chicken | BB.Q Chicken | 168, 197 | SPENT | No. 168 build | opening run — record the peg here |
 | Lobang | Lobang | 171, 178 | SPENT | No. 171 build | opening run — record the peg here |
 | That Place | That Place | 171 | OPEN | No. 171 build | opening run — record the peg here |
 | British Hainan | British Hainan | 172 | OPEN | No. 172 build | opening run — record the peg here |
@@ -352,3 +352,5 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Nasty Cookie | Nasty Cookie | 195 | OPEN | No. 195 build | opening run — record the peg here |
 | Kushi Japanese Dining | Kushi Japanese Dining | 196 | OPEN | No. 196 build | opening run: MacPherson buffet S$54.90, HungryGoWhere review 14 Dec |
 | Saizeriya | Saizeriya | 196 | OPEN | No. 196 build | opening run: Tiong Bahru Plaza outlet opened 17 Dec, S$9 lunch sets (single-sourced) |
+| YAYAYA | YAYAYA | 197 | OPEN | No. 197 build | opening run — record the peg here |
+| Sip Sip | Sip Sip | 197 | OPEN | No. 197 build | opening run — record the peg here |
