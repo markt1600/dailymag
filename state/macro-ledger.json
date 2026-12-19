@@ -1525,6 +1525,10 @@
     {
      "date": "2026-12-16",
      "value": 4.71
+    },
+    {
+     "date": "2026-12-17",
+     "value": 4.81
     }
    ],
    "name": "US 2-year Treasury yield",
@@ -3059,6 +3063,10 @@
     {
      "date": "2026-12-16",
      "value": 4.9
+    },
+    {
+     "date": "2026-12-17",
+     "value": 4.99
     }
    ],
    "name": "US 10-year Treasury yield",
@@ -4593,6 +4601,10 @@
     {
      "date": "2026-12-16",
      "value": 2.81
+    },
+    {
+     "date": "2026-12-17",
+     "value": 2.86
     }
    ],
    "name": "US 10-year real yield (TIPS)",
@@ -7669,6 +7681,10 @@
     {
      "date": "2026-12-17",
      "value": 0.18
+    },
+    {
+     "date": "2026-12-18",
+     "value": 0.17
     }
    ],
    "name": "US 10-year minus 2-year",
@@ -19753,10 +19769,6 @@
   "unemp": {
    "readings": [
     {
-     "date": "2025-06-01",
-     "value": 4.1
-    },
-    {
      "date": "2025-07-01",
      "value": 4.3
     },
@@ -19830,10 +19842,6 @@
   },
   "claims": {
    "readings": [
-    {
-     "date": "2025-06-07",
-     "value": 246.0
-    },
     {
      "date": "2025-06-14",
      "value": 243.0
@@ -21723,10 +21731,6 @@
   "gdpnow": {
    "readings": [
     {
-     "date": "2025-04-01",
-     "value": 2.902
-    },
-    {
      "date": "2025-07-01",
      "value": 3.4728
     },
@@ -22252,6 +22256,12 @@
      "date": "2026-12-11",
      "value": 0.5713,
      "source": "Farside Investors data as reported by Analytics Insight (Yusuf Islam, 12 Dec 2026), read at source 12 Dec: week ended 11 Dec +571.3m (Mon +214m, Tue +418.2m, Wed +177.1m, Thu+Fri -238m combined); FBTC +606.1m, IBIT +42.2m, GBTC -46.5m, MSBT -47.9m; December first nine sessions -804.2m; daily Mon-Wed confirmed by The Block (SoSoValue, 9 Dec) and Crypto Briefing (10 Dec); farside.co.uk not fetched from the sandbox"
+    },
+    {
+     "date": "2026-12-17",
+     "value": -0.915,
+     "source": "Farside Investors data as reported by FinanceFeeds (Karthik Subramanian, 17 and 18 Dec 2026), read at source 19 Dec: week Mon 14 to Thu 17 Dec about -915m (Tue -250.8m, Wed -281.6m, Thu -89.4m; GBTC -62.1m, IBIT -36.4m, FBTC -33.0m on Thu); six straight outflow sessions -1.153bn; Friday 18 Dec not yet in any named report; farside.co.uk and SoSoValue not fetched from the sandbox; PARTIAL WEEK (four sessions)",
+     "issue": 198
     }
    ],
    "name": "US spot bitcoin ETF net flows, latest week",
@@ -26100,8 +26110,8 @@
     {
      "date": "2026-12-18",
      "value": -0.1152,
-     "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 18 Dec ~21:10 UTC: 1w -0.1152, 1m +0.8808, 3m -1.0219, 6m -3.2070, YTD -3.5513, 1y -3.3382, 12m div yield 6.84; undated (Morningstar data), no price; ex-div 25 Nov SGD 0.046157",
-     "issue": 197
+     "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), re-read at source 19 Dec: unchanged from 18 Dec read: 1w -0.1152, 1m +0.8808, 3m -1.0219, 6m -3.2070, YTD -3.5513, 1y -3.3382, 12m div yield 6.84; undated, no price",
+     "issue": 198
     }
    ],
    "name": "PIMCO GIS Income Fund, SGD-hedged class, 1-week total return",
@@ -26240,9 +26250,9 @@
     },
     {
      "date": "2026-12-18",
-     "value": 3646.8,
-     "source": "Kitco spot gold (kitco.com/charts/gold), read at source 18 Dec ~21:10 UTC, page stamp 18 Dec 4:06pm EST: bid 3,646.80, -46.70 (-1.26%), range 3,627.10-3,713.30; gold/silver ratio 85.7",
-     "issue": 197
+     "value": 3656.9,
+     "source": "Kitco spot gold (kitco.com/charts/gold), re-read at source 19 Dec UTC (market shut; last quote of the week, page stamp shown as 19 Dec 4:08pm EST, inconsistent with header 16:12 NY): bid 3,656.90, -36.60 (-0.99%) on day, range 3,627.10-3,713.30; gold/silver ratio 85.5; supersedes the 3,646.80 read mid-close on 18 Dec",
+     "issue": 198
     }
    ],
    "name": "Gold, spot",
@@ -28639,8 +28649,8 @@
     {
      "date": "2026-12-18",
      "value": 0.0,
-     "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 18 Dec ~21:10 UTC: 1w 0.0000 (exactly zero - possibly a stale NAV), 1m +1.1122, 3m -0.4358, 6m -2.1490, YTD -1.4490, 1y -1.1491, 12m div yield 6.60; undated, no price; ex-div 25 Nov USD 0.0496",
-     "issue": 197
+     "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), re-read at source 19 Dec: unchanged: 1w 0.0000, 1m +1.1122, 3m -0.4358, 6m -2.1490, YTD -1.4490, 1y -1.1491, 12m div yield 6.60; undated, no price",
+     "issue": 198
     }
    ],
    "name": "PIMCO GIS Income Fund, USD class, 1-week total return",
@@ -28664,20 +28674,32 @@
    ]
   },
   {
-   "issue": 197,
-   "date": "2026-12-19",
+   "issue": 198,
+   "date": "2026-12-20",
    "regime": "A real-rate shock: the Federal Reserve tightening",
    "since": 162,
    "triggers": [
     "Junk-bond spread closes above 4.00 points by 31 Dec 2026 (3.71 on 17 Dec)",
-    "FactSet Q4 bottom-up EPS falls below US$93.52 by 15 Jan 2027 (94.56 on 17 Dec)",
-    "Japan 10-year yield closes above 3.10% by 29 Jan 2027 (2.70 on 17 Dec)",
-    "S&P 500 forward P/E back above 18.5 by 31 Jan 2027 without a fall in the 10-year real yield below 2.60 (16.9 and 2.84 on 17-18 Dec)"
+    "US 10-year real yield closes below 2.60% by 15 Jan 2027 (2.84 on 18 Dec, Treasury real curve)",
+    "Japan 10-year yield closes above 3.10% by 29 Jan 2027 (2.70 on 17 Dec)"
    ]
   }
  ],
- "fetched": "2026-12-18T21:03:34Z",
- "fetch_errors": {},
+ "fetched": "2026-12-19T21:35:51Z",
+ "fetch_errors": {
+  "btc": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD']' returned non-",
+  "breakeven10": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE']' returned non-ze",
+  "termprem10": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=THREEFYTP10']' returned n",
+  "fed_bs": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL']' returned non-zer",
+  "tga": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=WTREGEN']' returned non-z",
+  "nfci": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI']' returned non-zero",
+  "ig_oas": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM']' returned no",
+  "core_cpi_yoy": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL']' returned non-",
+  "claims": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA']' returned non-zero",
+  "brent": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU']' returned ",
+  "usdjpy": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS']' returned non-z",
+  "usdcny": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXCHUS']' returned non-z"
+ },
  "holds": {
   "fwd_eps": {
    "issue": 167,
@@ -28698,6 +28720,10 @@
   "china_tsf": {
    "issue": 192,
    "reason": "PBoC November 2026 financial statistics not yet published: pbc.gov.cn news list (goutongjiaoliu/113456/113469) read 13 Dec ~21:10 UTC, latest item 11 Dec (Party committee meeting, Announcement No. 31); no 11月金融统计数据报告 listed; due ~15 Dec"
+  },
+  "vwra": {
+   "issue": 198,
+   "reason": "18 Dec NAV unread: Vanguard product pages vanguard.co.uk/professional, vanguard.co.uk/uk-fund-directory and de.vanguard all returned HTTP 403 to WebFetch on 19 Dec; justETF shows no NAV; LSE close US$180.86 on 18 Dec (Yahoo VWRA.L header, table lacks the row) printed instead; 17 Dec NAV 178.24 stands"
   }
  }
 }

@@ -3031,9 +3031,10 @@
       "venue": "Lumu Kitchen & Bar",
       "key": "Lumu Kitchen & Bar",
       "runs": [
-        185
+        185,
+        198
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 185 build",
       "note": "opening run — record the peg here"
     },
@@ -3328,9 +3329,39 @@
       "status": "OPEN",
       "checked": "No. 197 build",
       "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Lumu Cafe",
+      "key": "Lumu Cafe",
+      "runs": [
+        198
+      ],
+      "status": "OPEN",
+      "checked": "No. 198 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "OverEasy",
+      "key": "OverEasy",
+      "runs": [
+        198
+      ],
+      "status": "OPEN",
+      "checked": "No. 198 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Taste of Grace",
+      "key": "Taste of Grace",
+      "runs": [
+        198
+      ],
+      "status": "OPEN",
+      "checked": "No. 198 build",
+      "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 198,
+  "barred_for_issue": 199,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3500,18 +3531,18 @@
     "Sushi Tachi",
     "Somewhere Nice",
     "Jean-Pierre",
+    "Lumu Kitchen & Bar",
     "Hot Crush",
     "Xing Yue Xuan",
-    "Fieldnotes",
-    "BŌTO",
-    "The Daily Fiesta",
-    "Canette Wine Club",
     "Reference Room",
     "1910 Bistro",
     "Nasty Cookie",
     "Kushi Japanese Dining",
     "Saizeriya",
     "YAYAYA",
-    "Sip Sip"
+    "Sip Sip",
+    "Lumu Cafe",
+    "OverEasy",
+    "Taste of Grace"
   ]
 }

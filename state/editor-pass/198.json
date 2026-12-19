@@ -1,0 +1,242 @@
+{
+ "issue": 198,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "mean_first_read": 3.48,
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Trump told Lee Jae Myung at Mar-a-Lago that the 28,500 US troops in South Korea would leave unless Seoul paid more and cut its trade surplus, though Congress limits how far he can act on it.",
+   "weakest": "\"His office asked the press not to over-read it: the remark concerned trade, not security policy.\" (it is unclear whose office, or which remark)",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Japan approved a ¥66.3 trillion five-year defence plan built to sustain a long war, as Ukraine has had to, but a weak yen means the record sum buys less than it sounds.",
+   "weakest": "\"a decision on nuclear propulsion is due by 2028, by Reuters’ count, or within fiscal 2027, by Kyodo’s\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 4,
+   "says": "Seedly lost users' old bank balances and transactions to hackers more than eight months after it promised to delete them, and the main risk now is scam calls that sound well informed.",
+   "weakest": "\"Banks : MAS has kept the financial sector on heightened alert since 3 December (No. 182).\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 3,
+   "says": "For a dry cabinet, the drying unit and an honest hygrometer matter more than the box, and Toyo's Japanese unit is the grail but runs only on Japan's 100 volts.",
+   "weakest": "The Eureka valve sentence",
+   "verdict": "pass"
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 3,
+   "says": "Taiwan has promised to check its exporters after Washington blacklisted ten Taiwanese firms for diverting AI chips, though it named no firm and set no penalty.",
+   "weakest": "\"Singapore’s trade ministry newsroom carried no statement on the 13 Singapore entries by Saturday.\"",
+   "verdict": "rework",
+   "reason": "The page never explains what the Entity List is or what being on it does; the deck promises a Singapore angle that gets one closing line.",
+   "fixed": "Added a plain-words definition of the Entity List in paragraph two; took the unsupported Singapore angle out of the dek.",
+   "recheck": 4
+  },
+  {
+   "page": 8,
+   "desk": "Technology",
+   "keep_reading": 3,
+   "says": "Meta's free Muse Glimmer 1.5 AI model runs on one home graphics card and tops its size class, but it is slow and refuses half of factual questions.",
+   "weakest": "\"Meta’s 4-bit GGUF is 15.7GB, plus a 1.7GB vision file and a 1.9GB DFlash drafter\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 4,
+   "says": "Samsung's wafer-thin magnetic P7 Wanderer drive clips to a phone so long video records straight onto it, and it is worth the high price only to people who shoot that way.",
+   "weakest": "\"weighs about as much as a small bar of chocolate\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 3,
+   "says": "Hublot has made a 100-piece white ceramic and sapphire winter Big Bang, its second snow edition in 13 months, at a price nobody can agree on.",
+   "weakest": "\"Nobody quite agrees what it costs...\"",
+   "verdict": "rework",
+   "reason": "The price disagreement is stated four times and crowds out the watch itself; settle on one price with one caveat.",
+   "fixed": "Settled on one price (US$38,300) with a single clause on Monochrome's US$34,300; the freed space now describes the watch's ceramic, sapphire and osmium snowflake rotor.",
+   "recheck": 4
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 4,
+   "says": "China cancelled Dune: Part Three's previews and Beijing premiere after its costume designer said Paul's robe was inspired by the Dalai Lama, though no ban has been announced and it opens well elsewhere.",
+   "weakest": "The box-office paragraph the table then repeats",
+   "verdict": "pass"
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "A new American haematology cutoff doubles the share of teenage girls counted as iron-deficient to nearly six in ten, so parents of a tired, pale girl should ask for a ferritin test and which cutoff the lab uses.",
+   "weakest": "\"the main trial for treating it without anaemia, from 1996...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "Girls now start breast development about a year earlier than in 1977, so no sign of puberty by twelve is now near the edge of normal, though first periods have moved far less.",
+   "weakest": "\"limits are the mean ±2 standard deviations... (p = 0.003)\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "The US ten-year yield rose to 4.98% as oil pushed inflation expectations up, and Wednesday's price data could take it through 5%.",
+   "weakest": "\"The Macro Ledger puts the ten-year three-quarters of the way up its one-year range...\"",
+   "verdict": "rework",
+   "reason": "Relies on unexplained VWRA, PIMCO Income, 'the Macro Ledger', 'this desk's view'; deck is about the calendar, which p15 repeats.",
+   "fixed": "Dek rewritten around the yield; VWRA and PIMCO Income glossed where first named; 'Macro Ledger' replaced with plain words; the desk's view stated plainly.",
+   "recheck": 4
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "American savers pulled US$24 billion out of bond funds in four weeks, giving back October's inflow, while central banks kept buying gold.",
+   "weakest": "The Inside the Fund box opening",
+   "verdict": "rework",
+   "reason": "Drifts from outflows to a calendar repeating p14, to gold, to a VWRA box; share-fund outflow US$4.8bn in text vs −$3.0bn in dashboard.",
+   "fixed": "Calendar repeat cut to one pointer to p14; gold and Inside the Fund reframed as where the bond money went; share-fund figure reconciled to US$3.0bn in text, box and Dashboard (the box's US$1.8bn/US$4.8bn split now stated as the parts of that total).",
+   "recheck": 3
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "Sake is made from rice, water, yeast and koji mould, and its exports are rising while drinking at home has shrunk; Singapore pays among the highest prices for it and a Dassai three-bottle ladder is the place to start.",
+   "weakest": "\"Sake appreciation is the study of Japan’s rice brew from the glass to the brewery door\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "The money worth spending on sake goes on a good glass or tin cup, while bottles in Singapore range from a S$42 Dassai to a S$3,768 Juyondai whose price is mostly scarcity.",
+   "weakest": "\"Kimoto’s other shapes earn their place too...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "Learning sake means moving between courses such as WSET's, brewery visits like Dassai's ¥1,000 tour, and a 90-day starter basket of three bottles, a glass and a warmer.",
+   "weakest": "\"Niizawa’s Reikyo, 0.85% labelled 0%...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 4,
+   "says": "Among adults who never exercise, a few minutes a day of breathless bursts, such as taking stairs fast, went with up to half the dementia risk, though cause and effect are unproven.",
+   "weakest": "\"Hazard ratios: 0.72 (0.59–0.88)...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 20,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "Europe's airports and airlines warn that the new biometric border system is causing passport queues of 60 to 90 minutes or more, so Singaporeans flying in this Christmas should leave room for onward connections.",
+   "weakest": "The Malpensa sentence",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Travel Desk",
+   "keep_reading": 3,
+   "says": "Mitsui has opened a 126-room Hakone hotel with a private hot-spring bath in every room, from about S$1,570 a night for two.",
+   "weakest": "\"And the Luxury Collection belongs to Marriott Bonvoy...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 22,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "Perth is a five-hour, same-time-zone dry summer escape from Singapore, best done with a Rottnest day trip from Fremantle and a night in the south, though March and April are the better months.",
+   "weakest": "\"Singapore is Perth Airport’s busiest international route...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Travel Desk",
+   "keep_reading": 3,
+   "says": "The Pinnacles have a new moon on 8 January, but the Milky Way core is down in summer, so a January visit is really a sunset trip; Margaret River is a separate one-base wine stop.",
+   "weakest": "Headline: \"The Pinnacles Desert gets its darkest summer sky on 8 January\"",
+   "verdict": "rework",
+   "reason": "Headline sells a dark-sky date the page then says is the wrong season; lead on what January offers and give Margaret River a clear section.",
+   "fixed": "New headline and lede on what January offers (sunset, the Magellanic Clouds); the Milky Way caveat said once; new Sceptic point; Margaret River and food given bold run-in sections.",
+   "recheck": 4
+  },
+  {
+   "page": 24,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Shirakawa-go's January light-up needs a pre-booked pass, with extra inn rooms just released, and the Studio Ghibli walk-through has opened at Gardens by the Bay, alongside other holiday events to book.",
+   "weakest": "\"price unread\" reads like a build-log note",
+   "verdict": "pass"
+  },
+  {
+   "page": 25,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Lumu Cafe at Takashimaya got a hosted first review praising its S$28 cumin beef gnocchi; OverEasy is opening in Punggol and a Bukit Merah stall makes good S$2 madeleines.",
+   "weakest": "The orphaned tag labels",
+   "verdict": "pass"
+  },
+  {
+   "page": 26,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Chinese families whose teenagers take formal medical leave from school now pay unlicensed companions and centres to fill the time, a market with no official count.",
+   "weakest": "The Haidian/Shenzhen rates sentence",
+   "verdict": "pass"
+  },
+  {
+   "page": 27,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "The school-leave trade has split into small, slow founder-run communities and fast, closed 'correction' camps that echo the old electroshock clinics and reopen under new names when shut down.",
+   "weakest": "The comfort-dogs sentence",
+   "verdict": "pass"
+  },
+  {
+   "page": 28,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Japan's camps for school refusers were beaten not by prosecutions but by the state counting children who left school and crediting learning elsewhere, which China has not yet done.",
+   "weakest": "\"And no Western major features the companions by 31 March.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 29,
+   "desk": "The Reader's Editor",
+   "keep_reading": 2,
+   "says": "The magazine audited its own week, found no rule broken, and noted that stock phrases such as 'Why it matters' are creeping back.",
+   "weakest": "The Week in Numbers caption on beacons and build cost",
+   "verdict": "rework",
+   "reason": "Written for the newsroom, not the reader; lead with what the week got right or wrong and what the book still owes, production metrics to one line.",
+   "fixed": "Rewritten to lead on the week's calls the reader can judge (BoJ right, BoE and TSMC misses) and what the book still owes; jargon explained; caption cut to one plain line. The seven-row table is mandated by the spec's Week in Review and stays.",
+   "recheck": 3
+  }
+ ]
+}

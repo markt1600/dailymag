@@ -324,7 +324,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Ducoo | Ducoo | 184 | OPEN | No. 184 build | opening run — record the peg here |
 | Fung Yi Delights | Fung Yi Delights | 184 | OPEN | No. 184 build | opening run — record the peg here |
 | TamJai Mixian | TamJai Mixian | 184 | OPEN | No. 184 build | opening run — record the peg here |
-| Lumu Kitchen & Bar | Lumu Kitchen & Bar | 185 | OPEN | No. 185 build | opening run — record the peg here |
+| Lumu Kitchen & Bar | Lumu Kitchen & Bar | 185, 198 | SPENT | No. 185 build | opening run — record the peg here |
 | Brew:33 | Brew:33 | 185 | OPEN | No. 185 build | opening run — record the peg here |
 | Goodbye, Alibi | Goodbye, Alibi | 185 | OPEN | No. 185 build | opening run — record the peg here |
 | Yo-Chi | Yo-Chi | 185 | OPEN | No. 185 build | opening run — record the peg here |
@@ -354,3 +354,6 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Saizeriya | Saizeriya | 196 | OPEN | No. 196 build | opening run: Tiong Bahru Plaza outlet opened 17 Dec, S$9 lunch sets (single-sourced) |
 | YAYAYA | YAYAYA | 197 | OPEN | No. 197 build | opening run — record the peg here |
 | Sip Sip | Sip Sip | 197 | OPEN | No. 197 build | opening run — record the peg here |
+| Lumu Cafe | Lumu Cafe | 198 | OPEN | No. 198 build | opening run — record the peg here |
+| OverEasy | OverEasy | 198 | OPEN | No. 198 build | opening run — record the peg here |
+| Taste of Grace | Taste of Grace | 198 | OPEN | No. 198 build | opening run — record the peg here |
