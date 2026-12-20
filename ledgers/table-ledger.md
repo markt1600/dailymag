@@ -357,3 +357,5 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Lumu Cafe | Lumu Cafe | 198 | OPEN | No. 198 build | opening run — record the peg here |
 | OverEasy | OverEasy | 198 | OPEN | No. 198 build | opening run — record the peg here |
 | Taste of Grace | Taste of Grace | 198 | OPEN | No. 198 build | opening run — record the peg here |
+| Yalong Bay Chinese Restaurant | Yalong Bay Chinese Restaurant | 199 | OPEN | No. 199 build | opening run — record the peg here |
+| The Ceylonese Affair | The Ceylonese Affair | 199 | OPEN | No. 199 build | opening run — record the peg here |

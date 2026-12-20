@@ -164,13 +164,16 @@ def fetch(d):
         fred, tr = INDICATORS[k][4], INDICATORS[k][5]
         start = (today_sg() - datetime.timedelta(days=1000)).isoformat() if tr == "yoy" else since
         last = None
-        for _ in range(3):
+        for attempt in range(3):
             try:
-                # curl, not urllib: it honours the sandbox's proxy and CA bundle, where urllib hangs
-                raw = subprocess.run(["curl", "-sS", "-f", "-m", "25", FRED.format(id=fred, since=start)],
-                                     capture_output=True, text=True, timeout=35, check=True).stdout
+                # curl, not urllib: it honours the sandbox's proxy and CA bundle, where urllib hangs.
+                # FRED began refusing the dated (&cosd=) query with 403 in Dec 2026; after the first
+                # failure, fall back to the undated full-history CSV and trim locally.
+                url = FRED.format(id=fred, since=start) if attempt == 0 else FRED.split("&cosd=")[0].format(id=fred)
+                raw = subprocess.run(["curl", "-sS", "-f", "-m", "40", url],
+                                     capture_output=True, text=True, timeout=50, check=True).stdout
                 return [(r[0], float(r[1])) for r in csv.reader(io.StringIO(raw))
-                        if len(r) > 1 and r[1] not in ("", ".") and r[0][:1].isdigit()]
+                        if len(r) > 1 and r[1] not in ("", ".") and r[0][:1].isdigit() and r[0] >= start]
             except Exception as ex:  # a dead endpoint must not stop a build; `check` reports staleness
                 last = ex
         return last

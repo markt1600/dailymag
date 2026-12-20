@@ -6143,6 +6143,10 @@
     {
      "date": "2026-12-17",
      "value": 2.13
+    },
+    {
+     "date": "2026-12-18",
+     "value": 2.14
     }
    ],
    "name": "US 10-year breakeven inflation",
@@ -25960,6 +25964,11 @@
      "value": 178.24,
      "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk/professional/product/etf/equity/9679/ftse-all-world-ucits-etf-usd-accumulating), read at source 18 Dec ~21:10 UTC: NAV US$178.24 at close 17 Dec (+4.40, +2.53%); 18 Dec NAV not yet posted; portfolio 30 Nov: US 62.86, Japan 5.92, UK 3.25, Taiwan 3.11, Canada 3.05, China 2.30; top ten 23.38%; 3,571 holdings",
      "issue": 197
+    },
+    {
+     "date": "2026-12-18",
+     "value": 180.39,
+     "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk/professional/product/etf/equity/9679/ftse-all-world-ucits-etf-usd-accumulating), fetched with curl and read at source 20 Dec ~21:20 UTC (WebFetch refused 403): navPrices asOfDate 2026-12-18 price 180.387, +2.1465 (+1.20%); week from 176.57 on 11 Dec = +2.16% (desk); resolves H694/H684"
     }
    ],
    "name": "VWRA, Vanguard FTSE All-World UCITS ETF, NAV",
@@ -28674,31 +28683,34 @@
    ]
   },
   {
-   "issue": 198,
-   "date": "2026-12-20",
+   "issue": 199,
+   "date": "2026-12-21",
    "regime": "A real-rate shock: the Federal Reserve tightening",
    "since": 162,
    "triggers": [
-    "Junk-bond spread closes above 4.00 points by 31 Dec 2026 (3.71 on 17 Dec)",
+    "Overnight funding rate (SOFR) prints above 4.25% (top of the Fed's 4-4.25 band) by 15 Jan 2027 (4.17 on 17 Dec)",
     "US 10-year real yield closes below 2.60% by 15 Jan 2027 (2.84 on 18 Dec, Treasury real curve)",
-    "Japan 10-year yield closes above 3.10% by 29 Jan 2027 (2.70 on 17 Dec)"
+    "Junk-bond spread closes above 4.00 points by 31 Dec 2026 (3.71 on 17 Dec)"
    ]
   }
  ],
- "fetched": "2026-12-19T21:35:51Z",
+ "fetched": "2026-12-20T21:17:34Z",
  "fetch_errors": {
-  "btc": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD']' returned non-",
-  "breakeven10": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE']' returned non-ze",
-  "termprem10": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=THREEFYTP10']' returned n",
-  "fed_bs": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL']' returned non-zer",
-  "tga": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=WTREGEN']' returned non-z",
-  "nfci": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI']' returned non-zero",
-  "ig_oas": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM']' returned no",
-  "core_cpi_yoy": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL']' returned non-",
-  "claims": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA']' returned non-zero",
-  "brent": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU']' returned ",
-  "usdjpy": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS']' returned non-z",
-  "usdcny": "Command '['curl', '-sS', '-f', '-m', '25', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXCHUS']' returned non-z"
+  "btc": "Command '['curl', '-sS', '-f', '-m', '40', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD']' returned non-",
+  "real10y": "Command '['curl', '-sS', '-f', '-m', '40', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10']' returned non-ze",
+  "breakeven10": "Command '['curl', '-sS', '-f', '-m', '40', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE']' returned non-ze",
+  "curve2s10s": "Command '['curl', '-sS', '-f', '-m', '40', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y']' returned non-ze",
+  "termprem10": "Command '['curl', '-sS', '-f', '-m', '40', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=THREEFYTP10']' returned n",
+  "tga": "Command '['curl', '-sS', '-f', '-m', '40', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=WTREGEN']' returned non-z",
+  "sofr": "Command '['curl', '-sS', '-f', '-m', '40', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR']' returned non-zero",
+  "nfci": "Command '['curl', '-sS', '-f', '-m', '40', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI']' returned non-zero",
+  "hy_oas": "Command '['curl', '-sS', '-f', '-m', '40', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2']' returned ",
+  "ig_oas": "Command '['curl', '-sS', '-f', '-m', '40', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM']' returned no",
+  "core_cpi_yoy": "Command '['curl', '-sS', '-f', '-m', '40', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL']' returned non-",
+  "unemp": "Command '['curl', '-sS', '-f', '-m', '40', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE']' returned non-ze",
+  "claims": "Command '['curl', '-sS', '-f', '-m', '40', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA']' returned non-zero",
+  "usdjpy": "Command '['curl', '-sS', '-f', '-m', '40', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS']' returned non-z",
+  "usdcny": "Command '['curl', '-sS', '-f', '-m', '40', 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXCHUS']' returned non-z"
  },
  "holds": {
   "fwd_eps": {

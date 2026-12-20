@@ -1,16 +1,16 @@
 # MACRO LEDGER
 
 The Macro Desk's memory. Rendered by `tools/macro_ledger.py` from `state/macro-ledger.json` — do not edit by hand.
-Last fetch: 2026-12-19T21:35:51Z.
+Last fetch: 2026-12-20T21:17:34Z.
 
 ## The Call
 
-**A real-rate shock: the Federal Reserve tightening** — held since No. 162, last stated No. 198 (2026-12-20).
+**A real-rate shock: the Federal Reserve tightening** — held since No. 162, last stated No. 199 (2026-12-21).
 
 What would change it:
-- Junk-bond spread closes above 4.00 points by 31 Dec 2026 (3.71 on 17 Dec)
+- Overnight funding rate (SOFR) prints above 4.25% (top of the Fed's 4-4.25 band) by 15 Jan 2027 (4.17 on 17 Dec)
 - US 10-year real yield closes below 2.60% by 15 Jan 2027 (2.84 on 18 Dec, Treasury real curve)
-- Japan 10-year yield closes above 3.10% by 29 Jan 2027 (2.70 on 17 Dec)
+- Junk-bond spread closes above 4.00 points by 31 Dec 2026 (3.71 on 17 Dec)
 
 ### Earlier calls
 
@@ -20,7 +20,7 @@ What would change it:
 
 | Key | Indicator | Latest | As of | 1 week | 4 weeks | 13 weeks | 1 year | Trend | Source |
 |---|---|---|---|---|---|---|---|---|---|
-| vwra | VWRA, Vanguard FTSE All-World UCITS ETF, NAV (US$) | 178.24 | 2026-12-17 | +0.86 | -0.57 | — | — | up 1 week running; 45% of its 1-year range | Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk/professional/product/etf/equity/9679/ftse-all-world-ucits-etf-usd-accumulating), read at source 18 Dec ~21:10 UTC: NAV US$178.24 at close 17 Dec (+4.40, +2.53%); 18 Dec NAV not yet posted; portfolio 30 Nov: US 62.86, Japan 5.92, UK 3.25, Taiwan 3.11, Canada 3.05, China 2.30; top ten 23.38%; 3,571 holdings |
+| vwra | VWRA, Vanguard FTSE All-World UCITS ETF, NAV (US$) | 180.39 | 2026-12-18 | +3.82 | +7.42 | — | — | up 1 week running; 63% of its 1-year range | Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk/professional/product/etf/equity/9679/ftse-all-world-ucits-etf-usd-accumulating), fetched with curl and read at source 20 Dec ~21:20 UTC (WebFetch refused 403): navPrices asOfDate 2026-12-18 price 180.387, +2.1465 (+1.20%); week from 176.57 on 11 Dec = +2.16% (desk); resolves H694/H684 |
 | pimco_income_1w | PIMCO GIS Income Fund, SGD-hedged class, 1-week total return (%) | -0.12 | 2026-12-18 | -0.93 | 0.00 | — | — | down 1 week running; 62% of its 1-year range | POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), re-read at source 19 Dec: unchanged from 18 Dec read: 1w -0.1152, 1m +0.8808, 3m -1.0219, 6m -3.2070, YTD -3.5513, 1y -3.3382, 12m div yield 6.84; undated, no price |
 | gold | Gold, spot (US$/oz) | 3,657 | 2026-12-18 | -73.90 | +118.00 | — | — | down 2 weeks running; 38% of its 1-year range | Kitco spot gold (kitco.com/charts/gold), re-read at source 19 Dec UTC (market shut; last quote of the week, page stamp shown as 19 Dec 4:08pm EST, inconsistent with header 16:12 NY): bid 3,656.90, -36.60 (-0.99%) on day, range 3,627.10-3,713.30; gold/silver ratio 85.5; supersedes the 3,646.80 read mid-close on 18 Dec |
 | btc | Bitcoin, Coinbase (US$) | 45,210 | 2026-12-17 | -1,725 | -16,808 | -31,157 | -40,855 | down 9 weeks running; 4% of its 1-year range | FRED CBBTCUSD |
@@ -33,7 +33,7 @@ What would change it:
 | us2y | US 2-year Treasury yield (%) | 4.81 | 2026-12-17 | +0.03 | +0.05 | +0.14 | +1.32 | up 1 week running; 93% of its 1-year range | FRED DGS2 |
 | us10y | US 10-year Treasury yield (%) | 4.99 | 2026-12-17 | +0.06 | -0.05 | +0.05 | +0.83 | up 1 week running; 76% of its 1-year range | FRED DGS10 |
 | real10y | US 10-year real yield (TIPS) (%) | 2.86 | 2026-12-17 | +0.06 | -0.02 | +0.25 | +0.94 | up 1 week running; 93% of its 1-year range | FRED DFII10 |
-| breakeven10 | US 10-year breakeven inflation (%) | 2.13 | 2026-12-17 | 0.00 | -0.03 | -0.20 | -0.11 | 14% of its 1-year range | FRED T10YIE |
+| breakeven10 | US 10-year breakeven inflation (%) | 2.14 | 2026-12-18 | +0.05 | -0.01 | -0.19 | -0.10 | up 1 week running; 16% of its 1-year range | FRED T10YIE |
 | curve2s10s | US 10-year minus 2-year (pp) | 0.17 | 2026-12-18 | +0.03 | -0.12 | -0.08 | -0.49 | up 1 week running; 5% of its 1-year range | FRED T10Y2Y |
 | termprem10 | US 10-year term premium (Kim-Wright) (pp) | 0.85 | 2026-12-11 | -0.06 | -0.14 | -0.11 | +0.29 | down 1 week running; 61% of its 1-year range | FRED THREEFYTP10 |
 

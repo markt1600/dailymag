@@ -1,0 +1,201 @@
+{
+ "issue": 199,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Cuba's president warned that any American invasion would meet 'hell on earth' while offering talks, as Washington adds troops at Guantánamo and sanctions after already seizing Maduro and cutting Cuba's Venezuelan oil.",
+   "weakest": "a senior Cuban general says plans against air strikes are revised, and 700-plus prisoners were pardoned this week, read as a signal to the Vatican and Washington.",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Drones hit three more merchant ships near Romania's Sulina canal, now Ukraine's main trade outlet, bringing the count to 18 since October and putting the war at a NATO member's door.",
+   "weakest": "Late on Friday two more were hit: the Togo-flagged GMA Sultan, 4 nautical miles south-east of the canal, whose crew could not be raised by radio...",
+   "verdict": "pass"
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 4,
+   "says": "A Singapore military court jailed a national serviceman for three and a half years for deserting and fighting for Ukraine, under a law that bars citizens from joining any foreign war.",
+   "weakest": "And the law has caught the man who walked back in: in March the government said it had no confirmed case of any Singaporean in Israel's army.",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 2,
+   "says": "Garden hoses vary mostly in material, mesh and fittings, cheap PVC ones can carry lead, and Singapore's low water pressure means burst ratings matter far less than sun damage.",
+   "weakest": "Headline: \"Ulm's Gardena rates its 30-year hose to 35 bar\"",
+   "verdict": "rework",
+   "reason": "The headline and deck lead on burst ratings and warranty years, which the page itself then says do not matter; the 'nine times a Singapore main' point is repeated in the Sceptic.",
+   "fixed": "Headline, dek and opening now lead on sunlight and the tube's plastic ('Japan's Takagi boxes its hose reels against the sun'); the Sceptic's repeat replaced with new ground on the age and US origin of the lead test; the dek then rewritten again after the recheck note.",
+   "recheck": 3
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "The US Senate unanimously passed a bill that would write limits on AI-chip sales to China into law, add chip location checks and curb chipmaking-tool sales, and the House may vote on it Monday.",
+   "weakest": "Outside the chamber, the reaction was muted: a Hacker News post on the vote drew three points by Sunday.",
+   "verdict": "pass"
+  },
+  {
+   "page": 8,
+   "desk": "The Home Lab",
+   "keep_reading": 2,
+   "says": "Nvidia released a free coding model that volunteers quickly shrank to run on home hardware, and its benchmark scores are close to rivals'.",
+   "weakest": "The details: 31,577,937,344 parameters, about 3B active; 128 routed experts...",
+   "verdict": "rework",
+   "reason": "Paragraph three is an unexplained spec dump; file sizes come round three times.",
+   "fixed": "Spec paragraph replaced with a plain 'what you need to run it and is it worth it' paragraph with glossed terms; file sizes only in the table; the big number is now the 45-tokens-a-second laptop figure.",
+   "recheck": 4
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 3,
+   "says": "Campfire Audio has brought back its well-known green Andromeda earphones at US$799, with one early review calling them warm and smooth.",
+   "weakest": "Its sibling, the US$1,499 Solaris: Eclipse, adds the 'True Glass' dynamic driver from Campfire's US$7,500 Chimera.",
+   "verdict": "pass"
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 4,
+   "says": "Richard Mille has reissued its Dizzy Hands watch, which scrambles the hour on purpose at the press of a button, in two 50-piece editions at CHF 155,000 and CHF 190,000.",
+   "weakest": "the reset uses a column wheel, a hammer-and-heart cam and a large split-seconds clutch, chronograph parts put to a stranger use.",
+   "verdict": "pass"
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 3,
+   "says": "Avengers: Doomsday set a narrow North American opening record of US$365 million despite poor reviews and missed forecasts, with Dune: Part Three adding US$78 million to the biggest weekend ever.",
+   "weakest": "Third place went to The Hunger Games: Sunrise on the Reaping, US$6 million in its fifth weekend, which passed US$300 million at home.",
+   "verdict": "pass"
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "Six months into Australia's under-16 social-media ban, fewer children hold accounts but nearly as many still use the apps, while exposure to harmful content and bullying fell.",
+   "weakest": "The survey, run by the Social Research Centre ... changes count only at p < .01.",
+   "verdict": "pass"
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "A Finnish study of 175 children found that more vigorous exercise through childhood went with suppler arteries at 15 in girls but not boys, and girls did much less of it.",
+   "weakest": "In girls, cumulative moderate-to-vigorous activity went with lower pulse wave velocity (β = −0.341 ...)",
+   "verdict": "pass"
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "Bitcoin funds lost over a billion dollars as overnight dollar borrowing got dearer after the Fed's December rise, though the Sceptic says the slide may be bitcoin's own buyers leaving.",
+   "weakest": "the Fed's overnight reverse-repo facility ... held US$179 billion on 9 June 2025 and US$0.47 billion on Friday (p15).",
+   "verdict": "rework",
+   "reason": "The reverse-repo point appears twice with different baselines and again on p15; paragraph three strings together too many rates.",
+   "fixed": "Reverse-repo story left to p15 (pointer only); the .stat is now the +0.26-point four-week rise in the overnight funding rate; paragraph three cut to three links, each with why it matters.",
+   "recheck": 4
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "The Fed's balance sheet has grown for a year through short Treasury bills even as it raised rates, and with the reverse-repo cushion drained, funding pressure now shows up in overnight rates.",
+   "weakest": "The CFTC counts them net short 2.54 million ten-year note futures (16 December)...",
+   "verdict": "pass"
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Fencing, a three-weapon sport decided by an electric lamp and arguments over right of way, is having a record run in Singapore, with eight SEA Games golds and a first Asian Games silver.",
+   "weakest": "It is not the historical sword-fighting this desk visited in No. 158; this is the Olympic sport.",
+   "verdict": "pass"
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "Fencing kit climbs a ladder set by safety ratings, from a US$250 starter set to a US$560 FIE jacket and a £150 printed grip, and no Singapore shop stocks the big brands.",
+   "weakest": "Opening paragraph on fencing.net, r/Fencing, Fencing Vision and the Direct Elimination Podcast",
+   "verdict": "rework",
+   "reason": "The first paragraph is about forums, not the kit the headline promises.",
+   "fixed": "Opens on the kit ladder and why safety rules set the price; the communities moved to a 'Where Fencers Gather' box.",
+   "recheck": 4
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 2,
+   "says": "Fencing in 2026 is being pulled between a new passivity rule, a breakaway pro league and the FIE's prize money, and beginners in Singapore can start at a few clubs for about S$40 a class.",
+   "weakest": "Big number box: US$250–300 — a first fencing kit",
+   "verdict": "rework",
+   "reason": "No clear lead; a fragment sentence; the big number repeats p17.",
+   "fixed": "Leads on the World Fencing League against the FIE; prize-money paragraph completed with a quote; the stat is now the FIE's US$1.02m pool; glossary dropped to fit.",
+   "recheck": 4
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 4,
+   "says": "A small Finnish trial found that 15 minutes of sauna after each of three weekly workouts lowered LDL particles more than exercise alone, though it is an exploratory result in mostly female beginners.",
+   "weakest": "NMR spectroscopy read about 180 blood measures...",
+   "verdict": "pass"
+  },
+  {
+   "page": 20,
+   "desk": "The Diary",
+   "keep_reading": 2,
+   "says": "Jay Chou's three National Stadium shows on 8–10 January are still going ahead, and Tokyo Auto Salon runs 15–17 January with advance e-tickets only.",
+   "weakest": "Tokyo Auto Salon is free only to primary-school children, so a secondary-school 12-year-old pays full price",
+   "verdict": "rework",
+   "reason": "The page says the same things twice; 'still on' is a thin lead.",
+   "fixed": "Each fact now appears once; the lead gives reasons to book (two 30-metre robots, a Singapore-only theme) from two newly read sources.",
+   "recheck": 4
+  },
+  {
+   "page": 21,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Novena zi char restaurant Yalong Bay has reopened in a larger Ubi space under a younger co-owner, and a Sri Lankan briyani stall in Queenstown draws 40-minute queues for its S$7.50 plates.",
+   "weakest": "The review comes from a hosted tasting ... too new to call.",
+   "verdict": "pass"
+  },
+  {
+   "page": 22,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Seoul sends hundreds of city pupils to village schools for six months or a year, and those schools are running out of local children, some taking no first-years at all.",
+   "weakest": "Nine families in ten move together; the rest board the child with a farming household...",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Korea's earlier rural-study efforts faded, Seoul's version has grown sevenfold since 2021, and families value it while housing and teacher workload remain the costs.",
+   "weakest": "In 2012 the province declared itself 'Rural Study No. 1' and passed an ordinance.",
+   "verdict": "pass"
+  },
+  {
+   "page": 24,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Japan's 50-year version of the scheme shrank as host schools merged away, so the test for Korea is whether families settle in the villages.",
+   "weakest": "No NYT, BBC, Reuters or FT feature on nongchon yuhak by 31 March 2027.",
+   "verdict": "pass"
+  }
+ ]
+}

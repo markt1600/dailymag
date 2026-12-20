@@ -3359,9 +3359,29 @@
       "status": "OPEN",
       "checked": "No. 198 build",
       "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Yalong Bay Chinese Restaurant",
+      "key": "Yalong Bay Chinese Restaurant",
+      "runs": [
+        199
+      ],
+      "status": "OPEN",
+      "checked": "No. 199 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "The Ceylonese Affair",
+      "key": "The Ceylonese Affair",
+      "runs": [
+        199
+      ],
+      "status": "OPEN",
+      "checked": "No. 199 build",
+      "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 199,
+  "barred_for_issue": 200,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3543,6 +3563,8 @@
     "Sip Sip",
     "Lumu Cafe",
     "OverEasy",
-    "Taste of Grace"
+    "Taste of Grace",
+    "Yalong Bay Chinese Restaurant",
+    "The Ceylonese Affair"
   ]
 }
