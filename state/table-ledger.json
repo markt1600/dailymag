@@ -3379,9 +3379,39 @@
       "status": "OPEN",
       "checked": "No. 199 build",
       "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Layali Turkish & Mediterranean Restaurant",
+      "key": "Layali Turkish & Mediterranean Restaurant",
+      "runs": [
+        200
+      ],
+      "status": "OPEN",
+      "checked": "No. 200 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "R Slice by Roberta’s",
+      "key": "R Slice by Roberta’s",
+      "runs": [
+        200
+      ],
+      "status": "OPEN",
+      "checked": "No. 200 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Mochi Momo",
+      "key": "Mochi Momo",
+      "runs": [
+        200
+      ],
+      "status": "OPEN",
+      "checked": "No. 200 build",
+      "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 200,
+  "barred_for_issue": 201,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3554,7 +3584,6 @@
     "Lumu Kitchen & Bar",
     "Hot Crush",
     "Xing Yue Xuan",
-    "Reference Room",
     "1910 Bistro",
     "Nasty Cookie",
     "Kushi Japanese Dining",
@@ -3565,6 +3594,9 @@
     "OverEasy",
     "Taste of Grace",
     "Yalong Bay Chinese Restaurant",
-    "The Ceylonese Affair"
+    "The Ceylonese Affair",
+    "Layali Turkish & Mediterranean Restaurant",
+    "R Slice by Roberta’s",
+    "Mochi Momo"
   ]
 }

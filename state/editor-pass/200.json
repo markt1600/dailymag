@@ -1,0 +1,198 @@
+{
+ "issue": 200,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "US officials think Russia's GRU blew up the Serbian TNT plant at Barič that killed 16, but the finding is preliminary, Serbia names no cause, and the plant was 480 tonnes over its limit.",
+   "weakest": "The figure box: \"2 — Plants in Europe able to run the full production cycle for certain explosives\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Umno's Barisan Nasional quit Anwar's government over a deputy-premier appointment and wants an election, but Anwar keeps a working majority and Umno's own ministers are being kept on by the king's consent.",
+   "weakest": "\"Each side says the other plotted...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 4,
+   "says": "Singapore has sent a statutory inspector into Megaspeed and three linked firms to protect its standing with Washington over suspected Nvidia chip diversion, and further legal moves may follow within days.",
+   "weakest": "\"In 2025 the police investigated 22 people and companies for false declarations on servers\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 2,
+   "says": "Radio-set clocks can't sync in Singapore, quartz keeps the same time at any price, and you pay more for the case, the name or a mechanical movement.",
+   "weakest": "Headline: \"Lemnos entrusts Riki clock rims to a drum maker\"",
+   "verdict": "rework",
+   "reason": "The headline is about a drum-maker detail the page never builds on, and the opening says what a clock is but not why the reader should care. The 3,900km radio-signal fact is repeated in the deck, the body and the stat box. Lead with the buying question and make one point per box.",
+   "fixed": "New headline on who names the movement; opening leads on what the money buys (silence, a named movement, repairability); 3,900km fact kept only in the stat; Chatter narrowed to repair versus replace.",
+   "recheck": 3
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "Chinese firms can legally rent top Nvidia chips in US data centres because the rules only cover exports and overseas rentals, and a Commerce rule to close that gap is at the White House.",
+   "weakest": "\"Microsoft, Amazon, Google, Oracle and Commerce did not immediately answer Benzinga.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 8,
+   "desk": "Technology",
+   "keep_reading": 2,
+   "says": "Loyal AI has released a free 27-billion-parameter assistant shrunk to about 6GB that runs on a laptop, but for now it needs a patched, self-built llama.cpp.",
+   "weakest": "\"Inside, the decoder is 5.13GB of TQ1_0 at 1.6875 bits a weight, with a Q3_K output head and Q2_K embeddings.\"",
+   "verdict": "rework",
+   "reason": "The third paragraph switches to unexplained jargon and lost me. Explain each term or cut it, and say in plain words what hardware the reader needs and how fast it feels.",
+   "fixed": "GGUF, llama.cpp, VRAM and tokens a second glossed on first use; decoder internals and benchmark names cut; new plain paragraph on the machine needed (16GB Mac or 8GB graphics card) and speed.",
+   "recheck": 4
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 4,
+   "says": "Nikon's Z70 is in stock in Singapore at S$2,999, but its rivals are cheaper and its stabilisation claim did not hold up in testing.",
+   "weakest": "The held-since line repeating the price",
+   "verdict": "pass"
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 4,
+   "says": "Greubel Forsey has put its lightning-seconds tourbillon chronograph in titanium, with no fixed edition and a price of around CHF 450,000-490,000 that the brand has not confirmed.",
+   "weakest": "The closing paragraph on the flyback, column wheel and vertical clutch",
+   "verdict": "pass"
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 4,
+   "says": "Avengers: Doomsday opened to US$977 million worldwide, the second-biggest opening ever, despite a B audience grade, and analysts expect it to fall steeply over Christmas.",
+   "weakest": "The Dune: Part Three run of figures in paragraph three",
+   "verdict": "pass"
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "A Tufts survey links good-quality family dinners to less teen drinking, but only where the teenager has not recently seen a parent drunk.",
+   "weakest": "\"The timing suits the season of office parties and family gatherings.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "McGill's count of news reports ties viral social-media dares to 45 child deaths and 142 injuries, about 40 per cent under-13s, and harmless-looking stunts caused the most injuries.",
+   "weakest": "The Newcastle survey brief item",
+   "verdict": "pass"
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "The US ten-year yield closed above 5 per cent but shares rose anyway because profits are carrying the market, and the desk leans lower on gold and bitcoin.",
+   "weakest": "The CFTC net-short sentence",
+   "verdict": "pass"
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "Analysts are raising S&P 500 profit forecasts while the multiple has fallen from 22 to 16.9, though the rises are narrow and analysts usually overshoot.",
+   "weakest": "The Call box",
+   "verdict": "rework",
+   "reason": "The Call box and the dashboard assume the reader knows the desk's running framework, and the dashboard showed the ten-year at 4.99% against p14's 5.02%. Explain the Call in one plain sentence and make the figures match p14.",
+   "fixed": "The Call now opens with a plain sentence on the standing read; the dashboard's ten-year and real-yield rows now show the Treasury's 21 December readings (5.02 and 2.87) as on p14.",
+   "recheck": 3
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "Hand-drawn mapmaking pulls in illustrators and gamers who spend years on single maps, like Anton Thomas's animal maps and Jerry Gretzinger's 4,100-panel imaginary world.",
+   "weakest": "\"...this page is about who falls in and why.\"",
+   "verdict": "rework",
+   "reason": "The headline promises a film about Gretzinger's map but the page is a general invitation; the opening describes the page; the six-months-to-three-years point appears three times.",
+   "fixed": "Page now leads on the Gretzinger film; first sentence describes the subject; the Thomas point appears once; new Sceptic point; Inkarnate figure removed.",
+   "recheck": 4
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "A cheap Micron pen does most of what a £40 Rotring Isograph does, and the real money in hand-drawn maps goes on commissions.",
+   "weakest": "The \"Where Mapmakers Gather\" box",
+   "verdict": "pass"
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 2,
+   "says": "Map apps like Inkarnate claim millions of users, hand-drawers push back, and a beginner can start with about £52.50 of kit.",
+   "weakest": "Headline on Inkarnate's two million",
+   "verdict": "rework",
+   "reason": "Leads on a number p16 already gave and its own Sceptic calls unaudited; Dyson Logos's 707 maps appear three times; lead with the starter kit and explain or cut the Douthat reference.",
+   "fixed": "Re-headed and re-led on the first ninety days and the £52.50 starter kit; Inkarnate moved lower without the counts; Dyson Logos once across p17-18; Douthat reference explained.",
+   "recheck": 4
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 4,
+   "says": "In the HERITAGE study the same 20-week cycling raised fitness about equally in men and women; men lost more belly fat in absolute terms.",
+   "weakest": "VO2max never explained",
+   "verdict": "pass"
+  },
+  {
+   "page": 20,
+   "desk": "The Diary",
+   "keep_reading": 4,
+   "says": "Nobuo Uematsu brings his Final Fantasy band to the Esplanade on 11 February from S$68, and Tokyo opens a Kaj Franck retrospective on 16 January.",
+   "weakest": "The ticketing-poster sentence",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Diary",
+   "keep_reading": 4,
+   "says": "Layali on Beach Road serves Turkish food until 1am with good dips but tough lamb; R Slice's Ion counter is okay; Mochi Momo is too new to judge.",
+   "weakest": "\"Its own critic wrote them off as teething trouble two months in.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 22,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "After the Sanxia crash Taiwan began retesting drivers over 70, and some rural elders are buying licence-free micro e-bikes instead of giving up the road.",
+   "weakest": "The repeated pull quote",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Renewals are high and surrenders low, because distance and patchy buses push rural elders towards weidianche, which bring their own crash problem.",
+   "weakest": "The 13% stat box",
+   "verdict": "pass"
+  },
+  {
+   "page": 24,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Japan's test for older drivers moved harm to walking and cycling and raised care needs; Taiwan risks the same unless it funds the Happiness Bus.",
+   "weakest": "The Calls box",
+   "verdict": "pass"
+  }
+ ]
+}

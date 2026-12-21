@@ -359,3 +359,6 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Taste of Grace | Taste of Grace | 198 | OPEN | No. 198 build | opening run — record the peg here |
 | Yalong Bay Chinese Restaurant | Yalong Bay Chinese Restaurant | 199 | OPEN | No. 199 build | opening run — record the peg here |
 | The Ceylonese Affair | The Ceylonese Affair | 199 | OPEN | No. 199 build | opening run — record the peg here |
+| Layali Turkish & Mediterranean Restaurant | Layali Turkish & Mediterranean Restaurant | 200 | OPEN | No. 200 build | opening run — record the peg here |
+| R Slice by Roberta’s | R Slice by Roberta’s | 200 | OPEN | No. 200 build | opening run — record the peg here |
+| Mochi Momo | Mochi Momo | 200 | OPEN | No. 200 build | opening run — record the peg here |
