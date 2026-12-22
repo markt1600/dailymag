@@ -1,0 +1,201 @@
+{
+ "issue": 201,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Iran's Revolutionary Guards fired missiles at a US Patriot battery in Kuwait hours after a drone strike in Iraq killed three Iranians, the most direct of four attacks on Kuwait since mid-November.",
+   "weakest": "At home Iran shut government offices on Tuesday to save energy, the third national closure this month.",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Marcos has nominated Tito Sotto, 78, a loyal ally with no plans to run again, to replace Sara Duterte, who was convicted and banned for life, and Congress votes today.",
+   "weakest": "Gatchalian said Sotto needs “at least 11 votes” in the Senate; the constitution asks for a majority of all members...",
+   "verdict": "pass"
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 4,
+   "says": "The RTS Link to Johor will charge S$9 one way from Woodlands and RM9 from Johor, more than the shuttle train and bus, and you are paying to save time; it opens once safety certification is done.",
+   "weakest": "The operator says detailed fare calculations are “commercially sensitive”",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 3,
+   "says": "Singapore's tap water is already clean apart from chloramine, so the certificate that counts on a filter is the one for chloramine, which Doulton and most well-known brands do not have.",
+   "weakest": "Three Tiers box: “Sweet spot — Doulton HIP Biotect Ultra, S$599”",
+   "verdict": "rework",
+   "reason": "The tier box named Doulton the sweet spot while the argument says it lacks the certificate that matters; the opening should say what to buy.",
+   "fixed": "Tier box relabelled (Doulton as famous name with no chloramine claim; Multipure as the buy-once pick); opening sentence now gives the answer.",
+   "recheck": 4
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "Congress has unanimously passed a bill that writes US chip-export controls into law, covering remote rental, location checks within a year and higher fines, and Trump has not said whether he will sign it.",
+   "weakest": "On Hacker News the vote drew almost no comment.",
+   "verdict": "pass"
+  },
+  {
+   "page": 8,
+   "desk": "Technology",
+   "keep_reading": 2,
+   "says": "JetBrains says it can run a large open coding model on a 12GB home graphics card by keeping the busiest parts on the card, but the best speed came from a bigger card set up to imitate a small one.",
+   "weakest": "The default download is Unsloth’s mixed-precision UD-Q3_K_XL build, 18.6GB...",
+   "verdict": "rework",
+   "reason": "After a clear second paragraph the page turns into a spec sheet; never explains what the speed means in use or whether an ordinary-card owner should care.",
+   "fixed": "Cut the RTX 5090/quantisation paragraph; replaced with a plain verdict on what a token rate means, that quality is unproven, and that it is a preview, not a reason to buy hardware.",
+   "recheck": 3
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 2,
+   "says": "Honor's Magic9 Pro Max, a phone with two 200MP cameras, scored well at Engadget and comes to Singapore in January at a price not yet set.",
+   "weakest": "The 8,000mAh cell is the figure on every review’s spec sheet.",
+   "verdict": "rework",
+   "reason": "The fifth paragraph repeated the page; use the space to say who should buy it.",
+   "fixed": "Repeated paragraph cut; replaced with a 'who is it for' paragraph drawn from Engadget's verdict and the missing local price.",
+   "recheck": 4
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 4,
+   "says": "Laurent Ferrier's new 80th-birthday Square costs CHF 17,000 less than its siblings and adds a date, probably because it uses a plainer movement without the house's signature escapement.",
+   "weakest": "The strap is dark-brown calf lined in Alcantara with a red-gold pin buckle...",
+   "verdict": "pass"
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 3,
+   "says": "Eggers' bleak, R-rated Werwulf opens on Christmas Day without reviews, tracking below Nosferatu, against a poorly reviewed but much bigger Jumanji.",
+   "weakest": "Werwulf was shot at Elstree, on Dartmoor and in the Forest of Dean...",
+   "verdict": "pass"
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 3,
+   "says": "A BYU study finds a parent's depression does not make teenagers tell them less, and teenagers who share more have less conflict with their parents later; a second study finds children who go quiet in conflict do worst.",
+   "weakest": "The Chatter: “It becomes like a drug, they need it to fuel their satisfaction.”",
+   "verdict": "rework",
+   "reason": "The Chatter quoted a father on phones, unrelated to the article; replace with a voice on disclosure or cut.",
+   "fixed": "Chatter replaced with the researchers' own read on disclosure and the quiet child; the second study's institution named in the body.",
+   "recheck": 3
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "A year into Australia's under-16 social-media ban, most young teenagers reject it and few say they will comply, while parents want it tighter and most teens are still online.",
+   "weakest": "Two of the authors are funded by health charities.",
+   "verdict": "pass"
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "Oil jumped and US consumer confidence slumped on the same day, so the ten-year Treasury yield stayed at 5.02 per cent, and the desk gives its leans on four holdings.",
+   "weakest": "The regime stands: this desk has read the Federal Reserve’s tightening ... since No. 162",
+   "verdict": "pass"
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "US core inflation keeps rising even though oil has come down from its October peak, which suggests fuel costs are working their way into other prices.",
+   "weakest": "Dashboard: “Brent, EIA spot $83.33 −18.03, week to 15 Dec”",
+   "verdict": "rework",
+   "reason": "Two Brent prices unexplained between pages; the chart's 'Octobers not computable' needs plain words; cut the dashboard to the few figures that matter.",
+   "fixed": "Body now explains the official Brent series stops on 15 December before the rebound; chart note says October 2025 was never published (shutdown). The ten-row Dashboard is kept: the spec mandates ten indicators, so that part of the note is overruled.",
+   "recheck": 4
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Urushi lacquer is a rare tree sap that improves with use, and Wajima, the town that makes the most famous ware, shrank sharply after the 2024 earthquake while Japan grows barely 6 per cent of its own sap.",
+   "weakest": "An 18th-century Edo picnic set sold in London this autumn for less than three new Wajima bowls.",
+   "verdict": "pass"
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 2,
+   "says": "Urushi prices climb from a ¥10,000 bowl through a ¥26,000 Wajima bowl to Living National Treasures charging tens of thousands of dollars, while antiques sell surprisingly cheaply.",
+   "weakest": "New kōgei is priced as art; old lacquer trades like furniture.",
+   "verdict": "rework",
+   "reason": "The art-versus-furniture line appeared twice and the opening narrated its own method.",
+   "fixed": "Duplicate pull quote removed; Sceptic's closing line rewritten on new ground; the 'Reddit could not be read' note cut from the opening.",
+   "recheck": 3
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "In Japan only pure urushi may be labelled lacquerware, so read the label, keep the ware away from dishwashers and heat, and start with a three-piece order of about ¥78,600.",
+   "weakest": "Week one, read the label on what you own.",
+   "verdict": "pass"
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 4,
+   "says": "A 25-year Harvard study finds that people who kept meeting the modest exercise guideline had 23 per cent less heart disease, while those who dropped off lost the benefit, though a randomised trial disagrees.",
+   "weakest": "Something to try: keep walking during a hard block.",
+   "verdict": "pass"
+  },
+  {
+   "page": 20,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "YOASOBI plays the National Stadium on 20 February with seats still available, and the page lists what to book in Singapore and the region over the next few months.",
+   "weakest": "For April, the Hong Kong Sevens sells a three-day child pass...",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Shanghai's M Stand has opened at Suntec with pandan drinks, a Pierre Hermé kiosk is coming to Paragon, and Fieldnotes at Takashimaya has had a mixed paid review.",
+   "weakest": "M Stand is outlet seven-hundred-and-something",
+   "verdict": "pass"
+  },
+  {
+   "page": 22,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Malaysia abolished national service in 2018, brought it back under the army in 2025, and the camps are now oversubscribed as teenagers turn up uninvited.",
+   "weakest": "Across Asia, governments are putting 18-year-olds back in uniform...",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Parents see the 45-day camps as free discipline, and the government's claim of 100,000 trainees cheaply relies on counting a university module, while each real camp place costs more than before.",
+   "weakest": "The hundred thousand is reached by redefinition.",
+   "verdict": "pass"
+  },
+  {
+   "page": 24,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "The essay argues that Malaysia's national service has quietly changed from a tool for mixing races into an army-run discipline scheme that could become a reserve for disasters, without any law or public debate.",
+   "weakest": "No NYT, BBC, Reuters, FT, Guardian or Bloomberg feature on PLKN 3.0 by 31 March 2027.",
+   "verdict": "pass"
+  }
+ ]
+}

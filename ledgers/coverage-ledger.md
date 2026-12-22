@@ -1672,3 +1672,20 @@
 |Attack on Titan: The Musical, Sands Theatre (15 Apr&ndash;2 May 2027)|Diary|No. 196 (&#9733;)|No. 196 starred|Do not re-star without a new peg.|
 |Xing Yue Xuan (second run, now SPENT), Kushi Japanese Dining, Saizeriya Tiong Bahru Plaza|Table|No. 196|See table-ledger.md|Table ledger governs.|
 |Givealittle health crowdfunding, New Zealand (Undercurrent)|Long Read|No. 196|No. 196|undercurrent-ledger governs.|
+|Iran IRGC strike on US Patriot site, Ali Al Salem, Kuwait (22 Dec) after Dhi Qar drone strike|World|No. 201|4th attack on Kuwait since mid-Nov; Dhi Qar strike unclaimed by US|Developing: next peg = US acknowledgement or a 5th attack.|
+|Tito Sotto nominated Philippine vice-president (21 Dec)|World|No. 201|Congress vote 23 Dec|Next peg = confirmation vote counts.|
+|RTS Link fares S$9 / RM9 (22 Dec)|Singapore|No. 201|Fares set; opening Feb 2027 pending certification|Next peg = opening date or concession fares.|
+|S.6088 Export Controls Modernization Act, House 331&ndash;0 (21 Dec)|Technology|No. 201|Sent to Trump|Next peg = signature/law or pocket veto.|
+|JetBrains Junie Local / Strata, Qwen4-35B-A3B on 12GB|Home Lab|No. 201|Toolmaker figures only (343 emulated / 167 native tok/s)|Next peg = independent benchmark with a coding score.|
+|Honor Magic9 Pro Max|Kit|No. 201|Engadget 8.8; MY RM5,999; SG Jan 2027 (retailer)|Next peg = official SG price.|
+|Laurent Ferrier Square Auto Jubil&eacute; (CHF 60,000)|Good Life|No. 201|Launch 22 Dec|Next peg = SG price at SHH or first owner reviews.|
+|Werwulf (Eggers) and Jumanji: Open World, Christmas Day openings|Screen &amp; Sound|No. 201|Pre-release; Werwulf 0 reviews|Next peg = Christmas weekend actuals and reviews.|
+|BYU Holmgren disclosure study (J Fam Psychol, 14 Dec)|Family|No. 201|Lead|Do not re-run without full text.|
+|Newcastle survey on Australia&rsquo;s under-16 ban (ANZJPH)|Family|No. 201|38% / 29% / 80%|Next peg = outcome data or court ruling.|
+|Zhang/Giovannucci EHJ guideline-consistency study (21 Dec)|Fitness|No. 201|HR 0.77|Do not re-run without a new peg.|
+|YOASOBI National Stadium 20 Feb (&#9733;)|Diary|No. 201 (&#9733;)|Price list and family rules|Do not re-star without a sell-out or change.|
+|Hong Kong Sevens 2027 (&#9733;)|Diary|No. 201 (&#9733;)|Child pass HK$1,100|Do not re-star without a new peg.|
+|M Stand Suntec, Pierre Herm&eacute; Paragon, Fieldnotes (verdict run), Greens &amp; Grains|Table|No. 201|See table-ledger.md|Table ledger governs.|
+|Water filters (Atelier category)|Atelier|No. 201|See the Atelier Ledger|Covered; never re-run.|
+|Urushi lacquerware collecting (Rabbit Hole)|Rabbit Hole|No. 201|See the Hobby Ledger|Covered; never re-run.|
+|Malaysia PLKN 3.0 national service (Undercurrent)|Long Read|No. 201|No. 201|undercurrent-ledger governs.|

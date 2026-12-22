@@ -3224,9 +3224,10 @@
       "venue": "Fieldnotes",
       "key": "Fieldnotes",
       "runs": [
-        192
+        192,
+        201
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 192 build",
       "note": "opening run — record the peg here"
     },
@@ -3409,9 +3410,39 @@
       "status": "OPEN",
       "checked": "No. 200 build",
       "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "M Stand",
+      "key": "M Stand",
+      "runs": [
+        201
+      ],
+      "status": "OPEN",
+      "checked": "No. 201 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Pierre Hermé Paragon",
+      "key": "Pierre Hermé Paragon",
+      "runs": [
+        201
+      ],
+      "status": "OPEN",
+      "checked": "No. 201 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Greens & Grains",
+      "key": "Greens & Grains",
+      "runs": [
+        201
+      ],
+      "status": "OPEN",
+      "checked": "No. 201 build",
+      "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 201,
+  "barred_for_issue": 202,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3584,8 +3615,7 @@
     "Lumu Kitchen & Bar",
     "Hot Crush",
     "Xing Yue Xuan",
-    "1910 Bistro",
-    "Nasty Cookie",
+    "Fieldnotes",
     "Kushi Japanese Dining",
     "Saizeriya",
     "YAYAYA",
@@ -3597,6 +3627,9 @@
     "The Ceylonese Affair",
     "Layali Turkish & Mediterranean Restaurant",
     "R Slice by Roberta’s",
-    "Mochi Momo"
+    "Mochi Momo",
+    "M Stand",
+    "Pierre Hermé Paragon",
+    "Greens & Grains"
   ]
 }
