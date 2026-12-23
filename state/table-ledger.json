@@ -1996,9 +1996,10 @@
       "venue": "Cafe Nesuto",
       "key": "Cafe Nesuto",
       "runs": [
-        147
+        147,
+        202
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 147 build",
       "note": "opening run — record the peg here"
     },
@@ -3144,9 +3145,10 @@
       "venue": "Thunder Chicken",
       "key": "Thunder Chicken",
       "runs": [
-        189
+        189,
+        202
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 189 build",
       "note": "opening run — record the peg here"
     },
@@ -3440,9 +3442,39 @@
       "status": "OPEN",
       "checked": "No. 201 build",
       "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "MAiSEN",
+      "key": "MAiSEN",
+      "runs": [
+        202
+      ],
+      "status": "OPEN",
+      "checked": "No. 202 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "The Porridge Shop",
+      "key": "The Porridge Shop",
+      "runs": [
+        202
+      ],
+      "status": "OPEN",
+      "checked": "No. 202 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Mary Grace",
+      "key": "Mary Grace",
+      "runs": [
+        202
+      ],
+      "status": "OPEN",
+      "checked": "No. 202 build",
+      "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 202,
+  "barred_for_issue": 203,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3567,6 +3599,7 @@
     "Xiao Jiao Tian",
     "Foca Kumpir",
     "Ng Kuan Chilli Pan Mee",
+    "Cafe Nesuto",
     "OVER",
     "Casa Mori",
     "HANDO",
@@ -3615,9 +3648,8 @@
     "Lumu Kitchen & Bar",
     "Hot Crush",
     "Xing Yue Xuan",
+    "Thunder Chicken",
     "Fieldnotes",
-    "Kushi Japanese Dining",
-    "Saizeriya",
     "YAYAYA",
     "Sip Sip",
     "Lumu Cafe",
@@ -3630,6 +3662,9 @@
     "Mochi Momo",
     "M Stand",
     "Pierre Hermé Paragon",
-    "Greens & Grains"
+    "Greens & Grains",
+    "MAiSEN",
+    "The Porridge Shop",
+    "Mary Grace"
   ]
 }

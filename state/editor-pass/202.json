@@ -1,0 +1,198 @@
+{
+ "issue": 202,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Hours before a 48-hour Christmas truce brokered by Washington, Russia hit Ukraine with more than 300 missiles and drones and killed at least 17 people, so the pause starts under strain.",
+   "weakest": "The deck reads as if the truce started after the missiles and omits the 40 cruise missiles (fixed: dek now 'a day after Russia fired 36 ballistic missiles, 40 cruise missiles and more than 240 drones').",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Umno's Khaled Nordin turned down Anwar's offer of the deputy premiership and is leaving cabinet, which puts his whole party in opposition, though Anwar seems to keep a majority thanks to the Borneo parties.",
+   "weakest": "\"126 MPs still back Anwar, against 110 needed among 218 sitting members...\" packs too many numbers.",
+   "verdict": "pass"
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 5,
+   "says": "Police shot dead a bus driver with a history of mental illness who drove across the expressways for two hours and rammed 45 vehicles, and the Sceptic asks how he held a vocational licence.",
+   "weakest": "\"The bus belonged to YYX Transport ... as relayed by Mothership.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 2,
+   "says": "Most branded kitchen sinks are standard 304 steel or white-label composites, and the clips under the counter fail before the bowl does; the page never states it.",
+   "weakest": "The opening on Sunwave's 1956 Tokyo sink and the temple charms.",
+   "verdict": "rework",
+   "reason": "Headline, deck and first paragraph each promised a different story; lead with the buying verdict and cut or move the Sunwave anecdote.",
+   "fixed": "New headline 'IKEA's S$145 steel sink outguarantees Franke's S$880 stone composite'; opens on the buying verdict (material and guarantee, not badge or gauge); Sunwave cut to one clause; clip failure moved to the Sceptic.",
+   "recheck": 4
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "Trump is hinting he may veto the chip-export bill that Congress passed unanimously, while Beijing weighs a rare-earth ban before the trade truce ends on 10 January.",
+   "weakest": "\"This is the delta since No. 201.\" (cut)",
+   "verdict": "pass"
+  },
+  {
+   "page": 8,
+   "desk": "The Home Lab",
+   "keep_reading": 4,
+   "says": "Z.ai released its giant GLM-5.4 model free to download, tightened the licence four hours later, and the model is far too big to run at home.",
+   "weakest": "\"It is also Z.ai's first 'loop' model: 28 middle layers run twice...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 3,
+   "says": "Huawei's S$2,398 wide foldable takes Singapore pre-orders and has excellent cameras, but it lacks Google's apps and some Singapore government apps.",
+   "weakest": "The spec paragraph on 1,440Hz dimming.",
+   "verdict": "pass"
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 4,
+   "says": "Blancpain's annual Chinese-calendar watch stays at CHF 81,000 for the Fire Goat, though the price looks flat only in francs.",
+   "weakest": "\"Watchonista's listing calls the same dial coppery-brown.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 3,
+   "says": "Critics admire Eggers' Werwulf more than they enjoy it, and it opens on Christmas Day against Doomsday and a poorly reviewed Jumanji.",
+   "weakest": "The third paragraph's run of critic-by-critic scores.",
+   "verdict": "pass"
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "A large review finds a small link between sibling conflict and children's mental-health problems, strongest at about 13.",
+   "weakest": "\"The link dipped from early to middle childhood, climbed to just over 0.2 at 12.9...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 3,
+   "says": "Children whose sense of support from school fades least between 12 and 14 are happier at 15, and school matters more than friends.",
+   "weakest": "The brain-scan paragraph (standardised coefficient 0.04).",
+   "verdict": "pass"
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "US core inflation rose to a three-year high of 3.4%, markets now expect a January rate rise, and bonds barely moved.",
+   "weakest": "\"The regime stands: the Fed's tightening, felt through real interest rates, is the main force.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "Risky-company borrowing costs remain well above August's low even as stock-market fear has faded, which the desk reads as an early warning.",
+   "weakest": "The leveraged-funds positioning paragraph.",
+   "verdict": "rework",
+   "reason": "After the first paragraph the page assumed knowledge of basis trades, IG spreads, conditions indices and hyperscaler CDS; keep the one divergence and say plainly what it means for the fund.",
+   "fixed": "Trend rewritten (281 words) around the single divergence (share fear gone, lenders' fear not) and what it means for an all-world fund; futures point folded into one plain sentence; conditions-index material cut; Inside the Fund rewritten in plain words.",
+   "recheck": 4
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 2,
+   "says": "Classic Tetris on the 1989 NES cartridge has become a competitive sport, and new thumb techniques have pushed scores far past the old kill screen.",
+   "weakest": "\"This is a sport, distinct from the book's emulation-handheld (No. 97) and computer-restoration (No. 140) desks.\"",
+   "verdict": "rework",
+   "reason": "Headline and opening were about Commandeur, who never returns; lead with the real story and cut the note about other desks.",
+   "fixed": "New headline 'Willis Gibson's 40-million game heads Classic Tetris's record sheet'; opens on the children's game turned sport and how the kill screen fell; desk cross-reference cut; Commandeur one line.",
+   "recheck": 4
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "The core Classic Tetris kit costs about US$142, the real spending goes on scalers for modern TVs, and none of it is needed to compete.",
+   "weakest": "The headline's 'as screen spending soars' (replaced: 'RetroTINK's top scaler costs 60 times Nintendo's Tetris cartridge').",
+   "verdict": "pass"
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 2,
+   "says": "Michael Artiaga won his third world title as the prize pool halved, and a beginner can start free and buy about US$142 of kit in month two.",
+   "weakest": "The repeated month-two shopping list.",
+   "verdict": "rework",
+   "reason": "Repeated p17's prices and community map; cut to one line referring back and give the space to the Pasadena final and Singapore's scene.",
+   "fixed": "Shopping list cut to one line pointing to p17; US$109 stat cut; space given to the Pasadena final and Singapore's regional (entrants, organisers, sponsor); 'Not medical advice' removed from the Sceptic.",
+   "recheck": 4
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 3,
+   "says": "In a huge Korean cohort, adults who lifted weights three or more days a week were about 31% less likely to die within a month of an emergency admission, though lifters were healthier to begin with.",
+   "weakest": "The Chatter box quoting experts on a different study.",
+   "verdict": "rework",
+   "reason": "Chatter and the 'Something to try' tip were about other studies; the hazard-ratio paragraph too dense.",
+   "fixed": "Chatter now quotes only the Korean authors; Seville tip cut; paragraph three gives absolute death rates first (1.44, 0.83, 0.55 per 1,000 person-years) then the relative drops.",
+   "recheck": 4
+  },
+  {
+   "page": 20,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Final Fantasy's 40th-anniversary show opens at the Tokyo National Museum on 8 January, with Singapore and regional events worth booking and a golf ticket discount ending 28 December.",
+   "weakest": "\"Kallang is crowded on 6–7 March...\" (single-sourced).",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Tokyo's MAiSEN opens at Plaza Singapura on 18 January, and Thunder Chicken and a Hougang congee shop are openings already open.",
+   "weakest": "The Cafe Nesuto paragraph.",
+   "verdict": "pass"
+  },
+  {
+   "page": 22,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Indonesia ranks every family from 1 to 10 to ration aid, the August update scrambled the ranks, and families are now queuing to be ranked poorer.",
+   "weakest": "The Google search-trends sentence.",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "The ranking pays families to look poor, misplaces most households, and pits neighbours against each other under fixed quotas.",
+   "weakest": "\"The poor, in other words, must now prove it, with photographs, to a formula.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 24,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Like England's window tax and Colombia's poverty score, a visible proxy gets gamed, and using the rank to ration petrol would carry the problem into the middle class.",
+   "weakest": "The press-coverage call in The Calls box.",
+   "verdict": "pass"
+  }
+ ]
+}

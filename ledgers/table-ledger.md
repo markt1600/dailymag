@@ -225,7 +225,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Ng Kuan Chilli Pan Mee | Ng Kuan Chilli Pan Mee | 146, 154 | SPENT | No. 146 build | opening run — record the peg here |
 | Postboy Coffee | Postboy Coffee | 147 | OPEN | No. 147 build | opening run — record the peg here |
 | Cafe Yasuragi | Cafe Yasuragi | 147 | OPEN | No. 147 build | opening run — record the peg here |
-| Cafe Nesuto | Cafe Nesuto | 147 | OPEN | No. 147 build | opening run — record the peg here |
+| Cafe Nesuto | Cafe Nesuto | 147, 202 | SPENT | No. 147 build | opening run — record the peg here |
 | OVER | OVER | 148, 155 | SPENT | No. 148 build | opening run — record the peg here |
 | Casa Mori | Casa Mori | 148, 169 | SPENT | No. 148 build | opening run — record the peg here |
 | HANDO | HANDO | 148, 155 | SPENT | No. 148 build | opening run — record the peg here |
@@ -335,7 +335,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Marumori Cafe | Marumori Cafe | 188 | OPEN | No. 188 build | opening run — record the peg here |
 | Niang Lu Guan Guan | Niang Lu Guan Guan | 188 | OPEN | No. 188 build | opening run — record the peg here |
 | Xing Yue Xuan | Xing Yue Xuan | 189, 196 | SPENT | No. 189 build | opening run — record the peg here |
-| Thunder Chicken | Thunder Chicken | 189 | OPEN | No. 189 build | opening run — record the peg here |
+| Thunder Chicken | Thunder Chicken | 189, 202 | SPENT | No. 189 build | opening run — record the peg here |
 | The Food Place by Food Republic | The Food Place by Food Republic | 189 | OPEN | No. 189 build | opening run — record the peg here |
 | Little NOLA | Little NOLA | 190 | OPEN | No. 190 build | opening run — record the peg here |
 | ANMOK | ANMOK | 190 | OPEN | No. 190 build | opening run — record the peg here |
@@ -365,3 +365,6 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | M Stand | M Stand | 201 | OPEN | No. 201 build | opening run — record the peg here |
 | Pierre Hermé Paragon | Pierre Hermé Paragon | 201 | OPEN | No. 201 build | opening run — record the peg here |
 | Greens & Grains | Greens & Grains | 201 | OPEN | No. 201 build | opening run — record the peg here |
+| MAiSEN | MAiSEN | 202 | OPEN | No. 202 build | opening run — record the peg here |
+| The Porridge Shop | The Porridge Shop | 202 | OPEN | No. 202 build | opening run — record the peg here |
+| Mary Grace | Mary Grace | 202 | OPEN | No. 202 build | opening run — record the peg here |

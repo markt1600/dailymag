@@ -1689,3 +1689,21 @@
 |Water filters (Atelier category)|Atelier|No. 201|See the Atelier Ledger|Covered; never re-run.|
 |Urushi lacquerware collecting (Rabbit Hole)|Rabbit Hole|No. 201|See the Hobby Ledger|Covered; never re-run.|
 |Malaysia PLKN 3.0 national service (Undercurrent)|Long Read|No. 201|No. 201|undercurrent-ledger governs.|
+|Russia's 22&ndash;23 Dec barrage (36 ballistic, 40 cruise, 240+ drones; 17 dead) and the 48-hour Christmas truce|World|No. 202|Truce due 23:01 23 Dec Kyiv|Developing: next peg = whether the truce held; New Year pause.|
+|Khaled Nordin declines Malaysia DPM, quits cabinet (23 Dec)|World|No. 202|Umno out of government; Anwar ~126 MPs|Next peg = BN resignations; Dewan Rakyat sitting.|
+|Rogue private-bus rampage, CTE/BKE, police shooting (23 Dec)|Singapore|No. 202|45 vehicles, 21 hurt, driver shot dead|Next peg = licence findings, coroner, PQs.|
+|Trump on S.6088 ('trade war', 'We'll see'); China rare-earth ban mooted|Technology|No. 202|WSJ 22 Dec; Reuters 23 Dec|Next peg = signature/law/veto; MOFCOM before 10 Jan.|
+|Z.ai GLM-5.4 open weights (754B) and licence threshold cut US$10bn&rarr;US$1bn (23 Dec)|Home Lab|No. 202|HF commits compared|Next peg = llama.cpp support; home tok/s.|
+|Huawei Pura X Max Singapore pre-orders (S$2,398, sale 9 Jan)|Kit|No. 202|Pre-order 24 Dec; price single-sourced HWZ|Next peg = on sale 9 Jan; official price.|
+|Blancpain Villeret Traditional Chinese Calendar, Year of the Fire Goat (CHF 81,000, 50 pt)|Good Life|No. 202|SJX 22 Dec|Next peg = SG price; hands-on.|
+|Werwulf reviews (RT 78%, MC 67; 23 Dec); Avengers: Doomsday US$1bn|Screen|No. 202|Embargo lifted|Next peg = Christmas actuals 29 Dec.|
+|Jiang &amp; Chen sibling-relationship meta-analysis (Nat Hum Behav, 21 Dec 2026)|Family|No. 202|No. 202 p12 lead|Next peg = expert reaction.|
+|Dumoulin et al. school-support study (Child Development, 22 Dec 2026)|Family|No. 202|No. 202 p13 lead|Next peg = full text.|
+|US November core PCE 3.4% y/y (BEA 23 Dec); junk-bond spread trend|Macro|No. 202|Lead; Trend (Credit)|Next peg = December PCE 28 Jan.|
+|Sung et al. Korean strength-training/emergency-care cohort (JCSM, 15 Dec 2026)|Fitness|No. 202|No. 202 lead|Next peg = expert reaction.|
+|Final Fantasy 40th exhibition, Tokyo National Museum (8 Jan&ndash;4 Apr 2027)|Diary|No. 202 (&#9733;)|No. 202 starred|Do not re-star without a new peg.|
+|HSBC Women's World Championship, Sentosa (25&ndash;28 Feb 2027)|Diary|No. 202 (&#9733;)|No. 202 starred; Christmas sale to 28 Dec|Do not re-star without a new peg.|
+|MAiSEN, Thunder Chicken (verdict), The Porridge Shop, Cafe Nesuto (2nd), Mary Grace|Table|No. 202|See table-ledger.md|Table ledger governs.|
+|Kitchen sinks (Atelier category)|Atelier|No. 202|See the Atelier Ledger|Covered; never re-run.|
+|Classic Tetris (Rabbit Hole)|Rabbit Hole|No. 202|See the Hobby Ledger|Covered; never re-run.|
+|Indonesia desil / DTSEN welfare decile (Undercurrent)|Long Read|No. 202|No. 202|undercurrent-ledger governs.|
