@@ -1,0 +1,764 @@
+{
+ "show": "The Meridian Briefing",
+ "issue": 203,
+ "date": "Friday 25 December 2026 · The Christmas Day Edition",
+ "title": "The Interval",
+ "hosts": {
+  "A": "CLAIRE",
+  "B": "THEO"
+ },
+ "turns": [
+  {
+   "s": "A",
+   "t": "Good morning, Singapore — it's Friday, the twenty-fifth of December. Christmas Day. This is The Meridian Briefing."
+  },
+  {
+   "s": "B",
+   "t": "Twelve desks. One world. Twenty minutes — let's go."
+  },
+  {
+   "s": "A",
+   "t": "Three headlines. Russia and Ukraine's Christmas truce holds through its first full day — while both sides count the other's breaches."
+  },
+  {
+   "s": "B",
+   "t": "Here at home, NHG Health says intruders reached the details of about one point one million people. In August. It found out in December."
+  },
+  {
+   "s": "A",
+   "t": "And in Romblon, in the Philippines, two hundred and fifty-four dead sea turtles — and a fishing ban before anyone knows why."
+  },
+  {
+   "s": "B",
+   "t": "[wry] Merry Christmas, everybody. Pass the stuffing."
+  },
+  {
+   "s": "A",
+   "t": "It's a book about waiting. The spine is called The Interval — the gap between a thing happening and anyone knowing why. The truce first."
+  },
+  {
+   "s": "B",
+   "t": "Go on."
+  },
+  {
+   "s": "A",
+   "t": "The first of three holiday truces held through Thursday. No missile strikes, no aerial bombing, no mass drone raids recorded. Though President Zelensky said people had still been killed and wounded in front-line towns."
+  },
+  {
+   "s": "B",
+   "t": "After the week we had? That's — honestly, that's something."
+  },
+  {
+   "s": "A",
+   "t": "It is. Hours before it began, Russian strikes killed at least seventeen people. October's energy truce collapsed within days. And on Thursday a strike on infrastructure still left Kramatorsk without electricity."
+  },
+  {
+   "s": "B",
+   "t": "And the breach counts?"
+  },
+  {
+   "s": "A",
+   "t": "Russia's defence ministry logged three hundred and forty-six Ukrainian breaches. Kyiv counted more than a hundred Russian ones. More than half of Kyiv's were artillery."
+  },
+  {
+   "s": "B",
+   "t": "[chuckles] Three hundred and forty-six. Somebody in Moscow had a very busy clipboard."
+  },
+  {
+   "s": "A",
+   "t": "And Moscow said its own troops \"strictly respected\" the pause. Putin called the breaches \"minor\": \"At the moment, the ceasefire is being observed by both sides.\""
+  },
+  {
+   "s": "B",
+   "t": "[sighs] So \"quiet\" means no missiles. It doesn't mean no shooting."
+  },
+  {
+   "s": "A",
+   "t": "Exactly that. What's new is that someone is watching. A monitoring group run by the American military's European command, with officers from both countries' military intelligence services. Ukraine's negotiator, David Arakhamia, says it will report \"several times a day\"."
+  },
+  {
+   "s": "B",
+   "t": "[amused] Both sides' intelligence officers in one group. I would pay good money to see that seating plan."
+  },
+  {
+   "s": "A",
+   "t": "The argument now is over length. This pause ends at eleven-oh-one tonight, Kyiv time. France, Germany, Italy, Poland, Britain and the EU want an unbroken ceasefire to the eighth of January. Zelensky proposed two weeks, to the seventh."
+  },
+  {
+   "s": "B",
+   "t": "And Moscow said?"
+  },
+  {
+   "s": "A",
+   "t": "[deadpan] The Kremlin spokesman, Dmitry Peskov: \"There have been no discussions on this matter.\""
+  },
+  {
+   "s": "B",
+   "t": "That's a door closing very politely. How did the other capitals read it?"
+  },
+  {
+   "s": "A",
+   "t": "Al Jazeera, in Doha, said the truce was holding — its Kyiv correspondent saw more people out than in recent weeks — and ran a companion piece: \"History suggests these deals rarely hold.\" Beijing's CGTN gave Russia's claim of eight hundred and fifty-two Ukrainian drones downed, and stated no Chinese position."
+  },
+  {
+   "s": "B",
+   "t": "Okay. Sceptic box."
+  },
+  {
+   "s": "A",
+   "t": "Fredrik Wesslau, of the European Council on Foreign Relations: \"Putin sees no interest in peace.\" May's three-day truce saw three people killed within twenty-four hours. Only the local Oleshky pause, which let about eight hundred residents out, worked."
+  },
+  {
+   "s": "B",
+   "t": "[thoughtful] So the small, specific one worked. The grand one didn't."
+  },
+  {
+   "s": "A",
+   "t": "And his larger point: a quiet front for forty-eight hours settles no land and no guarantees."
+  },
+  {
+   "s": "B",
+   "t": "An interval, not an ending. Right — home. NHG Health. What actually got out?"
+  },
+  {
+   "s": "A",
+   "t": "NHG Health is one of Singapore's three public healthcare groups. Intruders reached names, contact details, identity card numbers, ages and chronic-disease codes. About one point one million people."
+  },
+  {
+   "s": "B",
+   "t": "[exhales] Chronic-disease codes. That's personal."
+  },
+  {
+   "s": "A",
+   "t": "It is. But medical records, card and bank details sit in separate systems and were not touched. The desk's phrase: it's the raw material of scam calls, rather than of blackmail. So treat any call or message claiming to be from NHG Health or a government agency as suspect, and never share passwords or one-time codes."
+  },
+  {
+   "s": "B",
+   "t": "How did they get in?"
+  },
+  {
+   "s": "A",
+   "t": "An internet-facing feedback-survey app, commissioned in June, attached to a customer relationship management system in an external cloud. Three intrusions, in August and September. Spotted on the twenty-second of December."
+  },
+  {
+   "s": "B",
+   "t": "[scoffs] Three months."
+  },
+  {
+   "s": "A",
+   "t": "The Health Minister, Ong Ye Kung, apologised: \"We are sorry this has happened and we have to break this during the festive season. But the announcement cannot wait.\" He named NTT, Avanade, Microsoft, Sitecore and Vercel among the vendors."
+  },
+  {
+   "s": "B",
+   "t": "The HardwareZone forum must have had a field day."
+  },
+  {
+   "s": "A",
+   "t": "The user Geylang Prawn Seller: \"so many external vendors. so many points of failure\"."
+  },
+  {
+   "s": "B",
+   "t": "[laughs] Geylang Prawn Seller, our new cybersecurity correspondent."
+  },
+  {
+   "s": "A",
+   "t": "NHG Health says there's no evidence data was downloaded, and no ransom demand. But the sceptic box notes a misused session key made authorised and unauthorised access hard to tell apart. So \"no evidence of download\" is weaker than it sounds."
+  },
+  {
+   "s": "B",
+   "t": "Anything that actually helps?"
+  },
+  {
+   "s": "A",
+   "t": "From the first of January, the data protection commission enforces its ban on using NRIC numbers as proof of identity. So a leaked number should stop working as a password. Ong answers in Parliament next month."
+  },
+  {
+   "s": "B",
+   "t": "Now — money. Tokyo."
+  },
+  {
+   "s": "A",
+   "t": "The Bank of Japan's governor, Kazuo Ueda, told the business lobby Keidanren on Thursday the Bank will keep raising rates — six days after lifting to one point five per cent. He named demand for AI as one factor in \"the timing and pace\". No date."
+  },
+  {
+   "s": "B",
+   "t": "Why should someone here with a world share fund care?"
+  },
+  {
+   "s": "A",
+   "t": "For a world share fund priced in dollars, Japan is the second-largest country. And investors borrow cheaply in yen to bet elsewhere. The yen barely moved, at about a hundred and sixty-one point nine to the dollar."
+  },
+  {
+   "s": "B",
+   "t": "And Tokyo's been spending to prop it up?"
+  },
+  {
+   "s": "A",
+   "t": "Six days this year. Twenty-seven point one trillion yen — about a hundred and seventy billion US dollars. More than twenty twenty-two and twenty twenty-four together. And a dollar still buys more yen than at the end of last year: a hundred and sixty-one point six seven, against a hundred and fifty-six point eight."
+  },
+  {
+   "s": "B",
+   "t": "[sighs] That's an expensive way to go backwards."
+  },
+  {
+   "s": "A",
+   "t": "Each intervention bought weeks. The cause is what bonds pay. An American ten-year paid three point eight one points more than a Japanese one in April twenty twenty-four. By June this year, one point seven five. Now it's back to two point two seven."
+  },
+  {
+   "s": "B",
+   "t": "And why does a rate rise scare anyone?"
+  },
+  {
+   "s": "A",
+   "t": "Investors borrow cheaply in yen and put it to work elsewhere. A sudden jump in the yen forces them to sell those other things. The sceptic box cites the Bank for International Settlements on August twenty twenty-four: a smaller rise, to nought point two five, helped unwind yen-funded bets put at about forty trillion yen."
+  },
+  {
+   "s": "B",
+   "t": "And the market's fear gauge, back then?"
+  },
+  {
+   "s": "A",
+   "t": "The VIX jumped from sixteen point three six to thirty-eight point five seven. Today it's fifteen point six eight."
+  },
+  {
+   "s": "B",
+   "t": "[whispers] Calm. Suspiciously calm."
+  },
+  {
+   "s": "A",
+   "t": "Elsewhere. The S and P five hundred is up six point six per cent in six sessions, the best pre-Christmas stretch on Dow Jones records — single-sourced. The ten-year Treasury ended Thursday at five point oh four per cent. Brent fell three and a half per cent on Wednesday, to ninety dollars sixty-five."
+  },
+  {
+   "s": "B",
+   "t": "And the four we watch — and the scorecard?"
+  },
+  {
+   "s": "A",
+   "t": "VWRA, flat to slightly higher. PIMCO Income, flat to slightly lower. Gold, sideways, at three thousand six hundred and thirty-five dollars eighty. Bitcoin, capped, at forty-eight thousand four hundred and fifty-nine — down forty-six per cent on a year. [wry] And of twenty-five tests due, thirteen right, ten wrong, two pushes. Explanation, not investment advice."
+  },
+  {
+   "s": "B",
+   "t": "Technology. Trump and the chip bill."
+  },
+  {
+   "s": "A",
+   "t": "He told NBC News he'll sign the chip-export bill Congress passed without a dissenting vote: \"I think it's a bill that can cause lots of problems but I'm going to sign it. I'm not going to do a veto.\" On Tuesday it was \"we'll see\"."
+  },
+  {
+   "s": "B",
+   "t": "[skeptical] Quite a turn in two days."
+  },
+  {
+   "s": "A",
+   "t": "It came a day after Washington and Beijing pushed their trade truce out six months, to the tenth of July twenty twenty-seven."
+  },
+  {
+   "s": "B",
+   "t": "What does the bill actually do?"
+  },
+  {
+   "s": "A",
+   "t": "It bans Nvidia's Blackwell chips for Chinese buyers, and shuts the loophole that let Chinese companies rent restricted chips from overseas clouds. Beijing promises \"resolute countermeasures\"."
+  },
+  {
+   "s": "B",
+   "t": "For the home rig, though — a graphics card on a shelf in Singapore?"
+  },
+  {
+   "s": "A",
+   "t": "Indirect. The bill governs data-centre chips and chipmaking tools. Nothing the desk read touches the graphics cards on Singapore shelves. And the sceptic: it isn't law yet. No signing date exists."
+  },
+  {
+   "s": "B",
+   "t": "Kit."
+  },
+  {
+   "s": "A",
+   "t": "The Insta-three-sixty Luna Ultra. A hand-sized video camera on a motorised arm — a gimbal — at nine hundred and sixty-nine Singapore dollars for the standard bundle. The hook is a second, longer lens, so it can zoom in on a face across a room without cropping the picture."
+  },
+  {
+   "s": "B",
+   "t": "The school concert camera."
+  },
+  {
+   "s": "A",
+   "t": "More or less. The catch is battery. The maker rates four hours at ten-eighty p. HardwareZone's Aaron Yip got about two and a half hours, mostly shooting four K."
+  },
+  {
+   "s": "B",
+   "t": "[chuckles] So the concert, but not the encore."
+  },
+  {
+   "s": "A",
+   "t": "And Notebookcheck's reviewer: \"The autofocus system of the Luna Ultra disappoints me a lot.\" No water or dust rating either. The single-lens Luna Pro is six hundred and nine Singapore dollars, if you mostly film yourself."
+  },
+  {
+   "s": "B",
+   "t": "And the Atelier. The buy-it-once desk. What are we buying once?"
+  },
+  {
+   "s": "A",
+   "t": "A barometer."
+  },
+  {
+   "s": "B",
+   "t": "[laughs] Of course we are. Nothing says Christmas like air pressure."
+  },
+  {
+   "s": "A",
+   "t": "Inside a good one is a sealed metal drum with the air pumped out. It squeezes as pressure rises and springs back as it falls. Levers turn a movement finer than a hair into a sweep of the needle. No battery at all."
+  },
+  {
+   "s": "B",
+   "t": "[warmly] That's lovely, actually. Who makes the good ones?"
+  },
+  {
+   "s": "A",
+   "t": "The name on the dial rarely names the hands. Fischer — a family workshop of about thirty-five people in Drebach, in Saxony — took over Lufft's mechanical instruments in twenty twelve and absorbed Barigo in twenty twenty-four."
+  },
+  {
+   "s": "B",
+   "t": "So a Lufft, a Barigo and a Fischer —"
+  },
+  {
+   "s": "A",
+   "t": "— can leave the same bench. Pay for the capsules, not the logo. The ladder. Entry: Fischer's wooden model, a hundred and nine euros, good to three hectopascals. Sweet spot: the five-capsule precision model, eighteen hundred and thirty-nine euros, good to nought point seven. Grail: the barograph, which inks a week on a clockwork drum. Two thousand and ninety-nine euros."
+  },
+  {
+   "s": "B",
+   "t": "There's a twist coming. I can hear it."
+  },
+  {
+   "s": "A",
+   "t": "[deadpan] Singapore's air pressure barely moves. Changi's daily swing averaged four point one hectopascals in twenty twenty-five. The cheap Fischer's three-hectopascal error swamps a signal that small."
+  },
+  {
+   "s": "B",
+   "t": "[laughs] So in Singapore it's a very handsome piece of furniture."
+  },
+  {
+   "s": "A",
+   "t": "And Fischer ships here for a hundred and twenty euros. The desk found no local stockist."
+  },
+  {
+   "s": "B",
+   "t": "Right — take my hand. We're going down the rabbit hole."
+  },
+  {
+   "s": "A",
+   "t": "[sighs] On Christmas morning. You couldn't even wait for Boxing Day."
+  },
+  {
+   "s": "B",
+   "t": "Mechanical calculators and slide rules! The computers engineers carried before the pocket calculator showed up. How does a stick multiply?"
+  },
+  {
+   "s": "A",
+   "t": "By adding lengths. Two scales marked in logarithms, slid against each other, give you a product to about three figures. You have to know roughly where the decimal point falls."
+  },
+  {
+   "s": "B",
+   "t": "Hackaday's Al Williams put it nicely: \"you have to sort of understand roughly what the answer is.\""
+  },
+  {
+   "s": "A",
+   "t": "[wry] A calculator that needs you to already know the answer. I respect that."
+  },
+  {
+   "s": "B",
+   "t": "And the mechanical ones?"
+  },
+  {
+   "s": "A",
+   "t": "Exact arithmetic with gears. Each turn of the crank adds the number set on its levers. Multiplication is repeated addition with a shifting carriage. For three centuries they computed bridges, bombs and payrolls. Then, says the collector Rod Lovett, by nineteen sixty-eight slide rules \"had reached their zenith\". And \"by nineteen seventy-five they were gone\"."
+  },
+  {
+   "s": "B",
+   "t": "Seven years. Zenith to gone. [pause] Okay. The grail."
+  },
+  {
+   "s": "A",
+   "t": "The Curta. A calculator the size of a pepper grinder that adds, subtracts, multiplies and divides when you turn its crank. And the best story in the book. Curt Herzstark, a Viennese engineer, patented its stepped drum in nineteen thirty-eight. He was arrested in nineteen forty-three."
+  },
+  {
+   "s": "B",
+   "t": "[pause] And he finished the drawings in Buchenwald."
+  },
+  {
+   "s": "A",
+   "t": "Where his captors encouraged the work."
+  },
+  {
+   "s": "B",
+   "t": "That's… I genuinely don't know what to do with that sentence."
+  },
+  {
+   "s": "A",
+   "t": "Freed in April nineteen forty-five, he later took the design to Liechtenstein, where Prince Franz Joseph the Second backed a company called Contina. About a hundred and forty thousand were built, up to nineteen seventy-two. Rally navigators and pilots favoured it, because early electronics hated jolts."
+  },
+  {
+   "s": "B",
+   "t": "[excited] So what does one cost today?"
+  },
+  {
+   "s": "A",
+   "t": "Sixty-nine sold on eBay this year, at a median of one thousand and eighty-three US dollars, by Rod Lovett's tracker. Late in production, a new Type One cost a hundred and twenty-five."
+  },
+  {
+   "s": "B",
+   "t": "[laughs] Somebody's grandfather should have bought ten."
+  },
+  {
+   "s": "A",
+   "t": "The sceptic would say: a Curta does slowly what a free phone app does instantly, and its price rests on fixed supply. Provincial salerooms undercut eBay. And one owner on the registry got theirs at a flea market. For five dollars."
+  },
+  {
+   "s": "B",
+   "t": "[gasps] Five dollars!"
+  },
+  {
+   "s": "A",
+   "t": "Don't get ideas. We are not spending Boxing Day at a flea market."
+  },
+  {
+   "s": "B",
+   "t": "Where do these people gather?"
+  },
+  {
+   "s": "A",
+   "t": "Small, text-heavy rooms. The Oughtred Society, founded in nineteen ninety-one, with members in twenty countries. And Germany's rechnerlexikon, a collectors' wiki that says it'll be finished only when it lists ten thousand calculators and a thousand makers."
+  },
+  {
+   "s": "B",
+   "t": "[chuckles] So — never. Good. Hobbies should never finish."
+  },
+  {
+   "s": "A",
+   "t": "The gateway is YouTube. Chris Staecker, a Fairfield University mathematician, has eighteen million views on everything from Napier's bones to the Curta. And Marc Verdiell's CuriousMarc channel rebuilds the big desk machines."
+  },
+  {
+   "s": "B",
+   "t": "Okay. I'm in. Walk me up the ladder."
+  },
+  {
+   "s": "A",
+   "t": "New: Concise of Tokyo still makes circular slide rules. Its number three hundred is three thousand eight hundred and fifty yen. Used: a Japanese Hemmi bamboo rule. Median on eBay this year, twenty-six US dollars."
+  },
+  {
+   "s": "B",
+   "t": "Twenty-six dollars. For a bamboo computer. That's a stocking filler."
+  },
+  {
+   "s": "A",
+   "t": "The mid-tier grail is Faber-Castell's Novo-Duplex. Thirty-one scales on two faces. Clifford Stoll wrote that it \"is considered by some to be the finest and most beautiful slide rule ever made\". Median, two hundred and forty-five dollars."
+  },
+  {
+   "s": "B",
+   "t": "Under a quarter of a Curta. What about the big desk machines?"
+  },
+  {
+   "s": "A",
+   "t": "They invert the sum. Brunsvigas hammer for six to a hundred and sixty-five dollars at regional sales. The cost is the rebuild. CuriousMarc found his Friden \"frozen solid\"."
+  },
+  {
+   "s": "B",
+   "t": "[laughs] Ah. The weekend project."
+  },
+  {
+   "s": "A",
+   "t": "The desk's advice: avoid seized desk machines. And avoid cutaways sold as demonstration models — because, as one forum regular notes, the maker \"never cut the clearing plate\". A cutaway can be home-made."
+  },
+  {
+   "s": "B",
+   "t": "So look before you pay. Is the scene at least healthy?"
+  },
+  {
+   "s": "A",
+   "t": "Smaller than you'd hope. The Oughtred Society published no journal in twenty twenty-six, with two officers ill."
+  },
+  {
+   "s": "B",
+   "t": "[sighs] Get well soon, both of you."
+  },
+  {
+   "s": "A",
+   "t": "And the International Slide Rule Museum moved its archive of three thousand four hundred and sixty rules to Bay Shore, New York, in January. It still runs an online coffee social three times a week."
+  },
+  {
+   "s": "B",
+   "t": "Anything here in Singapore?"
+  },
+  {
+   "s": "A",
+   "t": "The National Museum holds a Brunsviga owned by Ho Chee Teng, a Panyu-born accountant who may have checked it against his abacus. And a nineteen sixty-seven Facit, the Swedish firm's last hand-cranked model."
+  },
+  {
+   "s": "B",
+   "t": "[warmly] The accountant checking the machine against the abacus. I love him. Belt and braces."
+  },
+  {
+   "s": "A",
+   "t": "And a first ninety days. Month one is free — videos and the society's reference manual. Month two, a Concise and a Hemmi. Month three, the Faber-Castell, or about eleven hundred dollars for a working Curta, with a firm clearing lever and a serial that matches the one under the bottom cover."
+  },
+  {
+   "s": "B",
+   "t": "Christmas list: sorted."
+  },
+  {
+   "s": "A",
+   "t": "Back up to the surface. The Good Life: Phillips sold seven hundred and thirteen million US dollars of watches this year. Up ninety-three per cent."
+  },
+  {
+   "s": "B",
+   "t": "[gasps] Ninety-three per cent!"
+  },
+  {
+   "s": "A",
+   "t": "The top lot was an F P Journe from about two thousand, at thirteen point nine million dollars in New York. And here, at Raffles Sentosa in November, a Journe chronograph made for Prince Albert the Second of Monaco's foundation sold for seventeen million Singapore dollars."
+  },
+  {
+   "s": "B",
+   "t": "Sceptic, please, before I sell the car."
+  },
+  {
+   "s": "A",
+   "t": "The Rare Corner: \"The records are real, and they measure a market the houses chose carefully.\" At Geneva, thirteen Journes — six per cent of lots — made thirty-four point six per cent of the money. For watches of ten to twenty thousand dollars, prices rose just two point eight per cent in a year."
+  },
+  {
+   "s": "B",
+   "t": "So the penthouse is having a party, and the lobby is… fine."
+  },
+  {
+   "s": "A",
+   "t": "Screen. Avengers: Doomsday took thirty-eight point eight million dollars on Wednesday in North America — a record for a Wednesday that wasn't opening day. It was on course to pass five hundred million on Christmas Eve."
+  },
+  {
+   "s": "B",
+   "t": "[excited] And two more open today."
+  },
+  {
+   "s": "A",
+   "t": "Jumanji: Open World, and Robert Eggers' werewolf horror, Werwulf. Deadline projects the three-day weekend above the record of two hundred and ninety-six point seven million."
+  },
+  {
+   "s": "B",
+   "t": "But is Doomsday actually any good?"
+  },
+  {
+   "s": "A",
+   "t": "Critics have been unkind. Rotten Tomatoes counts thirty-nine per cent of reviews positive. The Toronto Star's Peter Howell: \"Story and character development are minimal, while explosions are maximal.\" And audiences gave it a B CinemaScore — the first Avengers film below an A."
+  },
+  {
+   "s": "B",
+   "t": "[scoffs] A B. The tragedy."
+  },
+  {
+   "s": "A",
+   "t": "The Family desk. Massachusetts will stop children under fourteen holding accounts on the most habit-forming social apps, and ban phones in public schools all day. Forty to nil in the Senate. A hundred and thirty-seven to nil in the House."
+  },
+  {
+   "s": "B",
+   "t": "Fourteen, not sixteen. But does a ban work? Australia's the test case."
+  },
+  {
+   "s": "A",
+   "t": "A JAMA Pediatrics study found seventy-seven per cent of a hundred and thirty-six surveyed fourteen- and fifteen-year-olds still had an account after the ban. Forty-six per cent were never asked their age."
+  },
+  {
+   "s": "B",
+   "t": "[laughs] Never even asked."
+  },
+  {
+   "s": "A",
+   "t": "The desk's line: don't be alarmist about the apps, or hopeful about the ban. General guidance, not medical advice."
+  },
+  {
+   "s": "B",
+   "t": "Fitness. This one's for the middle-aged cyclists."
+  },
+  {
+   "s": "A",
+   "t": "The University of Leeds fitted eight hundred and fifty-eight men with heart recorders under the skin for three years. Roughly one in four developed atrial fibrillation. But activity didn't track new cases."
+  },
+  {
+   "s": "B",
+   "t": "So hard training doesn't cause it?"
+  },
+  {
+   "s": "A",
+   "t": "The lead author says high intensity exercise is \"unlikely to cause\" it. The sceptic: the recorder logged how long men moved, not how hard. And they were all men. General guidance, not medical advice."
+  },
+  {
+   "s": "B",
+   "t": "[warmly] There's a Bolton club racer in there, Phil Barnes, seventy-two, who has it. \"It doesn't stop me riding or racing — I just adapt.\""
+  },
+  {
+   "s": "A",
+   "t": "Travel. Tainan and Kaohsiung, in southern Taiwan, have their best weather December to February. A January day in Kaohsiung reaches about twenty-four degrees, with about three wet days in the month. August brings seventeen."
+  },
+  {
+   "s": "B",
+   "t": "And Tainan is the food city."
+  },
+  {
+   "s": "A",
+   "t": "Thirty Bib Gourmands, and its first Michelin star. Breakfast is beef soup — beef slaughtered that morning, never frozen, scalded in bone broth."
+  },
+  {
+   "s": "B",
+   "t": "[excited] And coffin bread!"
+  },
+  {
+   "s": "A",
+   "t": "Fried toast filled with cream soup, from the nineteen-forties. China Airlines flies Changi to Kaohsiung non-stop three days a week. Avoid Lunar New Year, the fourth to the tenth of February. And the sceptic: the dry season is the dirty-air season."
+  },
+  {
+   "s": "B",
+   "t": "And the Diary. Snow huts!"
+  },
+  {
+   "s": "A",
+   "t": "Yokote, in Akita prefecture. Families can hire their own kamakura — the walk-in snow huts of the winter festival — for an hour at midday on the twelfth and thirteenth of February."
+  },
+  {
+   "s": "B",
+   "t": "[excited] Toasting rice cakes inside a snow hut. With amazake, the sweet rice drink."
+  },
+  {
+   "s": "A",
+   "t": "Seven thousand yen for up to five people, cash on the day. Booking is by telephone only, from eight in the morning Singapore time on the sixth of January. Sixteen bookings a day, first come, first served."
+  },
+  {
+   "s": "B",
+   "t": "Set an alarm. Then set another one."
+  },
+  {
+   "s": "A",
+   "t": "[pause] The Undercurrent."
+  },
+  {
+   "s": "B",
+   "t": "Romblon."
+  },
+  {
+   "s": "A",
+   "t": "An island province in the middle of the Philippines. Since the twenty-seventh of November its beaches have been giving up dead sea turtles. Two hundred and fifty-four by the evening of the twenty-second."
+  },
+  {
+   "s": "B",
+   "t": "Pawikan, Filipinos call them. And they're protected."
+  },
+  {
+   "s": "A",
+   "t": "Two hundred and nine green turtles. Fourteen hawksbills — critically endangered. Two olive ridleys. Twenty-nine too far gone to name."
+  },
+  {
+   "s": "B",
+   "t": "[thoughtful] And nobody knows what killed them."
+  },
+  {
+   "s": "A",
+   "t": "Nobody, yet. Most of the bodies arrive rotten. In Romblon town, eighty-six of ninety-eight were in advanced decay."
+  },
+  {
+   "s": "B",
+   "t": "There are three suspects."
+  },
+  {
+   "s": "A",
+   "t": "Nets offshore. Mines upriver on Sibuyan. Something in the seagrass."
+  },
+  {
+   "s": "B",
+   "t": "And only one of them could be banned in a week."
+  },
+  {
+   "s": "A",
+   "t": "On the eighteenth of December, the agriculture secretary banned drift gill nets off Romblon and part of Masbate, for thirty days at first. \"Not meant to punish our fishermen or prejudge the cause of the turtle deaths\". The mercury and cyanide tests on the rivers will not report before January."
+  },
+  {
+   "s": "B",
+   "t": "[sighs] And Sibuyan has been here before."
+  },
+  {
+   "s": "A",
+   "t": "June two thousand and eight. A ferry, the Princess of the Stars, capsized off San Fernando in a typhoon. Eight hundred and fourteen dead and missing. In its hold, about ten tonnes of a pesticide."
+  },
+  {
+   "s": "B",
+   "t": "And the sea was closed."
+  },
+  {
+   "s": "A",
+   "t": "By order, six days after the sinking. A week later, a resident told reporters that he and his neighbours had eaten his pet dog. A food-for-work scheme paid fifty pesos a day."
+  },
+  {
+   "s": "B",
+   "t": "[pause] And the poison?"
+  },
+  {
+   "s": "A",
+   "t": "By the fishermen's account, it was never found in the water. The hunger was real."
+  },
+  {
+   "s": "B",
+   "t": "So the ban was right in principle… and the bill went to whoever could be stopped fastest."
+  },
+  {
+   "s": "A",
+   "t": "That's the essay's argument. Fisherfolk had a poverty rate of twenty-seven point four per cent in twenty twenty-three. One published account of the ban order lists patrols, gear inspections and weekly reports. It mentions no support for the fishers."
+  },
+  {
+   "s": "B",
+   "t": "And the other side?"
+  },
+  {
+   "s": "A",
+   "t": "The sceptic says the ban is right. Oceana and the island group Bayay Sibuyanon both put net bycatch first among the hypotheses. The gear banned may simply be the gear that killed."
+  },
+  {
+   "s": "B",
+   "t": "[thoughtful] So the question isn't only what killed them."
+  },
+  {
+   "s": "A",
+   "t": "It's who must wait for the answer. And who can't."
+  },
+  {
+   "s": "B",
+   "t": "The real shortage, then…"
+  },
+  {
+   "s": "A",
+   "t": "…is the speed of knowing. A state that can learn quickly can afford to be fair. One that learns slowly bans the canoe."
+  },
+  {
+   "s": "B",
+   "t": "[warmly] One of them made it, though."
+  },
+  {
+   "s": "A",
+   "t": "Oprah. A rescued turtle, released in Romblon town on the twenty-second, after five days of care. Hatchlings are still being released from beaches across the province."
+  },
+  {
+   "s": "B",
+   "t": "Christmas is a feast about waiting, isn't it."
+  },
+  {
+   "s": "A",
+   "t": "Four weeks of Advent for one morning. [pause] The decent use of an interval is to make it shorter."
+  },
+  {
+   "s": "B",
+   "t": "[warmly] Merry Christmas, Singapore."
+  },
+  {
+   "s": "A",
+   "t": "That's the Briefing. The full book is on your dashboard — twenty-nine pages, footnotes and all."
+  },
+  {
+   "s": "B",
+   "t": "Read the footnotes. See you tomorrow, Singapore."
+  }
+ ]
+}

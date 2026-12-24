@@ -2490,7 +2490,9 @@
    "desk": "The Macro Desk",
    "claim": "The NY Fed ACM 10-year term premium is above 0.95 on 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "ACM TP10 0.63 on 30 Nov (NY Fed ACMTermPremium.xls, read 24 Dec)",
+   "graded_in": 203
   },
   {
    "issue": 124,
@@ -6104,7 +6106,9 @@
    "desk": "The Macro Desk",
    "claim": "The Federal Reserve holds at 3.75-4.00% at its December 2026 meeting",
    "check_by": "2026-12-20",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Fed raised to 4.00-4.25% in December (ledger call record; SOFR 4.19)",
+   "graded_in": 203
   },
   {
    "issue": 155,
@@ -11318,7 +11322,9 @@
    "desk": "The Macro Desk",
    "claim": "Lean (No. 191): VWRA steady; wrong on a NAV outside US$172-181 on 18 December (US$176.57 on 11 Dec, Vanguard)",
    "check_by": "2026-12-19",
-   "outcome": null
+   "outcome": "right",
+   "result": "NAV 180.39 on 18 Dec, inside 172-181 (Vanguard)",
+   "graded_in": 203
   },
   {
    "issue": 191,
@@ -11487,7 +11493,9 @@
    "desk": "The Macro Desk",
    "claim": "Lean: VWRA NAV does not close above US$180 by 18 Dec (176.57 on 11 Dec)",
    "check_by": "2026-12-18",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "NAV 180.39 on 18 Dec (Vanguard)",
+   "graded_in": 203
   },
   {
    "issue": 192,
@@ -11514,7 +11522,9 @@
    "desk": "The Macro Desk",
    "claim": "Lean: bitcoin has no Coinbase daily close above US$50,000 by 20 Dec (47,923 on 13 Dec)",
    "check_by": "2026-12-20",
-   "outcome": null
+   "outcome": "right",
+   "result": "Max Coinbase close ~47,045 to 20 Dec",
+   "graded_in": 203
   },
   {
    "issue": 192,
@@ -11690,28 +11700,36 @@
    "desk": "The Macro Desk",
    "claim": "Lean (No. 193): VWRA flat to lower; wrong on a NAV above US$180 by 22 December (US$176.57 on 11 Dec)",
    "check_by": "2026-12-22",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "NAV 180.39 (18 Dec), 181.93 (21 Dec) (Vanguard)",
+   "graded_in": 203
   },
   {
    "issue": 193,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 193): PIMCO Income (both classes) a small gain; wrong if the US 10-year closes above 5.00% by 22 December (4.86 on 14 Dec)",
    "check_by": "2026-12-22",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "10-yr 5.02 on 21 Dec (Treasury); S$ class -0.46% 1w on 22 Dec",
+   "graded_in": 203
   },
   {
    "issue": 193,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 193): gold soft; wrong on a Kitco close above US$3,750 by 22 December (US$3,660 on 14 Dec)",
    "check_by": "2026-12-22",
-   "outcome": null
+   "outcome": "right",
+   "result": "Kitco max 3,706.80; 3,597.70 on 22 Dec",
+   "graded_in": 203
   },
   {
    "issue": 193,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 193): bitcoin below US$49,000; wrong on a daily Coinbase close above it by 22 December (US$46,355 on 14 Dec)",
    "check_by": "2026-12-22",
-   "outcome": null
+   "outcome": "right",
+   "result": "Max Coinbase close 47,976 (22 Dec)",
+   "graded_in": 203
   },
   {
    "issue": 193,
@@ -11725,28 +11743,36 @@
    "desk": "The Macro Desk",
    "claim": "Lean (No. 194): VWRA NAV flat to lower; wrong if above US$178 by 23 December (US$175.24 on 14 Dec)",
    "check_by": "2026-12-23",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "NAV 178.24 on 17 Dec, 182.34 on 23 Dec (Vanguard)",
+   "graded_in": 203
   },
   {
    "issue": 194,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 194): PIMCO Income (both classes) a small gain over the week; wrong if the US 10-year closes above 4.95% by 23 December (4.84 on 15 Dec)",
    "check_by": "2026-12-23",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "10-yr 4.99 on 17 Dec (Treasury)",
+   "graded_in": 203
   },
   {
    "issue": 194,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 194): gold firm; wrong on a close below US$3,650 by 23 December (US$3,707 on 15 Dec)",
    "check_by": "2026-12-23",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Kitco 3,618.10 on 21 Dec, 3,597.70 on 22 Dec",
+   "graded_in": 203
   },
   {
    "issue": 194,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 194): bitcoin lower; wrong on a close above US$48,000 by 23 December (US$45,320 on 15 Dec)",
    "check_by": "2026-12-23",
-   "outcome": null
+   "outcome": "push",
+   "result": "Stop not hit (max close 47,976) but bitcoin rose to ~47,000, not lower (Coinbase)",
+   "graded_in": 203
   },
   {
    "issue": 194,
@@ -11795,28 +11821,36 @@
    "desk": "The Macro Desk",
    "claim": "Lean (No. 195): VWRA flat to slightly higher; wrong on a NAV close below US$170 by 22 Dec (173.10 on 15 Dec)",
    "check_by": "2026-12-23",
-   "outcome": null
+   "outcome": "right",
+   "result": "NAV low 173.10, 181.29 on 22 Dec (Vanguard)",
+   "graded_in": 203
   },
   {
    "issue": 195,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 195): PIMCO Income flat to slightly lower; wrong if the US 10-year closes below 4.75 by 22 Dec (4.90 on 16 Dec)",
    "check_by": "2026-12-23",
-   "outcome": null
+   "outcome": "right",
+   "result": "10-yr low 4.90; S$ class -0.46% 1w on 22 Dec (POEMS)",
+   "graded_in": 203
   },
   {
    "issue": 195,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 195): gold sideways to lower; wrong on a close above US$3,750 by 22 Dec (3,654 on 16 Dec)",
    "check_by": "2026-12-23",
-   "outcome": null
+   "outcome": "right",
+   "result": "Kitco max 3,699.30; 3,597.70 on 22 Dec",
+   "graded_in": 203
   },
   {
    "issue": 195,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 195): bitcoin lower; wrong on a close above US$46,100 by 22 Dec (43,765 on 16 Dec)",
    "check_by": "2026-12-23",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Coinbase closes 47,045 (19 Dec) and 47,976 (22 Dec)",
+   "graded_in": 203
   },
   {
    "issue": 195,
@@ -11872,28 +11906,36 @@
    "desk": "The Macro Desk",
    "claim": "Lean (No. 196): VWRA higher; wrong if the NAV is below US$172 by 24 Dec (173.84 on 16 Dec)",
    "check_by": "2026-12-25",
-   "outcome": null
+   "outcome": "right",
+   "result": "NAV 182.34 on 23 Dec (Vanguard)",
+   "graded_in": 203
   },
   {
    "issue": 196,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 196): PIMCO Income (SGD-hedged and USD classes) slightly lower as yields climb; wrong if the US 10-year closes below 4.85% by 24 Dec (4.99 on 17 Dec)",
    "check_by": "2026-12-25",
-   "outcome": null
+   "outcome": "right",
+   "result": "10-yr 5.04 on 24 Dec; S$ class -0.46%, US$ -0.33% 1w (POEMS)",
+   "graded_in": 203
   },
   {
    "issue": 196,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 196): gold sideways; wrong on a Kitco close above US$3,800 or below US$3,600 by 24 Dec (3,699.30 on 17 Dec)",
    "check_by": "2026-12-25",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Kitco 3,597.70 on 22 Dec, just below 3,600",
+   "graded_in": 203
   },
   {
    "issue": 196,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 196): bitcoin lower; wrong on a close above US$50,000 by 24 Dec (Coinbase 45,996 on 17 Dec)",
    "check_by": "2026-12-25",
-   "outcome": null
+   "outcome": "push",
+   "result": "Stop not hit (high 49,926 intraday) but bitcoin rose to 48,459, not lower (Coinbase)",
+   "graded_in": 203
   },
   {
    "issue": 196,
@@ -12152,21 +12194,27 @@
    "desk": "The Macro Desk",
    "claim": "Lean: VWRA steady — London close inside US$176–186 on 24 Dec",
    "check_by": "2026-12-24",
-   "outcome": null
+   "outcome": "right",
+   "result": "London USD line 183.32 on 24 Dec (Vanguard)",
+   "graded_in": 203
   },
   {
    "issue": 198,
    "desk": "The Macro Desk",
    "claim": "Lean: PIMCO Income small loss — wrong if US 10-year closes below 4.85% on 24 Dec",
    "check_by": "2026-12-24",
-   "outcome": null
+   "outcome": "right",
+   "result": "10-yr 5.04; S$ class -0.46%, US$ -0.33% 1w (POEMS)",
+   "graded_in": 203
   },
   {
    "issue": 198,
    "desk": "The Macro Desk",
    "claim": "Lean: gold lower — wrong on a close above US$3,730 by 24 Dec",
    "check_by": "2026-12-24",
-   "outcome": null
+   "outcome": "right",
+   "result": "Kitco 3,656.90 (18 Dec) to 3,635.80 (24 Dec); max under 3,730",
+   "graded_in": 203
   },
   {
    "issue": 198,
@@ -12432,7 +12480,9 @@
    "desk": "The Macro Desk",
    "claim": "November core PCE y/y prints 3.3% or more (Bowman cited 3.4)",
    "check_by": "2026-12-24",
-   "outcome": null
+   "outcome": "right",
+   "result": "Core PCE 3.4% y/y in November (BEA, 23 Dec)",
+   "graded_in": 203
   },
   {
    "issue": 201,
@@ -12726,6 +12776,174 @@
    "desk": "The Family Desk",
    "claim": "In-scope UK services (>1m monthly users) must notify Ofcom by 29 April 2027",
    "check_by": "2027-04-30",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "The Diary",
+   "claim": "Yokote's private kamakura slots (16 a day, 12–13 Feb) will be fully booked within the first week of phone sales from 6 Jan",
+   "check_by": "2027-01-13",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "The Family Desk",
+   "claim": "NetChoice or another industry group files a federal suit challenging the under-14 provision of Massachusetts S.3315 before it takes effect at the end of 2027",
+   "check_by": "2027-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "Screen & Sound",
+   "claim": "North American Christmas weekend (25-27 Dec 2026) beats the US$296.7m record (Deadline projection printed)",
+   "check_by": "2026-12-28",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "Screen & Sound",
+   "claim": "Avengers: Doomsday second weekend lands within Deadline's US$110m-150m range and below The Force Awakens' US$149.2m second-weekend record",
+   "check_by": "2026-12-28",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "Screen & Sound",
+   "claim": "Jumanji: Open World opens below The Next Level's US$59.2m",
+   "check_by": "2026-12-28",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "The Long Read",
+   "claim": "DENR announces no officially confirmed single cause of the Romblon sea-turtle deaths",
+   "check_by": "2027-03-31",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "The Long Read",
+   "claim": "The drift gill net (pamanteng kalabaw) ban off Romblon/Masbate is extended past its first 30 days",
+   "check_by": "2027-01-31",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "The Long Read",
+   "claim": "Romblon's reported dead-turtle count passes 300",
+   "check_by": "2027-01-31",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "The Long Read",
+   "claim": "No NYT, BBC, Reuters, FT or Guardian feature on the Romblon turtle deaths",
+   "check_by": "2027-03-31",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 203): VWRA flat to slightly higher; wrong on a NAV below US$179 by 31 December (US$182.34 on 23 Dec, Vanguard)",
+   "check_by": "2026-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 203): PIMCO Income (S$-hedged and US$ classes) flat to slightly lower; wrong if the US 10-year closes below 4.90% by 31 December (5.04 on 24 Dec, Treasury)",
+   "check_by": "2026-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 203): gold sideways; wrong on a Kitco close above US$3,700 or below US$3,560 by 31 December (US$3,635.80 on 24 Dec)",
+   "check_by": "2026-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "The Macro Desk",
+   "claim": "Lean (No. 203): bitcoin capped; wrong on a Coinbase daily close above US$50,000 by 31 December (US$48,459 at 21:11 UTC 24 Dec)",
+   "check_by": "2026-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "The Macro Desk",
+   "claim": "Call condition (No. 203, restated): the US 10-year real yield closes below 2.60% by 15 January 2027 would change the real-rate-shock call (2.87 on 24 Dec, Treasury)",
+   "check_by": "2027-01-15",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "The Macro Desk",
+   "claim": "Call condition (No. 203, restated): the ICE BofA junk-bond spread closes above 4.00 points by 31 December 2026 (3.55 on 23 Dec)",
+   "check_by": "2026-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "The Macro Desk",
+   "claim": "Call condition (No. 203, restated): SOFR prints above 4.25% by 15 January 2027 (4.19 on 23 Dec)",
+   "check_by": "2027-01-15",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "The Macro Desk",
+   "claim": "Call condition (No. 203, restated): core PCE prices y/y fall below 3.2% in December's figures (BEA, 28 Jan 2027; 3.4 in November)",
+   "check_by": "2027-01-28",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "The Rabbit Hole",
+   "claim": "The Oughtred Society will publish both its Spring and Fall journal issues during 2027, as its December 2026 notice promises",
+   "check_by": "2027-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "The Rabbit Hole",
+   "claim": "Working Curtas will keep selling at a median near US$1,000-1,100 on eBay through 2027 (Rod Lovett's tracker)",
+   "check_by": "2027-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "Technology",
+   "claim": "S.6088 becomes law, signed by Trump, by 15 January 2027",
+   "check_by": "2027-01-15",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "The Travel Desk",
+   "claim": "Singapore Airlines' new Melbourne SilverKris Lounge does not open before 1 March 2027",
+   "check_by": "2027-03-01",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "The Travel Desk",
+   "claim": "Cathay Pacific does not raise its fuel surcharge at its 16 January 2027 review",
+   "check_by": "2027-01-17",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "The World",
+   "claim": "No extension of the Christmas truce beyond the three agreed 48-hour pauses is agreed by Moscow before 8 Jan 2027",
+   "check_by": "2027-01-08",
+   "outcome": null
+  },
+  {
+   "issue": 203,
+   "desk": "The World",
+   "claim": "Umno's 9 Jan special general assembly does not order its ministers back into Anwar's cabinet",
+   "check_by": "2027-01-10",
    "outcome": null
   }
  ]

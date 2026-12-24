@@ -1,0 +1,236 @@
+{
+ "issue": 203,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "mean_first_read": 3.58,
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Russia and Ukraine's first Christmas truce held for a day with no missiles or mass drone raids, despite hundreds of claimed small breaches, and the fight is now over whether to extend it to early January.",
+   "weakest": "Russia's defence ministry said its troops \"strictly respected\" the pause and listed 337 Ukrainian drone launches, 80 munitions drops and nine artillery and mortar attacks.",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Umno has refused the King's order to keep its ministers in Anwar's cabinet, except the trade minister, leaving Anwar with a thinner majority and no two-thirds.",
+   "weakest": "Cuba : Held since No. 199, now settled for Beijing: ...",
+   "verdict": "pass"
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 5,
+   "says": "Intruders got into NHG Health through a survey app in August and reached the names, NRIC numbers and chronic-disease codes of 1.1 million people, which nobody noticed until 22 December; expect scam calls.",
+   "weakest": "Ong named NTT, Avanade, Microsoft, Sitecore and Vercel among the vendors.",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 2,
+   "says": "A small Saxon workshop, Fischer, now makes the Lufft and Barigo barometers, and its €1,839 five-capsule model is the sweet spot, though in Singapore's flat weather a barometer is mostly an ornament.",
+   "weakest": "Barigo tells hair-hygrometer owners to re-wet the element every three months, six hours in a covered pot over water, then set to 95 per cent. Electronic stations ran at No. 178.",
+   "verdict": "rework",
+   "reason": "The fourth paragraph is a grab-bag (Comitti, Negretti & Zambra 'partnered the same year', the mercury ban, shipping, a hygrometer care tip, a back-issue pointer); cut the hygrometer tip, which is not about barometers, and give the English bespoke route its own clear paragraph. The Sceptic's closing 'Here it is an object' is too cryptic: say plainly that Singapore's pressure barely moves, so the cheap model's error swamps the signal.",
+   "fixed": "Cut the hygrometer tip; gave the English bespoke route and the Singapore notes their own paragraphs; Sceptic now says plainly that a ±3 hPa error swamps Changi's 4.1 hPa daily swing.",
+   "recheck": 4,
+   "recheck_note": "Addressed: the hygrometer tip is gone, the English bespoke route and the Singapore buying notes now have separate paragraphs, Negretti & Zambra makes sense, and the Sceptic says plainly that the cheap model's ±3 hPa error swamps Singapore's 4 hPa daily swing; only the stray 'Electronic stations ran at No. 178' is left to trim."
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "Trump reversed himself and says he will sign the bill barring Nvidia's top chips from China, a day after extending the US-China trade truce to July 2027, and Beijing says the bill breaks that truce.",
+   "weakest": "For a home AI rig the effect is indirect: the bill governs data-centre chips and chipmaking tools, and nothing this desk read touches the graphics cards on Singapore shelves.",
+   "verdict": "pass"
+  },
+  {
+   "page": 8,
+   "desk": "The Home Lab",
+   "keep_reading": 2,
+   "says": "A free program called Inferrax claims to run large AI models on Macs twice as fast and in half the memory of Apple's own software, by the author's own single test.",
+   "weakest": "Pressed for quality data, the author posted a KL-divergence of 0.07791 for the MXFP4 requantisation.",
+   "verdict": "rework",
+   "reason": "The second paragraph explains experts well, then paragraphs three and four drown it in jargon the page never defines (tok/s, GiB, A3B, DFlash2 speculative decoding, KL-divergence, MXFP4, Metal 4.1, an hf download command). Keep one headline comparison in plain words (twice as fast, half the memory, on which Mac) and say what it means for someone deciding whether to try it.",
+   "fixed": "Rewrote paragraphs 3–4 in plain words: about twice as fast with 60 per cent of the memory on an M5 Max, owners' mixed results, and a 'should you try it' read; identifiers cut or glossed.",
+   "recheck": 4,
+   "recheck_note": "Addressed in the body: paragraphs three and four now read in plain words (2.2 times as fast, 60 per cent of the memory, who should try it). The jargon survives in the stat box ('MLX', '95B-A7B') and in the Chatter and Sceptic quotes ('tok/s', 'KLD'), which a general reader still cannot parse."
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 3,
+   "says": "Insta360's Luna Ultra, a S$969 pocket gimbal camera with a second zoom lens, impresses reviewers but its real battery life is about 2.5 hours and its autofocus disappoints at zoom.",
+   "weakest": "The main camera pairs a 1-inch sensor with a 20mm f/1.8 lens; the telephoto a 1/1.3-inch sensor with a 60mm f/2.0 lens that focuses to 15cm.",
+   "verdict": "pass"
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 4,
+   "says": "Phillips sold a record US$713 million of watches in 2026, much of it on a handful of independent makers led by F.P. Journe, whose single watch fetched US$13.9 million.",
+   "weakest": "Jacob & Co. : a one-off Astronomia \"Doom\" for Robert Downey Jr., 44mm white gold, priced at US$432,000.",
+   "verdict": "pass"
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 2,
+   "says": "Avengers: Doomsday is about to pass US$500 million in North America and the Christmas weekend may be the biggest ever, though weak audience scores suggest it will fade.",
+   "weakest": "Box Office Mojo, a day behind, shows US$456.1 million at home and US$1,171.4 million worldwide through Tuesday.",
+   "verdict": "rework",
+   "reason": "The page is a wall of box-office figures with The Force Awakens invoked in nearly every paragraph and again in the Chatter, and Gold Derby's US$120 million is given twice; I lost the thread by paragraph four. Cut to the few numbers that tell the story (the record run, the weekend forecast, the B CinemaScore) and say what a Singapore reader should take from it, such as whether it is worth seeing or what opens here.",
+   "fixed": "Cut the figure pile to the record run, the weekend forecast and the B CinemaScore; Force Awakens named once; added the critics' verdict and the Singapore release.",
+   "recheck": 4,
+   "recheck_note": "Addressed: the number pile is cut, The Force Awakens appears once, the duplicate Gold Derby figure is gone, and a Singapore paragraph with a verdict for a holiday outing gives the page a reason to exist; the Metacritic paragraph is still a little heavy on scores."
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "Massachusetts has banned under-14s from habit-forming social apps and phones from schools all day, but Australia's experience suggests age bans are easy to evade.",
+   "weakest": "Don't be alarmist about the apps, or hopeful about the ban.",
+   "verdict": "pass"
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "Singapore eight-year-olds tested around 2019 reported more separation worry and stomach-ache-type anxiety than those in 2003, though the comparison is shaky and older children's main worry is social.",
+   "weakest": "Both answered a children's anxiety questionnaire, in two editions, so only the 38 shared items were compared.",
+   "verdict": "pass"
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "The Bank of Japan's governor signalled more rate rises, Japanese bond yields climbed, and the desk keeps its calls on the four funds it follows.",
+   "weakest": "The regime stands: dear American money after inflation still rules (p15). Graded: of 25 tests due, 13 right, 10 wrong, 2 pushes; the misses were bets on VWRA falling and PIMCO Income gaining.",
+   "verdict": "rework",
+   "reason": "The page assumes I already know 'the world share index', VWRA, 'the regime' and the desk's graded tests, and never explains them; the fourth paragraph jumps from oil to Treasuries to a scorecard. It also repeats p15 (Japan the second-largest country in the fund, the July intervention). Say in plain words why Ueda's signal matters to a Singapore saver, and move the scorecard into The Four box with one line on what it is.",
+   "fixed": "Glossed VWRA and the regime in plain words, added why Ueda matters to a Singapore saver, cut the p15 repeats, moved the scorecard into The Four with a line on what it is.",
+   "recheck": 4,
+   "recheck_note": "Largely addressed: VWRA, the desk's 'regime' and the scorecard are now explained, and the scorecard has its own line in The Four. The 'why it matters' sentence ('pull home money sent abroad') is clumsy and should be rewritten."
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "Japan has spent ¥27 trillion this year propping up the yen and it keeps sliding, because American bonds still pay much more than Japanese ones.",
+   "weakest": "The Call · A Real-Rate Shock, Held Since No. 162",
+   "verdict": "pass"
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Slide rules and mechanical calculators are a small collecting world whose grail is the Curta, designed by Herzstark in Buchenwald and still selling for about US$1,000.",
+   "weakest": "By 1968 slide rules \"had reached their zenith\"; \"by 1975 they were gone\". (pull quote repeating the body text)",
+   "verdict": "pass"
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "Collectors gather on a few old-fashioned sites and the gear ladder runs from a near-free Hemmi bamboo rule to a US$245 Faber-Castell 2/83N to a Curta.",
+   "weakest": "Reddit's r/sliderules and r/mechanicalcalculators refused our reader, so their sizes go unprinted.",
+   "verdict": "pass"
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "The hobby rests on a handful of volunteers, has a few museums including pieces in Singapore's National Museum, and can be entered for free and then about US$250 over three months.",
+   "weakest": "Two officers' illnesses stopped the Oughtred Society's journal for a year, and one curator's fatigue moved the slide-rule museum across America.",
+   "verdict": "rework",
+   "reason": "The headline and opening lead with a society's missed journal, which is administrative news and not the page's subject, and the Sceptic box then retells the same two stories. Lead with the first ninety days or the Singapore museum pieces, and give the Sceptic a different point, such as whether a newcomer can still buy a rule new.",
+   "fixed": "New kicker, headline and opening on the first ninety days and Singapore's National Museum calculators; Oughtred journal cut to one line; new Sceptic on Concise as the only maker still selling rules new.",
+   "recheck": 3,
+   "recheck_note": "Addressed as asked: the page now leads with the first ninety days and Singapore's museum pieces, and the Sceptic makes a new point. But it now repeats p17's gear ladder almost price for price (Concise ¥3,850, Hemmi US$26, 2/83N US$245 and its US$108.50 to US$340 range), so it says twice what the previous page said; tighten the overlap."
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 4,
+   "says": "A Leeds study that put heart recorders in 858 men found that more activity did not raise the risk of atrial fibrillation, though it measured how long they moved, not how hard.",
+   "weakest": "The try: tally a training week in MET-hours, a measure of effort in which brisk walking counts about four an hour and hard running about ten.",
+   "verdict": "pass"
+  },
+  {
+   "page": 20,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "Cathay Pacific cuts its fuel surcharge by 18% for tickets issued from 1 January, so wait to book unless the seat is scarce or the ticket uses Asia Miles partner awards, which get dearer on 5 January.",
+   "weakest": "Air China : added its code from mid-December to five Singapore Airlines routes out of Changi: Bali, Malé, Medan, Perth and Surabaya.",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Travel Desk",
+   "keep_reading": 3,
+   "says": "Singapore Airlines' new Melbourne lounge has slipped to early 2027, so this summer's flyers are stuck with the windowless basement room.",
+   "weakest": "\"A J\" reads the A380 as scheduled on Melbourne year-round through December 2027, which the airline has not said.",
+   "verdict": "pass"
+  },
+  {
+   "page": 22,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "Tainan and Kaohsiung are at their warmest and driest from December to February; go before the 4 to 10 February Lunar New Year holiday, flying direct or via Taipei and the bullet train.",
+   "weakest": "Taiwan's 2027 Lunar New Year break runs from Thursday 4 to Wednesday 10 February, with New Year's Day on Saturday 6",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "Tainan is a food city with 30 Bib Gourmands and its first Michelin star, best eaten through five breakfast and snack dishes, with Anping, Weiwuying and Pier-2 worth the trip.",
+   "weakest": "Money: S$1 buys about NT$25.4.",
+   "verdict": "pass"
+  },
+  {
+   "page": 24,
+   "desk": "The Diary",
+   "keep_reading": 4,
+   "says": "Yokote rents private snow huts for an hour on 12 and 13 February at ¥7,000 for five, bookable by phone from 6 January, and Singapore Art Week's full programme is now out.",
+   "weakest": "Edo-Tokyo's Maruyama Okyo show costs extra; its second set of works hangs from 2 January.",
+   "verdict": "pass"
+  },
+  {
+   "page": 25,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Slow Bakes has opened an early-opening vegetarian riverside café at Robertson Quay, alongside four other new spots that reviewers found middling.",
+   "weakest": "Its hawker, Yang Chang Wen, is said to have learnt the recipes from a Korean grandmother; the chicken broth was \"pleasant enough\" but thin",
+   "verdict": "pass"
+  },
+  {
+   "page": 26,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "254 sea turtles have washed up dead in Romblon since late November, nobody knows why, and Manila has already banned drift nets, so the cost of not knowing falls on the fishers.",
+   "weakest": "Five of the world's seven sea-turtle species live in Philippine waters.",
+   "verdict": "pass"
+  },
+  {
+   "page": 27,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "The three suspects are commercial nets offshore, nickel mining upriver on Sibuyan and toxins in the seagrass, and only the nets could be acted on quickly.",
+   "weakest": "Mining and quarrying bring the country only 0.8 to 1 per cent of GDP, by the Center for Environmental Concerns' figures.",
+   "verdict": "pass"
+  },
+  {
+   "page": 28,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Sibuyan's 2008 endosulfan fishing ban left fishers hungry while the poison was never found, and the lesson is that a state which learns slowly bills its caution to whoever is easiest to stop.",
+   "weakest": "No NYT, BBC, Reuters, FT or Guardian feature (by 31 March 2027).",
+   "verdict": "pass"
+  }
+ ]
+}

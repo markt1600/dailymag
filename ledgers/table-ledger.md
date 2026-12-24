@@ -368,3 +368,8 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | MAiSEN | MAiSEN | 202 | OPEN | No. 202 build | opening run — record the peg here |
 | The Porridge Shop | The Porridge Shop | 202 | OPEN | No. 202 build | opening run — record the peg here |
 | Mary Grace | Mary Grace | 202 | OPEN | No. 202 build | opening run — record the peg here |
+| Slow Bakes | Slow Bakes | 203 | OPEN | No. 203 build | opening run — record the peg here |
+| Kacha Cafe | Kacha Cafe | 203 | OPEN | No. 203 build | opening run — record the peg here |
+| Rare Sip | Rare Sip | 203 | OPEN | No. 203 build | opening run — record the peg here |
+| Bronzo Pasta Bar | Bronzo Pasta Bar | 203 | OPEN | No. 203 build | opening run — record the peg here |
+| Halmea Gukbab | Halmea Gukbab | 203 | OPEN | No. 203 build | opening run — record the peg here |

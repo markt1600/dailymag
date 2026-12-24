@@ -3472,9 +3472,59 @@
       "status": "OPEN",
       "checked": "No. 202 build",
       "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Slow Bakes",
+      "key": "Slow Bakes",
+      "runs": [
+        203
+      ],
+      "status": "OPEN",
+      "checked": "No. 203 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Kacha Cafe",
+      "key": "Kacha Cafe",
+      "runs": [
+        203
+      ],
+      "status": "OPEN",
+      "checked": "No. 203 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Rare Sip",
+      "key": "Rare Sip",
+      "runs": [
+        203
+      ],
+      "status": "OPEN",
+      "checked": "No. 203 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Bronzo Pasta Bar",
+      "key": "Bronzo Pasta Bar",
+      "runs": [
+        203
+      ],
+      "status": "OPEN",
+      "checked": "No. 203 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Halmea Gukbab",
+      "key": "Halmea Gukbab",
+      "runs": [
+        203
+      ],
+      "status": "OPEN",
+      "checked": "No. 203 build",
+      "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 203,
+  "barred_for_issue": 204,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3650,8 +3700,6 @@
     "Xing Yue Xuan",
     "Thunder Chicken",
     "Fieldnotes",
-    "YAYAYA",
-    "Sip Sip",
     "Lumu Cafe",
     "OverEasy",
     "Taste of Grace",
@@ -3665,6 +3713,11 @@
     "Greens & Grains",
     "MAiSEN",
     "The Porridge Shop",
-    "Mary Grace"
+    "Mary Grace",
+    "Slow Bakes",
+    "Kacha Cafe",
+    "Rare Sip",
+    "Bronzo Pasta Bar",
+    "Halmea Gukbab"
   ]
 }

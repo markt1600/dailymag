@@ -1707,3 +1707,60 @@
 |Kitchen sinks (Atelier category)|Atelier|No. 202|See the Atelier Ledger|Covered; never re-run.|
 |Classic Tetris (Rabbit Hole)|Rabbit Hole|No. 202|See the Hobby Ledger|Covered; never re-run.|
 |Indonesia desil / DTSEN welfare decile (Undercurrent)|Long Read|No. 202|No. 202|undercurrent-ledger governs.|
+|Barometers & weather instruments (Atelier category)|Atelier|No. 203|No. 203 Atelier; auto-pick from No. 202 chips|Discrete; new peg needed to re-run.|
+|Feingerätebau K. Fischer (Drebach) — Lufft licence 2012, Barigo merger 2024|Atelier|No. 203|YACHT, 10 Nov 2026; Fischer centenary 2026|Discrete; new peg needed to re-run.|
+|Comitti of London barometers|Atelier|No. 203|No. 203 Atelier bespoke route|Discrete; new peg needed to re-run.|
+|Yokote Kamakura private-hut experience (12–13 Feb 2027)|Diary|No. 203|Diary ★ No. 203 — booking notice 24 Dec; ¥7,000 a hut, phone from 6 Jan|Discrete; new peg needed to re-run.|
+|Singapore Art Week 2027 full programme|Diary|No. 203|Diary ★ No. 203 — programme live on artweek.sg 23–24 Dec; SAM free 21–31 Jan, POST-POST S$10–25, family day 31 Jan|Discrete; new peg needed to re-run.|
+|Sacred Caves: Dunhuang (ACM, to 7 Mar 2027)|Diary|No. 203|Diary row No. 203 — weekend festival 27–28 Feb|Discrete; new peg needed to re-run.|
+|Edo-Tokyo Museum New Year opening 2–3 Jan 2027|Diary|No. 203|Diary row No. 203 — permanent galleries free, gift print|Discrete; new peg needed to re-run.|
+|Otaru Snow Light Path 2027 (6–13 Feb)|Diary|No. 203|Diary row No. 203|Discrete; new peg needed to re-run.|
+|Grand Sumo March 2027 Osaka (14–28 Mar)|Diary|No. 203|Diary row No. 203 — sale 6 Feb; January Tokyo sold out, no day tickets|Discrete; new peg needed to re-run.|
+|Hayami Gyoshu retrospective, MOMAT (19 Mar–9 May 2027)|Diary|No. 203|Diary row No. 203 — early pair ¥3,800 from 8 Jan|Discrete; new peg needed to re-run.|
+|Slow Bakes Riverside (Robertson Quay)|Diary|No. 203|Table lead No. 203 — opening run|Discrete; new peg needed to re-run.|
+|Kacha Cafe / Rare Sip / Bronzo Pasta Bar / Halmea Gukbab|Diary|No. 203|Table No. 203 — opening runs|Discrete; new peg needed to re-run.|
+|Massachusetts S.3315 under-14 social media ban and school phone ban|Family|No. 203|Signed 17 Dec 2026; No. 203 p12 lead. Next peg = AG age-verification regulations or a lawsuit; DESE model policy due 1 Jun 2027.|Discrete; new peg needed to re-run.|
+|IMH Annals letter on Singapore children's anxiety 2003 vs 2018-2020 (Cheng, Goh, Fung)|Family|No. 203|Online 22 Dec 2026; No. 203 p13 lead. Next peg = supplementary numbers or expert reaction.|Discrete; new peg needed to re-run.|
+|Nagata et al. BMC Medicine educational chatbots and cognition (ABCD, 780 teens)|Family|No. 203|No. 203 p12 brief (18 Dec).|Discrete; new peg needed to re-run.|
+|UCLA Center for Scholars & Storytellers What Teens Value 2026|Family|No. 203|No. 203 p12 brief.|Discrete; new peg needed to re-run.|
+|Phillips in Association with Bacs & Russo 2026 year results (US$713m total, US$555m auction)|Good Life/Screen/Fitness|No. 203|Year-end release 17 Dec / Year in Review 18 Dec 2026|Discrete; new peg needed to re-run.|
+|Avengers: Doomsday weekday records and US$500m domestic pace|Good Life/Screen/Fitness|No. 203|Record US$38.8m Wednesday 23 Dec; US$494.9m in six days; US$1.25bn global|Discrete; new peg needed to re-run.|
+|Christmas 2026 weekend box-office record bid (Jumanji: Open World, Werwulf openings)|Good Life/Screen/Fitness|No. 203|Deadline/Gold Derby/TheWrap projections 23-24 Dec|Discrete; new peg needed to re-run.|
+|University of Leeds exercise and AF implanted-recorder study (Chambers et al., JACC: Advances)|Good Life/Screen/Fitness|No. 203|Reported 23 Dec 2026|Discrete; new peg needed to re-run.|
+|Davies et al. Leicester Europace physical activity/AF meta-analysis (OR 2.74 athletes; 73 MET-h/wk)|Good Life/Screen/Fitness|No. 203|Sceptic context only|Discrete; new peg needed to re-run.|
+|Romblon sea-turtle (pawikan) die-off and DA drift gill net ban|Long Read|No. 203|254 carcasses by 22 Dec; DA Circular 75 of 18 Dec; mining water tests pending|Discrete; new peg needed to re-run.|
+|Kazuo Ueda Keidanren speech 'AI and Japan's Economy'|Macro|No. 203|24 Dec 2026 speech, more rises signalled|Discrete; new peg needed to re-run.|
+|Japan yen intervention 2026 total (¥27.1tn)|Macro|No. 203|MoF record read 24 Dec; Trend (Asia)|Discrete; new peg needed to re-run.|
+|US-China trade truce extension to 10 July 2027 (market read)|Macro|No. 203|Bessent/Greer 23 Dec; S&P best pre-Christmas six sessions|Discrete; new peg needed to re-run.|
+|S&P 500 Christmas Eve close 7,430.93|Macro|No. 203|24 Dec half-day|Discrete; new peg needed to re-run.|
+|Mechanical calculators & slide rules (Rabbit Hole hobby)|Rabbit Hole|No. 203|No. 203 Rabbit Hole; auto-pick from No. 202 chips|Discrete; new peg needed to re-run.|
+|Curta calculator 2026 market (Lovett tracker median US$1,083, 69 sales)|Rabbit Hole|No. 203|2026 eBay sales|Discrete; new peg needed to re-run.|
+|Oughtred Society 2026 journal suspension|Rabbit Hole|No. 203|December 2026 notice on oughtred.org|Discrete; new peg needed to re-run.|
+|International Slide Rule Museum relocation to Bay Shore, NY|Rabbit Hole|No. 203|5 Jan 2026|Discrete; new peg needed to re-run.|
+|Craftlab 3x 3D-printed Curta replica (Tindie)|Rabbit Hole|No. 203|Nov 2025 listing; 21 one-star reviews Jan-Aug 2026|Discrete; new peg needed to re-run.|
+|Arithmeum Bonn 'Um drei Ecken gedacht' slide-rule exhibition|Rabbit Hole|No. 203|runs to 30 Apr 2027|Discrete; new peg needed to re-run.|
+|Trump says he will sign S.6088 (NBC, 24 Dec); US-China truce extended to 10 Jul 2027|Technology|No. 203|24 Dec NBC phone interview; Bessent/Greer 23 Dec|Discrete; new peg needed to re-run.|
+|Inferrax (Rust/Metal LLM engine for Apple Silicon)|Technology|No. 203|Show HN 23 Dec; author's benchmarks|Discrete; new peg needed to re-run.|
+|Insta360 Luna Ultra|Technology|No. 203|HardwareZone SG review 24 Dec, S$969|Discrete; new peg needed to re-run.|
+|Huang 'frontier AI model company' (No Priors 22 Dec); Nvidia joins Frontier Model Forum (21 Dec)|Technology|No. 203|brief p7|Discrete; new peg needed to re-run.|
+|Nvidia Nemotron-Labs Dory 2.0 4B looped model|Technology|No. 203|brief p8, 22 Dec|Discrete; new peg needed to re-run.|
+|Tencent Hy4.1 flash open weights|Technology|No. 203|brief p8, 22 Dec|Discrete; new peg needed to re-run.|
+|Open-source AI coalition vs TRACE Act (Semafor 23 Dec)|Technology|No. 203|brief p8|Discrete; new peg needed to re-run.|
+|Amsterdam court halts Meta smart-glasses sales|Technology|No. 203|brief p9, 24 Dec|Discrete; new peg needed to re-run.|
+|Ozlo Sleepbuds 2|Technology|No. 203|brief p9, Engadget 8.5 (22 Dec)|Discrete; new peg needed to re-run.|
+|Cathay Pacific fuel surcharge cut 1 Jan 2027|Travel|No. 203|18% cut on all bands for tickets issued from 1 Jan; SIN-HKG return S$85.60->S$70 (Mainly Miles 24 Dec)|Discrete; new peg needed to re-run.|
+|SIA Melbourne SilverKris Lounge (new, above Gate 10)|Travel|No. 203|delayed to Q1 2027 (SIA spokesperson to MileLion, 21 Dec); 792 m2, MODE design|Discrete; new peg needed to re-run.|
+|Air Canada codeshare on SIA SIN-KIX (SQ620/623)|Travel|No. 203|from 27 Jan 2027 (AeroRoutes 22 Dec)|Discrete; new peg needed to re-run.|
+|Air China codeshare on five SIA routes|Travel|No. 203|mid-Dec 2026: Denpasar, Male, Medan, Perth, Surabaya (AeroRoutes 21 Dec)|Discrete; new peg needed to re-run.|
+|Mainly Miles SIA lounge finder|Travel|No. 203|launched 22 Dec, 81 airports|Discrete; new peg needed to re-run.|
+|Tainan & Kaohsiung (Grand Tour)|Travel|No. 203|No. 203 dry-season deep dive|Discrete; new peg needed to re-run.|
+|Michelin Guide Taiwan 2026 (Tainan/Kaohsiung)|Travel|No. 203|Yu Dao Tainan's first star, Habu Kaohsiung one star, Tainan 30 Bibs, Kaohsiung 21|Discrete; new peg needed to re-run.|
+|Pokemon GO Tour: Alola - Kaohsiung|Travel|No. 203|19-21 Feb 2027, Love River Bay to Pier-2 (Focus Taiwan 3 Dec)|Discrete; new peg needed to re-run.|
+|THSR fare review / N700ST|Travel|No. 203|fares frozen 20 years; review after N700ST enters service 1 Jul 2027 (Focus Taiwan 15 Aug)|Discrete; new peg needed to re-run.|
+|Russia-Ukraine Christmas truce, day one (24 Dec 2026)|World|No. 203|First-day breach claims (346 v 100+), US EUCOM monitoring, Europe asks for ceasefire to 8 Jan|Discrete; new peg needed to re-run.|
+|Umno rebuffs Sultan Ibrahim's order for ministers to stay (24 Dec)|World|No. 203|Palace order; Johari stays; Umno special assembly 9 Jan|Discrete; new peg needed to re-run.|
+|NHG Health CRM breach (1.1m people)|World|No. 203|Disclosed 24 Dec; Ong Ye Kung apology; survey app entry; Aug-Sep intrusions, detected 22 Dec|Discrete; new peg needed to re-run.|
+|Bethlehem Christmas Eve 2026|World|No. 203|Few hundred in Manger Square; hotel guests 221,000 -> ~12,000 (H1 2023 v H1 2026)|Discrete; new peg needed to re-run.|
+|Barometers &amp; weather instruments (Atelier category)|Atelier|No. 203|See the Atelier Ledger|Covered; never re-run.|
+|Mechanical calculators &amp; slide rules (Rabbit Hole)|Rabbit Hole|No. 203|See the Hobby Ledger|Covered; never re-run.|
+|Romblon pawikan die-off (Undercurrent)|Long Read|No. 203|No. 203|undercurrent-ledger governs.|
