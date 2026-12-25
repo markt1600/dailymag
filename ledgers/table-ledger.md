@@ -373,3 +373,8 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Rare Sip | Rare Sip | 203 | OPEN | No. 203 build | opening run — record the peg here |
 | Bronzo Pasta Bar | Bronzo Pasta Bar | 203 | OPEN | No. 203 build | opening run — record the peg here |
 | Halmea Gukbab | Halmea Gukbab | 203 | OPEN | No. 203 build | opening run — record the peg here |
+| Original Burger Co. | Original Burger Co. | 204 | OPEN | No. 204 build | opening run — record the peg here |
+| Autumn Coffee Bar | Autumn Coffee Bar | 204 | OPEN | No. 204 build | opening run — record the peg here |
+| Rainbow Rice House | Rainbow Rice House | 204 | OPEN | No. 204 build | opening run — record the peg here |
+| Redhill Old Ming Kee Bak Chor Mee | Redhill Old Ming Kee Bak Chor Mee | 204 | OPEN | No. 204 build | opening run — record the peg here |
+| Zhen Shun | Zhen Shun | 204 | OPEN | No. 204 build | opening run — record the peg here |

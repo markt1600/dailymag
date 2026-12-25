@@ -36,14 +36,18 @@
    "desk": "The Long Read",
    "claim": "Su Chao (苏超) copycat provincial leagues proliferate but face Zibo-style novelty fade / dilution",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "push",
+   "result": "No follow-up measure of Su Chao copycat leagues or their fade was found or printed; too vague to settle.",
+   "graded_in": 204
   },
   {
    "issue": 57,
    "desk": "The Diary",
    "claim": "BTS 'ARIRANG' plays 4 sold-out National Stadium nights 17/19/20/22 Dec 2026",
    "check_by": "2026-12-22",
-   "outcome": null
+   "outcome": "right",
+   "result": "All four BTS ARIRANG nights (17/19/20/22 Dec) at the National Stadium sold out; run began as scheduled.",
+   "graded_in": 204
   },
   {
    "issue": 58,
@@ -249,7 +253,9 @@
    "desk": "The Rabbit Hole",
    "claim": "AIA HYROX Singapore II (27–29 Nov 2026) sells out at least one category before race week",
    "check_by": "2026-11-27",
-   "outcome": null
+   "outcome": "right",
+   "result": "AIA HYROX Singapore (26-29 Nov) sold out every singles, doubles, relay and adaptive category; sell-out date unrecorded.",
+   "graded_in": 204
   },
   {
    "issue": 75,
@@ -263,14 +269,18 @@
    "desk": "The Kit",
    "claim": "Pixel 11 Pro Fold (ships 20 Aug, US$1,899, 4,806mAh): battery/thinness trade + first-week hinge durability the story; verdict mixed at 6-mo reviews",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "push",
+   "result": "Six-month verdict on the Pixel 11 Pro Fold falls due Feb 2027; nothing gradeable by the 30 Nov check date.",
+   "graded_in": 204
   },
   {
    "issue": 76,
    "desk": "The Good Life",
    "claim": "TAG Heuer F1 Solargraph Zandvoort LE (US$2,150, 1,500pc) does not hold above retail as a flip — grey market already ~US$2,347-2,570 pre-delivery, 'limited' is soft",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "push",
+   "result": "No grey-market resale price for the Solargraph Zandvoort LE was read after delivery; flip value unsettled.",
+   "graded_in": 204
   },
   {
    "issue": 76,
@@ -358,7 +368,10 @@
    "issue": 87,
    "desk": "Technology",
    "claim": "OpenAI's Jalapeño ships only in very small volumes in 2026 while Nvidia's next quarterly revenue still exceeds US$100B",
-   "check_by": "2026-12-15"
+   "check_by": "2026-12-15",
+   "outcome": "right",
+   "result": "Nvidia Q3 FY27 revenue US$115.8bn (17 Nov); Broadcom says Jalapeño deploys end-2026 'in very small volumes'.",
+   "graded_in": 204
   },
   {
    "issue": 87,
@@ -469,7 +482,9 @@
    "desk": "The Diary",
    "claim": "Tembusu (Botanic Gardens, the former Halia) draws mixed-to-positive first reviews once past its soft-launch - the landmark address doing the early talking",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Tembusu reviews mixed-to-positive, setting praised: The Ranting Panda 3.5/5, MiddleClass and HungryGoWhere warm on the room.",
+   "graded_in": 204
   },
   {
    "issue": 102,
@@ -550,7 +565,9 @@
    "desk": "The Diary",
    "claim": "Kuro Kare (Havelock II) sustains its buzz to a month-three verdict (still queueing), unlike a launch-week flash.",
    "check_by": "2026-12-15",
-   "outcome": null
+   "outcome": "push",
+   "result": "No month-three verdict or queue report on Kuro Kare was found or printed.",
+   "graded_in": 204
   },
   {
    "issue": 105,
@@ -607,7 +624,9 @@
    "desk": "Screen & Sound",
    "claim": "Beck's Ride Lonesome finishes above a 75 Metascore once the review count passes twenty.",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Ride Lonesome Metascore 83 from 17 reviews, well above 75; twenty-review mark not confirmed.",
+   "graded_in": 204
   },
   {
    "issue": 107,
@@ -680,7 +699,9 @@
    "desk": "The World",
    "claim": "At least one European refiner confirms receipt of a Saudi term crude cargo for November 2026 loading.",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "push",
+   "result": "No European refiner statement on a November-loading Saudi term cargo was found either way.",
+   "graded_in": 204
   },
   {
    "issue": 108,
@@ -792,7 +813,9 @@
    "desk": "Singapore",
    "claim": "A minister is asked about the Act's threshold in Parliament, on the record, during the next sitting.",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "push",
+   "result": "4 Nov sitting passed Haze Act amendments; no record found of a minister asked about the PSI threshold itself.",
+   "graded_in": 204
   },
   {
    "issue": 109,
@@ -911,7 +934,9 @@
    "desk": "The Diary",
    "claim": "Slowdive plays Fort Canning Green on 12 December 2026, the promoter's date, not the 21st.",
    "check_by": "2026-12-22",
-   "outcome": null
+   "outcome": "right",
+   "result": "Slowdive played Fort Canning Green on Saturday 12 December, the promoter's date, from S$138.",
+   "graded_in": 204
   },
   {
    "issue": 109,
@@ -964,14 +989,20 @@
    "desk": "The Kit",
    "claim": "Independent measurement of the Bose Ultra Open 2nd Gen will still show materially less bass than a preference curve, despite the new driver",
    "checkBy": "2026-10-31",
-   "status": "open"
+   "status": "open",
+   "outcome": "right",
+   "result": "SoundGuys measured Ultra Open 2nd Gen at about -14dB at 40Hz, -6.6dB at 63Hz: still bass-light despite new driver.",
+   "graded_in": 204
   },
   {
    "issue": 110,
    "desk": "Technology",
    "claim": "No independent teardown or named customer for CXMT's G5 platform appears within 90 days",
    "checkBy": "2026-12-21",
-   "status": "open"
+   "status": "open",
+   "outcome": "right",
+   "result": "No independent teardown or named customer for CXMT's G5 platform found by 21 Dec.",
+   "graded_in": 204
   },
   {
    "issue": 110,
@@ -998,7 +1029,10 @@
    "desk": "The Table",
    "claim": "Mukai still takes no reservations at end-October",
    "checkBy": "2026-10-31",
-   "status": "open"
+   "status": "open",
+   "outcome": "right",
+   "result": "Mukai remained walk-in only; Meridian's 117 review recorded no reservations, and no booking system was reported.",
+   "graded_in": 204
   },
   {
    "issue": 110,
@@ -1012,7 +1046,10 @@
    "desk": "The World",
    "claim": "No official Russian reconciliation of the 1,110 vs 1,600 drone counts is published",
    "checkBy": "2026-10-22",
-   "status": "open"
+   "status": "open",
+   "outcome": "right",
+   "result": "No official Russian reconciliation of the 1,110 v 1,600 drone counts was published.",
+   "graded_in": 204
   },
   {
    "issue": 111,
@@ -1043,7 +1080,10 @@
    "desk": "The Home Lab",
    "claim": "An independent eval confirms MiMo-Distill-Qwen-9B at or above 55 on SWE-bench Verified",
    "checkBy": "2026-11-30",
-   "status": "open"
+   "status": "open",
+   "outcome": "push",
+   "result": "No independent SWE-bench Verified run of MiMo-Distill-Qwen-9B was found either way.",
+   "graded_in": 204
   },
   {
    "issue": 111,
@@ -1073,7 +1113,10 @@
    "desk": "The World",
    "claim": "Kapotnya fuel is offered on the St Petersburg exchange again before 31 October",
    "checkBy": "2026-10-31",
-   "status": "open"
+   "status": "open",
+   "outcome": "push",
+   "result": "No St Petersburg exchange record for Kapotnya fuel before 31 Oct was found either way.",
+   "graded_in": 204
   },
   {
    "issue": 111,
@@ -1188,7 +1231,10 @@
    "desk": "The Diary",
    "claim": "No named Singapore outlet publishes a first-person assessed verdict on Rituel (Takashimaya) by 30 November 2026",
    "checkBy": "2026-11-30",
-   "status": "open"
+   "status": "open",
+   "outcome": "right",
+   "result": "No first-person assessed verdict on Rituel found; coverage is launch write-ups (Eatbook, Time Out, HungryGoWhere).",
+   "graded_in": 204
   },
   {
    "issue": "112",
@@ -1377,7 +1423,10 @@
    "desk": "The Kit",
    "claim": "An authorised Singapore retailer (rdrc.sg or 3dwatchshop.com.sg) lists the COROS PACE 4 Pro at an SGD RRP on or before 30 November 2026",
    "checkBy": "2026-11-30",
-   "status": "open"
+   "status": "open",
+   "outcome": "push",
+   "result": "RDRC lists PACE 4 at S$369 but its pages refused this desk; no PACE 4 Pro SGD listing confirmed either way.",
+   "graded_in": 204
   },
   {
    "issue": "114",
@@ -1398,7 +1447,10 @@
    "desk": "The Rabbit Hole",
    "claim": "The Kendama World Cup Hatsukaichi 2026 (21–22 November) records more than 1,024 total entries, and the men’s champion is again Japanese",
    "checkBy": "2026-11-30",
-   "status": "open"
+   "status": "open",
+   "outcome": "push",
+   "result": "Field topped 1,181 entries from 32 countries (beats 1,024), but the 2026 men's champion could not be confirmed.",
+   "graded_in": 204
   },
   {
    "issue": "114",
@@ -1426,7 +1478,10 @@
    "desk": "The Diary",
    "claim": "Árō is reviewed by at least two of Eatbook, SETHLUI, Time Out Singapore, Honeycombers, HungryGoWhere or Tatler Asia by 30 November 2026, with a net-positive verdict",
    "checkBy": "2026-11-30",
-   "status": "open"
+   "status": "open",
+   "outcome": "wrong",
+   "result": "By 30 Nov Árō had only opening features (Tatler, SETHLUI, Time Out); first verdict was Ranting Panda's 4/5 on 18 Dec.",
+   "graded_in": 204
   },
   {
    "issue": "114",
@@ -1461,7 +1516,10 @@
    "desk": "The World",
    "claim": "The United States takes no unilateral step from days one to five of Iran's seven-day Hormuz plan, and the strait remains closed to normal traffic",
    "checkBy": "2026-11-30",
-   "status": "open"
+   "status": "open",
+   "outcome": "push",
+   "result": "Iran's seven-day Hormuz plan was rejected and never began; days one to five never happened.",
+   "graded_in": 204
   },
   {
    "issue": "115",
@@ -1491,14 +1549,20 @@
    "desk": "Technology",
    "claim": "The BIS polysilicon minimum import prices take effect as scheduled on 4 December 2026 without suspension or delay",
    "checkBy": "2026-12-04",
-   "status": "open"
+   "status": "open",
+   "outcome": "right",
+   "result": "Polysilicon minimum import prices (US$21/kg etc.) took effect 12:01am ET 4 Dec as scheduled.",
+   "graded_in": 204
   },
   {
    "issue": "115",
    "desk": "The Home Lab",
    "claim": "No perplexity or KL-divergence check for llama.cpp PR #27851's tiled mul_mat path is published in the repository by 30 November 2026",
    "checkBy": "2026-11-30",
-   "status": "open"
+   "status": "open",
+   "outcome": "right",
+   "result": "No perplexity or KL-divergence check for PR #27851's tiled path was reported by 30 Nov.",
+   "graded_in": 204
   },
   {
    "issue": "115",
@@ -1907,7 +1971,10 @@
    "desk": "Screen & Sound",
    "claim": "Avengers: Doomsday opens on 18 December 2026 as scheduled",
    "checkBy": "2026-12-25",
-   "status": "open"
+   "status": "open",
+   "outcome": "right",
+   "result": "Avengers: Doomsday opened in North America on 18 Dec as scheduled (17 Dec in Singapore).",
+   "graded_in": 204
   },
   {
    "issue": "117",
@@ -2046,7 +2113,10 @@
    "desk": "The Long Read",
    "claim": "The political share of the Borderless Group's Threads output is measured above one per cent in a published follow-up audit by 28 November 2026",
    "checkBy": "2026-11-28",
-   "status": "open"
+   "status": "open",
+   "outcome": "push",
+   "result": "No follow-up audit of the Borderless Group's Threads output was found either way.",
+   "graded_in": 204
   },
   {
    "issue": "117",
@@ -2062,7 +2132,10 @@
    "desk": "The Long Read",
    "claim": "The 294 pre-positioned accounts begin posting political content before 28 November 2026",
    "checkBy": "2026-11-28",
-   "status": "open"
+   "status": "open",
+   "outcome": "push",
+   "result": "No published tracking of the 294 accounts was found either way.",
+   "graded_in": 204
   },
   {
    "issue": "117",
@@ -2222,7 +2295,10 @@
    "desk": "The Diary",
    "claim": "A published review of Tanica appears by 30 November 2026",
    "checkBy": "2026-11-30",
-   "status": "open"
+   "status": "open",
+   "outcome": "right",
+   "result": "The Ranting Panda reviewed Tanica on 13 Oct 2026: 4/5, menu more diverse than Fysh's.",
+   "graded_in": 204
   },
   {
    "issue": "118",
@@ -2413,7 +2489,9 @@
    "desk": "The Home Lab",
    "claim": "No neutral third party reproduces Xing4.0-29B-A4B's claimed 75.00 on SWE-bench Verified by 30 Nov 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "No neutral reproduction of Xing4.0-29B's 75.00 SWE-bench score found by 30 Nov.",
+   "graded_in": 204
   },
   {
    "issue": 120,
@@ -2499,7 +2577,9 @@
    "desk": "Technology",
    "claim": "Kolibri-1 still has no independent third-party evaluation published by 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Kolibri-1 still had no independent evaluation by 30 Nov.",
+   "graded_in": 204
   },
   {
    "issue": 124,
@@ -2513,7 +2593,9 @@
    "desk": "The Kit",
    "claim": "A Singapore price is published for the Huawei FreeBuds Neo by 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Huawei's Singapore FreeBuds Neo page still carries an empty price field; no SGD price found (MY RM499, UK £119.99).",
+   "graded_in": 204
   },
   {
    "issue": 124,
@@ -2580,7 +2662,9 @@
    "desk": "The World",
    "claim": "No Turkish unit is independently observed deployed in Saudi Arabia under the Makkah pact by 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "No independent sighting of a Turkish unit deployed in Saudi Arabia under the Makkah pact was reported.",
+   "graded_in": 204
   },
   {
    "issue": 125,
@@ -2814,7 +2898,9 @@
    "desk": "Singapore",
    "claim": "NEA still publishes no numeric range for hourly Bands 3 and 4 on its own pages at the end of November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "NEA still publishes ranges only for Bands I-II; Bands III-IV carried no numeric range on its pages.",
+   "graded_in": 204
   },
   {
    "issue": 128,
@@ -3003,7 +3089,9 @@
    "desk": "The Kit",
    "claim": "Garmin publishes a Singapore-dollar price for the Enduro 4 before 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Garmin Singapore lists the Enduro 4 at SGD 1,219; Malaysian sale began 30 Oct. Listing date not confirmed.",
+   "graded_in": 204
   },
   {
    "issue": 129,
@@ -3018,7 +3106,9 @@
    "desk": "The Good Life",
    "claim": "Bremont's Supermarine collection grid still shows no piece limit against the Deep Blue on 1 December 2026",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "push",
+   "result": "Bremont's site refused this desk; the Supermarine grid could not be read on 1 Dec.",
+   "graded_in": 204
   },
   {
    "issue": 129,
@@ -3065,7 +3155,9 @@
    "desk": "The Long Read",
    "claim": "Japanese supermarket beer unit sales for November 2026 are above November 2025",
    "check_by": "2026-12-20",
-   "outcome": null
+   "outcome": "push",
+   "result": "November 2026 Japanese supermarket beer unit data not found.",
+   "graded_in": 204
   },
   {
    "issue": 129,
@@ -3182,7 +3274,9 @@
    "desk": "The Home Lab",
    "claim": "The prompt-processing regression in llama.cpp's multi-GPU expert cache is acknowledged or fixed upstream before 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "push",
+   "result": "llama.cpp issue tracker unreadable; no acknowledgement or fix of the multi-GPU regression confirmed either way.",
+   "graded_in": 204
   },
   {
    "issue": 130,
@@ -3196,7 +3290,9 @@
    "desk": "The Kit",
    "claim": "A Singapore-dollar retail price for the Technics EAH-A1000 is published by Panasonic or an authorised dealer before 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "No SGD price for the Technics EAH-A1000; Panasonic SG's release names none (US$449.99, AU$699 elsewhere).",
+   "graded_in": 204
   },
   {
    "issue": 130,
@@ -3272,7 +3368,9 @@
    "desk": "The World",
    "claim": "The ship that sank off Krapets on 13 Oct 2026 has a single agreed name, flag and owner reported consistently across at least three major outlets",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "The ship sunk east of Krapets is consistently the HS Dignity, Algeria to Brăila, five rescued, eleven missing.",
+   "graded_in": 204
   },
   {
    "issue": 132,
@@ -3336,7 +3434,9 @@
    "desk": "The Kit",
    "claim": "Garmin publishes per-model MARQ Gen 3 prices on its own release or product pages before 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Per-model MARQ Gen 3 prices posted with Garmin.com pre-orders: Athlete US$2,500 to Aviator/Commander/Diver US$3,100.",
+   "graded_in": 204
   },
   {
    "issue": 132,
@@ -3384,7 +3484,9 @@
    "desk": "Screen & Sound",
    "claim": "Metacritic logs at least four critic reviews for Angel and the Badman (2026), enabling a Metascore, before 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "push",
+   "result": "Metacritic refused this desk; Angel and the Badman has 14 RT reviews but its Metacritic count is unread.",
+   "graded_in": 204
   },
   {
    "issue": 132,
@@ -3657,7 +3759,9 @@
    "desk": "Screen & Sound",
    "claim": "Fontaines D.C.'s Dopamine Chamber holds a Metacritic score of 84 or higher after thirty reviews",
    "check_by": "2026-12-15",
-   "outcome": null
+   "outcome": "push",
+   "result": "Dopamine Chamber was 84 from 24 Metacritic reviews; the thirty-review figure is unread (AOTY 84 from 39).",
+   "graded_in": 204
   },
   {
    "issue": 134,
@@ -3845,7 +3949,9 @@
    "desk": "The Diary",
    "claim": "The Story of Studio Ghibli opens to the public at Gardens by the Bay on 18 December 2026",
    "check_by": "2026-12-20",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "The Story of Studio Ghibli opened to the public on 19 December, not 18.",
+   "graded_in": 204
   },
   {
    "issue": "135",
@@ -3866,7 +3972,9 @@
    "desk": "The Long Read",
    "claim": "A Western major (NYT/BBC/Reuters/FT/Economist/Guardian) features Korea's 농촌체류형 쉼터 within 10 weeks",
    "check_by": "2026-12-26",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "No NYT/BBC/Reuters/FT/Economist/Guardian feature on Korea's rural-stay shelters found in ten weeks.",
+   "graded_in": 204
   },
   {
    "issue": "136",
@@ -4065,7 +4173,9 @@
    "desk": "The World",
    "claim": "The UK publishes an aircraft count or basing location for the Saudi Typhoon deployment",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "The MoD never published an aircraft count or base for the Saudi Typhoon deployment.",
+   "graded_in": 204
   },
   {
    "issue": 140,
@@ -4110,7 +4220,9 @@
    "desk": "The Home Lab",
    "claim": "Ollama ships non-macOS GPU support for Flint in a stable release",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "push",
+   "result": "Ollama's Flint page cites other-GPU builds, but release notes were unreadable; stable non-macOS support unconfirmed.",
+   "graded_in": 204
   },
   {
    "issue": 140,
@@ -4195,7 +4307,9 @@
    "desk": "The World",
    "claim": "A named, flagged, IMO-numbered vessel with photographed mine damage, or a UKMTO/JMIC incident report matching the IRGC's 22 Oct seven-ship claim, becomes public",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "No named vessel or UKMTO report matched the IRGC's 22 Oct seven-ship claim; UKMTO reported no such attacks.",
+   "graded_in": 204
   },
   {
    "issue": 141,
@@ -4247,7 +4361,9 @@
    "desk": "The World",
    "claim": "No confirmed, named victim of the PHP2Shell pair (CVSS 9.2, patched 21 October) is reported by a national CERT or major vendor by 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "No CERT or major vendor named a confirmed PHP2Shell victim by 30 Nov.",
+   "graded_in": 204
   },
   {
    "issue": 142,
@@ -4314,7 +4430,9 @@
    "desk": "The Home Lab",
    "claim": "Flint-derived repositories on Hugging Face exceed 60 by 30 November 2026, from the 33 counted on 24 October",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Hugging Face lists 126 Flint-derived repositories created before 1 Dec, against 33 on 24 Oct.",
+   "graded_in": 204
   },
   {
    "issue": 142,
@@ -4470,7 +4588,9 @@
    "desk": "The Kit",
    "claim": "The Grado Signature S150 ships to pre-order customers by 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "push",
+   "result": "Grado said S150 ships early November; Audio46 still showed pre-order. Delivery date unconfirmed.",
+   "graded_in": 204
   },
   {
    "issue": 143,
@@ -4885,7 +5005,9 @@
    "desk": "The Kit",
    "claim": "An independent measurement of the Audio-Technica ATH-AWX7000 is published by 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "No independent AWX7000 measurement published; Audio46's 23 Oct review has spec sheet only, no graph.",
+   "graded_in": 204
   },
   {
    "issue": 146,
@@ -4933,7 +5055,9 @@
    "desk": "The Long Read",
    "claim": "Australia's September and October 2026 CPI prints show no step-up in meals-out or recreation beyond the RBA's 0.1pp estimate",
    "check_by": "2026-12-05",
-   "outcome": null
+   "outcome": "push",
+   "result": "ABS September and October CPI category detail not read; meals-out step-up unsettled.",
+   "graded_in": 204
   },
   {
    "issue": 146,
@@ -5258,7 +5382,9 @@
    "desk": "The Diary",
    "claim": "Disney On Ice's Singapore general sale on 25 November sells out at least one of its nine March 2027 shows within a week",
    "check_by": "2026-12-02",
-   "outcome": null
+   "outcome": "push",
+   "result": "No sold-out Disney On Ice Singapore show found; Ticketmaster unreadable. Listings show 15 shows, not nine.",
+   "graded_in": 204
   },
   {
    "issue": 148,
@@ -5330,7 +5456,9 @@
    "desk": "Singapore",
    "claim": "At least eight of the ten Singapore-listed agribusinesses have accepted the independent plantation audit by 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "All ten Singapore-registered firms agreed to appoint the haze assessors by early November.",
+   "graded_in": 204
   },
   {
    "issue": 150,
@@ -5344,7 +5472,9 @@
    "desk": "Technology",
    "claim": "No published end-to-end latency figure for llama.cpp's /v1/realtime voice endpoint appears before 1 December 2026",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "right",
+   "result": "No published end-to-end latency figure for llama.cpp's /v1/realtime endpoint found before 1 Dec.",
+   "graded_in": 204
   },
   {
    "issue": 150,
@@ -5424,7 +5554,9 @@
    "desk": "The World",
    "claim": "Hormuz is a freight shock, not a barrels shock: weekly loadings stay above 6m bpd",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "right",
+   "result": "Kpler put Hormuz October flows near 14m bpd and early-December Gulf exports near pre-war: freight, not barrels.",
+   "graded_in": 204
   },
   {
    "issue": 151,
@@ -5458,21 +5590,27 @@
    "desk": "The Home Lab",
    "claim": "An independent (non-vendor) measurement of Mistral Large 4 local throughput is published at a named hardware config",
    "check_by": "2026-12-15",
-   "outcome": null
+   "outcome": "push",
+   "result": "No independent Mistral Large 4 local-throughput figure at a named rig was found either way.",
+   "graded_in": 204
   },
   {
    "issue": 151,
    "desk": "The Kit",
    "claim": "Apple publishes, or a teardown establishes, the MacBook Pro's watt-hour capacity and panel resolution",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "right",
+   "result": "Apple's PROLED spec page: 72.6Wh battery, 3024x1986 (14-inch). Read 26 Dec; first-posting date unconfirmed.",
+   "graded_in": 204
   },
   {
    "issue": 151,
    "desk": "The Kit",
    "claim": "XREAL Aura ships to its first four markets in mid-November 2026",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "push",
+   "result": "XREAL said Aura ships mid-November on a rolling basis; no report of first deliveries found.",
+   "graded_in": 204
   },
   {
    "issue": 151,
@@ -5511,7 +5649,9 @@
    "desk": "Singapore",
    "claim": "All ten notice-served companies agree to appoint assessors",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "right",
+   "result": "All ten notice-served Singapore companies agreed to appoint assessors.",
+   "graded_in": 204
   },
   {
    "issue": 151,
@@ -6007,7 +6147,9 @@
    "desk": "The World",
    "claim": "Turkey's ratification law for the Mecca pact is promulgated in the Resmi Gazete by 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "Law No. 7597 approving the Mecca pact appeared in the Resmi Gazete on 14 Nov 2026.",
+   "graded_in": 204
   },
   {
    "issue": 155,
@@ -6028,7 +6170,9 @@
    "desk": "Singapore",
    "claim": "M1 or Doctor Anywhere discloses the number of customers affected by 30 November 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Neither M1 nor Doctor Anywhere disclosed how many customers were affected by 30 Nov.",
+   "graded_in": 204
   },
   {
    "issue": 155,
@@ -6350,7 +6494,9 @@
    "desk": "The World",
    "claim": "Qatar's foreign ministry publishes a readout of the 9 November Oval Office meeting",
    "check_by": "2026-11-24",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Doha published no readout of the 9 Nov Oval Office meeting; none found later.",
+   "graded_in": 204
   },
   {
    "issue": 158,
@@ -6399,7 +6545,9 @@
    "desk": "The Home Lab",
    "claim": "Samsung's SmartThings integration stops working for Home Assistant users without a paid plan on 15 December 2026",
    "check_by": "2026-12-22",
-   "outcome": null
+   "outcome": "right",
+   "result": "SmartThings cut off Home Assistant users without the US$4.99 paid plan on 15 Dec; no reprieve reported.",
+   "graded_in": 204
   },
   {
    "issue": 158,
@@ -6774,7 +6922,9 @@
    "desk": "The World",
    "claim": "No vessel name, flag or owner is published for any of the three tankers Iran says were mined on 11-12 November",
    "check_by": "2026-12-13",
-   "outcome": null
+   "outcome": "right",
+   "result": "No name, flag or owner surfaced for any of the three tankers Iran said were mined on 11-12 Nov.",
+   "graded_in": 204
   },
   {
    "issue": 161,
@@ -7001,7 +7151,9 @@
    "desk": "Fitness",
    "claim": "No published expert reaction or university release on the 10 November orofacial myofunctional therapy trial appears before 1 December 2026",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "right",
+   "result": "No expert reaction or university release on the 10 Nov orofacial therapy trial found before 1 Dec.",
+   "graded_in": 204
   },
   {
    "issue": 162,
@@ -7033,7 +7185,9 @@
    "desk": "The World",
    "claim": "The Ukraine prisoner exchange of more than 1,000 a side agreed at Abu Dhabi is physically completed before 1 December 2026",
    "check_by": "2026-12-01",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "The Abu Dhabi swap was not done by 1 Dec: first stages came 15-16 Dec, 1,002 a side.",
+   "graded_in": 204
   },
   {
    "issue": 162,
@@ -7579,7 +7733,9 @@
    "desk": "Singapore",
    "claim": "Singapore's November non-oil domestic exports, released in December, grow by less than October's 79.8 per cent year on year",
    "check_by": "2026-12-20",
-   "outcome": null
+   "outcome": "right",
+   "result": "November NODX rose 28.3 per cent, well under October's 79.8 (and 51.1 expected).",
+   "graded_in": 204
   },
   {
    "issue": 166,
@@ -7993,7 +8149,9 @@
    "desk": "The World",
    "claim": "Putin does not attend the Miami G20 in person",
    "check_by": "2026-12-20",
-   "outcome": null
+   "outcome": "right",
+   "result": "Putin joined the Doral G20 by video, not in person.",
+   "graded_in": 204
   },
   {
    "issue": 168,
@@ -8034,21 +8192,27 @@
    "desk": "The Diary",
    "claim": "Sagye Lite opens at VivoCity on 25 Nov",
    "check_by": "2026-11-26",
-   "outcome": null
+   "outcome": "right",
+   "result": "Sagye Lite opened at VivoCity on Wednesday 25 Nov with 1-for-1 sotbap to 30 Nov.",
+   "graded_in": 204
   },
   {
    "issue": 168,
    "desk": "The Diary",
    "claim": "BB.Q Chicken opens at VivoCity on 27 Nov",
    "check_by": "2026-11-28",
-   "outcome": null
+   "outcome": "right",
+   "result": "bb.q Chicken Express opened at VivoCity's food court on 27 November.",
+   "graded_in": 204
   },
   {
    "issue": 168,
    "desk": "Technology",
    "claim": "Anthropic underwriters exercise the 147m-share option within 30 days",
    "check_by": "2026-12-21",
-   "outcome": null
+   "outcome": "right",
+   "result": "Underwriters exercised all 147m greenshoe shares at US$83 after one day; proceeds to US$93.5bn (20 Nov).",
+   "graded_in": 204
   },
   {
    "issue": 168,
@@ -8200,7 +8364,9 @@
    "desk": "The Kit",
    "claim": "Teenage Engineering EP/BC-1 pre-orders ship by 30 Nov",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "EP/BC-1 was 'available now' at US$329 in November; hands-on reviews (Happy Mag) ran.",
+   "graded_in": 204
   },
   {
    "issue": 169,
@@ -8359,7 +8525,9 @@
    "desk": "Technology",
    "claim": "US licences for TSMC/Samsung production of Chinese smartphone processors are granted before the 21 Dec 2026 savings-clause deadline (FT industry source expects approval)",
    "check_by": "2026-12-21",
-   "outcome": null
+   "outcome": "push",
+   "result": "No report that licences for TSMC/Samsung Chinese phone chips were granted or refused by 21 Dec.",
+   "graded_in": 204
   },
   {
    "issue": 170,
@@ -8383,14 +8551,18 @@
    "desk": "The Travel Desk",
    "claim": "Shirakawa-go light-up second-round car-park reservations open 1 Dec 2026 13:00 JST at ¥7,000/¥10,000",
    "check_by": "2026-12-02",
-   "outcome": null
+   "outcome": "right",
+   "result": "Second-round car-park slots went on sale 1 Dec and sold out that day; prices not re-read.",
+   "graded_in": 204
   },
   {
    "issue": 170,
    "desk": "The Travel Desk",
    "claim": "Air China operates a second daily Shanghai Pudong–Singapore flight from 15 Dec 2026",
    "check_by": "2026-12-20",
-   "outcome": null
+   "outcome": "right",
+   "result": "Air China added a second daily Pudong-Singapore A321 (CA673/674) from 15 Dec, per schedule filings.",
+   "graded_in": 204
   },
   {
    "issue": 170,
@@ -8512,7 +8684,9 @@
    "desk": "The Rabbit Hole",
    "claim": "International Mokuhanga Association juried-show entries close 30 Nov 2026",
    "check_by": "2026-11-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "IMA's 2027 juried-show entries closed 30 Nov 2026, 11:59pm Central; no extension found.",
+   "graded_in": 204
   },
   {
    "issue": 171,
@@ -9346,7 +9520,9 @@
    "desk": "The Kit",
    "claim": "Bose's US$219 price for the QuietComfort Headphones (2nd Gen) holds on bose.com (US) through 25 December 2026",
    "check_by": "2026-12-26",
-   "outcome": null
+   "outcome": "right",
+   "result": "Bose.com still lists QuietComfort Headphones (2nd Gen) at US$219 (was US$359) on 26 Dec SGT.",
+   "graded_in": 204
   },
   {
    "issue": 178,
@@ -9718,7 +9894,9 @@
    "desk": "The Kit",
    "claim": "Fujifilm X-T6 US shipping begins by 21 Dec 2026",
    "check_by": "2026-12-22",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "US X-T6 ship dates slipped from 21 to 28 December at B&H and others; Europe shipped on time.",
+   "graded_in": 204
   },
   {
    "issue": 181,
@@ -10221,7 +10399,9 @@
    "desk": "The Table",
    "claim": "Ducoo reopens at Kopi House 1990, Tampines, on 12 December with S$10.70 aglio olio and S$10.50 carbonara",
    "check_by": "2026-12-12",
-   "outcome": null
+   "outcome": "right",
+   "result": "Ducoo reopened at Kopi House 1990, Tampines (Blk 820) on 12 Dec; the two prices not re-verified.",
+   "graded_in": 204
   },
   {
    "issue": 184,
@@ -10375,7 +10555,9 @@
    "desk": "The Kit",
    "claim": "Dyson CameraJet is listed as in stock on Dyson's US site (returning to US stores the week of 7 Dec, per Engadget)",
    "check_by": "2026-12-21",
-   "outcome": null
+   "outcome": "right",
+   "result": "Dyson US lists CameraJet at US$499.99, marked in stock (schema InStock), read 26 Dec.",
+   "graded_in": 204
   },
   {
    "issue": 186,
@@ -10638,7 +10820,9 @@
    "desk": "The World",
    "claim": "Pakistan does not name or admit any casualty at Nushki from the Afghan strike claimed on 8 Dec",
    "check_by": "2026-12-20",
-   "outcome": null
+   "outcome": "right",
+   "result": "Pakistan named no casualty at Nushki; its line stayed 'two drones downed, no casualties'.",
+   "graded_in": 204
   },
   {
    "issue": 188,
@@ -10715,7 +10899,9 @@
    "desk": "Singapore",
    "claim": "Zhou Huange, Bao Jie and Bao Guangqing return to court on 16 Dec as scheduled",
    "check_by": "2026-12-16",
-   "outcome": null
+   "outcome": "push",
+   "result": "Reports confirm the 16 Dec mention date but none describe the hearing itself.",
+   "graded_in": 204
   },
   {
    "issue": 188,
@@ -10773,7 +10959,9 @@
    "desk": "The Rabbit Hole",
    "claim": "Singapore's solar noon reads about 1:05pm on 25 Dec as the equation of time crosses zero",
    "check_by": "2026-12-26",
-   "outcome": null
+   "outcome": "right",
+   "result": "At 103.82E and UTC+8, with the equation of time near zero on 25 Dec, solar noon is about 1.05pm.",
+   "graded_in": 204
   },
   {
    "issue": 188,
@@ -10811,7 +10999,9 @@
    "desk": "The Diary",
    "claim": "The Food Place by Food Republic opens at Tanglin Mall on 19 December",
    "check_by": "2026-12-21",
-   "outcome": null
+   "outcome": "right",
+   "result": "The Food Place by Food Republic opened at Tanglin Mall B1 on Saturday 19 December.",
+   "graded_in": 204
   },
   {
    "issue": 189,
@@ -10924,14 +11114,18 @@
    "desk": "Screen & Sound",
    "claim": "Dune: Part Three opens to US$100m+ domestically over 18–20 Dec (tracker figure printed as single-sourced)",
    "check_by": "2026-12-21",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Dune: Part Three opened to US$78.0m domestically (actual US$78,001,145), not US$100m+.",
+   "graded_in": 204
   },
   {
    "issue": 189,
    "desk": "Screen & Sound",
    "claim": "Dune: Part Three's Rotten Tomatoes score stays below 85% (77% of 137 on 10 Dec)",
    "check_by": "2026-12-21",
-   "outcome": null
+   "outcome": "right",
+   "result": "Dune: Part Three's Rotten Tomatoes score stood at 77% of 352 reviews.",
+   "graded_in": 204
   },
   {
    "issue": 189,
@@ -11315,7 +11509,9 @@
    "desk": "The World",
    "claim": "The 3,404-prisoner Russia–Ukraine exchange takes place by 20 Dec 2026",
    "check_by": "2026-12-20",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "By 20 Dec only 1,002 a side (2,004) had been swapped, on 15-16 Dec; about 700 a side still awaited.",
+   "graded_in": 204
   },
   {
    "issue": 191,
@@ -11465,14 +11661,18 @@
    "desk": "Screen & Sound",
    "claim": "Avengers: Doomsday 3-day US/Canada opening exceeds US$300m",
    "check_by": "2026-12-21",
-   "outcome": null
+   "outcome": "right",
+   "result": "Doomsday opened to US$365.3m in US/Canada, above US$300m.",
+   "graded_in": 204
   },
   {
    "issue": 191,
    "desk": "Screen & Sound",
    "claim": "Avengers: Doomsday beats Spider-Man: Brand New Day's US$360m opening record",
    "check_by": "2026-12-21",
-   "outcome": null
+   "outcome": "right",
+   "result": "US$365.3m beat Spider-Man: Brand New Day's US$360m opening record.",
+   "graded_in": 204
   },
   {
    "issue": 191,
@@ -11567,7 +11767,9 @@
    "desk": "Screen & Sound",
    "claim": "Zero A.D.: The Birth of Christ falls less than 50% in its second US weekend (18-20 Dec) against Dune and Doomsday",
    "check_by": "2026-12-21",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Zero A.D. fell 77.1 per cent in its second weekend, to US$3.30m.",
+   "graded_in": 204
   },
   {
    "issue": 192,
@@ -11609,28 +11811,36 @@
    "desk": "The World",
    "claim": "The Russia-Ukraine swap of 1,702 prisoners each way takes place by 20 December",
    "check_by": "2026-12-20",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "The 1,702-a-side swap was not done by 20 Dec: 500 and 502 a side moved 15-16 Dec, 700 outstanding.",
+   "graded_in": 204
   },
   {
    "issue": 193,
    "desk": "The World",
    "claim": "Moscow's first holiday pause runs 48 hours, ending 00:01 on 26 December, not the three days Trump described",
    "check_by": "2026-12-26",
-   "outcome": null
+   "outcome": "right",
+   "result": "Russia's Christmas pause ran 48 hours, 00:01 24 Dec to 00:01 26 Dec Moscow time; extension refused.",
+   "graded_in": 204
   },
   {
    "issue": 193,
    "desk": "The World",
    "claim": "The Huining, Gansu earthquake toll stays within 62-80 at the final count",
    "check_by": "2026-12-21",
-   "outcome": null
+   "outcome": "right",
+   "result": "The Huining toll settled at 62 dead, 142 injured, once rescue ended.",
+   "graded_in": 204
   },
   {
    "issue": 193,
    "desk": "Singapore",
    "claim": "Open Government Products publishes its promised full technical account of the Parking.sg breach by 21 December",
    "check_by": "2026-12-21",
-   "outcome": null
+   "outcome": "right",
+   "result": "Open Government Products published its Parking.sg post-mortem on 15 December.",
+   "graded_in": 204
   },
   {
    "issue": 193,
@@ -11644,7 +11854,9 @@
    "desk": "Screen & Sound",
    "claim": "Avengers: Doomsday opens near US$300m domestic / US$876m worldwide and Dune: Part Three near US$90m / US$195m (Deadline's sources' forecasts, as printed)",
    "check_by": "2026-12-21",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Doomsday did US$365m/US$977m, not ~US$300m/876m; Dune US$78m/181m, not ~90/195. Both pairs missed.",
+   "graded_in": 204
   },
   {
    "issue": 193,
@@ -11800,7 +12012,9 @@
    "desk": "Screen & Sound",
    "claim": "Avengers: Doomsday Rotten Tomatoes critics score settles below 70% within a week of opening (first reactions split)",
    "check_by": "2026-12-23",
-   "outcome": null
+   "outcome": "right",
+   "result": "Doomsday's Rotten Tomatoes score settled at 39 per cent of 379 reviews.",
+   "graded_in": 204
   },
   {
    "issue": 194,
@@ -11885,7 +12099,9 @@
    "desk": "Screen & Sound",
    "claim": "Avengers: Doomsday opens above US$385m in North America on 18-20 Dec despite a rotten score",
    "check_by": "2026-12-21",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Doomsday opened to US$365.3m, US$20m short of the US$385m line.",
+   "graded_in": 204
   },
   {
    "issue": 195,
@@ -12019,7 +12235,9 @@
    "desk": "Screen & Sound",
    "claim": "Doomsday US opening lands within Box Office Theory's US$355-390m forecast (its forecast, printed as such)",
    "check_by": "2026-12-21",
-   "outcome": null
+   "outcome": "right",
+   "result": "US$365.3m landed inside Box Office Theory's US$355-390m range.",
+   "graded_in": 204
   },
   {
    "issue": 196,
@@ -12061,28 +12279,36 @@
    "desk": "The Macro Desk",
    "claim": "Lean (No. 197): VWRA steady; wrong on a NAV outside US$174-186 on 24 December (178.24 on 17 Dec, Vanguard)",
    "check_by": "2026-12-26",
-   "outcome": null
+   "outcome": "right",
+   "result": "VWRA NAV US$183.63 on 24 Dec, inside the 174-186 band (Vanguard)",
+   "graded_in": 204
   },
   {
    "issue": 197,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 197): PIMCO Income (S$-hedged and US$ classes) flat; wrong if the US 10-year closes above 5.10% or below 4.85% by 24 December (4.98 on 18 Dec)",
    "check_by": "2026-12-26",
-   "outcome": null
+   "outcome": "right",
+   "result": "US 10-year closed 5.02-5.04 from 21 to 24 Dec, inside 4.85-5.10 (Treasury); S$ class -0.46% in the week",
+   "graded_in": 204
   },
   {
    "issue": 197,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 197): gold lower; wrong on a Kitco close above US$3,720 by 24 December (3,646.80 on 18 Dec)",
    "check_by": "2026-12-26",
-   "outcome": null
+   "outcome": "right",
+   "result": "Gold 3,646.80 to 3,635.80; no Kitco close above 3,720",
+   "graded_in": 204
   },
   {
    "issue": 197,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 197): bitcoin lower; wrong on a close above US$49,000 by 24 December (Coinbase 45,496, 21:11 UTC 18 Dec)",
    "check_by": "2026-12-26",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Bitcoin closed US$49,181 on 24 Dec (Coinbase), above the 49,000 stop",
+   "graded_in": 204
   },
   {
    "issue": 197,
@@ -12145,7 +12371,9 @@
    "desk": "Screen & Sound",
    "claim": "Avengers: Doomsday's North American opening weekend (18-20 Dec) comes in below the US$360m record",
    "check_by": "2026-12-21",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Doomsday broke the record: US$365.3m against US$360m.",
+   "graded_in": 204
   },
   {
    "issue": 197,
@@ -12221,7 +12449,9 @@
    "desk": "The Macro Desk",
    "claim": "Lean: bitcoin lower — wrong above US$50,000 by 26 Dec",
    "check_by": "2026-12-26",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Bitcoin traded at US$50,681 on 25 Dec, above the 50,000 stop",
+   "graded_in": 204
   },
   {
    "issue": 198,
@@ -12235,7 +12465,9 @@
    "desk": "Technology",
    "claim": "Commerce's 18 Dec Entity List rule (13 Singapore entries) is published in the Federal Register on 22 Dec",
    "check_by": "2026-12-22",
-   "outcome": null
+   "outcome": "right",
+   "result": "Rule 2026-26009 was published in the Federal Register on 22 Dec 2026 (91 FR 84485).",
+   "graded_in": 204
   },
   {
    "issue": 198,
@@ -12277,7 +12509,9 @@
    "desk": "Technology",
    "claim": "House passes S.6088 Export Controls Modernization Act and sends it to the President",
    "check_by": "2026-12-23",
-   "outcome": null
+   "outcome": "right",
+   "result": "The House passed S.6088 331-0 on 21 Dec, sending it to the President.",
+   "graded_in": 204
   },
   {
    "issue": 199,
@@ -12326,7 +12560,9 @@
    "desk": "The World",
    "claim": "UN Security Council names a caretaker Secretary-General after its 21 Dec meeting",
    "check_by": "2026-12-23",
-   "outcome": null
+   "outcome": "right",
+   "result": "The Council named Catherine Pollard caretaker Secretary-General for January-February 2027.",
+   "graded_in": 204
   },
   {
    "issue": 199,
@@ -12382,7 +12618,9 @@
    "desk": "Screen & Sound",
    "claim": "Deadline: Avengers: Doomsday passes US$1bn worldwide by close of Mon 21 Dec",
    "check_by": "2026-12-23",
-   "outcome": null
+   "outcome": "right",
+   "result": "Doomsday passed US$1bn on Monday 21 Dec, its sixth day, per Disney's 22 Dec announcement.",
+   "graded_in": 204
   },
   {
    "issue": 200,
@@ -12524,7 +12762,9 @@
    "desk": "The World",
    "claim": "Philippine Congress confirms Tito Sotto as vice-president",
    "check_by": "2026-12-24",
-   "outcome": null
+   "outcome": "right",
+   "result": "Congress confirmed Tito Sotto as vice-president on 23 December, no tally published.",
+   "graded_in": 204
   },
   {
    "issue": 201,
@@ -12944,6 +13184,209 @@
    "desk": "The World",
    "claim": "Umno's 9 Jan special general assembly does not order its ministers back into Anwar's cabinet",
    "check_by": "2027-01-10",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "Screen & Sound",
+   "claim": "Jumanji: Open World 3-day opening (25–27 Dec) lands within US$45–55m (Deadline)",
+   "check_by": "2026-12-28",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "Screen & Sound",
+   "claim": "Avengers: Doomsday second weekend within US$110–150m and below the US$149.2m record",
+   "check_by": "2026-12-28",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "Screen & Sound",
+   "claim": "Werwulf opens above US$17m",
+   "check_by": "2026-12-28",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "Screen & Sound",
+   "claim": "Christmas 25–27 Dec weekend, all films, tops US$297m (beats 2015)",
+   "check_by": "2026-12-28",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "Screen & Sound",
+   "claim": "Jumanji: Open World does not open at US$60m+",
+   "check_by": "2026-12-28",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "Technology",
+   "claim": "S.6088 becomes law (signed or unsigned) by 1 Jan 2027 unless vetoed or pocket-vetoed",
+   "check_by": "2027-01-02",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "Technology",
+   "claim": "Megaspeed charged in Singapore on 28 Dec with two counts of handling criminal proceeds",
+   "check_by": "2026-12-29",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "The Kit",
+   "claim": "IATA ban on power banks above 100Wh on flights takes effect 1 Jan 2027",
+   "check_by": "2027-01-05",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "The Diary",
+   "claim": "Nozawa Onsen Dosojin fire festival takes place 15 Jan 2027 with entry limited to villagers and village guests",
+   "check_by": "2027-01-16",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "The Diary",
+   "claim": "Chingay 2027 runs 19-20 Feb at the F1 Pit Building",
+   "check_by": "2027-02-21",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "The Diary",
+   "claim": "Hirosaki Sakura Festival runs 16 Apr-5 May 2027 without a date change",
+   "check_by": "2027-04-16",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "Singapore",
+   "claim": "Singapore passport holders must file the Malaysia Digital Arrival Card from 1 Jan 2027",
+   "check_by": "2027-01-03",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "Singapore",
+   "claim": "Grab platform fee S$1.40 per ride and Zig S$1.30-1.70 from 1 Jan 2027",
+   "check_by": "2027-01-03",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "The World",
+   "claim": "Turkey finishes loading its S-400s onto navy ships by 31 Dec (CNN Turk)",
+   "check_by": "2027-01-05",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "The World",
+   "claim": "Further 48-hour Russia-Ukraine pauses from 31 Dec and 6 Jan go ahead",
+   "check_by": "2027-01-08",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "The World",
+   "claim": "Catherine Pollard serves as caretaker UN secretary-general from 1 Jan 2027",
+   "check_by": "2027-01-02",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "The Long Read",
+   "claim": "An official finding naming Miss Wu Korea Daigou is published",
+   "check_by": "2027-03-31",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "The Long Read",
+   "claim": "Taobao or Douyin requires a customs-verifiable record for 'overseas direct mail' listings",
+   "check_by": "2027-06-30",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "The Long Read",
+   "claim": "The statutory seven-day no-reason-return exemption list is unchanged",
+   "check_by": "2027-12-31",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "The Long Read",
+   "claim": "No NYT/BBC/Reuters/FT/Economist/Guardian feature on China's fake overseas parcel trails",
+   "check_by": "2027-03-31",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "The Macro Desk",
+   "claim": "Lean: VWRA steady to firmer; wrong on a NAV below US$180 by 31 December (US$183.63 on 24 Dec, Vanguard)",
+   "check_by": "2027-01-02",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "The Macro Desk",
+   "claim": "Lean: PIMCO Income (S$-hedged and US$ classes) flat; wrong if the US 10-year closes above 5.15% or below 4.90% by 31 December (5.04 on 24 Dec, Treasury)",
+   "check_by": "2027-01-02",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "The Macro Desk",
+   "claim": "Lean: gold sideways to lower; wrong on a Kitco close above US$3,700 by 31 December (US$3,636.10 on 25 Dec)",
+   "check_by": "2027-01-02",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "The Macro Desk",
+   "claim": "Lean: bitcoin range-bound; wrong on a Coinbase daily close outside US$46,000-52,000 by 1 January (US$49,461 at 21:12 UTC 25 Dec)",
+   "check_by": "2027-01-02",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "The Macro Desk",
+   "claim": "Call condition (No. 204): S&P 500 forward P/E back above 18.5 with the 10-year real yield still above 2.60% (16.9 on 17 Dec)",
+   "check_by": "2027-01-31",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "The Travel Desk",
+   "claim": "Fiji Airways' third weekly SIN-Nadi flight (Sunday 18:05) starts 28 Mar 2027",
+   "check_by": "2027-04-05",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "The Travel Desk",
+   "claim": "ETIAS enters operation in Q2 2027 (Apr-Jun)",
+   "check_by": "2027-07-01",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "The Travel Desk",
+   "claim": "Cathay's first A330 with the Aria Studio seat enters service in January 2027",
+   "check_by": "2027-02-05",
+   "outcome": null
+  },
+  {
+   "issue": 204,
+   "desk": "The Travel Desk",
+   "claim": "Kyoto's two-price city bus fare (360/200 yen) starts within FY2027",
+   "check_by": "2028-03-31",
    "outcome": null
   }
  ]

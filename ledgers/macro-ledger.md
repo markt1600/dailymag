@@ -1,16 +1,16 @@
 # MACRO LEDGER
 
 The Macro Desk's memory. Rendered by `tools/macro_ledger.py` from `state/macro-ledger.json` — do not edit by hand.
-Last fetch: 2026-12-24T21:03:50Z.
+Last fetch: 2026-12-25T21:02:53Z.
 
 ## The Call
 
-**A real-rate shock: the Federal Reserve tightening** — held since No. 162, last stated No. 203 (2026-12-25).
+**A real-rate shock: the Federal Reserve tightening** — held since No. 162, last stated No. 204 (2026-12-26).
 
 What would change it:
 - US 10-year real yield closes below 2.60% by 15 Jan 2027 (2.87 on 24 Dec, Treasury real curve)
-- Junk-bond spread closes above 4.00 points by 31 Dec 2026 (3.55 on 23 Dec; 3.91 on 15 Dec, highest since Apr 2025)
-- Overnight funding rate (SOFR) prints above 4.25% (top of the Fed's 4-4.25 band) by 15 Jan 2027 (4.19 on 23 Dec)
+- Junk-bond spread closes above 4.00 points by 31 Dec 2026 (3.55 on 23 Dec)
+- S&P 500 forward 12-month P/E back above 18.5 by 31 Jan 2027 with the 10-year real yield still above 2.60% (16.9 on 17 Dec, FactSet)
 - Core PCE prices, year on year, fall below 3.2% in December's figures (BEA, 28 Jan 2027; 3.4 in November)
 
 ### Earlier calls
@@ -21,11 +21,11 @@ What would change it:
 
 | Key | Indicator | Latest | As of | 1 week | 4 weeks | 13 weeks | 1 year | Trend | Source |
 |---|---|---|---|---|---|---|---|---|---|
-| vwra | VWRA, Vanguard FTSE All-World UCITS ETF, NAV (US$) | 182.34 | 2026-12-23 | +8.50 | +4.78 | — | — | up 1 week running; 79% of its 1-year range | Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk/professional/product/etf/equity/9679), fetched with curl and read at source 24 Dec ~21:10 UTC: navPrices asOfDate 2026-12-23 price 182.3414 (+1.0543, +0.58%); London USD line L310 market price 24 Dec 183.32 (+1.46, +0.80%); 30 Nov NAV 182.72 (ledger); portfolio at 30 Nov: US 62.86, Japan 5.92, Taiwan 3.11, China 2.30, Korea 2.09, India 1.83; P/E 18.9 |
-| pimco_income_1w | PIMCO GIS Income Fund, SGD-hedged class, 1-week total return (%) | -0.46 | 2026-12-24 | -0.92 | -1.22 | — | — | down 2 weeks running; 51% of its 1-year range | POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 24 Dec ~21:15 UTC (undated, no price; 'Price Made Known On: Data Not Available'): 1w -0.4592, 1m +0.1851, 3m +0.2167, 6m -3.1022, YTD -3.5513, 1y -3.3382; 12m dividend yield 6.84% |
-| gold | Gold, spot (US$/oz) | 3,636 | 2026-12-24 | -63.50 | +69.30 | — | — | down 1 week running; 31% of its 1-year range | Kitco spot gold (kitco.com/charts/gold), read at source 24 Dec ~21:12 UTC, page stamp Dec 24 2026 16:11 NY: bid 3,635.80, +10.90 (+0.30%) on day, range 3,605.80-3,663.30 |
-| btc | Bitcoin, Coinbase (US$) | 46,886 | 2026-12-23 | +2,115 | -13,758 | -37,567 | -40,709 | up 1 week running; 7% of its 1-year range | FRED CBBTCUSD |
-| pimco_income_usd_1w | PIMCO GIS Income Fund, USD class, 1-week total return (%) | -0.33 | 2026-12-24 | -0.77 | -1.11 | — | — | down 2 weeks running; 51% of its 1-year range | POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 24 Dec ~21:15 UTC (undated, no price; price made known T+2): 1w -0.3315, 1m +0.4398, 3m +0.8809, 6m -2.0404, YTD -1.3396, 1y -1.1412; 12m dividend yield 6.60% |
+| vwra | VWRA, Vanguard FTSE All-World UCITS ETF, NAV (US$) | 183.63 | 2026-12-24 | +5.39 | +5.21 | — | — | up 2 weeks running; 90% of its 1-year range | Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk/professional/product/etf/equity/9679), fetched with curl and read at source 25 Dec ~21:08 UTC: NAV US$183.6314 at closure 24 Dec (+1.29, +0.71%); 23 Dec 182.3414, 22 Dec 181.2871, 21 Dec 181.9344; GBP market value 143.42 (24 Dec); portfolio at 30 Nov: US 62.86 (benchmark 62.73), Japan 5.92, UK 3.25, Taiwan 3.11, Canada 3.05, China 2.30 (2.59); top ten 23.38 (Apple 5.04, Microsoft 3.57, Nvidia 3.51); P/E 18.9 (benchmark 18.86), P/B 3.3, ROE 19.2, earnings growth 18.9; 3,571 stocks |
+| pimco_income_1w | PIMCO GIS Income Fund, SGD-hedged class, 1-week total return (%) | 0.12 | 2026-12-25 | +0.23 | -0.64 | — | — | up 1 week running; 70% of its 1-year range | POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 25 Dec ~21:13 UTC (undated, no price; 'Price Made Known On: Data Not Available'): 1w +0.1153, 1m +0.3007, 3m +1.2539, 6m -3.4086, YTD -3.4400, 1y -3.4285; 12m dividend yield 6.84% |
+| gold | Gold, spot (US$/oz) | 3,636 | 2026-12-25 | -20.80 | -17.90 | — | — | down 3 weeks running; 31% of its 1-year range | Kitco spot gold (kitco.com/charts/gold), read at source 25 Dec ~21:12 UTC, page stamp Dec 25 2026 16:12 NY (Christmas Day, thin holiday quote; 4:03pm EST): bid 3,636.10, +11.20 (+0.31%), range 3,635.80-3,637.80; 24 Dec close 3,635.80 |
+| btc | Bitcoin, Coinbase (US$) | 49,359 | 2026-12-24 | +3,663 | -11,306 | -35,111 | -38,157 | up 1 week running; 12% of its 1-year range | FRED CBBTCUSD |
+| pimco_income_usd_1w | PIMCO GIS Income Fund, USD class, 1-week total return (%) | 0.11 | 2026-12-25 | +0.11 | -0.67 | — | — | up 1 week running; 66% of its 1-year range | POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 25 Dec ~21:13 UTC (undated, no price; T+2): 1w +0.1110, 1m +0.4398, 3m +1.6638, 6m -2.3485, YTD -1.3396, 1y -1.3442; 12m dividend yield 6.60% |
 
 ## Rates
 
@@ -34,8 +34,8 @@ What would change it:
 | us2y | US 2-year Treasury yield (%) | 4.85 | 2026-12-22 | +0.18 | +0.22 | +0.14 | +1.41 | up 1 week running; 95% of its 1-year range | FRED DGS2 |
 | us10y | US 10-year Treasury yield (%) | 5.02 | 2026-12-22 | +0.18 | +0.11 | +0.06 | +0.85 | up 1 week running; 78% of its 1-year range | FRED DGS10 |
 | real10y | US 10-year real yield (TIPS) (%) | 2.86 | 2026-12-22 | +0.09 | +0.07 | +0.23 | +0.92 | up 1 week running; 93% of its 1-year range | FRED DFII10 |
-| breakeven10 | US 10-year breakeven inflation (%) | 2.17 | 2026-12-23 | +0.08 | +0.05 | -0.18 | -0.07 | up 1 week running; 23% of its 1-year range | FRED T10YIE |
-| curve2s10s | US 10-year minus 2-year (pp) | 0.17 | 2026-12-23 | -0.02 | -0.07 | -0.09 | -0.53 | down 1 week running; 5% of its 1-year range | FRED T10Y2Y |
+| breakeven10 | US 10-year breakeven inflation (%) | 2.17 | 2026-12-24 | +0.04 | +0.05 | -0.16 | -0.07 | up 1 week running; 23% of its 1-year range | FRED T10YIE |
+| curve2s10s | US 10-year minus 2-year (pp) | 0.19 | 2026-12-24 | +0.01 | -0.05 | -0.12 | -0.49 | up 2 weeks running; 8% of its 1-year range | FRED T10Y2Y |
 | termprem10 | US 10-year term premium (Kim-Wright) (pp) | 0.88 | 2026-12-18 | +0.03 | -0.01 | -0.08 | +0.32 | up 1 week running; 66% of its 1-year range | FRED THREEFYTP10 |
 
 ## Liquidity
@@ -79,10 +79,10 @@ What would change it:
 
 | Key | Indicator | Latest | As of | 1 week | 4 weeks | 13 weeks | 1 year | Trend | Source |
 |---|---|---|---|---|---|---|---|---|---|
-| fwd_pe | S&P 500 forward price/earnings (x) | 16.90 | 2026-12-17 | +0.30 | -0.20 | — | — | up 1 week running; 6% of its 1-year range | FactSet Earnings Insight 18 Dec 2026 (https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826.pdf), read at source 18 Dec ~21:15 UTC: forward 12m P/E 16.9 vs 5-yr 19.7, 10-yr 19.1, 19.0 at 30 Sep; price -5.9% since 30 Sep while fwd EPS +5.4%; trailing P/E 22.6 (5-yr 24.4, 10-yr 23.7); bottom-up target 9,006.76 (+25.2% vs close 7,196.60); Buy ratings 59.6% |
-| cape | Shiller cyclically adjusted P/E (x) | 38.33 | 2026-12-03 | +1.89 | — | — | — | — | Robert Shiller's own data file ie_data.xls (shillerdata.com, downloaded and read at source 11 Dec ~21:30 UTC): Dec 2026 CAPE 38.33 on the 3 Dec close 7,405.98 (Nov 38.37, Oct 40.27, Aug 41.09 2026 high; Dec 2016 27.87; Dec 1999 peak 44.20; median since 1881 16.6); Excess CAPE Yield 0.96% Dec (0.75 Oct, lowest since Mar 2002; 2.91 Dec 2016; median since 1881 3.29); multpl.com refused (503/tunnel closed) this run |
-| vwra_us | All-world index: United States weight (%) | 62.73 | 2026-11-30 | — | -0.10 | — | — | — | FTSE Russell factsheet, FTSE All-World Index, data as at 30 Nov 2026 (the index VWRA tracks), read at source 4 Dec ~21:13 UTC: USA 62.73%, Japan 5.89, UK 3.18, Canada 3.03, Taiwan 3.11, China 2.59; 4,197 constituents; dividend yield 1.69%; Technology industry 31.83%. Vanguard VWRA product page still shows 31 Oct portfolio data (US 62.83) on 4 Dec |
-| vwra_top10 | All-world index: top-ten holdings weight (%) | 23.51 | 2026-11-30 | — | -0.03 | — | — | — | FTSE Russell factsheet, FTSE All-World Index, 30 Nov 2026, read at source: top ten 23.51% (Apple 5.08, Microsoft 3.59, Nvidia 3.53, Amazon 2.49, Alphabet A 1.71, TSMC 1.67, Broadcom 1.50, Meta 1.38, Alphabet C 1.38, Tesla 1.20); fund's 31 Oct figure 23.54 with Nvidia 4.55 |
+| fwd_pe | S&P 500 forward price/earnings (x) | 16.90 | 2026-12-17 | +0.30 | -0.20 | — | — | up 1 week running; 6% of its 1-year range | FactSet Earnings Insight 18 Dec 2026 (EarningsInsight_121826.pdf, John Butters) remains the newest: re-read at source 25 Dec ~21:10 UTC; no PDF for 21-25 Dec (404); Butters blog 21 Dec: 'The FactSet Earnings Insight report will not be published on December 25 or January 1. The next edition will be published on January 8.' Forward 12m P/E 16.9 (5-yr 19.7, 10-yr 19.1; 19.0 at 30 Sep); price -5.9% and fwd EPS +5.4% since 30 Sep; trailing 22.6 (10-yr 23.7); sector highs Cons Disc 24.2, Staples 22.6; lows Energy 11.6, Financials 14.0; Buy ratings 59.6% (21 Dec blog) |
+| cape | Shiller cyclically adjusted P/E (x) | 38.33 | 2026-12-03 | +1.89 | — | — | — | — | Robert Shiller's ie_data.xls (shillerdata.com link to img1.wsimg.com, file last saved 4 Dec 2026), downloaded and re-read at source 25 Dec ~21:12 UTC; no newer file since 4 Dec: Dec 2026 CAPE 38.33 on 3 Dec price 7,405.98 (Nov 38.37, Oct 40.27, Aug 41.09 2026 high); Dec values: 2006 27.28, 2008 15.38, 2016 27.87, 2021 38.30, 2022 28.32, 2024 37.71, 2025 39.59; peak 44.20 Dec 1999; CAPE at or above 38.33 only in Dec 1998-Nov 2000, Nov 2021 and since Sep 2025; median since 1881 16.62; Excess CAPE Yield Dec 0.96% (Oct 0.75, lowest since Mar 2002; Dec 2008 6.60; Dec 2016 2.91; median 3.29); multpl.com 503 this run |
+| vwra_us | All-world index: United States weight (%) | 62.73 | 2026-11-30 | — | -0.10 | — | — | — | FTSE Russell factsheet, FTSE All-World Index (AWORLDS), data as at 30 Nov 2026, re-read at source 25 Dec ~21:15 UTC (no December data yet): USA 62.73% (482 stocks), Japan 5.89; 4,197 constituents; dividend yield 1.69%; 12m TR 9.2%, 5-yr 64.5%; 10-yr max drawdown -33.7%. Vanguard VWRA page 30 Nov: fund US 62.86 |
+| vwra_top10 | All-world index: top-ten holdings weight (%) | 23.51 | 2026-11-30 | — | -0.03 | — | — | — | FTSE Russell factsheet, FTSE All-World Index, 30 Nov 2026, re-read at source 25 Dec ~21:15 UTC: top ten 23.51% (Apple 5.08, Microsoft 3.59, Nvidia 3.53 ... Tesla 1.20); largest constituent 5.08; Developed top ten 25.45; Vanguard fund's own top ten at 30 Nov 23.38 (Apple 5.04) |
 
 ## Flows
 

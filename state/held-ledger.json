@@ -4759,9 +4759,9 @@
       "kind": "ask",
       "item": "Megaspeed charging status in Singapore: MHA/AGC press office to confirm whether the company has been charged (12 Nov MHA statement: under investigation)",
       "due": "",
-      "status": "OPEN",
-      "checked": "201",
-      "outcome": "Shanmugam 21 Dec: no charges; MOF inspector appointed"
+      "status": "RESOLVED",
+      "checked": "204",
+      "outcome": "No. 204: AGC: Megaspeed to be charged 28 Dec on two CDSA s54 counts - CNA 24 Dec"
     },
     {
       "id": "H434",
@@ -5353,9 +5353,9 @@
       "kind": "fact",
       "item": "Google Intelligent Eyewear: any Singapore launch, price or date (US and Korea only at 10 Dec launch); The Verge's review read at source (theverge.com refused, quoted via explainx)",
       "due": "",
-      "status": "OPEN",
-      "checked": "203",
-      "outcome": "Still open: Google/Samsung Intelligent Eyewear remains US and Korea only, no Singapore price or date (search 24 Dec; Samsung SG newsroom has only the May first-look). Re-add as held."
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: No Singapore launch announced in 15 issues; the Kit will pick it up only on a real launch peg"
     },
     {
       "id": "H488",
@@ -5375,9 +5375,9 @@
       "kind": "fact",
       "item": "JCIC personal-credit count (1.92m borrowers, NT$1.69tn, 96,000 new in a month): read at JCIC's own release (only a udn compiled report of 24 Nov read)",
       "due": "",
-      "status": "OPEN",
-      "checked": "189",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Undercurrent subject closed under the once-only rule; no future issue will reprint it, so the figure no longer matters (aged 14-15 issues)"
     },
     {
       "id": "H490",
@@ -5386,9 +5386,9 @@
       "kind": "date",
       "item": "FSC monthly bank reports of personal 'investment'-purpose working-capital loans (collected from Oct 2026): any published aggregate",
       "due": "2027-03-31",
-      "status": "OPEN",
-      "checked": "189",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Undercurrent subject closed under the once-only rule; no future issue will reprint it, so the figure no longer matters (aged 14-15 issues)"
     },
     {
       "id": "H491",
@@ -5485,9 +5485,9 @@
       "kind": "date",
       "item": "PDPC decision or CAG update on the Changi Airport passport-data breach (detected 6 Dec 2026)",
       "due": "2027-01-15",
-      "status": "OPEN",
-      "checked": "203",
-      "outcome": "NOT resolved — no PDPC decision or CAG update found; PDPC announced general step-up in enforcement on 23 Dec (CNA). Re-added as held, due 15 Jan."
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: PDPC has published no decision after 15 issues; reopen only on a PDPC publication (ask item kept for a call not warranted)"
     },
     {
       "id": "H500",
@@ -5497,8 +5497,8 @@
       "item": "BIS remote-access rule (91 FR 74970): first licence decision or application guidance for data centres; existing sites' window closes ~17 Feb 2027 (replaces H135/H184)",
       "due": "2027-02-17",
       "status": "OPEN",
-      "checked": "203",
-      "outcome": "Still open: no BIS licence decision or guidance found 24 Dec (search of coverage; Federal Register not re-fetched). Re-add as held, due 2027-02-17."
+      "checked": "204",
+      "outcome": "BIS: no licence decision or guidance found by 25 Dec (Tech desk)"
     },
     {
       "id": "H501",
@@ -5507,9 +5507,9 @@
       "kind": "fact",
       "item": "Nvidia Taiwan export-control review: self-report filed and any fine amount (10-Q of 9 Dec says 'reasonably possible and could be material')",
       "due": "",
-      "status": "OPEN",
-      "checked": "203",
-      "outcome": "Still open: no self-report or fine reported since the 9 Dec 10-Q and Taiwan MOEA's 10-11 Dec statements (Taipei Times, Focus Taiwan via search 24 Dec). Re-add as held."
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Nvidia self-report detail will surface only in a 10-K; no print use planned until then"
     },
     {
       "id": "H502",
@@ -5519,8 +5519,8 @@
       "item": "Nemotron 4 Super weights on Hugging Face (Nvidia: early 2027)",
       "due": "2027-02-28",
       "status": "OPEN",
-      "checked": "203",
-      "outcome": "Still open: Hugging Face API (author nvidia, 'Nemotron-4', 24 Dec) shows no Nemotron 4 Super weights; newest is Nemotron-Labs Dory2.0-4B (22 Dec). Huang called Nemotron-4 the base of Nvidia's language push on No Priors, 22 Dec. Printed as held line on p7. Re-add, due 2027-02-28."
+      "checked": "204",
+      "outcome": "Nemotron 4 Super weights still absent from Nvidia's Hugging Face account on 25 Dec (Home Lab desk)"
     },
     {
       "id": "H503",
@@ -5529,9 +5529,9 @@
       "kind": "fact",
       "item": "Independent test of Cohere Transcribe 2 on Singapore-accented English / Singlish, and any Malay or Tamil support",
       "due": "",
-      "status": "OPEN",
-      "checked": "203",
-      "outcome": "Still open: no independent Singapore-English/Singlish test found 24 Dec; Cohere docs list 14 languages, none Malay or Tamil (search snippet of docs.cohere.com). Re-add as held."
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: No Singlish benchmark of Cohere Transcribe 2 has appeared in 15 issues; the model has moved on"
     },
     {
       "id": "H504",
@@ -5562,9 +5562,9 @@
       "kind": "fact",
       "item": "RS Singapore price for Zarges two-sided 2x3-step ladder (S$832.75 inc GST) — search-sourced only; RS returned HTTP 403",
       "due": "",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Atelier ladders ran once (No. 190) and is Covered for good; the price/factory detail will never be reprinted"
     },
     {
       "id": "H507",
@@ -5573,9 +5573,9 @@
       "kind": "fact",
       "item": "Where Hailo's household ladders are physically made (Haiger HQ confirmed; factory location for ladders not stated on its pages), and where Hasegawa's Lucano is built (2 domestic, 2 overseas plants)",
       "due": "",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Atelier ladders ran once (No. 190) and is Covered for good; the price/factory detail will never be reprinted"
     },
     {
       "id": "H508",
@@ -5595,9 +5595,9 @@
       "kind": "date",
       "item": "Camellia Guizhou Cuisine (Century Square): still no tasted independent review — SETHLUI 3 Dec 2026 is a write-up using Instagram photos; grand opening was 7 Dec",
       "due": "2027-01-10",
-      "status": "OPEN",
-      "checked": "203",
-      "outcome": "re-checked No. 203; still open"
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: after 14 issues only SETHLUI news and an advertorial exist; no independent tasted review"
     },
     {
       "id": "H510",
@@ -5606,9 +5606,9 @@
       "kind": "fact",
       "item": "Little NOLA (226 Tanjong Katong Rd): a second, paid review (Eatbook's was a media tasting; Burpple refused the desk)",
       "due": "2027-01-31",
-      "status": "OPEN",
-      "checked": "203",
-      "outcome": "re-checked No. 203; still open"
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: no second paid review found after 14 issues; Eatbook media tasting remains the only full review"
     },
     {
       "id": "H511",
@@ -5628,9 +5628,9 @@
       "kind": "fact",
       "item": "Sentosa countdown 2027: transport/Sentosa Express arrangements and Taemin set time (not in SDC releases of 24 Nov and 4 Dec)",
       "due": "2026-12-30",
-      "status": "OPEN",
-      "checked": "203",
-      "outcome": "re-checked No. 203; still open"
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Sentosa countdown passes on 31 Dec; the Diary did not relist it"
     },
     {
       "id": "H513",
@@ -5639,9 +5639,9 @@
       "kind": "fact",
       "item": "Australian Open 2027 main-draw ground-pass and child prices after early-bird ended 30 Nov (Melbourne Park gives only 'from $49*' and Opening Week A$10/A$5; Ticketmaster not read)",
       "due": "2027-01-08",
-      "status": "OPEN",
-      "checked": "200",
-      "outcome": "Opening Week 11-16 Jan A$10 adult/A$5 child, children free 11 Jan (Melbourne Park AO 2027 guide); main-draw ground pass still unpublished there"
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: AO ground-pass prices: ausopen.com refused the desk again; event not listed this issue"
     },
     {
       "id": "H514",
@@ -5694,9 +5694,9 @@
       "kind": "fact",
       "item": "NEXAF (Nes et al., BMJ 2 Dec 2026) full text: exercise adherence, absolute hospitalisation counts, and the Dziano/Lewis/Elliott editorial text (bmj.com 403)",
       "due": "",
-      "status": "OPEN",
-      "checked": "203",
-      "outcome": "NOT resolved - carried: NEXAF abstract re-read via Europe PMC (295 pts; AF burden 3.9% vs 7.1%, adj diff 3.4 pts, p=0.016; VO2peak +2.1; AFEQT NS); full text still not reachable. Cited in p19 brief."
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: NEXAF full-text detail no longer needed; Fitness has moved on twice since"
     },
     {
       "id": "H519",
@@ -5727,9 +5727,9 @@
       "kind": "fact",
       "item": "Meze Empyrean II Marmura weight: Audio Advice lists 449g; Meze's own spec not read (mezeaudio.com not reached)",
       "due": "",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Meze Empyrean II Marmura ran once (No. 190); no new peg, weight detail will not be reprinted"
     },
     {
       "id": "H522",
@@ -5738,9 +5738,9 @@
       "kind": "date",
       "item": "Huawei Watch Air Singapore S$ price and on-sale date (consumer.huawei.com/sg page 404 on 11 Dec)",
       "due": "2027-01-20",
-      "status": "OPEN",
-      "checked": "201",
-      "outcome": "Huawei SG wearables page lists no Watch Air; HardwareZone says SG price later"
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Huawei Watch Air SG price never published in 14 issues; the Kit has moved on"
     },
     {
       "id": "H523",
@@ -5749,9 +5749,9 @@
       "kind": "fact",
       "item": "Huawei Watch Air first long-term battery test and independent health-sensor accuracy review",
       "due": "2027-01-31",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: No long-term independent test found in 14 issues; product no longer in rotation"
     },
     {
       "id": "H524",
@@ -5760,9 +5760,9 @@
       "kind": "fact",
       "item": "Leica Q3 43 Monochrom Singapore price (US$8,500 / £6,300 / €7,490 elsewhere)",
       "due": "",
-      "status": "OPEN",
-      "checked": "201",
-      "outcome": "Leica SG product page exposes no price"
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Leica Q3 43 Monochrom SG price item superseded; the Kit rejected the camera as a re-run (No. 197)"
     },
     {
       "id": "H525",
@@ -5771,9 +5771,9 @@
       "kind": "fact",
       "item": "May 2026 Shandong mother/3-year-old case: train number (G1074?), Qingdao–Zibo route and 10-yuan refund fee seen only in search snippets (The Paper 403); printed without them",
       "due": "",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Undercurrent subject closed under the once-only rule; no future issue will reprint it, so the figure no longer matters (aged 14-15 issues)"
     },
     {
       "id": "H526",
@@ -5782,9 +5782,9 @@
       "kind": "fact",
       "item": "JR Central family-car counts for the 2022–23 and 2023–24 New Year peaks not found; chart starts at 2024–25 (48)",
       "due": "",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Undercurrent subject closed under the once-only rule; no future issue will reprint it, so the figure no longer matters (aged 14-15 issues)"
     },
     {
       "id": "H527",
@@ -5793,9 +5793,9 @@
       "kind": "fact",
       "item": "THSRC four-month survey (95% support, 90%+ satisfaction, reported ~1 Feb 2026) not read at source; not printed",
       "due": "",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Undercurrent subject closed under the once-only rule; no future issue will reprint it, so the figure no longer matters (aged 14-15 issues)"
     },
     {
       "id": "H528",
@@ -5848,9 +5848,9 @@
       "kind": "fact",
       "item": "r/Calligraphy subscriber count and owner threads on oblique-holder regret (reddit refused the desk, No. 190)",
       "due": "",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Rabbit Hole calligraphy ran once (No. 190) and is Covered for good; detail will never be reprinted (STALE, 14 issues)"
     },
     {
       "id": "H533",
@@ -5859,9 +5859,9 @@
       "kind": "fact",
       "item": "Schin Loong's birthplace (brief suggested Singapore-born; her own site says only Las Vegas-based, exhibited in Singapore) — unverified, not printed",
       "due": "",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Rabbit Hole calligraphy ran once (No. 190) and is Covered for good; detail will never be reprinted (STALE, 14 issues)"
     },
     {
       "id": "H534",
@@ -5881,9 +5881,9 @@
       "kind": "date",
       "item": "NUSS Copperplate Calligraphy and LASALLE Spencerian course: 2027 run dates and fees",
       "due": "2027-03-31",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Rabbit Hole calligraphy ran once (No. 190) and is Covered for good; detail will never be reprinted (STALE, 14 issues)"
     },
     {
       "id": "H536",
@@ -5892,9 +5892,9 @@
       "kind": "fact",
       "item": "Flourish Forum membership cost/size (site behind bot verification); Curv-E holder lead times",
       "due": "",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Rabbit Hole calligraphy ran once (No. 190) and is Covered for good; detail will never be reprinted (STALE, 14 issues)"
     },
     {
       "id": "H537",
@@ -5903,9 +5903,9 @@
       "kind": "fact",
       "item": "Vintage nib prices (Gillott 604EF, Esterbrook 357, Spencerian No.1) at a primary dealer; eBay blocked, only search-snippet asking prices seen",
       "due": "",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Rabbit Hole calligraphy ran once (No. 190) and is Covered for good; detail will never be reprinted (STALE, 14 issues)"
     },
     {
       "id": "H538",
@@ -5914,9 +5914,9 @@
       "kind": "fact",
       "item": "Higgins Eternal supply problem: confirm with Chartpak (only John Neal Books' Oct 2026 kit note seen)",
       "due": "",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Rabbit Hole calligraphy ran once (No. 190) and is Covered for good; detail will never be reprinted (STALE, 14 issues)"
     },
     {
       "id": "H539",
@@ -5947,9 +5947,9 @@
       "kind": "fact",
       "item": "Buzz magazine review (comparison with Sabbath's 2002 live album) — page returned a verification wall; Telegraph film review read only via Maxazine",
       "due": "",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Buzz magazine review page still behind verification; the album's reception story ran in No. 190 and is over"
     },
     {
       "id": "H542",
@@ -5958,9 +5958,9 @@
       "kind": "fact",
       "item": "Enhanced childcare leave: MOM/tripartite guidance on managing leave without burdening non-parent colleagues (promised in PQ 2886, 8 Sep) and the legislative amendment for the 2028 mandate",
       "due": "2027-03-31",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Enhanced childcare leave began 11 Dec and the story has passed; no guidance follow-up is scheduled for print"
     },
     {
       "id": "H543",
@@ -5969,9 +5969,9 @@
       "kind": "fact",
       "item": "Reader reaction to the 11 Dec childcare-leave start date (reddit.com and theonlinecitizen.com refused; Chatter uses August reaction)",
       "due": "",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Enhanced childcare leave began 11 Dec and the story has passed; no guidance follow-up is scheduled for print"
     },
     {
       "id": "H544",
@@ -5991,9 +5991,9 @@
       "kind": "fact",
       "item": "Politico 1 Dec report that Nvidia no longer actively opposes the NDAA chip measures, read at source (politico.com refused; via summaries only)",
       "due": "",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Politico 1 Dec item superseded by S.6088's passage and presentation (No. 204 p7)"
     },
     {
       "id": "H546",
@@ -6013,9 +6013,9 @@
       "kind": "fact",
       "item": "OpenFace archive: who operates it and how many models it holds (site counters blank on 11 Dec)",
       "due": "",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: OpenFace archive item from No. 190 has no follow-up planned; operator detail no longer matters"
     },
     {
       "id": "H548",
@@ -6035,9 +6035,9 @@
       "kind": "date",
       "item": "Zao juhyo light-up 2026–27 exact nights — read only via Nippon Travel Agency listing (26 Dec–23 Feb, Fri/Sat/Sun/holidays + 30–31 Dec, 10 & 22 Feb); Zao Ropeway posts its calendar as an image flyer",
       "due": "2026-12-26",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Zao Grand Tour ran No. 190 and the destination is in its no-repeat window; detail will not be reprinted"
     },
     {
       "id": "H550",
@@ -6046,9 +6046,9 @@
       "kind": "fact",
       "item": "Zao Nightcruiser 'Juhyo Illusion Corridor' tour price 2026–27 (not on the ropeway's text pages)",
       "due": "",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Zao Grand Tour ran No. 190 and the destination is in its no-repeat window; detail will not be reprinted"
     },
     {
       "id": "H551",
@@ -6057,9 +6057,9 @@
       "kind": "fact",
       "item": "Tsubasa Tokyo–Yamagata fare ¥11,670 read only at Ekitan (PR-marked); JR East page returned 403",
       "due": "",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Zao Grand Tour ran No. 190 and the destination is in its no-repeat window; detail will not be reprinted"
     },
     {
       "id": "H552",
@@ -6069,8 +6069,8 @@
       "item": "Japan arrival-card law-compliance question: Justice Ministry enforcement-rule revision (due late Dec 2026) and exact start date — single-sourced to Seoul Economic Daily citing Yomiuri",
       "due": "2027-01-15",
       "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "checked": "204",
+      "outcome": "ISA newsroom to 23 Dec: no ordinance on the arrival-card question yet"
     },
     {
       "id": "H553",
@@ -6079,9 +6079,9 @@
       "kind": "fact",
       "item": "Trinity Airways A330-900neo flat-bed SIN–ICN from 1 Sep 2027 and S$1,839 return fare — single-sourced (Mainly Miles)",
       "due": "2027-03-31",
-      "status": "OPEN",
-      "checked": "203",
-      "outcome": "NOT settled — no new source found for Trinity Airways A330-900neo SIN-ICN from 1 Sep 2027 or the S$1,839 fare; still single-sourced to Mainly Miles (9 Dec). Not printed."
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Trinity Airways single-sourced route re-checked by Travel desk, no new source in 14 issues; reopen on a primary filing"
     },
     {
       "id": "H554",
@@ -6090,9 +6090,9 @@
       "kind": "fact",
       "item": "Changi Arrive & Go: count of partner hotels (121, MileLion) and S$50 liability cap — not on Changi's own page; terms PDF not read",
       "due": "",
-      "status": "OPEN",
-      "checked": "190",
-      "outcome": ""
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Changi Arrive & Go detail no longer in print rotation"
     },
     {
       "id": "H555",
@@ -6102,8 +6102,8 @@
       "item": "Delta SEA–SIN launch date, flight times and sale date (H373 carried; Mainly Miles 6 Dec expects January sale)",
       "due": "2027-01-31",
       "status": "OPEN",
-      "checked": "203",
-      "outcome": "NOT settled — Delta newsroom (2 Dec release, re-read 24 Dec) still says only 'launching in Q4 2027', subject to government approval; no date, schedule or sale. Keep open to 31 Jan (January sale expected)."
+      "checked": "204",
+      "outcome": "Delta newsroom 25 Dec: nothing new on SEA-SIN"
     },
     {
       "id": "H556",
@@ -6112,9 +6112,9 @@
       "kind": "fact",
       "item": "Swiss Travel Pass 2027 price table (H212 carried; SBB page read 11 Dec still 'valid until 31 December 2026')",
       "due": "2027-01-02",
-      "status": "OPEN",
-      "checked": "197",
-      "outcome": "SBB 403, MySwitzerland 406"
+      "status": "RESOLVED",
+      "checked": "204",
+      "outcome": "No. 204: Swiss Travel Pass 2027 prices unchanged: CHF 254 3-day, 309/399/439/499 for 4/6/8/15 days 2nd class - Newly Swissed 13 Dec; SBB still 403"
     },
     {
       "id": "H557",
@@ -6134,9 +6134,9 @@
       "kind": "fact",
       "item": "Russia's promised 'countermeasures' to the Type-25 deployment at Camp Kamifurano, Hokkaido: what, if anything, Moscow does",
       "due": "2027-01-15",
-      "status": "OPEN",
-      "checked": "202",
-      "outcome": "no countermeasure reported"
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: No Russian countermeasure statement on Kamifurano found in 14 issues; story has not recurred"
     },
     {
       "id": "H559",
@@ -6189,9 +6189,9 @@
       "kind": "ask",
       "item": "Nozawa Onsen Tourism Association: 2027 Dosojin Fire Festival (15 Jan) timetable and whether entry is again limited to ticket holders staying in the village (2026 page still up)",
       "due": "2027-01-08",
-      "status": "OPEN",
-      "checked": "191",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "204",
+      "outcome": "No. 204: Dosojin 15 Jan 2027 timetable published; entry by ticket only, issued solely to villagers and in-village guests via lodging - nozawakanko.jp"
     },
     {
       "id": "H564",
@@ -6454,8 +6454,8 @@
       "item": "Jeong et al. BJSM full text (sex split, adjustments, limitations)",
       "due": "2026-12-31",
       "status": "OPEN",
-      "checked": "203",
-      "outcome": "NOT resolved - carried: Jeong et al. BJSM (PMID 43085802) not open access; BMJ refuses."
+      "checked": "204",
+      "outcome": "BJSM final version 21 Dec adds dose findings (printed p19 brief); still no sex split"
     },
     {
       "id": "H588",
@@ -6651,9 +6651,9 @@
       "kind": "fact",
       "item": "Siti Nurhaliza Legacy Bumantara, 10 Apr 2027: S$98-338 from Little Big Red Dot and Business Today only; SISTIC/Fantopia pages unread",
       "due": "2027-01-15",
-      "status": "OPEN",
-      "checked": "193",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "204",
+      "outcome": "No. 204: Siti Nurhaliza 10 Apr: S8-338, ten categories - The Kallang event page, read at source (printed p24)"
     },
     {
       "id": "H606",
@@ -6817,8 +6817,8 @@
       "item": "Chinakuri No. 3 colliery (West Bengal): final toll and settled headcount (51/57/58/105+ in conflict); DGMS finding on the contractor",
       "due": "2026-12-20",
       "status": "OPEN",
-      "checked": "203",
-      "outcome": "NOT resolved — no final figure published; latest 22 Dec: 42 located, 36 recovered, 6 in flooded workings (IANS/ECL). Re-added as held."
+      "checked": "204",
+      "outcome": "Toll still 50; reports disagree on 8 or 19 missing; nothing final (World desk, 25 Dec)"
     },
     {
       "id": "H621",
@@ -7366,9 +7366,9 @@
       "kind": "date",
       "item": "Secretary-General: twelfth straw poll or caretaker appointment before 1 Jan; who is named",
       "due": "2027-01-02",
-      "status": "OPEN",
-      "checked": "199",
-      "outcome": "UNSC meets 21 Dec for a caretaker"
+      "status": "RESOLVED",
+      "checked": "204",
+      "outcome": "No. 204: UNGA appointed Catherine Pollard caretaker SG, 1 Jan-28 Feb 2027 - Global Times/Xinhua 24 Dec"
     },
     {
       "id": "H671",
@@ -7433,8 +7433,8 @@
       "item": "Miki City council vote on the burial ordinance: date and result",
       "due": "2026-12-25",
       "status": "OPEN",
-      "checked": "197",
-      "outcome": ""
+      "checked": "204",
+      "outcome": "City of Miki council results pages searched 26 Dec: no record of a burial-ordinance vote found yet; re-check after the December session minutes post"
     },
     {
       "id": "H677",
@@ -7531,9 +7531,9 @@
       "kind": "date",
       "item": "Back To The Beginning - Live: Billboard 200 debut position (UK No. 6 settled) and the 23 Apr 2027 35-song box price",
       "due": "2026-12-22",
-      "status": "OPEN",
-      "checked": "203",
-      "outcome": "NOT resolved - still open: Billboard 200 debut position unread (Billboard paywall 402, 24 Dec; Wikipedia has no album page). Printed as held in p11 brief."
+      "status": "RESOLVED",
+      "checked": "204",
+      "outcome": "No. 204: Back To The Beginning debuted at No. 48 on the Billboard 200 dated 26 Dec 2026 — billboard.com chart page read at source"
     },
     {
       "id": "H686",
@@ -7653,8 +7653,8 @@
       "item": "ICI combined flows release for the week to 16 Dec",
       "due": "2026-12-23",
       "status": "OPEN",
-      "checked": "203",
-      "outcome": "re-checked No. 203; still open"
+      "checked": "204",
+      "outcome": "ICI week to 16 Dec not read this issue; Sunday's Week Ahead reads ICI"
     },
     {
       "id": "H697",
@@ -8312,9 +8312,9 @@
       "kind": "date",
       "item": "AGC 'further moves' on Megaspeed expected within days",
       "due": "2026-12-28",
-      "status": "OPEN",
-      "checked": "202",
-      "outcome": "no AGC move"
+      "status": "RESOLVED",
+      "checked": "204",
+      "outcome": "No. 204: Megaspeed to be charged 28 Dec on two CDSA s54 counts - CNA 24 Dec"
     },
     {
       "id": "H757",
@@ -8852,8 +8852,8 @@
       "item": "Saudi confirmation or denial of Houthi strikes on Aramco Riyadh/Uthmaniyah/Jazan; any supply loss",
       "due": "2026-12-24",
       "status": "OPEN",
-      "checked": "203",
-      "outcome": "NOT resolved — Saudi coalition (Turki al-Maliki) reported intercepting four drones at Riyadh and a ballistic missile on 24 Dec but neither confirmed nor denied Houthi hits on energy sites (Al Jazeera, 24 Dec). Printed one line on p4; re-added as held."
+      "checked": "204",
+      "outcome": "No Saudi confirmation found in Macro/World research for No. 204"
     },
     {
       "id": "H806",
@@ -9181,9 +9181,9 @@
       "kind": "date",
       "item": "Initial jobless claims, week to 19 Dec (not found released by 23 Dec 21:00 UTC; DOL 403 to sandbox)",
       "due": "2026-12-28",
-      "status": "OPEN",
-      "checked": "202",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "204",
+      "outcome": "No. 204: Claims week to 19 Dec: 181,000, 4-wk avg 184,500 (lowest since Jun 1969), continuing 1.652m - FRED ICSA/IC4WSA/CCSA"
     },
     {
       "id": "H836",
@@ -9401,9 +9401,9 @@
       "kind": "date",
       "item": "Ukraine Christmas truce (23:01 23 Dec to 23:01 25 Dec Kyiv): did it hold? Violation counts from both sides",
       "due": "2026-12-26",
-      "status": "OPEN",
-      "checked": "202",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "204",
+      "outcome": "No. 204: Truce ran to 23:01 25 Dec, not extended; Kyiv 101 clashes, Moscow 3,210 breaches; Peskov says holding - Al Jazeera/TASS 25 Dec"
     },
     {
       "id": "H856",
@@ -9665,9 +9665,9 @@
       "kind": "date",
       "item": "S.6088: formal presentment to the President and signature date (Trump said 24 Dec he will sign 'soon, as it gets sent to me')",
       "due": "2027-01-15",
-      "status": "OPEN",
-      "checked": "203",
-      "outcome": ""
+      "status": "RESOLVED",
+      "checked": "204",
+      "outcome": "No. 204: Presented to President 21 Dec 2026 (Congress.gov BILLSTATUS); 10-day clock ends 1 Jan; not signed at 25 Dec"
     },
     {
       "id": "H880",
@@ -9787,8 +9787,8 @@
       "item": "EU ETIAS start date: official target was 'last quarter of 2026', no launch announced; EU travel site errored on 24 Dec",
       "due": "2027-01-31",
       "status": "OPEN",
-      "checked": "203",
-      "outcome": ""
+      "checked": "204",
+      "outcome": "Commission COM(2026) 682 (1 Dec, fn 25): ETIAS currently planned for Q2 2027; no fixed day"
     },
     {
       "id": "H891",
@@ -9821,6 +9821,270 @@
       "due": "2027-01-15",
       "status": "OPEN",
       "checked": "203",
+      "outcome": ""
+    },
+    {
+      "id": "H894",
+      "since": "204",
+      "desk": "Screen & Sound",
+      "kind": "fact",
+      "item": "Back To The Beginning 23 Apr 2027 35-song box: price",
+      "due": "",
+      "status": "OPEN",
+      "checked": "204",
+      "outcome": ""
+    },
+    {
+      "id": "H895",
+      "since": "204",
+      "desk": "Screen & Sound",
+      "kind": "date",
+      "item": "Jumanji: Open World, Werwulf, Mr. Irrelevant Christmas Day and 3-day actuals; Doomsday second-weekend drop",
+      "due": "2026-12-28",
+      "status": "OPEN",
+      "checked": "204",
+      "outcome": ""
+    },
+    {
+      "id": "H896",
+      "since": "204",
+      "desk": "The Good Life",
+      "kind": "fact",
+      "item": "Haute-Rive Honoris Monaco: price and a second source or maker page",
+      "due": "",
+      "status": "OPEN",
+      "checked": "204",
+      "outcome": ""
+    },
+    {
+      "id": "H897",
+      "since": "204",
+      "desk": "Technology",
+      "kind": "date",
+      "item": "S.6088: signed, law without signature, or vetoed by 1 Jan 2027",
+      "due": "2027-01-02",
+      "status": "OPEN",
+      "checked": "204",
+      "outcome": ""
+    },
+    {
+      "id": "H898",
+      "since": "204",
+      "desk": "Technology",
+      "kind": "date",
+      "item": "Megaspeed 28 Dec charge: plea, court outcome, statute named",
+      "due": "2026-12-29",
+      "status": "OPEN",
+      "checked": "204",
+      "outcome": ""
+    },
+    {
+      "id": "H899",
+      "since": "204",
+      "desk": "Technology",
+      "kind": "fact",
+      "item": "Which Jetson model was in which Iranian drone; does S.6088 Chip Security Act cover Jetson",
+      "due": "",
+      "status": "OPEN",
+      "checked": "204",
+      "outcome": ""
+    },
+    {
+      "id": "H900",
+      "since": "204",
+      "desk": "The Home Lab",
+      "kind": "fact",
+      "item": "Independent benchmark of Neutrino-2 (outlet or reproducible test), and M1-M4 speeds",
+      "due": "",
+      "status": "OPEN",
+      "checked": "204",
+      "outcome": ""
+    },
+    {
+      "id": "H901",
+      "since": "204",
+      "desk": "The Kit",
+      "kind": "fact",
+      "item": "Bambu Lab P3C Singapore price and retailer",
+      "due": "",
+      "status": "OPEN",
+      "checked": "204",
+      "outcome": ""
+    },
+    {
+      "id": "H902",
+      "since": "204",
+      "desk": "The Diary",
+      "kind": "fact",
+      "item": "Face values for beabadoobee (4 Apr) and Kenshi Yonezu (29-30 Jan) - not on The Kallang pages",
+      "due": "",
+      "status": "OPEN",
+      "checked": "204",
+      "outcome": ""
+    },
+    {
+      "id": "H903",
+      "since": "204",
+      "desk": "The Diary",
+      "kind": "fact",
+      "item": "Jay Chou 8-10 Jan sell-out status (Ticketmaster not read)",
+      "due": "",
+      "status": "OPEN",
+      "checked": "204",
+      "outcome": ""
+    },
+    {
+      "id": "H904",
+      "since": "204",
+      "desk": "The Diary",
+      "kind": "fact",
+      "item": "IU National Stadium 6-7 Mar 2027 (H812): not on The Kallang's events list on 25 Dec - verify before any listing",
+      "due": "",
+      "status": "OPEN",
+      "checked": "204",
+      "outcome": ""
+    },
+    {
+      "id": "H905",
+      "since": "204",
+      "desk": "The Table",
+      "kind": "fact",
+      "item": "Original Burger Co. Funan: official hours and a second tasted review",
+      "due": "",
+      "status": "OPEN",
+      "checked": "204",
+      "outcome": ""
+    },
+    {
+      "id": "H906",
+      "since": "204",
+      "desk": "The World",
+      "kind": "fact",
+      "item": "Finland Kh-101: wreckage confirmation and any official Russian response",
+      "due": "2027-01-05",
+      "status": "OPEN",
+      "checked": "204",
+      "outcome": ""
+    },
+    {
+      "id": "H907",
+      "since": "204",
+      "desk": "The World",
+      "kind": "date",
+      "item": "S-400: confirmed destination or arrival in Indonesia, Russian consent, Rubio certification",
+      "due": "2027-01-31",
+      "status": "OPEN",
+      "checked": "204",
+      "outcome": ""
+    },
+    {
+      "id": "H908",
+      "since": "204",
+      "desk": "Singapore",
+      "kind": "date",
+      "item": "Malaysian arrival card: commuter rules, rollout phases, enforcement at the checkpoint",
+      "due": "2027-01-03",
+      "status": "OPEN",
+      "checked": "204",
+      "outcome": ""
+    },
+    {
+      "id": "H909",
+      "since": "204",
+      "desk": "The Atelier",
+      "kind": "fact",
+      "item": "John Jones (London) framing prices and lead times: johnjones.co.uk failed TLS and WebFetch returned 503",
+      "due": "",
+      "status": "OPEN",
+      "checked": "204",
+      "outcome": ""
+    },
+    {
+      "id": "H910",
+      "since": "204",
+      "desk": "The Atelier",
+      "kind": "ask",
+      "item": "Singapore S$ prices for conservation framing (Museum Glass or Optium upgrade) at Merlin, Q Framing, SGFrames or Framelines: none publish a price",
+      "due": "",
+      "status": "OPEN",
+      "checked": "204",
+      "outcome": ""
+    },
+    {
+      "id": "H911",
+      "since": "204",
+      "desk": "The Rabbit Hole",
+      "kind": "ask",
+      "item": "Yamadamatsu kyara list (24,000-50,000 yen): what weight the price is for - store page 403",
+      "due": "",
+      "status": "OPEN",
+      "checked": "204",
+      "outcome": ""
+    },
+    {
+      "id": "H912",
+      "since": "204",
+      "desk": "The Rabbit Hole",
+      "kind": "ask",
+      "item": "Any Singapore kodo class or Shino-ryu/Oie-ryu overseas hall",
+      "due": "",
+      "status": "OPEN",
+      "checked": "204",
+      "outcome": ""
+    },
+    {
+      "id": "H913",
+      "since": "204",
+      "desk": "The Travel Desk",
+      "kind": "fact",
+      "item": "SIA SQ618/620/622 SIN-KIX times from HopeGoo only; read SIA timetable",
+      "due": "2027-01-31",
+      "status": "OPEN",
+      "checked": "204",
+      "outcome": ""
+    },
+    {
+      "id": "H914",
+      "since": "204",
+      "desk": "The Travel Desk",
+      "kind": "fact",
+      "item": "Nijo Castle 2,000/1,000 yen from 1 Jun 2027 - castle notice prices are an image; figures via Japan Cheapo",
+      "due": "",
+      "status": "DROPPED",
+      "checked": "204",
+      "outcome": "No. 204: Nijo Castle prices cut from p23 in the Reader's Editor rework; not printed"
+    },
+    {
+      "id": "H915",
+      "since": "204",
+      "desk": "The Family Desk",
+      "kind": "fact",
+      "item": "Colder JSAD sips paper: drinking rates by sip group and effect sizes (jsad.com 403)",
+      "due": "",
+      "status": "OPEN",
+      "checked": "204",
+      "outcome": ""
+    },
+    {
+      "id": "H916",
+      "since": "204",
+      "desk": "The Family Desk",
+      "kind": "ask",
+      "item": "Independent expert reaction to the Mengzhou air-purifier trial (Wang/Kan/Li, The Innovation)",
+      "due": "",
+      "status": "OPEN",
+      "checked": "204",
+      "outcome": ""
+    },
+    {
+      "id": "H917",
+      "since": "204",
+      "desk": "Fitness",
+      "kind": "fact",
+      "item": "ITAL-RACE (Di Gioia et al., Eur J Prev Cardiol 16 Dec) full text and any release or coverage",
+      "due": "",
+      "status": "OPEN",
+      "checked": "204",
       "outcome": ""
     }
   ],
@@ -9868,66 +10132,26 @@
     "H416",
     "H417",
     "H424",
-    "H433",
     "H442",
     "H458",
     "H459",
     "H469",
     "H481",
-    "H487",
     "H488",
-    "H489",
-    "H490",
     "H494",
-    "H499",
     "H500",
-    "H501",
     "H502",
-    "H503",
-    "H506",
-    "H507",
     "H508",
-    "H509",
-    "H510",
-    "H512",
-    "H513",
     "H516",
-    "H518",
     "H519",
     "H520",
-    "H521",
-    "H522",
-    "H523",
-    "H524",
-    "H525",
-    "H526",
-    "H527",
     "H528",
-    "H532",
-    "H533",
     "H534",
-    "H535",
-    "H536",
-    "H537",
-    "H538",
     "H539",
-    "H541",
-    "H542",
-    "H543",
-    "H545",
-    "H547",
-    "H549",
-    "H550",
-    "H551",
     "H552",
-    "H553",
-    "H554",
     "H555",
-    "H556",
     "H557",
-    "H558",
     "H562",
-    "H563",
     "H564",
     "H565",
     "H566",
@@ -9952,7 +10176,6 @@
     "H599",
     "H603",
     "H604",
-    "H605",
     "H609",
     "H610",
     "H613",
@@ -10001,7 +10224,6 @@
     "H667",
     "H668",
     "H669",
-    "H670",
     "H671",
     "H672",
     "H673",
@@ -10015,7 +10237,6 @@
     "H681",
     "H682",
     "H683",
-    "H685",
     "H686",
     "H687",
     "H688",
@@ -10069,7 +10290,6 @@
     "H751",
     "H752",
     "H755",
-    "H756",
     "H757",
     "H759",
     "H761",
@@ -10138,7 +10358,6 @@
     "H832",
     "H833",
     "H834",
-    "H835",
     "H836",
     "H837",
     "H838",
@@ -10158,7 +10377,6 @@
     "H852",
     "H853",
     "H854",
-    "H855",
     "H856",
     "H857",
     "H858",
@@ -10182,7 +10400,6 @@
     "H876",
     "H877",
     "H878",
-    "H879",
     "H880",
     "H881",
     "H882",
@@ -10196,6 +10413,29 @@
     "H890",
     "H891",
     "H892",
-    "H893"
+    "H893",
+    "H894",
+    "H895",
+    "H896",
+    "H897",
+    "H898",
+    "H899",
+    "H900",
+    "H901",
+    "H902",
+    "H903",
+    "H904",
+    "H905",
+    "H906",
+    "H907",
+    "H908",
+    "H909",
+    "H910",
+    "H911",
+    "H912",
+    "H913",
+    "H915",
+    "H916",
+    "H917"
   ]
 }

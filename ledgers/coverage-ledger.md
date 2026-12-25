@@ -1764,3 +1764,28 @@
 |Barometers &amp; weather instruments (Atelier category)|Atelier|No. 203|See the Atelier Ledger|Covered; never re-run.|
 |Mechanical calculators &amp; slide rules (Rabbit Hole)|Rabbit Hole|No. 203|See the Hobby Ledger|Covered; never re-run.|
 |Romblon pawikan die-off (Undercurrent)|Long Read|No. 203|No. 203|undercurrent-ledger governs.|
+|Finland shoots down Russian Kh-101 cruise missile (23 Dec 2026)|World|No. 204|Stubb names Kh-101 25 Dec; F/A-18 shot at 11.53am; first Finnish fire on a hostile target since WWII|Next peg = wreckage analysis or Russian response only.|
+|Turkey S-400 transfer (reportedly to Indonesia)|World|No. 204|Ankara begins shipping 24 Dec; Jakarta denies 25 Dec; US$1.25bn single-sourced|Next peg = confirmed destination, Russian consent, Rubio certification.|
+|Catherine Pollard, caretaker UN secretary-general|World|No. 204|Appointed for 1 Jan-28 Feb 2027|Brief only; next peg = permanent SG vote.|
+|Malaysia Digital Arrival Card for Singaporeans (from 1 Jan 2027)|Singapore|No. 204|Exemption ends; file within 3 days before arrival|Next peg = commuter rules / first-week queues.|
+|Grab and Zig platform fees (1 Jan 2027)|Singapore|No. 204|Grab S$1.40/ride; Zig S$1.30-1.70|Brief only.|
+|Nvidia Jetson modules in Iranian drones (NYT 22 Dec 2026)|Technology|No. 204|Trump 24 Dec "aren't very good"; Sacks rebuttal|Next peg = model identification or S.6088 coverage.|
+|S.6088 Export Controls Modernization Act|Technology|No. 204|Presented 21 Dec; becomes law 1 Jan unless vetoed; No. 203 correction printed|Next peg = signature/law/veto only.|
+|Fermion Research Neutrino-2|Home Lab|No. 204|Released 23 Dec, 4.8GB, single-sourced|Next peg = independent benchmark.|
+|Bambu Lab H3C in Singapore (S$3,999) and Funan store (18 Dec 2026)|Kit|No. 204|Courts S$3,999, Challenger S$3,950|Next peg = P3C SG price or long-term review.|
+|Haute-Rive Honoris Monaco (8 pieces, Art in Time)|Good Life|No. 204|Announced 22 Dec via Monochrome (single-sourced)|Next peg = price/maker page.|
+|Jumanji: Open World (Christmas 2026)|Screen|No. 204|US$5.6m previews; RT 44%|Next peg = 3-day actuals 28 Dec.|
+|Avengers: Doomsday box office|Screen|No. 204|US$24.7m Christmas Eve; US$519.7m 7 days; US$1.25bn ww|Next peg = second weekend only.|
+|Buffalo parental-sip study (Colder, J Stud Alcohol Drugs, 15 Dec 2026)|Family|No. 204|342 children, 6 years|Discrete; done.|
+|Mengzhou air-purifier school trial (The Innovation, 23 Dec 2026)|Family|No. 204|57 children 10-12; exam scores +0.22 SD|Discrete; done.|
+|US jobless claims 4-week low since 1969 (23 Dec release)|Macro|No. 204|184,500 four-week average|Do not re-lead without a new low or a reversal.|
+|Italian marathon cardiac-arrest registry (ITAL-RACE, Eur J Prev Cardiol, 16 Dec 2026)|Fitness|No. 204|26 arrests in 3.01m finishers, all men, 26.9% survival|Discrete; done.|
+|Fiji Airways SIN-Nadi third weekly flight (from 28 Mar 2027)|Travel|No. 204|Sunday 6.05pm/8.40am timings|Next peg = first flight.|
+|ETIAS Q2 2027 target (COM(2026) 682)|Travel|No. 204|Commission footnote, 1 Dec|Next peg = fixed start date on the Commission page.|
+|Kyoto two-price city bus fare (360/200 yen)|Travel|No. 204|Bureau page 22 Dec; FY2027-28|Next peg = national approval / start date.|
+|Nozawa Onsen Dosojin Fire Festival 2027 (village guests only)|Diary|No. 204|15 Jan; ticket via lodging|Next peg = festival report.|
+|Original Burger Co. (Funan), Autumn Coffee Bar, Rainbow Rice House, Redhill Old Ming Kee BCM, Zhen Shun|Table|No. 204|Opening/relocation runs|table-ledger governs.|
+|Picture framing (Atelier category)|Atelier|No. 204|See the Atelier Ledger|Covered; never re-run.|
+|K&#333;d&#333; (Rabbit Hole)|Rabbit Hole|No. 204|See the Hobby Ledger|Covered; never re-run.|
+|Kyoto in winter, camera &amp; jazz crawl (Grand Tour)|Travel|No. 204|See the Destination Ledger|destination-ledger governs.|
+|China fake overseas parcel trails, 海外直邮 (Undercurrent)|Long Read|No. 204|No. 204|undercurrent-ledger governs.|

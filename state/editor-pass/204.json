@@ -1,0 +1,232 @@
+{
+ "issue": 204,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 5,
+   "says": "Finland shot down what its president calls an armed Russian Kh-101 cruise missile that strayed 35 minutes into its airspace two days before Christmas, its first such shot since the second world war, though the evidence points to a stray rather than an attack.",
+   "weakest": "Searchers found the wreck at 3.43am on Thursday near Pyhäjärvi. (two place names for one crash site)",
+   "verdict": "pass",
+   "fixed_minor": "Wreck location line reworded to remove the second place name."
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Turkey has begun shipping out its Russian S-400s to win back American F-35s, reportedly to Indonesia, which denies any deal.",
+   "weakest": "Turkey put about US$1.4bn into the F-35 project and made more than 900 of its parts.",
+   "verdict": "pass"
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 4,
+   "says": "From 1 January Singaporeans driving into Malaysia must file a digital arrival card within three days before crossing, and nobody has yet said how this works for daily commuters.",
+   "weakest": "Malaysia's card is minutes on a sofa, shorter than any Causeway queue.",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 2,
+   "says": "Good framing depends on the mount board and the glass, and in Singapore's humidity the room matters more than paying triple for Museum Glass, which blocks no more UV than Conservation Clear.",
+   "weakest": "Cut to 8×10 inches by Frame Destination of Texas: plain glass US$5.17, then $12.60, $39.85 and $28.70.",
+   "verdict": "rework",
+   "reason": "Headline promises a glass comparison but the opening is a general primer; the price line makes the reader match four bare numbers to four products; lead with Singapore's damp, put prices beside names, cut the moulding-makers paragraph.",
+   "fixed": "Opening now names Singapore's damp as the real enemy; each glass carries its UV block, reflection and price beside its name; the moulding-makers paragraph cut to two lines.",
+   "recheck": 4
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "US agencies found cheap Nvidia Jetson robot modules, smuggled through Southeast Asia and China, inside Iranian attack drones, which shows export controls built for data-centre chips miss hobbyist parts.",
+   "weakest": "Setting the record straight: No. 203 said S.6088 had not been formally sent to Trump. (S.6088 never explained)",
+   "verdict": "pass",
+   "fixed_minor": "S.6088 named as the Export Controls Modernization Act in the correction line."
+  },
+  {
+   "page": 8,
+   "desk": "Technology",
+   "keep_reading": 3,
+   "says": "Fermion's Neutrino-2 shrinks an existing 26-billion-parameter reasoning model to 4.8GB, so it runs fast on a base M5 MacBook Air while keeping almost all its accuracy, though every figure comes from Fermion and it runs only in Fermion's own engine.",
+   "weakest": "OpenAI's 'daughter': EIM-1 agents held a wedding and trained tiny Chinese-poetry models they called their daughter.",
+   "verdict": "pass"
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 3,
+   "says": "Bambu Lab's nine-head H3C tool-changer printer is on sale in Singapore at about S$4,000 now that the brand has a store at Funan, but most households should look at the cheaper models first.",
+   "weakest": "a Majora's Mask print with more than 4,000 changes threw away almost 200g",
+   "verdict": "pass"
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 4,
+   "says": "Haute-Rive is making eight burgundy-enamel Honoris watches for a Monaco gallery; the watch runs 41 days on one three-metre spring and is wound by turning the bezel, though it sets no record and its timekeeping is unproven.",
+   "weakest": "The engine is the hand-wound calibre HR01, 288 parts...",
+   "verdict": "pass"
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 3,
+   "says": "Jumanji: Open World had the best previews of the Christmas Day openers, at US$5.6m, to weak reviews, while Avengers: Doomsday still dominates the record holiday weekend.",
+   "weakest": "World of Reel put the Christmas Eve take at about US$24 million.",
+   "verdict": "pass"
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "A six-year Buffalo study found that children given sips of alcohol by their parents before 13 expected more from drinking and later drank without permission more often, so the festive toast is better made with a soft drink.",
+   "weakest": "It extends the Tufts finding in No. 200...",
+   "verdict": "pass"
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "A blinded trial in a polluted Henan city found that real air purifiers at school and at home lifted 10-to-12-year-olds' Chinese exam scores, but Singapore's ordinary air is already cleaner than the filtered rooms, so a purifier here is for haze weeks.",
+   "weakest": "Of 105 children enrolled, 57 finished both phases of the thinking tests.",
+   "verdict": "pass"
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 4,
+   "says": "US jobless claims are at their lowest since 1969, which gives the Fed no reason to cut and keeps American money, and so the reader's funds and gold, under pressure from high real yields.",
+   "weakest": "leveraged funds' net short in ten-year Treasury futures grew to 2.61 million contracts on 21 December",
+   "verdict": "pass"
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "By Shiller's ten-year measure US shares are at 38 times earnings, a level that has historically meant poor returns over the next decade, even though the forward ratio looks cheaper because analysts expect record margins.",
+   "weakest": "What would change it: the ten-year after inflation under 2.60 by 15 January (2.87)...",
+   "verdict": "rework",
+   "reason": "After a clear opening the page becomes a wall of ratios with little explanation and repeats p14's real-yield point in The Call and Dashboard; keep the CAPE>30 finding, explain excess CAPE yield plainly, cut duplication.",
+   "fixed": "The Trend rewritten one idea per paragraph; excess CAPE yield explained in plain words; real-yield repeat cut from prose and The Call; Dashboard swaps the real-yield cell for FactSet Q4 profit growth.",
+   "recheck": 3
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "Kōdō is a Japanese parlour game of 'listening' to heated agarwood and guessing the woods, with old schools, a costly grail wood called kyara, and taster sessions from ¥2,750.",
+   "weakest": "About one Japanese in ten knows the name kyara... (said three times)",
+   "verdict": "rework",
+   "reason": "The Kohgen figure is headline, pull and body text; the deck is about the Shōsōin log, not the page; give headline and deck to the invitation, Genji-kō and the trial.",
+   "fixed": "Headline and dek moved to the invitation itself (Nippon Kodo's English Genji-kō trials, Yamadamatsu's ¥2,750 session); the Kohgen figure used once; Ranjatai cut to a sentence.",
+   "recheck": 4
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 2,
+   "says": "Kōdō kit is cheap and the wood is not: a censer and ash cost under ¥2,000, while boxed woods and kyara run to tens of thousands of yen, sold by a few old houses.",
+   "weakest": "For the festival the three blended a joint incense line, TRINEX, at ¥1,760 a box...",
+   "verdict": "rework",
+   "reason": "A catalogue of shop names, grades and prices with no guiding voice, plus asides about refusing forums; cut to the houses a beginner would visit and one price ladder.",
+   "fixed": "Rewritten as a guided beginner's page: four houses, a ¥3,850 first kit, where the money goes; festival-blend, 2014 counter detail and refusal asides cut.",
+   "recheck": 4
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Take up kōdō in three steps, a class, then a kit, then a box of woods, and beware fakes and wild-harvested agarwood, a trade in which Singapore is a key importer.",
+   "weakest": "Shino-ryū forbids pupils to disclose its teaching or found a school on it.",
+   "verdict": "pass"
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 3,
+   "says": "Cardiac arrests at Italian road races are very rare, struck only men (median age 49) and came mostly near the finish, and only about one in four survived, so the lesson is to learn CPR and register for myResponder.",
+   "weakest": "The try is not a training session.",
+   "verdict": "pass"
+  },
+  {
+   "page": 20,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "From 28 March Fiji Airways adds a Sunday Singapore–Nadi flight that lands after breakfast rather than at 4.30am, which makes a six-night week in Fiji possible.",
+   "weakest": "Time travel: 19 scheduled flights leave on 1 January 2027 and land on 31 December 2026",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "The EU now plans to launch ETIAS, a €20 online pre-travel permit Singaporeans will need for Schengen, in April to June 2027, its seventh target date, so summer 2027 trips can be planned on today's rules.",
+   "weakest": "ETIAS · Every Start Date So Far table (repeats the Sceptic box's list)",
+   "verdict": "pass"
+  },
+  {
+   "page": 22,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "Kyoto's winter special opening, 8 January to 18 March, opens 15 normally closed sites at ¥800 each, including Chion-in's Sanmon gate, which makes the quiet, cold season worth the trip.",
+   "weakest": "Reddit and TripAdvisor refused this desk.",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Travel Desk",
+   "keep_reading": 2,
+   "says": "A Kyoto walk taking in Leica's teahouse store in Gion, the Yamatoya jazz café and used-camera shops, followed by notes on Nishiki Market, the Nintendo Museum and visitors' coming bus fare of ¥360.",
+   "weakest": "The Sceptic · Kyoto's Two-Price Bus",
+   "verdict": "rework",
+   "reason": "Promises a camera and jazz crawl but its back half and both boxes are about bus fares; make the crawl the whole page or move the bus boxes.",
+   "fixed": "The page is now the camera-and-jazz crawl throughout, south to north with hours; bus-fare boxes moved out (one clause on p22); Chatter and Sceptic now about the crawl.",
+   "recheck": 4
+  },
+  {
+   "page": 24,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Nozawa Onsen's 15 January fire festival is open only to people staying in the village, and the page lists what is worth booking in Singapore and Japan's snow country through spring.",
+   "weakest": "Snow is the other caveat...",
+   "verdict": "pass"
+  },
+  {
+   "page": 25,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "New openings: a Bengaluru smash-burger chain at Funan, which is correct but pricey, a hidden coffee bar in Kampong Glam, and three hawker and zi char moves and openings.",
+   "weakest": "Paid-for items went missing.",
+   "verdict": "pass"
+  },
+  {
+   "page": 26,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "CCTV caught a big Taobao clothes shop buying fake Seoul tracking records for parcels packed in Qingdao, because an 'overseas direct mail' label lets sellers escape China's seven-day no-reason return rule.",
+   "weakest": "The Words box (met after the terms are explained)",
+   "verdict": "pass"
+  },
+  {
+   "page": 27,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Online women's clothing returns of 50 to 60 per cent are what make the forged trail worth buying, and the shop's defence quietly swapped 'Korea direct mail' for 'bought direct in Korea'.",
+   "weakest": "One running-gear brand, Macondo, put more than 2.25 million yuan into a single stream...",
+   "verdict": "pass"
+  },
+  {
+   "page": 28,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Whenever a rule depends on origin, origin gets forged, as Britain's 1887 marks act and the US textile quotas showed, so China should tie 'direct mail' labels to customs records, though that leaves untouched the return-rate pressure behind the forgery.",
+   "weakest": "No NYT, BBC, Reuters, FT, Economist or Guardian feature (by 31 March 2027).",
+   "verdict": "pass"
+  }
+ ]
+}
