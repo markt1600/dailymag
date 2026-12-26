@@ -4,6 +4,25 @@
 
 |Subject|Type|Last covered|Last peg covered|Status / next peg|
 |Barič / Prva Iskra explosives-factory blasts (Serbia)|World|No. 200|NYT 19 Dec: US intelligence ties Russia&rsquo;s GRU (preliminary); 16 dead 12 Dec; Eurojust team in Belgrade 21 Dec; Moscow &ldquo;information attack&rdquo;.|Next peg = official cause; Eurojust findings; final toll.|
+|Russia strikes Kyiv Darnytsia CHP after Christmas truce|World|No. 205|26 Dec, ~1hr after 48-hr truce expired; 1 dead, 14 hurt; Moscow 3,556 breaches yet &ldquo;observed&rdquo;; Zelensky: some KN-23s.|Next peg = New Year truce, KN-23 confirmation.|
+|Sudan accuses Ethiopia of war via RSF (Gallabat)|World|No. 205|26 Dec Salem charge; IOM 4,975 fled Gallabat 25 Dec; Ethiopia denies; Egypt &ldquo;impregnable fortress&rdquo;.|Next peg = UNSC meeting outcome (28 Dec).|
+|TEL Stage 5 / DTL3e: Bedok South, Sungei Bedok, Xilin|Singapore|No. 205|Opened 26 Dec, line complete (29 stations, 42.8km), two years late; stacked interchange; East Coast Integrated Depot.|Done unless disruption.|
+|Pour-over kettles &amp; drippers|Atelier|No. 205|Category covered (Stagg EKG, Hario, Kalita, Orea, Takahiro, Fuukidou).|Once-only (Atelier).|
+|Intel Crescent Island Chinese pledges (2m+ chips)|Technology|No. 205|Reuters 22 Dec: ByteDance, Alibaba, Tencent; US$8,000&ndash;11,000 a chip; licence cap.|Next peg = licence decision or signed orders.|
+|GLM-5.4 in mainline llama.cpp|Home Lab|No. 205|PR #35707 merged 24 Dec; ~10.8 tok/s M3 Ultra 4-bit; 10&ndash;12.5 RTX Pro 6000 2-bit.|Next peg = full-precision comparison / Flash variant.|
+|Meta camera glasses: Amsterdam sales ban|The Kit|No. 205|24 Dec interim ruling; Dutch store off 19:53; three orders &euro;100k/day to &euro;30m from 18 Jan; appeal.|Next peg = appeal ruling, 17 Jan compliance.|
+|Maurice Lacroix sold to Saat&amp;Saat|Good Life|No. 205|DKSH 23 Dec: CHF 17m; sales CHF 33m 2025 vs 70m 2011; close ~end Q1 2027.|Next peg = closing.|
+|Jumanji: Open World Christmas Day record|Screen &amp; Sound|No. 205|US$25.85m on 25 Dec incl. US$5.6m previews (Sherlock Holmes 2009 US$24.6m); all films ~US$98.8m.|Next peg = 3-day actuals (29 Dec).|
+|Mass General Brigham TikTok melatonin study|Family|No. 205|J Dev Behav Pediatr 18 Dec: 218 videos, 37.1% misinformation.|Closed unless follow-up.|
+|UC San Diego child precision brain mapping (Nature Neuroscience)|Family|No. 205|17 Dec: 12 children 8&ndash;12, networks more alike than adults&rsquo;.|Closed unless follow-up.|
+|Rice ageing-clock daily oscillation preprint|Fitness|No. 205|arXiv 2612.17687: Peters clock swings up to 7.06 yrs in a day (preprint).|Next peg = peer-reviewed publication.|
+|Cboe VIX three-month low (14.82, 24 Dec)|Macro|No. 205|Lowest since 22 Sep; S&amp;P 7,431, 7.8% in seven sessions.|Developing.|
+|Meteorite collecting|Rabbit Hole|No. 205|Hobby covered (Wadsworth fall, NWA 16788 seizure, Aerolite prices).|Once-only (Rabbit Hole).|
+|Japan snow disruption 26 Dec (204 JAL/ANA cancellations)|Travel|No. 205|New Chitose arrivals halted 15:55&ndash;20:00; JR Hokkaido 488 cut.|Done.|
+|KrisFlyer / PPS Club 2027 upgrade changes|Travel|No. 205|From 1 Jan: one Advance Upgrade per 100,000 PPS Value; milestone upgrades become 10k/20k-mile discounts.|Next peg = award-chart change.|
+|Mus&eacute;e d&rsquo;Orsay show, Tokyo Metropolitan Art Museum|Diary|No. 205|&#9733; timed entry from 30 Jan; to 28 Mar; &yen;2,400.|Done; no further listing.|
+|Bruno Mars Romantic Tour Singapore|Diary|No. 205|&#9733; 13&ndash;18 Apr 2027, National Stadium, from S$148.|Next peg = sell-out.|
+|Swalpa Swalpa Kannada (AI Kannada lesson)|Long Read|No. 205|Undercurrent: Mazumdar-Shaw/Mahindra reposts 14 Dec; 1.68m X views v 41,637 YouTube.|Once-only (Undercurrent).|
 |Malaysia: Barisan Nasional quits Anwar&rsquo;s unity government|World|No. 200|21 Dec: Umno refuses all posts incl. deputy premiership for Khaled Nordin; demands election; king consents to ministers staying.|Next peg = Khaled oath; Umno ministers resign or stay; confidence vote.|
 |Megaspeed International inspection (Singapore)|Singapore|No. 200|MOF 20/21 Dec: inspector Nicky Tan Ng Kuang under s.231 into Megaspeed, Monster Investment, Aurica, Luxuriate Your Life; Shanmugam on 60 Minutes.|Next peg = AGC action; inspector&rsquo;s report.|
 |Chinese firms renting US data-centre compute (CBS, 21 Dec)|Technology|No. 200|CBS 21 Dec; CTS estimate ByteDance ~35,000 B300-equivalents 2025; Commerce RIN 0694-AK63 at OIRA.|Next peg = rule publication; House S.6088 vote.|

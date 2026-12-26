@@ -3572,9 +3572,49 @@
       "status": "OPEN",
       "checked": "No. 204 build",
       "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Konditori",
+      "key": "Konditori",
+      "runs": [
+        205
+      ],
+      "status": "OPEN",
+      "checked": "No. 205 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "JPOT",
+      "key": "JPOT",
+      "runs": [
+        205
+      ],
+      "status": "OPEN",
+      "checked": "No. 205 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "All Things Hainanese",
+      "key": "All Things Hainanese",
+      "runs": [
+        205
+      ],
+      "status": "OPEN",
+      "checked": "No. 205 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Curry Kong",
+      "key": "Curry Kong",
+      "runs": [
+        205
+      ],
+      "status": "OPEN",
+      "checked": "No. 205 build",
+      "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 205,
+  "barred_for_issue": 206,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3750,8 +3790,6 @@
     "Xing Yue Xuan",
     "Thunder Chicken",
     "Fieldnotes",
-    "Yalong Bay Chinese Restaurant",
-    "The Ceylonese Affair",
     "Layali Turkish & Mediterranean Restaurant",
     "R Slice by Roberta’s",
     "Mochi Momo",
@@ -3770,6 +3808,10 @@
     "Autumn Coffee Bar",
     "Rainbow Rice House",
     "Redhill Old Ming Kee Bak Chor Mee",
-    "Zhen Shun"
+    "Zhen Shun",
+    "Konditori",
+    "JPOT",
+    "All Things Hainanese",
+    "Curry Kong"
   ]
 }

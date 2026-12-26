@@ -1,0 +1,241 @@
+{
+ "issue": 205,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Russia hit Kyiv's Darnytsia power plant about an hour after the 48-hour Christmas truce ended, and each side now blames the other for breaking the pause.",
+   "weakest": "Held since No. 203, now settled: the truce ran its 48 hours and was not extended.",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Sudan says Ethiopia is waging war through the RSF after fighting at the Gallabat crossing, which could pull Ethiopia, and Egypt behind Sudan, into a wider war.",
+   "weakest": "Minni Minnawi, a Darfur governor allied to the army, wanted Abiy to promise that Ethiopian soil would be used against no country at all.",
+   "verdict": "pass"
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 4,
+   "says": "Three Bedok stations opened two years late, finishing the Thomson-East Coast Line and taking about 25 minutes off some trips across the east.",
+   "weakest": "Durians: haze and rain in Malaysia have cut some sellers' supply by half...",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 2,
+   "says": "Something about the Stagg EKG pouring a smooth stream but missing its temperature, and the cheap plastic V60 being the best cone.",
+   "weakest": "Timemore's US$129 Fish runs a controller from Strix, which has sold 3.2 billion kettle controls.",
+   "verdict": "rework",
+   "reason": "Middle paragraphs are unconnected specs with no buying argument; headline says 2°C while dek and Sceptic say 3–4°F.",
+   "fixed": "Buying argument rebuilt (spout → stream → extraction; cone geometry and material → flow and heat); headline, dek and Sceptic unified on 3–4°F; trivia cut.",
+   "recheck": 4
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "ByteDance, Alibaba and Tencent have pledged to buy over two million Intel inference chips now that Nvidia has stopped shipping, but US export rules may not allow Intel to ship them.",
+   "weakest": "its processing score of about 10,400 is more than twice the 4,800 line that triggers controls",
+   "verdict": "pass"
+  },
+  {
+   "page": 8,
+   "desk": "The Home Lab",
+   "keep_reading": 2,
+   "says": "Llama.cpp can now run GLM-5.4, but only on very expensive home machines, at roughly reading speed.",
+   "weakest": "Shardio Labs' 162.51GiB build streams from an NVMe drive at 2.65 tok/s on a 16GiB card...",
+   "verdict": "rework",
+   "reason": "Paragraphs three and four are a wall of benchmark numbers and jargon; keep two or three set-ups and say in plain words what each gets you.",
+   "fixed": "Benchmark wall replaced by three plain-words set-ups with prices and what the speed feels like; jargon cut; formats moved to one brief.",
+   "recheck": 4
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 5,
+   "says": "A Dutch court ordered Meta to stop selling its camera glasses in the Netherlands on behalf of the people being filmed, a ruling that could spread, though Singapore buyers aren't affected yet.",
+   "weakest": "Sony WF-1000XM6: Challenger lists Sony's flagship earbuds at S$339...",
+   "verdict": "pass"
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 4,
+   "says": "After a decade trying to sell it, DKSH has sold Maurice Lacroix to its Turkish distributor Saat&Saat for CHF 17 million, about half a year's shrunken sales, and the brand now rests on the Aikon.",
+   "weakest": "Esprit Lisa: a three-way floorstanding loudspeaker ... from US$49,000.",
+   "verdict": "pass"
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 3,
+   "says": "Jumanji: Open World set a Christmas Day opening record, partly thanks to previews, on the second-best Christmas Day ever at the US box office, while Doomsday kept the lead.",
+   "weakest": "Dune: Part Three added US$11.6 million, for US$128.4 million to date.",
+   "verdict": "pass"
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 3,
+   "says": "More than a third of popular TikTok videos about melatonin for children are misleading, and for most children a bedtime routine and a doctor should come before a gummy.",
+   "weakest": "As Hartstein put it, 'Addressing the symptom doesn't necessarily address the cause.'",
+   "verdict": "pass"
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 3,
+   "says": "Repeated long scans of 12 children show that tween brain networks are more alike than adults', and the scans are being released as a benchmark for tracking individual development.",
+   "weakest": "Don't be alarmist about a scan that departs from the average.",
+   "verdict": "pass"
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 4,
+   "says": "The VIX fear gauge fell to a three-month low in a broad rally, but real borrowing costs stayed near their highs, so insurance on shares got cheap while money stayed dear.",
+   "weakest": "the volatility index sits at 10 per cent of its one-year range, the real yield at 93 per cent",
+   "verdict": "pass"
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "Wednesday's Fed minutes are the main event of a quiet week, bitcoin funds have only just stopped losing money, and central banks keep buying gold.",
+   "weakest": "later weeks are unread, as its website refuses this desk.",
+   "verdict": "rework",
+   "reason": "Gold paragraph repeats the chart; 'refuses this desk' is a note to ourselves; bitcoin price differs from p14.",
+   "fixed": "Gold paragraph now says what the buying means for the week and leaves tonnages to the chart; 'refuses this desk' removed; bitcoin figure reconciled with p14.",
+   "recheck": 3
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Meteorite collecting starts with either a cheap Saharan stone or a witnessed fall like Ohio's Wadsworth shower of Vesta rock, and real falls are rare while fake candidates are everywhere.",
+   "weakest": "Europe had its own scare on 8 March ... Koblenz-Güls",
+   "verdict": "pass"
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 2,
+   "says": "A catalogue of where collectors meet and what stones and tools cost at one Tucson dealer.",
+   "weakest": "The Rig table, which reprints prices already given in the text above it.",
+   "verdict": "rework",
+   "reason": "One shop's price list, then the same prices again in The Rig; explain what makes one stone dearer than another.",
+   "fixed": "Prose now explains what sets a meteorite's price; the Rig table alone carries prices; a second dealer (The Meteorite Market) added.",
+   "recheck": 3
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Paperwork and law decide a meteorite's value, as the seizure of the record Martian stone shows, and a newcomer should buy named, documented pieces slowly.",
+   "weakest": "The hunter Mohamed Benitjit's best find, in 2018, fetched about US$162.",
+   "verdict": "pass"
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 4,
+   "says": "Blood tests of biological age can swing by years over a day because white-cell counts change, so anyone tracking a score should give blood at the same hour every time.",
+   "weakest": "Mistimed sleep and prolonged bed rest left 24-hour average age unchanged...",
+   "verdict": "pass"
+  },
+  {
+   "page": 20,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "Heavy snow cancelled 204 flights in northern and western Japan and briefly shut arrivals at New Chitose just as the year-end rush began, so Hokkaido travellers should allow a spare night.",
+   "weakest": "Japan's arrival card: held since No. 190, still undated.",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Travel Desk",
+   "keep_reading": 3,
+   "says": "From 1 January Singapore Airlines swaps most free upgrades for its top KrisFlyer members for mileage discounts, which is worse for frequent upgraders but may suit members who could never find upgrade space.",
+   "weakest": "Singapore Airlines will cut the free cabin upgrades it hands its biggest-spending members from 1 January,, under rules on its website.",
+   "verdict": "pass"
+  },
+  {
+   "page": 22,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "Gokayama's Suganuma hamlet lights its thatched farmhouses on two February nights with no ticket needed, but the last bus leaves before dark, so book a farmhouse bed.",
+   "weakest": "Ainokura's own winter lighting had no published date.",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Travel Desk",
+   "keep_reading": 2,
+   "says": "Himi now certifies winter yellowtail by a fixed date window instead of declaring the season, and Toyama Bay also has a foundry, a beach view and rail passes.",
+   "weakest": "The free tour lasts about 30 minutes, standing.",
+   "verdict": "rework",
+   "reason": "After the yellowtail story the page becomes a list; the foundry is described twice; the 68-hours box and Sceptic make the same point.",
+   "fixed": "Rebuilt as a Himi winter weekend around the fish; foundry described once; stat boxes and Sceptic carry different points.",
+   "recheck": 4
+  },
+  {
+   "page": 24,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "The Orsay show in Ueno, with Van Gogh's Starry Night, needs timed slots at weekends from 30 January, and Singapore's stadiums have a run of concerts with different age limits.",
+   "weakest": "Kallang's floors differ: Westlife bars under-5s, Bruno Mars under-6s...",
+   "verdict": "pass"
+  },
+  {
+   "page": 25,
+   "desk": "The Diary",
+   "keep_reading": 2,
+   "says": "Konditori has opened a sit-down café in Joo Chiat with a good banoffee Danish, JPOT hotpot is back, and there are two cheap new stalls.",
+   "weakest": "Burpple refused this desk.",
+   "verdict": "rework",
+   "reason": "Sceptic repeats the review's halal and cheese-roll points; 'Burpple refused this desk' is a note to ourselves.",
+   "fixed": "'Refused this desk' notes removed; Sceptic moved to new ground; each venue ends with a plain verdict.",
+   "recheck": 3
+  },
+  {
+   "page": 26,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "A viral AI song teaching 50 Kannada words, cheered by Bengaluru's tycoons, shows the city settling its language quarrel at the level of courtesy while English stays the language of jobs.",
+   "weakest": "Kannada baruthe: I can speak Kannada, also the name of a learning app.",
+   "verdict": "pass"
+  },
+  {
+   "page": 27,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "The same business leaders who praise Kannada courtesy fought the 2024 local-jobs bill, and Karnataka's school route to Kannada is failing, so adults are left to apps.",
+   "weakest": "The pull-quote repeats 'free to the employer, pleasant for the employee' a paragraph after the text says it.",
+   "verdict": "pass"
+  },
+  {
+   "page": 28,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Quebec shows that a language takes hold through schools and jobs and only then the greeting, so Bengaluru has to choose between enforcing Kannada in schools and accepting it as a language of welcome only.",
+   "weakest": "No NYT, BBC, Reuters, FT, Guardian or Bloomberg feature on the trend (by 31 March 2027).",
+   "verdict": "pass"
+  },
+  {
+   "page": 29,
+   "desk": "The Reader's Editor",
+   "keep_reading": 3,
+   "says": "The past week's issues broke no written rules, but the stock opener moved from 'Why it matters' to 'It matters because', and other bad habits came back in new forms.",
+   "weakest": "SETTLEDLINE 5 (placeholder text, fixed before the read was complete: filled from the Held Ledger)",
+   "verdict": "pass"
+  }
+ ]
+}

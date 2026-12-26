@@ -19787,10 +19787,6 @@
   "claims": {
    "readings": [
     {
-     "date": "2025-06-14",
-     "value": 243.0
-    },
-    {
      "date": "2025-06-21",
      "value": 236.0
     },
@@ -22157,8 +22153,7 @@
     {
      "date": "2026-10-31",
      "value": 40.0,
-     "source": "World Gold Council Gold Focus, 'Central bank gold buying marches on in October' (Marissa Salim, 3 Dec 2026), read at source 3 Dec ~21:20 UTC: net 40t in October (Sept 61t); China/PBoC +26t (YTD 129t), Poland +17t (YTD 140t, top), Uzbekistan +7t (YTD 63t); sellers Russia -9t (YTD -72t), Kazakhstan -6t, Turkey -2t (YTD -83t); YTD aggregate not stated (228t to Sept + 40t = 268t computed by the desk)",
-     "issue": 182
+     "source": "World Gold Council Gold Focus, 'Central bank gold buying marches on in October' (Marissa Salim, 3 Dec 2026), re-read at source 26 Dec ~21:15 UTC; Gold Focus listing (gold.org/goldhub/gold-focus?category=713) read 26 Dec shows no November edition yet. October 40t (seventh straight month of buying); China +26t (YTD 129t, ~2,435t held), Poland +17t (YTD 140t; NBP reported to have reached its 700t target in early November, per Mining.com footnote), Uzbekistan +7t; Russia -9t (YTD -72t), Turkey -2t (YTD -83t). Annual: Q3 2026 321t, YTD Q3 675t (+6% y/y, GDT Q3 3 Nov); 2025 863.3t, 2024 1,092.4t (GDT FY2025, 29 Jan 2026); 2023 1,037.4t, 2022 1,081.9t (GDT FY2023); 2010-21 average 473t"
     }
    ],
    "name": "Central-bank net gold purchases, latest month",
@@ -22217,6 +22212,11 @@
      "date": "2026-12-18",
      "value": -0.9,
      "source": "Farside Investors data as reported by FinanceFeeds (Karthik Subramanian, 'Crypto ETFs Attract $59.5 Million on Friday as Ethereum Ends 11-Week Outflow Streak', 21 Dec 2026), read at source 21 Dec ~21:15 UTC: Fri 18 Dec bitcoin ETFs +12.6m (IBIT +18.6m, FBTC +3.0m, BRRR +2.3m, HODL +1.9m, BTCW -13.2m), ending six outflow sessions (-1.153bn); full week 14-18 Dec -902.4m (BlackRock -433.2m, Fidelity -394.7m); prior week +571.3m; Mon 21 Dec not yet in a named report; farside.co.uk 403 from sandbox. Resolves H695 (Friday)"
+    },
+    {
+     "date": "2026-12-24",
+     "value": 0.0076,
+     "source": "Farside Investors data as reported by Cryptopolitan (Ashish Kumar, 'Bitcoin ETFs finish holiday week in the green after $282M inflow', 26 Dec 2026), read at source 26 Dec ~21:10 UTC: Mon 21 Dec -216.6m, Tue 22 -77.3m, Wed 23 +19.8m, Thu 24 +281.7m (FBTC +140.8m, IBIT +135.7m, BITB +5.2m; biggest day since 8 Dec +418.2m); four-day week +7.6m (IBIT +100.7m, FBTC +41.1m, BITB -35.5m, GBTC -39.2m); prior week -902.4m; December to date about -1.7bn, November -6.2bn (SoSoValue); market shut 25 Dec. farside.co.uk 403 to sandbox. Resolves H804, H833"
     }
    ],
    "name": "US spot bitcoin ETF net flows, latest week",
@@ -25957,8 +25957,8 @@
     },
     {
      "date": "2026-12-24",
-     "value": 183.63,
-     "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk/professional/product/etf/equity/9679), fetched with curl and read at source 25 Dec ~21:08 UTC: NAV US$183.6314 at closure 24 Dec (+1.29, +0.71%); 23 Dec 182.3414, 22 Dec 181.2871, 21 Dec 181.9344; GBP market value 143.42 (24 Dec); portfolio at 30 Nov: US 62.86 (benchmark 62.73), Japan 5.92, UK 3.25, Taiwan 3.11, Canada 3.05, China 2.30 (2.59); top ten 23.38 (Apple 5.04, Microsoft 3.57, Nvidia 3.51); P/E 18.9 (benchmark 18.86), P/B 3.3, ROE 19.2, earnings growth 18.9; 3,571 stocks"
+     "value": 183.6314,
+     "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk/professional/product/etf/equity/9679), fetched with curl and read at source 26 Dec ~21:10 UTC: NAV US$183.6314 at closure 24 Dec (+1.29, +0.71%; no NAV 25 Dec, Christmas); 52-week NAV high 195.6216 (13 Aug), low 161.3506 (30 Mar); fund assets US$90.75bn; portfolio at 30 Nov: US 62.86 (benchmark 62.73), Japan 5.92, UK 3.25, Taiwan 3.11, Canada 3.05, China 2.30 (2.59); top ten Apple 5.04, Microsoft 3.57, Nvidia 3.51, Amazon 2.47; P/E 18.9, earnings growth 18.9; 3,571 stocks"
     }
    ],
    "name": "VWRA, Vanguard FTSE All-World UCITS ETF, NAV",
@@ -26135,7 +26135,7 @@
     {
      "date": "2026-12-25",
      "value": 0.12,
-     "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), read at source 25 Dec ~21:13 UTC (undated, no price; 'Price Made Known On: Data Not Available'): 1w +0.1153, 1m +0.3007, 3m +1.2539, 6m -3.4086, YTD -3.4400, 1y -3.4285; 12m dividend yield 6.84%"
+     "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), re-read at source 26 Dec ~21:12 UTC, unchanged from 25 Dec (holiday; undated, no price or NAV shown): 1w +0.1153, 1m +0.3007, 3m +1.2539, 6m -3.4086, YTD -3.4400, 1y -3.4285; 12m dividend yield 6.84%; last ex-date 25 Nov (0.046157)"
     }
    ],
    "name": "PIMCO GIS Income Fund, SGD-hedged class, 1-week total return",
@@ -26301,7 +26301,7 @@
     {
      "date": "2026-12-25",
      "value": 3636.1,
-     "source": "Kitco spot gold (kitco.com/charts/gold), read at source 25 Dec ~21:12 UTC, page stamp Dec 25 2026 16:12 NY (Christmas Day, thin holiday quote; 4:03pm EST): bid 3,636.10, +11.20 (+0.31%), range 3,635.80-3,637.80; 24 Dec close 3,635.80"
+     "source": "Kitco spot gold (kitco.com/charts/gold), re-read at source 26 Dec ~21:12 UTC (Saturday, market shut; quote unchanged since Christmas, page stamp Dec 26 2026 16:07 ET): bid 3,636.10, +11.20 (+0.31%), range 3,635.80-3,637.80"
     }
    ],
    "name": "Gold, spot",
@@ -26313,10 +26313,6 @@
   },
   "btc": {
    "readings": [
-    {
-     "date": "2025-06-14",
-     "value": 105599.25
-    },
     {
      "date": "2025-06-15",
      "value": 106853.38
@@ -28547,7 +28543,11 @@
     },
     {
      "date": "2026-12-24",
-     "value": 49359.4
+     "value": 49873.28
+    },
+    {
+     "date": "2026-12-25",
+     "value": 49840.91
     }
    ],
    "name": "Bitcoin, Coinbase",
@@ -28724,7 +28724,7 @@
     {
      "date": "2026-12-25",
      "value": 0.11,
-     "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), read at source 25 Dec ~21:13 UTC (undated, no price; T+2): 1w +0.1110, 1m +0.4398, 3m +1.6638, 6m -2.3485, YTD -1.3396, 1y -1.3442; 12m dividend yield 6.60%"
+     "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), re-read at source 26 Dec ~21:12 UTC, unchanged from 25 Dec (undated, no price): 1w +0.1110, 1m +0.4398, 3m +1.6638, 6m -2.3485, YTD -1.3396, 1y -1.3442; 12m dividend yield 6.60%"
     }
    ],
    "name": "PIMCO GIS Income Fund, USD class, 1-week total return",
@@ -28748,8 +28748,8 @@
    ]
   },
   {
-   "issue": 204,
-   "date": "2026-12-26",
+   "issue": 205,
+   "date": "2026-12-27",
    "regime": "A real-rate shock: the Federal Reserve tightening",
    "since": 162,
    "triggers": [
@@ -28760,7 +28760,7 @@
    ]
   }
  ],
- "fetched": "2026-12-25T21:02:53Z",
+ "fetched": "2026-12-26T21:02:59Z",
  "fetch_errors": {},
  "holds": {
   "fwd_eps": {
@@ -28788,12 +28788,12 @@
    "reason": "18 Dec NAV unread: Vanguard product pages vanguard.co.uk/professional, vanguard.co.uk/uk-fund-directory and de.vanguard all returned HTTP 403 to WebFetch on 19 Dec; justETF shows no NAV; LSE close US$180.86 on 18 Dec (Yahoo VWRA.L header, table lacks the row) printed instead; 17 Dec NAV 178.24 stands"
   },
   "equity_flows": {
-   "issue": 202,
-   "reason": "ICI combined flows for week to 16 Dec still not read (first held No. 202): ici.org/research/stats/combined_flows and /flows return HTTP 403 (Akamai Access Denied) to curl and WebFetch again on 24 Dec ~21:20 UTC; ycharts mirror empty; component figures seen only in search snippets (not read at source); week to 23 Dec due ~30 Dec (H696)"
+   "issue": 205,
+   "reason": "ICI combined flows weeks to 16 and 23 Dec unread at source: ici.org/research/stats/combined_flows, /flows, /etf_flows and /research/statistics/etfs/weekly-combined-estimated-etf-and-longterm-flows all return HTTP 403 (Akamai) to curl and WebFetch on 26 Dec ~21:05 UTC; ICI PR Newswire feed carries no weekly flow release; figures for the week to 16 Dec seen only in search-engine snippets, not printed; week to 23 Dec due ~30 Dec (H696/H832)"
   },
   "bond_flows": {
-   "issue": 202,
-   "reason": "ICI combined flows for week to 16 Dec not read (first held No. 202): ici.org 403 (Akamai) to curl and WebFetch again on 24 Dec ~21:20 UTC; no syndicated copy read at source (H696)"
+   "issue": 205,
+   "reason": "ICI combined flows weeks to 16 and 23 Dec unread at source: ici.org/research/stats/combined_flows, /flows, /etf_flows and /research/statistics/etfs/weekly-combined-estimated-etf-and-longterm-flows all return HTTP 403 (Akamai) to curl and WebFetch on 26 Dec ~21:05 UTC; ICI PR Newswire feed carries no weekly flow release; figures for the week to 16 Dec seen only in search-engine snippets, not printed; week to 23 Dec due ~30 Dec (H696/H832)"
   }
  }
 }

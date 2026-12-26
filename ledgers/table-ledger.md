@@ -378,3 +378,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Rainbow Rice House | Rainbow Rice House | 204 | OPEN | No. 204 build | opening run — record the peg here |
 | Redhill Old Ming Kee Bak Chor Mee | Redhill Old Ming Kee Bak Chor Mee | 204 | OPEN | No. 204 build | opening run — record the peg here |
 | Zhen Shun | Zhen Shun | 204 | OPEN | No. 204 build | opening run — record the peg here |
+| Konditori | Konditori | 205 | OPEN | No. 205 build | opening run — record the peg here |
+| JPOT | JPOT | 205 | OPEN | No. 205 build | opening run — record the peg here |
+| All Things Hainanese | All Things Hainanese | 205 | OPEN | No. 205 build | opening run — record the peg here |
+| Curry Kong | Curry Kong | 205 | OPEN | No. 205 build | opening run — record the peg here |
