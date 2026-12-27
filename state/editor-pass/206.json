@@ -1,0 +1,198 @@
+{
+ "issue": 206,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 5,
+   "says": "An Israeli strike near Beirut killed Hezbollah's military commander, the first such killing under the new prime minister Eisenkot, and it threatens a June deal that ties Israel's withdrawal to Hezbollah disarming in a Lebanon already split over the group.",
+   "weakest": "\"Pairs the strike with Tel Aviv riots by Netanyahu supporters; Fawaz Gerges sees 'no daylight' between the two men abroad.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Most Caribbean leaders offered to mediate between Washington and Havana as a US warship and extra Marines gathered near Cuba and Trump said he would decide on force within weeks.",
+   "weakest": "\"that sum adds 17 votes against, 25 abstentions and 21 that did not vote\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 4,
+   "says": "Maybank Singapore shut its web banking after S$227,000 was taken from 138 customers, has promised to repay them, and police blame overseas attackers using AI tools for some of December's breaches.",
+   "weakest": "\"among them 15 on Saturday 2 January, when Maybank@Causeway Point in Woodlands runs from 11am to 8pm\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 2,
+   "says": "Rattan and cane furniture fails at its joints and seasoning, so a buyer should judge the species, the curing and the binding.",
+   "weakest": "Jeanneret boxes with Jeanneret missing from the body",
+   "verdict": "rework",
+   "reason": "Headline/dek about Sika and Vincent Sheppard and a Jeanneret copy, but the body gives Jeanneret no space; cut the Lithuania aside and write Jeanneret in or drop the boxes.",
+   "fixed": "New buyer's-guide headline and dek; Jeanneret written into the body (US$360 copies, provenance); Lithuania aside cut.",
+   "recheck": 3
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "MiniMax says its M4 model took a chip from specification to factory layout using only Chinese design software, which matters for export controls, though so far the chip has run only on test boards.",
+   "weakest": "\"with 2.127 million standard cells and 184 memory blocks\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 8,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "A hobbyist's bare-metal assembly engine runs local AI models faster than llama.cpp on older Nvidia cards, but the 300 tokens-a-second headline figure is an unverified post and the machine can do nothing else while it runs.",
+   "weakest": "\"Loading from a USB stick took ten minutes until a BIOS setting cut it to about 2.5.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 3,
+   "says": "Ultrahuman has quietly removed blood-oxygen readings from its smart rings until they are accurate enough, so buyers who want that number now should look at Oura.",
+   "weakest": "The spec dump in the fourth paragraph",
+   "verdict": "pass"
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 3,
+   "says": "Grado's new US$695 open-back S350 puts an aluminium body, new cushions and a better cable on the cheaper S150's driver, and Singapore buyers will have to import it.",
+   "weakest": "The Sceptic box, which repeats the shared-driver point",
+   "verdict": "pass"
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 2,
+   "says": "Jumanji: Open World opened second at the US Christmas box office with about US$56m, behind Avengers: Doomsday, which fell 68 per cent.",
+   "weakest": "\"Held since No. 198: whether its 31 December release in China goes ahead...\"",
+   "verdict": "rework",
+   "reason": "Walls of grosses for six other films; 68 per cent said three times; keep to Jumanji and Doomsday and move Dune to the brief strip.",
+   "fixed": "Body cut to Jumanji and Doomsday with one context line; Dune/China moved to Also on the desk; 68 per cent once; Sceptic on new ground (Jumanji's weekend falls).",
+   "recheck": 3
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "A Belgian study found city children at schools with green playgrounds reported fewer allergy symptoms, apparently through plant bacteria on their skin, though the result rests on only six urban green schools.",
+   "weakest": "\"In the laboratory, five isolates stuck to human skin cells, binding at rates from 0.2 to 3.5 per cent\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "The FTC and two states have sued Roblox for exposing children to predators, and the parent of a child nearing 13 should know that protections thin at exactly the age chat widens.",
+   "weakest": "\"No. 48 followed the state settlements\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "Six-month US bill yields hit a 2026 high above the Fed's ceiling because markets expect a third rate rise, which pressures gold, bitcoin and dollar-priced funds.",
+   "weakest": "\"The regime stands; what is new is that the bill market is pricing a third rise\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "The overnight dollar rate sits near the Fed's ceiling going into year-end, and Thursday's borrowing at the Fed window is the thing to watch.",
+   "weakest": "Inside the Fund · The Yen In VWRA",
+   "verdict": "rework",
+   "reason": "Jargon pile-up without explanation; Call assumes knowledge; yen box off-subject; explain two mechanisms and replace the yen box.",
+   "fixed": "Trend rewritten around two plain mechanisms (forced bond sales, dearer dollar); Inside the Fund now the dollar in VWRA; Call glosses the regime in plain words.",
+   "recheck": 4
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 2,
+   "says": "The steelpan and handpan are related instruments, Exodus won Panorama by one point, and Singapore has a handpan studio.",
+   "weakest": "Garbled Sceptic sentence with stray entities",
+   "verdict": "rework",
+   "reason": "Headline is a February Panorama result, not the invitation; Sceptic and descent boxes garbled; rewrite headline/dek and fix the copy.",
+   "fixed": "Headline and dek rewritten as the invitation to both instruments; garbled splices from a sed '&' error fixed; box labels re-anchored.",
+   "recheck": 4
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "Handpan and steelpan prices depend on the steel and the tuner, from about €1,500 to nearly €7,000 for handpans, and in humid Singapore stainless steel beats nitrided.",
+   "weakest": "\"Mudra runs €4,390–5,390, and Satya's 20-note F Low Pygmy is €5,090.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "A Bern court ruled that most handpan designs infringe PANArt's copyright on the Hang, and a beginner should take a lesson, rent, then buy a D Kurd.",
+   "weakest": "\"The naming row is older...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 4,
+   "says": "Half of older amateur endurance athletes show heart-attack-level troponin right after an event, so Dutch researchers propose higher post-exercise limits, though high readings may still carry long-term risk.",
+   "weakest": "\"on Abbott's hs-cTnI, which rose from 2.0 to 7.4 ng/L...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 20,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Yokohama's garden expo opens in March with advance tickets from ¥4,900, Singapore Smash table tennis runs from 18 February, and several concerts and shows are worth booking.",
+   "weakest": "\"GREEN×EXPO sets age bands by age on 1 April 2027...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Diary",
+   "keep_reading": 4,
+   "says": "Los Angeles grill Chi Spacca opens a one-year Orchard residency from 26 January, and OverEasy and Tutto have opened new branches in Punggol and VivoCity.",
+   "weakest": "\"The same page jokes that two hours is enough...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 22,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Thailand's most-typed slang of 2026 is tee kae, the amulet dealer's verdict of fake, adopted by a public losing billions of baht a year to online fraud.",
+   "weakest": "The run of fraud statistics in the third paragraph",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "The amulet trade shows the expert's eye loses to forgers who copy every tell, so certificates replaced it, and those simply moved the doubt to whoever controls the paperwork.",
+   "weakest": "\"These are the screen's equivalent of the amulet dealer's known flaws...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 24,
+   "desk": "The Long Read",
+   "keep_reading": 3,
+   "says": "Victorian London's food fraud fell only once paid public analysts did the testing, and Thailand's 2025 decree is a start on that model.",
+   "weakest": "\"Accum's readers were right to doubt the pot...\"",
+   "verdict": "rework",
+   "reason": "Closing paragraph restates the pull; Thailand placed at both 1820 and 1860; pick one and end on something new.",
+   "fixed": "Thailand placed only at the 1860 stage; new coda on published repayment counts and pensioners.",
+   "recheck": 4
+  }
+ ]
+}

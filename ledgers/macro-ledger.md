@@ -1,17 +1,16 @@
 # MACRO LEDGER
 
 The Macro Desk's memory. Rendered by `tools/macro_ledger.py` from `state/macro-ledger.json` — do not edit by hand.
-Last fetch: 2026-12-26T21:02:59Z.
+Last fetch: 2026-12-27T21:03:04Z.
 
 ## The Call
 
-**A real-rate shock: the Federal Reserve tightening** — held since No. 162, last stated No. 205 (2026-12-27).
+**A real-rate shock: the Federal Reserve tightening** — held since No. 162, last stated No. 206 (2026-12-28).
 
 What would change it:
 - US 10-year real yield closes below 2.60% by 15 Jan 2027 (2.87 on 24 Dec, Treasury real curve)
 - Junk-bond spread closes above 4.00 points by 31 Dec 2026 (3.55 on 23 Dec)
-- S&P 500 forward 12-month P/E back above 18.5 by 31 Jan 2027 with the 10-year real yield still above 2.60% (16.9 on 17 Dec, FactSet)
-- Core PCE prices, year on year, fall below 3.2% in December's figures (BEA, 28 Jan 2027; 3.4 in November)
+- Core PCE prices, year on year, fall below 3.2% in December's figures (BEA, 28 Jan 2027; Cleveland Fed nowcast 3.38 on 24 Dec)
 
 ### Earlier calls
 
@@ -21,11 +20,11 @@ What would change it:
 
 | Key | Indicator | Latest | As of | 1 week | 4 weeks | 13 weeks | 1 year | Trend | Source |
 |---|---|---|---|---|---|---|---|---|---|
-| vwra | VWRA, Vanguard FTSE All-World UCITS ETF, NAV (US$) | 183.63 | 2026-12-24 | +5.39 | +5.21 | — | — | up 2 weeks running; 90% of its 1-year range | Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk/professional/product/etf/equity/9679), fetched with curl and read at source 26 Dec ~21:10 UTC: NAV US$183.6314 at closure 24 Dec (+1.29, +0.71%; no NAV 25 Dec, Christmas); 52-week NAV high 195.6216 (13 Aug), low 161.3506 (30 Mar); fund assets US$90.75bn; portfolio at 30 Nov: US 62.86 (benchmark 62.73), Japan 5.92, UK 3.25, Taiwan 3.11, Canada 3.05, China 2.30 (2.59); top ten Apple 5.04, Microsoft 3.57, Nvidia 3.51, Amazon 2.47; P/E 18.9, earnings growth 18.9; 3,571 stocks |
-| pimco_income_1w | PIMCO GIS Income Fund, SGD-hedged class, 1-week total return (%) | 0.12 | 2026-12-25 | +0.23 | -0.64 | — | — | up 1 week running; 70% of its 1-year range | POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), re-read at source 26 Dec ~21:12 UTC, unchanged from 25 Dec (holiday; undated, no price or NAV shown): 1w +0.1153, 1m +0.3007, 3m +1.2539, 6m -3.4086, YTD -3.4400, 1y -3.4285; 12m dividend yield 6.84%; last ex-date 25 Nov (0.046157) |
+| vwra | VWRA, Vanguard FTSE All-World UCITS ETF, NAV (US$) | 183.63 | 2026-12-24 | +5.39 | +5.21 | — | — | up 2 weeks running; 90% of its 1-year range | Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk/professional/product/etf/equity/9679), curl, read at source 27 Dec ~21:10 UTC: NAV US$183.6314 at closure 24 Dec still the newest (London shut 25 and 28 Dec); 52-week high 195.6216 (13 Aug), low 161.3506 (30 Mar); portfolio 30 Nov: US 62.86, Japan 5.92 |
+| pimco_income_1w | PIMCO GIS Income Fund, SGD-hedged class, 1-week total return (%) | 0.12 | 2026-12-25 | +0.23 | -0.65 | — | — | up 1 week running; 70% of its 1-year range | POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), re-read at source 27 Dec ~21:12 UTC, unchanged since 25 Dec (undated, no price): 1w +0.1153, 1m +0.3007, 3m +1.2539, 1y -3.4285; 12m dividend yield 6.84% |
 | gold | Gold, spot (US$/oz) | 3,636 | 2026-12-25 | -20.80 | -17.90 | — | — | down 3 weeks running; 31% of its 1-year range | Kitco spot gold (kitco.com/charts/gold), re-read at source 26 Dec ~21:12 UTC (Saturday, market shut; quote unchanged since Christmas, page stamp Dec 26 2026 16:07 ET): bid 3,636.10, +11.20 (+0.31%), range 3,635.80-3,637.80 |
-| btc | Bitcoin, Coinbase (US$) | 49,841 | 2026-12-25 | +2,796 | -10,095 | -34,207 | -37,318 | up 1 week running; 13% of its 1-year range | FRED CBBTCUSD |
-| pimco_income_usd_1w | PIMCO GIS Income Fund, USD class, 1-week total return (%) | 0.11 | 2026-12-25 | +0.11 | -0.67 | — | — | up 1 week running; 66% of its 1-year range | POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), re-read at source 26 Dec ~21:12 UTC, unchanged from 25 Dec (undated, no price): 1w +0.1110, 1m +0.4398, 3m +1.6638, 6m -2.3485, YTD -1.3396, 1y -1.3442; 12m dividend yield 6.60% |
+| btc | Bitcoin, Coinbase (US$) | 49,206 | 2026-12-26 | +2,803 | -9,997 | -35,131 | -38,074 | up 1 week running; 11% of its 1-year range | FRED CBBTCUSD |
+| pimco_income_usd_1w | PIMCO GIS Income Fund, USD class, 1-week total return (%) | 0.11 | 2026-12-25 | +0.11 | -0.66 | — | — | up 1 week running; 66% of its 1-year range | POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), re-read at source 27 Dec ~21:12 UTC, unchanged since 25 Dec (undated, no price): 1w +0.1110, 1m +0.4398, 3m +1.6638, 1y -1.3442; 12m dividend yield 6.60% |
 
 ## Rates
 
@@ -100,6 +99,6 @@ What would change it:
 |---|---|---|---|---|---|---|---|---|---|
 | usdjpy | US dollar / Japanese yen (yen) | 161.67 | 2026-12-18 | +0.34 | +2.91 | +4.80 | +6.14 | up 4 weeks running; 80% of its 1-year range | FRED DEXJPUS |
 | usdcny | US dollar / Chinese yuan (yuan) | 6.70 | 2026-12-18 | +0.02 | +0.03 | +0.01 | -0.34 | up 3 weeks running; 14% of its 1-year range | FRED DEXCHUS |
-| jgb10 | Japan 10-year government bond yield (%) | 2.77 | 2026-12-23 | +0.16 | +0.06 | -0.21 | +0.75 | up 1 week running; 69% of its 1-year range | Japan Ministry of Finance jgbcme.csv (mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv), read at source 24 Dec ~21:10 UTC: 10-year 2.774 on 23 Dec (2.754 on 22 Dec; 2.586 on 11 Dec, the low before the BoJ's 18 Dec rise); 2-year 1.883, 30-year 4.014; 2026 high 3.111 on 7 Oct (historical file jgbcme_all.csv) |
+| jgb10 | Japan 10-year government bond yield (%) | 2.77 | 2026-12-24 | +0.07 | +0.07 | -0.21 | +0.75 | up 2 weeks running; 69% of its 1-year range | Japan Ministry of Finance jgbcme.csv (mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv), read at source 27 Dec ~21:20 UTC: 10-year 2.774 on 24 Dec (2.774 on 23 Dec); 2-year 1.892, 30-year 4.023 |
 | china_tsf | China total social financing, year on year (%) | 7.00 | 2026-11-30 | — | -0.20 | — | — | — | People's Bank of China, 2026年11月金融统计数据报告 (pbc.gov.cn/diaochatongjisi/116219/116225/2026121417022052141), re-read at source 24 Dec ~21:20 UTC: TSF stock +7.0% y/y (Oct 7.2, Sep 7.1, Jun 7.4, Mar 7.9, Dec 2025 8.3, Oct-Nov 2025 8.5); RMB loans +4.5% (Dec 2025 6.3); M2 +7.1%. December data due ~mid-January |
 

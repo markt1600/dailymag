@@ -3,6 +3,20 @@
 > Tracks DISCRETE / EVERGREEN subjects only (products, releases, awards, named events) to prevent re-covering the same thing without a new peg. NOT for developing situations (those stay in the Issue Log notes). **Working set = the last ~15 issues plus every standing ruling (CLOSED / SATURATED / STANDING); older concluded rows live in `ledgers/coverage-ledger-archive.md`** — both feed `state/coverage-ledger.json`, which is the complete dedup lookup. Move a row to the archive when it ages out un-ruled; a CLOSED/SATURATED row NEVER leaves this file. To reopen a CLOSED subject on a genuinely major new peg, UPDATE ITS ROW here (replace the ruling with the new peg) — the validate gate reads the current row.
 
 |Subject|Type|Last covered|Last peg covered|Status / next peg|
+|Israel kills Hezbollah military chief Sharaf (Abu Issa) at Dohet al-Hoss|World|No. 206|26 Dec strike, first senior killing under PM Eisenkot; Aoun &ldquo;dangerous escalation&rdquo;; Nabi Chit (Bekaa) bombed 27 Dec; MEA 36 flights cancelled.|Next peg = Hezbollah response; Lebanon talks.|
+|CARICOM offers US&ndash;Cuba mediation; USS Hershel Williams off Cuba|World|No. 206|27 Dec offer (Guyana, T&amp;T excepted); Trump decision &ldquo;next couple of weeks&rdquo; (24 Dec).|Next peg = Trump decision (by ~10 Jan).|
+|Maybank Singapore web-banking shutdown after unauthorised transfers|Singapore|No. 206|Disclosed 27 Dec: ~1,160 customers hit from 24 Dec, 138 lost S$227,000; police/CSA blame AI attack tools.|Next peg = vector, restoration, MAS statement.|
+|MiniMax M4 designs chip with Chinese EDA tools (Empyrean)|Technology|No. 206|Blog 22 Dec: 4.3m-gate accelerator to layout, FPGA only, ICsprout 55nm.|Next peg = tape-out/test chip.|
+|llm.asm bare-metal LLM engine (Fateev)|Home Lab|No. 206|300 tok/s RTX 3090 claim 25 Dec; owner 1080 Ti 75&ndash;80 vs llama.cpp 44; MITNC &ldquo;no Claude&rdquo; licence 19 Dec.|Next peg = independent reproduction.|
+|Ultrahuman Ring Pro / Ring Air blood-oxygen reading withdrawn|Kit|No. 206|Help pages &ldquo;in development&rdquo; (Gadgets &amp; Wearables 26 Dec).|Next peg = firmware return date.|
+|Grado Signature S350|Good Life|No. 206|US$695, announced 1 Dec; Grado store sold out, dealers shipping 27 Dec.|Next peg = first independent review.|
+|Christmas 2026 box office (Jumanji: Open World, Doomsday weekend 2)|Screen|No. 206|Sun estimates 25&ndash;27 Dec: Jumanji US$56m, Doomsday US$118m (&minus;68%), all films ~US$271.9m.|Next peg = Monday actuals; Doomsday US$700m.|
+|Smets/Lebeer green-schoolyard allergy study (Nat Commun)|Family|No. 206|21 Dec: 529 pupils, 37 Belgian schools, rhinitis RR 0.46 in cities.|Next peg = expert reaction.|
+|FTC, Utah and Pennsylvania v Roblox and Baszucki|Family|No. 206|Filed 21 Dec, D. Utah; 13 states have sued.|Next peg = Roblox answer/motion to dismiss.|
+|TREAT troponin reference limits (Radboudumc, Sports Medicine)|Fitness|No. 206|17 Dec: 1,010 athletes median 56, 51.3% above cut-off.|Next peg = full text.|
+|US six-month bill at 2026 high / Atlanta Fed probability tracker|Macro|No. 206|4.66% on 24 Dec; 94% chance of higher Fed rate from mid-March.|Next peg = Fed minutes 30 Dec.|
+|GREEN&times;EXPO 2027 Yokohama|Diary|No. 206|&#9733; listed; opens 19 Mar, advance day ticket &yen;4,900.|Next peg = opening.|
+|Singapore Smash 2027|Diary|No. 206|&#9733; listed; OCBC Arena 18&ndash;28 Feb, S$28&ndash;688.|Next peg = draw/results.|
 |Barič / Prva Iskra explosives-factory blasts (Serbia)|World|No. 200|NYT 19 Dec: US intelligence ties Russia&rsquo;s GRU (preliminary); 16 dead 12 Dec; Eurojust team in Belgrade 21 Dec; Moscow &ldquo;information attack&rdquo;.|Next peg = official cause; Eurojust findings; final toll.|
 |Russia strikes Kyiv Darnytsia CHP after Christmas truce|World|No. 205|26 Dec, ~1hr after 48-hr truce expired; 1 dead, 14 hurt; Moscow 3,556 breaches yet &ldquo;observed&rdquo;; Zelensky: some KN-23s.|Next peg = New Year truce, KN-23 confirmation.|
 |Sudan accuses Ethiopia of war via RSF (Gallabat)|World|No. 205|26 Dec Salem charge; IOM 4,975 fled Gallabat 25 Dec; Ethiopia denies; Egypt &ldquo;impregnable fortress&rdquo;.|Next peg = UNSC meeting outcome (28 Dec).|

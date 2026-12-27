@@ -3347,11 +3347,12 @@
       "venue": "OverEasy",
       "key": "OverEasy",
       "runs": [
-        198
+        198,
+        206
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 198 build",
-      "note": "opening run — record the peg here"
+      "note": "verdict run No. 206: second diner, 98 Punggol Way (#01-232), 200 seats."
     },
     {
       "venue": "Taste of Grace",
@@ -3612,9 +3613,29 @@
       "status": "OPEN",
       "checked": "No. 205 build",
       "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Chi Spacca",
+      "key": "Chi Spacca",
+      "runs": [
+        206
+      ],
+      "status": "OPEN",
+      "checked": "No. 206 build",
+      "note": "SECOND run in substance: first ran No. 163 as &ldquo;Chi Spacca Singapore&rdquo; (row above); peg = bookings open, first diners 26 Jan. Editor to merge rows and mark SPENT."
+    },
+    {
+      "venue": "Tutto",
+      "key": "Tutto",
+      "runs": [
+        206
+      ],
+      "status": "OPEN",
+      "checked": "No. 206 build",
+      "note": "opening run: third outlet, VivoCity #02-01/02 (single-sourced)."
     }
   ],
-  "barred_for_issue": 206,
+  "barred_for_issue": 207,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3790,9 +3811,7 @@
     "Xing Yue Xuan",
     "Thunder Chicken",
     "Fieldnotes",
-    "Layali Turkish & Mediterranean Restaurant",
-    "R Slice by Roberta’s",
-    "Mochi Momo",
+    "OverEasy",
     "M Stand",
     "Pierre Hermé Paragon",
     "Greens & Grains",
@@ -3812,6 +3831,8 @@
     "Konditori",
     "JPOT",
     "All Things Hainanese",
-    "Curry Kong"
+    "Curry Kong",
+    "Chi Spacca",
+    "Tutto"
   ]
 }

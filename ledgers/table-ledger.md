@@ -355,7 +355,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | YAYAYA | YAYAYA | 197 | OPEN | No. 197 build | opening run — record the peg here |
 | Sip Sip | Sip Sip | 197 | OPEN | No. 197 build | opening run — record the peg here |
 | Lumu Cafe | Lumu Cafe | 198 | OPEN | No. 198 build | opening run — record the peg here |
-| OverEasy | OverEasy | 198 | OPEN | No. 198 build | opening run — record the peg here |
+| OverEasy | OverEasy | 198, 206 | SPENT | No. 198 build | verdict run No. 206: second diner, 98 Punggol Way (#01-232), 200 seats. |
 | Taste of Grace | Taste of Grace | 198 | OPEN | No. 198 build | opening run — record the peg here |
 | Yalong Bay Chinese Restaurant | Yalong Bay Chinese Restaurant | 199 | OPEN | No. 199 build | opening run — record the peg here |
 | The Ceylonese Affair | The Ceylonese Affair | 199 | OPEN | No. 199 build | opening run — record the peg here |
@@ -382,3 +382,5 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | JPOT | JPOT | 205 | OPEN | No. 205 build | opening run — record the peg here |
 | All Things Hainanese | All Things Hainanese | 205 | OPEN | No. 205 build | opening run — record the peg here |
 | Curry Kong | Curry Kong | 205 | OPEN | No. 205 build | opening run — record the peg here |
+| Chi Spacca | Chi Spacca | 206 | OPEN | No. 206 build | SECOND run in substance: first ran No. 163 as &ldquo;Chi Spacca Singapore&rdquo; (row above); peg = bookings open, first diners 26 Jan. Editor to merge rows and mark SPENT. |
+| Tutto | Tutto | 206 | OPEN | No. 206 build | opening run: third outlet, VivoCity #02-01/02 (single-sourced). |
