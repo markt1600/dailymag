@@ -1,0 +1,198 @@
+{
+ "issue": 207,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "US jets bombed a military shipyard in Havana on 28 December over alleged attack drones, Cuba cut diplomatic ties, and the world split predictably while US officials signal no further strikes.",
+   "weakest": "Argentina’s Javier Milei answered a call to topple Havana with “excellent”.",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Bangladesh locked the Petrapole gate against Sheikh Hasina’s bid to come home from India on a day of deadly clashes, and Dhaka says she returns only by extradition, to be arrested.",
+   "weakest": "“1,500+ Bangladeshi security personnel at Benapole” (Benapole is never explained), and the Cuba item repeats p3.",
+   "verdict": "pass"
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 4,
+   "says": "Megaspeed has been charged in Singapore with passing on US$161.8m of Nvidia servers that are legally proceeds of fraud, a local fraud case and not an export-control one.",
+   "weakest": "The Chatter box on forums not discussing the case.",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 3,
+   "says": "For a humid Singapore pantry the rubber-ring seal matters more than the glass, so buy a cheap clip jar with replaceable rings.",
+   "weakest": "The standfirst about Berlin Packaging buying Le Parfait and Aurelius taking over Weck.",
+   "verdict": "rework",
+   "reason": "The headline and first paragraph say the page is about the seal, but the standfirst and the fourth paragraph are a list of who owns which factory, and the page never says O-I is American. Cut the ownership pile to one sentence and give the space to how long rings last and whether silicone seals are worse.",
+   "recheck": 4,
+   "fixed": "Ownership list cut to one sentence naming O-I as American; space given to how natural-rubber rings fail and silicone versus rubber; dek rewritten to the seal."
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "Trump called the China chip-export bill dangerous but let it become law unsigned on 1 January, putting AI-chip curbs into statute while leaving the detailed rules to Commerce.",
+   "weakest": "“On Hacker News the Reuters story drew six points and one comment.”",
+   "verdict": "pass"
+  },
+  {
+   "page": 8,
+   "desk": "The Home Lab",
+   "keep_reading": 2,
+   "says": "A free llama.cpp update keeps more of a big model in spare RAM, so one owner’s gaming PC ran DeepSeek about three times faster.",
+   "weakest": "“It adds a host-RAM tier between the GGUF file and the card’s own expert cache, set by --moe-cache-host-mib…”",
+   "verdict": "rework",
+   "reason": "After two clear paragraphs the page switches to unexplained jargon, and the Sceptic’s key point, that the cache may change the model’s answers, is not readable by a lay reader. Explain or cut the jargon, say plainly whether answers change, drop the Held item that repeats the headline.",
+   "recheck": 4,
+   "fixed": "Jargon cut or glossed in plain words; Sceptic now says plainly that an earlier cache changed answers in 13 of 15 setups; repeated Held item removed."
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 4,
+   "says": "Oura’s iPhone app duplicated health data into Apple Health, filling up to 76GB on one phone; updating stops it but does not free the space.",
+   "weakest": "“the app has 4.9 stars from 340,000 ratings…”",
+   "verdict": "pass"
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 3,
+   "says": "Seiko is taking orders for four limited black-titanium Starry Sky Astron watches, cheaper in Tokyo than in Europe, but the limited run buys only a dial and a serial number.",
+   "weakest": "The specification paragraph, incl. the garbled “a perpetual calendar to 2100 airplane mode”.",
+   "verdict": "pass"
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 3,
+   "says": "Eggers’ Werwulf took US$20.1m over Christmas weekend, close to Nosferatu’s figure, though like-for-like it ran about 24 per cent behind.",
+   "weakest": "The big number “US$7,544 … against about US$7,237 for Nosferatu”.",
+   "verdict": "rework",
+   "reason": "Headline, standfirst, body and stat box sell a Nosferatu comparison that the page’s own Sceptic shows is apples to oranges. Lead with the like-for-like figure and cut the day-by-day paragraph to the one fall that matters.",
+   "recheck": 4,
+   "fixed": "Headline, dek, lede and stat rebuilt on the like-for-like figure (24 per cent behind Nosferatu's first three days); day-by-day paragraph cut; Sceptic gives the counter-case."
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "A RAND survey found US principals under total school phone bans far likelier to report less cyberbullying and more face-to-face talk, relevant to Singapore’s full-day ban, though these are impressions, not measurements.",
+   "weakest": "“An Icelandic study of whole-school bans, covered in No. 147, measured no enforcement at all.”",
+   "verdict": "pass"
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 3,
+   "says": "US hospital stays for deliberate medicine overdoses by children rose by about half from 2009 to 2022 and grew fastest at 11 to 13, so keep medicines in small amounts and out of reach.",
+   "weakest": "The pull quote printed straight after the identical sentence.",
+   "verdict": "rework",
+   "reason": "The key sentence prints twice, the Held Lynott item assumes a study never introduced, and the 1.47 rate-ratio is hard to read cold.",
+   "recheck": 4,
+   "fixed": "Duplicate pull replaced; Lynott brief now introduced as an Illinois study of children's mental-health visits; rate ratios in plain words; 1.47 box replaced by girls' share."
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "A Bank of Japan board member named weaker American AI spending after the midterms as a risk, and the page lists where the desk leans on four holdings.",
+   "weakest": "“The chain runs through the yen.”, followed by figures that never show the chain.",
+   "verdict": "rework",
+   "reason": "The page promises to explain why a BoJ dissent matters, then lists yields and moves without linking them; ‘the regime stands’ and ‘Graded, No. 200’ assume knowledge. Write the yen-to-portfolio link plainly and make the leans follow from it.",
+   "recheck": 3,
+   "fixed": "Causal chain from a slow Bank of Japan to the yen, the dollar and the four instruments written out in plain words; leans follow from it; regime and grading line glossed for a cold reader."
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "Without Nvidia and Micron, analysts’ 2027 S&P 500 profit growth forecast falls from 16.4 to 9.5 per cent, so cheap-looking shares depend on one memory boom.",
+   "weakest": "The Call’s compressed opening; the garbled “The ten largest holdings: 23.38 per cent”.",
+   "verdict": "pass"
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Pétanque explained from scratch: Madagascar came back to beat France for the world triples title, and Asia, led by Thailand, is the sport’s rising power.",
+   "weakest": "“Forty-eight nations were expected after the event moved from Malaysia.”",
+   "verdict": "pass"
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "A buyer’s ladder for competition boules from Obut’s €93 Match to its new €320 ATX 3-Star, with the case for buying once or second-hand.",
+   "weakest": "The RCX ‘impact absorber’ sentence.",
+   "verdict": "pass"
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "From 2027 only a player about to point may fill a hole, a rule change players doubt will be enforced; plus where players gather and how to start.",
+   "weakest": "“Boulistenaute still mourns ‘tête-à-tête’…”",
+   "verdict": "pass"
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 4,
+   "says": "A meta-analysis finds people who fit 150 weekly minutes into one or two days live about as long as daily exercisers, on low-certainty evidence.",
+   "weakest": "“No. 151 carried a smaller pooled estimate…”",
+   "verdict": "pass"
+  },
+  {
+   "page": 20,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Art Basel Hong Kong’s HK$500 first-release day tickets are on sale for March, Huayi fills late February at the Esplanade, and the page lists first-quarter events.",
+   "weakest": "“prices on SISTIC, page did not load”; Planning Notes repeat the Art Basel prices.",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "A Burpple reviewer has joined Eatbook in praising Little NOLA’s gumbo, with shorter notes on Marumori Cafe and the unreviewed 1910 Bistro.",
+   "weakest": "“Reddit was not searched; neither venue has a third published verdict.”",
+   "verdict": "pass"
+  },
+  {
+   "page": 22,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Jump+ readers voted an AI-assisted manga to the top of Shueisha’s contest ten months after the same contest voided an AI winner, with no written rule explaining the change.",
+   "weakest": "The ¥7,000 box, which p23 repeats.",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Japan’s web contests keep finding AI work atop reader rankings, which matters because the reader’s vote is Jump’s door into the profession as print falls.",
+   "weakest": "The tagtag report sentence.",
+   "verdict": "pass"
+  },
+  {
+   "page": 24,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Like Paris with photography in 1859, Shueisha is drawing its line by labelling rather than banning, case by case with nothing written down.",
+   "weakest": "The Calls: “No NYT, BBC, Reuters or FT feature…”",
+   "verdict": "pass"
+  }
+ ]
+}

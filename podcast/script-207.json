@@ -1,0 +1,760 @@
+{
+ "show": "The Meridian Briefing",
+ "issue": 207,
+ "date": "Tuesday 29 December 2026",
+ "title": "Whose Hand",
+ "hosts": {
+  "A": "CLAIRE",
+  "B": "THEO"
+ },
+ "turns": [
+  {
+   "s": "A",
+   "t": "Good morning, Singapore — it's Tuesday, the twenty-ninth of December. This is The Meridian Briefing."
+  },
+  {
+   "s": "B",
+   "t": "Twelve desks. One world. Twenty minutes — let's go."
+  },
+  {
+   "s": "A",
+   "t": "Three headlines. American jets bomb a shipyard in Havana, and Cuba cuts diplomatic ties within hours."
+  },
+  {
+   "s": "B",
+   "t": "At home, Singapore charges a company called Megaspeed over five hundred and seventy-six servers full of Nvidia chips."
+  },
+  {
+   "s": "A",
+   "t": "And in Japan, readers vote an AI-assisted manga to the top of Jump Plus — ten months after the same contest threw one out."
+  },
+  {
+   "s": "B",
+   "t": "[curious] So today's question is… who actually made the thing?"
+  },
+  {
+   "s": "A",
+   "t": "[deadpan] It's always the question. Let's start in Havana."
+  },
+  {
+   "s": "B",
+   "t": "Okay. What happened?"
+  },
+  {
+   "s": "A",
+   "t": "Before dawn on Monday, American fighter jets bombed a military-run shipyard in Casablanca — that's a fishing district in the port of Havana. Within hours Cuba had cut diplomatic ties with the United States."
+  },
+  {
+   "s": "B",
+   "t": "And the damage?"
+  },
+  {
+   "s": "A",
+   "t": "Cuba says one person was hurt and a small fire was put out. Donald Trump told Fox News thirty-two guided bombs fell."
+  },
+  {
+   "s": "B",
+   "t": "Thirty-two bombs, one injury. [pause] That's a very precise raid or a very empty shipyard."
+  },
+  {
+   "s": "A",
+   "t": "US officials told CBS the F thirty-fives fired from outside Cuban airspace and hit four warehouses of aerial and underwater drones. Trump calls them \"a new and deadly threat.\""
+  },
+  {
+   "s": "B",
+   "t": "Was an attack coming?"
+  },
+  {
+   "s": "A",
+   "t": "[deadpan] He was asked. His answer, more or less: did we find a statement saying they'd be attacking? No."
+  },
+  {
+   "s": "B",
+   "t": "[sighs] Okay. So this is a month of threats turned into force."
+  },
+  {
+   "s": "A",
+   "t": "A day after Caribbean leaders offered to mediate — that was yesterday's book. And a watchdog group counts it as the third time this year Trump has used force abroad without Congress, after Venezuela and Iran."
+  },
+  {
+   "s": "B",
+   "t": "What does Havana say?"
+  },
+  {
+   "s": "A",
+   "t": "Miguel Díaz-Canel calls it an illegal attack on a deceitful pretext. His foreign minister, Bruno Rodríguez, says six thousand people live around the site — a thousand of them children."
+  },
+  {
+   "s": "B",
+   "t": "[thoughtful] That's the line that sticks with me. A fishing neighbourhood."
+  },
+  {
+   "s": "A",
+   "t": "Cuba has asked the Security Council and the General Assembly to meet today. American, Delta and Air Europa have cancelled Havana flights."
+  },
+  {
+   "s": "B",
+   "t": "And the viewpoints — how did the world split?"
+  },
+  {
+   "s": "A",
+   "t": "Along familiar lines. The UN chief, António Guterres, called it a violation of international law. China, Russia, Brazil and Mexico condemned it. Mexico's Claudia Sheinbaum: \"force cannot replace law.\""
+  },
+  {
+   "s": "B",
+   "t": "Europe?"
+  },
+  {
+   "s": "A",
+   "t": "Hedged. Ursula von der Leyen asked for \"maximum restraint.\" Britain said it \"was not involved.\" And Argentina's Javier Milei, asked about toppling Havana, said — [deadpan] \"excellent.\""
+  },
+  {
+   "s": "B",
+   "t": "[laughs] Of course he did."
+  },
+  {
+   "s": "A",
+   "t": "Beijing's Global Times had a nice line from Pan Deng: striking first and presenting evidence later sets a dangerous precedent."
+  },
+  {
+   "s": "B",
+   "t": "And RT went looking for eyewitnesses — about six explosions, but no big blasts you'd expect from stored missiles."
+  },
+  {
+   "s": "A",
+   "t": "Which is RT's framing, and we print it as RT's."
+  },
+  {
+   "s": "B",
+   "t": "Fair. Now the sceptic box, because I think it's the important one."
+  },
+  {
+   "s": "A",
+   "t": "Go on."
+  },
+  {
+   "s": "B",
+   "t": "Two US officials told CBS no further strikes are planned. So it's a raid, not an invasion. And the Atlantic Council's Maria Fernanda Bozmoski says the likelier crisis isn't war at all — it's a mass maritime exodus."
+  },
+  {
+   "s": "A",
+   "t": "Boats. Not bombs."
+  },
+  {
+   "s": "B",
+   "t": "[warmly] Boats. That's the thing to watch."
+  },
+  {
+   "s": "A",
+   "t": "In Washington, Hakeem Jeffries promises a War Powers vote next week. Chuck Schumer says Congress wasn't consulted."
+  },
+  {
+   "s": "B",
+   "t": "We'll keep score on both."
+  },
+  {
+   "s": "A",
+   "t": "Page four, briefly — Bangladesh turned Sheikh Hasina back at the Indian border on Monday."
+  },
+  {
+   "s": "B",
+   "t": "The ousted prime minister. Under a death sentence, right?"
+  },
+  {
+   "s": "A",
+   "t": "Seventy-nine, sentenced to death in absentia last year. She reached the zero line at Petrapole at about twelve forty-nine, stood there five minutes, and went back."
+  },
+  {
+   "s": "B",
+   "t": "[gasps] Five minutes."
+  },
+  {
+   "s": "A",
+   "t": "Border guards locked the gate and lined up trucks and containers behind it. The Daily Star counts at least fifteen dead across Bangladesh in the clashes — single paper, and Al Jazeera put Monday at nine or more."
+  },
+  {
+   "s": "B",
+   "t": "And her own son says another attempt would be \"pointless anyway.\""
+  },
+  {
+   "s": "A",
+   "t": "[wry] Family politics."
+  },
+  {
+   "s": "B",
+   "t": "Right — money block. Claire, start us at home."
+  },
+  {
+   "s": "A",
+   "t": "Singapore has charged Megaspeed International. Two counts, under the law on the proceeds of serious crime."
+  },
+  {
+   "s": "B",
+   "t": "What did it do, allegedly?"
+  },
+  {
+   "s": "A",
+   "t": "Police say that in twenty twenty-four it conspired with a firm called Aperia to pass on five hundred and seventy-six servers holding Nvidia chips — worth about one hundred and sixty-one point eight million US dollars — and that those servers were the proceeds of fraud."
+  },
+  {
+   "s": "B",
+   "t": "[curious] Our sum on the page is roughly two hundred and eighty-one thousand US dollars a server."
+  },
+  {
+   "s": "A",
+   "t": "Per box. And Megaspeed is the seventh company charged. The case comes back to court on the twenty-second of February."
+  },
+  {
+   "s": "B",
+   "t": "Now here's the sceptic, and I like it. Nothing in the charge is about China or export controls."
+  },
+  {
+   "s": "A",
+   "t": "Correct. It's a local fraud trail. The law minister has called booking chips through Singapore \"a perfectly legal thing to do.\""
+  },
+  {
+   "s": "B",
+   "t": "And the forums? Quiet?"
+  },
+  {
+   "s": "A",
+   "t": "[deadpan] Very. Our desk scanned forty pages of HardwareZone and found Maybank threads, hospital threads, and nothing on Megaspeed."
+  },
+  {
+   "s": "B",
+   "t": "[laughs] Singapore's biggest chip case and nobody's talking."
+  },
+  {
+   "s": "A",
+   "t": "Meanwhile in Washington — page seven — Trump let the China chip-export bill become law without signing it."
+  },
+  {
+   "s": "B",
+   "t": "Without signing it. Explain that."
+  },
+  {
+   "s": "A",
+   "t": "A bill the president neither signs nor vetoes within ten days becomes law. He called it \"bad and dangerous\" and let it through anyway. It takes effect on the first of January."
+  },
+  {
+   "s": "B",
+   "t": "And the Taiwan bit?"
+  },
+  {
+   "s": "A",
+   "t": "He said almost all chips are made in \"China — Taiwan, exclamation mark.\" Taipei replied that the two sides are not subordinate to each other."
+  },
+  {
+   "s": "B",
+   "t": "[sighs] The punctuation of diplomacy."
+  },
+  {
+   "s": "A",
+   "t": "The sceptic's point: the rules that bite are left to the Commerce Department, and the chip-tracking standards have no deadline."
+  },
+  {
+   "s": "B",
+   "t": "Now the Macro Desk. The Bank of Japan. Why are we leading there?"
+  },
+  {
+   "s": "A",
+   "t": "Because something new happened. The Bank published the summary of its board's opinions from the December meeting, the one where it raised rates to one and a half per cent."
+  },
+  {
+   "s": "B",
+   "t": "And one dissenter—"
+  },
+  {
+   "s": "A",
+   "t": "—a member who wanted rates left alone warned of \"the risk of stagnation in AI infrastructure investment in the United States following the midterm elections.\""
+  },
+  {
+   "s": "B",
+   "t": "[thoughtful] So a Tokyo central banker is worried about American data centres."
+  },
+  {
+   "s": "A",
+   "t": "Because Japan is the second-biggest country in the all-world index, and American AI spending carries American profits. The regime stands — a real-rate shock, the Fed tightening, held since issue one-six-two — but that's the new voice."
+  },
+  {
+   "s": "B",
+   "t": "And the trend page? Tuesday is earnings."
+  },
+  {
+   "s": "A",
+   "t": "FactSet expects S and P five hundred profits to grow sixteen point four per cent next year. Take out Nvidia and Micron and it falls to nine point five."
+  },
+  {
+   "s": "B",
+   "t": "Two companies. Nearly half the growth."
+  },
+  {
+   "s": "A",
+   "t": "Micron's sales rose three hundred and sixty-six per cent in the quarter to the third of December. It says it's sold out of high-bandwidth memory for twenty twenty-seven."
+  },
+  {
+   "s": "B",
+   "t": "[curious] And the Four? Give me the leans."
+  },
+  {
+   "s": "A",
+   "t": "VWRA — net asset value one hundred and eighty-three dollars sixty-three on Christmas Eve, still the newest. Lean: flat to slightly lower; wrong above one eighty-six fifty or below one seventy-nine by the fifth of January."
+  },
+  {
+   "s": "B",
+   "t": "PIMCO Income?"
+  },
+  {
+   "s": "A",
+   "t": "The Singapore-dollar hedged class up a tenth of a per cent on the week, yielding six point eight four; the US-dollar class similar, yielding six point six. Lean: a small gain from income, wrong if the US ten-year closes above five point one five."
+  },
+  {
+   "s": "B",
+   "t": "Gold had a rough Monday."
+  },
+  {
+   "s": "A",
+   "t": "Down one point two per cent, to about three thousand five hundred and ninety-four dollars — three weeks of falls, lowest since late November. Real yields and the dollar sit near their one-year highs. Lean: lower."
+  },
+  {
+   "s": "B",
+   "t": "And bitcoin?"
+  },
+  {
+   "s": "A",
+   "t": "About forty-eight thousand six hundred and fifty. Lean: held below fifty thousand. [pause] All explanation, not investment advice."
+  },
+  {
+   "s": "B",
+   "t": "Noted. Okay — tech and the kit. The Home Lab has a fun one."
+  },
+  {
+   "s": "A",
+   "t": "It does. A free update to llama dot c p p — the software that runs AI models on home computers — makes a very large model run about three times faster on an ordinary gaming PC."
+  },
+  {
+   "s": "B",
+   "t": "How?"
+  },
+  {
+   "s": "A",
+   "t": "Big models are now built from many specialist sub-networks, called experts, and only a handful work on each word. The update keeps the most recently used experts in spare memory instead of fetching them from the drive every time."
+  },
+  {
+   "s": "B",
+   "t": "[excited] So the drive stops being the bottleneck."
+  },
+  {
+   "s": "A",
+   "t": "In one owner's test, an RTX fifty-eighty went from ten point seven four tokens a second to thirty-four point one five. Ninety-two per cent of expert lookups came out of spare memory."
+  },
+  {
+   "s": "B",
+   "t": "One owner's test."
+  },
+  {
+   "s": "A",
+   "t": "Single-sourced, and printed that way."
+  },
+  {
+   "s": "B",
+   "t": "And do the answers change?"
+  },
+  {
+   "s": "A",
+   "t": "[thoughtful] Possibly. In an earlier test of a similar cache, a model set to always pick its likeliest next word gave different answers in thirteen of fifteen setups."
+  },
+  {
+   "s": "B",
+   "t": "Thirteen of fifteen. [pause] So faster, maybe not identical."
+  },
+  {
+   "s": "A",
+   "t": "Speed was measured. Quality barely was. That's the honest version."
+  },
+  {
+   "s": "B",
+   "t": "The Kit — Oura."
+  },
+  {
+   "s": "A",
+   "t": "Oura admits its iPhone app wrote the same health records into Apple Health again and again. One owner found seventy-six gigabytes of duplicate data."
+  },
+  {
+   "s": "B",
+   "t": "[laughs] Seventy-six gigabytes of… sleep?"
+  },
+  {
+   "s": "A",
+   "t": "Of the same sleep, repeatedly. Version seven point three six stops the copying. It can't yet give the space back. Again — one outlet's report."
+  },
+  {
+   "s": "B",
+   "t": "What should an owner actually do?"
+  },
+  {
+   "s": "A",
+   "t": "Check storage. Update the app. And don't start deleting health data in a panic — the page says leave it alone until Oura ships its clean-up."
+  },
+  {
+   "s": "B",
+   "t": "[laughs] The rare advice to do nothing."
+  },
+  {
+   "s": "B",
+   "t": "The Good Life — Seiko."
+  },
+  {
+   "s": "A",
+   "t": "Seiko opened reservations today for four \"Starry Sky\" Astron watches, black titanium, one hundred and sixty-five thousand to three hundred and eighty-five thousand yen. Sales start the ninth of January."
+  },
+  {
+   "s": "B",
+   "t": "And the Atelier — this one I actually loved. Jars."
+  },
+  {
+   "s": "A",
+   "t": "Food storage jars. The page's finding: the rubber ring does the work, not the glass."
+  },
+  {
+   "s": "B",
+   "t": "Meaning?"
+  },
+  {
+   "s": "A",
+   "t": "IKEA's three-ninety Korken jar uses the same natural-rubber ring and steel-wire clip as Le Parfait. And Le Parfait's French jars? Made by an American glassmaker, O-I, at Puy-Guillaume and in Seville, since Berlin Packaging agreed to buy the brand in twenty twenty-one."
+  },
+  {
+   "s": "B",
+   "t": "[chuckles] So the French jar is American-made in Spain."
+  },
+  {
+   "s": "A",
+   "t": "Partly. And Weck went insolvent in twenty twenty-three and was taken over. The grail is a copper tea caddy from Kaikado in Kyoto — no gasket at all."
+  },
+  {
+   "s": "B",
+   "t": "And the sceptic?"
+  },
+  {
+   "s": "A",
+   "t": "Purdue's extension service accepts plain screw-top glass for a pantry. [deadpan] The rest is shape."
+  },
+  {
+   "s": "B",
+   "t": "Right — take my hand. We're going down the rabbit hole."
+  },
+  {
+   "s": "A",
+   "t": "[sighs] Every day."
+  },
+  {
+   "s": "B",
+   "t": "Pétanque!"
+  },
+  {
+   "s": "A",
+   "t": "The game of throwing hollow steel balls at a small wooden jack."
+  },
+  {
+   "s": "B",
+   "t": "And the news peg is wonderful. Madagascar beat France thirteen to nine for the world triples title in Khon Kaen, Thailand, on the twenty-fourth of November."
+  },
+  {
+   "s": "A",
+   "t": "France led nine to five."
+  },
+  {
+   "s": "B",
+   "t": "[excited] And then gave up eight points in two ends! Madagascar's third world title."
+  },
+  {
+   "s": "A",
+   "t": "Thailand, the host, took the shooting crown — Ratchata Khamdee won precision shooting forty-five to thirty-five."
+  },
+  {
+   "s": "B",
+   "t": "Thailand's story is the one I didn't know. The game reached Thailand in nineteen seventy-five, a princess promoted it, and the army and police hired players. They won five of eleven golds at the twenty twenty-five SEA Games."
+  },
+  {
+   "s": "A",
+   "t": "There's a Thai factory with seventeen workers making about four hundred boules a day."
+  },
+  {
+   "s": "B",
+   "t": "Now the gear. Claire, you'll like this, it's a buy-once hobby."
+  },
+  {
+   "s": "A",
+   "t": "Approved competition boules are metal, hollow, seventy point five to eighty millimetres, six hundred and fifty to eight hundred grams."
+  },
+  {
+   "s": "B",
+   "t": "And here's the dinner-party fact — if you anneal a boule, heat it to soften it, the whole team gets thrown out."
+  },
+  {
+   "s": "A",
+   "t": "[deadpan] Doping, for steel."
+  },
+  {
+   "s": "B",
+   "t": "[laughs] Exactly. The ladder runs from Obut's Match at ninety-three euros, to MS Pétanque's forged stainless at one eighty-two, up to Obut's new ATX three-star at three hundred and twenty euros a set of three."
+  },
+  {
+   "s": "A",
+   "t": "And the grail—"
+  },
+  {
+   "s": "B",
+   "t": "—a seventieth-anniversary ATX, seventy numbered sets, sold out."
+  },
+  {
+   "s": "A",
+   "t": "And the rule change."
+  },
+  {
+   "s": "B",
+   "t": "From the first of January, under the world federation's new Article ten, only a player about to point may fill a hole in the ground."
+  },
+  {
+   "s": "A",
+   "t": "Point meaning roll close to the jack."
+  },
+  {
+   "s": "B",
+   "t": "Right — pointers versus shooters, the oldest argument in the game. A Boulistenaute poll of nine hundred and fifty-four voters: almost fifty-six per cent would ban hole-filling for pointers too."
+  },
+  {
+   "s": "A",
+   "t": "And the losers at thirteen-nil?"
+  },
+  {
+   "s": "B",
+   "t": "[laughs] It's a \"fanny.\" They buy the round."
+  },
+  {
+   "s": "A",
+   "t": "Singapore?"
+  },
+  {
+   "s": "B",
+   "t": "There are courts at Jurong East and Katong, and Pesta Sukan entry was ten dollars last year. The page's first-ninety-days list starts with a ninety-three-euro set."
+  },
+  {
+   "s": "A",
+   "t": "And the sceptic?"
+  },
+  {
+   "s": "B",
+   "t": "Governance. The world body suspended Thailand's association last year and its president resigned. And it's still not Olympic."
+  },
+  {
+   "s": "A",
+   "t": "Next descents?"
+  },
+  {
+   "s": "B",
+   "t": "Karuta, saikei and bonkei, and competitive yo-yo."
+  },
+  {
+   "s": "A",
+   "t": "[deadpan] Yo-yo. Finally."
+  },
+  {
+   "s": "B",
+   "t": "Culture and the body. Werwulf."
+  },
+  {
+   "s": "A",
+   "t": "Robert Eggers' werewolf horror film took twenty point oh five million US dollars in its first three days. Nosferatu made twenty-six point four in its first three, two years ago."
+  },
+  {
+   "s": "B",
+   "t": "So it's behind."
+  },
+  {
+   "s": "A",
+   "t": "Twenty-four per cent behind, like for like. Nosferatu's famous Christmas weekend was really its days three to five."
+  },
+  {
+   "s": "B",
+   "t": "[chuckles] The calendar flatters everyone at Christmas."
+  },
+  {
+   "s": "A",
+   "t": "In fairness — the sceptic box — Werwulf beat its own forecasts, and The Northman's opening by sixty-three per cent."
+  },
+  {
+   "s": "B",
+   "t": "And the held items settled — Christmas actuals?"
+  },
+  {
+   "s": "A",
+   "t": "Jumanji fifty-five point six million, and all films together two hundred and seventy-one point eight. No record. Twenty fifteen's two hundred and ninety-six point seven stands."
+  },
+  {
+   "s": "B",
+   "t": "Family desk. Phone bans."
+  },
+  {
+   "s": "A",
+   "t": "RAND surveyed four hundred and six American school leaders. Principals under a total ban had five point nine three times the odds of reporting less cyberbullying."
+  },
+  {
+   "s": "B",
+   "t": "[thoughtful] And how are most bans enforced?"
+  },
+  {
+   "s": "A",
+   "t": "Forty-eight per cent: keep it in your locker or bag. Only six per cent use locked pouches."
+  },
+  {
+   "s": "B",
+   "t": "So the rule matters more than the hardware."
+  },
+  {
+   "s": "A",
+   "t": "Principals' impressions, though — the sceptic notes half of pupils under strict rules still checked a phone in class."
+  },
+  {
+   "s": "B",
+   "t": "And the harder page — overdoses among young teens."
+  },
+  {
+   "s": "A",
+   "t": "A Mount Sinai team found self-harm overdose admissions in American children rose fastest at eleven, twelve and thirteen — the years a child starts secondary school. Girls were seventy-eight per cent by the last year."
+  },
+  {
+   "s": "B",
+   "t": "[warmly] And the page is careful. About one child in two thousand. The practical step is unglamorous: keep medicines in small quantities and out of reach."
+  },
+  {
+   "s": "A",
+   "t": "And in Singapore, the Samaritans answer on one seven six seven, day and night."
+  },
+  {
+   "s": "B",
+   "t": "Fitness — good news for busy people."
+  },
+  {
+   "s": "A",
+   "t": "An NYU meta-analysis of six hundred and ninety-three thousand adults: weekend warriors, who fit their exercise into one or two days, die at rates close to those who spread it out. A hazard ratio of one point oh seven — within chance."
+  },
+  {
+   "s": "B",
+   "t": "[laughs] My Sunday ride is vindicated."
+  },
+  {
+   "s": "A",
+   "t": "Low-certainty evidence. Not medical advice."
+  },
+  {
+   "s": "B",
+   "t": "And the Diary."
+  },
+  {
+   "s": "A",
+   "t": "Art Basel Hong Kong, twenty-fifth to twenty-seventh of March, day tickets from five hundred Hong Kong dollars in the first release, seven-twenty standard. Here, the Esplanade's Huayi festival, nineteenth to twenty-eighth of February."
+  },
+  {
+   "s": "B",
+   "t": "And at home?"
+  },
+  {
+   "s": "A",
+   "t": "Stray Kids at the National Stadium on the sixth and seventh of March, a hundred and sixty-eight to three hundred and seventy-eight dollars, four tickets per buyer per day. And Moulin Rouge — the musical — at Sands Theatre from the sixteenth of February."
+  },
+  {
+   "s": "B",
+   "t": "[curious] Any tip?"
+  },
+  {
+   "s": "A",
+   "t": "Art Basel's student and senior ticket costs more than the first-release adult one. [deadpan] Buy early, even if you're a pensioner."
+  },
+  {
+   "s": "B",
+   "t": "And the Table goes back to Little NOLA in Katong for a second verdict — the gumbo holds up."
+  },
+  {
+   "s": "A",
+   "t": "Single diner, and we say so."
+  },
+  {
+   "s": "B",
+   "t": "Okay. The Long Read."
+  },
+  {
+   "s": "A",
+   "t": "[thoughtful] Slow down for this one."
+  },
+  {
+   "s": "B",
+   "t": "[warmly] On the twenty-first of December, Jump Plus — Shueisha's comics app, the home of Weekly Shōnen Jump — announced that readers had voted a manga called Umbrella Funeral to the top of its autumn contest. A hundred and thirty-eight thousand points."
+  },
+  {
+   "s": "A",
+   "t": "And its makers say generative AI was used for the art."
+  },
+  {
+   "s": "B",
+   "t": "Ten months earlier, in February, the same contest voided another winner — for AI art. An email. No rule."
+  },
+  {
+   "s": "A",
+   "t": "So what changed?"
+  },
+  {
+   "s": "B",
+   "t": "Nothing written down. That's the argument of the piece. In Japan, a count of readers' clicks has long been a door into the profession. And a count can't see whose hand drew the page."
+  },
+  {
+   "s": "A",
+   "t": "The studio says no fixed share of any page can be called machine-made."
+  },
+  {
+   "s": "B",
+   "t": "And the contest never asked. [pause] The essay reaches back to eighteen fifty-nine, when photography was first admitted alongside the Paris Salon, and Baudelaire wrote that it would ally itself with \"the stupidity of the multitude.\""
+  },
+  {
+   "s": "A",
+   "t": "Our quote of the day."
+  },
+  {
+   "s": "B",
+   "t": "Our quote. And the essay's point is what happened next. Paris didn't ban photography. Over decades it settled on labels, and separate rooms."
+  },
+  {
+   "s": "A",
+   "t": "And Shueisha?"
+  },
+  {
+   "s": "B",
+   "t": "[thoughtful] Has, in effect, chosen the room — its cheaper Indies tier, with no editor assigned — without ever saying so. Jump sold six and a half million copies a week at its peak in nineteen ninety-five. Today, under a million. The app is the front door now."
+  },
+  {
+   "s": "A",
+   "t": "So the readers are the gatekeepers."
+  },
+  {
+   "s": "B",
+   "t": "And nobody asked them to check who held the pen. [pause] A label is the cheapest honesty there is. Jump hasn't written one yet."
+  },
+  {
+   "s": "A",
+   "t": "We'll grade that call in June."
+  },
+  {
+   "s": "B",
+   "t": "[warmly] We will."
+  },
+  {
+   "s": "A",
+   "t": "That's the Briefing. The full book is on your dashboard — twenty-five pages, footnotes and all."
+  },
+  {
+   "s": "B",
+   "t": "Read the footnotes. See you tomorrow, Singapore."
+  }
+ ]
+}

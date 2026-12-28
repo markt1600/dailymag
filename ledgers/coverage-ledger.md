@@ -3,6 +3,31 @@
 > Tracks DISCRETE / EVERGREEN subjects only (products, releases, awards, named events) to prevent re-covering the same thing without a new peg. NOT for developing situations (those stay in the Issue Log notes). **Working set = the last ~15 issues plus every standing ruling (CLOSED / SATURATED / STANDING); older concluded rows live in `ledgers/coverage-ledger-archive.md`** — both feed `state/coverage-ledger.json`, which is the complete dedup lookup. Move a row to the archive when it ages out un-ruled; a CLOSED/SATURATED row NEVER leaves this file. To reopen a CLOSED subject on a genuinely major new peg, UPDATE ITS ROW here (replace the ruling with the new peg) — the validate gate reads the current row.
 
 |Subject|Type|Last covered|Last peg covered|Status / next peg|
+|US jets strike Havana's Casablanca shipyard; Cuba severs ties with the US|World|No. 207|28 Dec strike (Trump: 32 guided bombs on drone sites; Havana: 1 hurt); Cuba cuts relations; UN sessions requested.|Next peg = UN sessions, War Powers vote, second strike.|
+|Sheikh Hasina blocked at Petrapole&ndash;Benapole|World|No. 207|28 Dec return attempt, ~5 minutes at the zero line; 15 dead (Daily Star, single-sourced).|Next peg = second attempt or India MEA statement.|
+|Serbia presidential election: Rado&scaron; Sai&#269;i&#263; 84.7%|World|No. 207|27 Dec result (brief).|Brief only.|
+|Megaspeed International CDSA charges (Singapore)|Singapore|No. 207|SPF 28 Dec: two counts, 576 servers, US$161.84m; adjourned to 22 Feb.|Next peg = 22 Feb mention.|
+|Mount Alvernia portal breach|Singapore|No. 207|28 Dec update: ~12,300 records.|Next peg = PDPC/CSA finding.|
+|SIA/Scoot ban on power banks over 100Wh|Singapore|No. 207|28 Dec notice, effective 1 Jan (HWZ single-sourced).|Next peg = SIA confirmation.|
+|S.6088 chip-export act becomes law unsigned|Technology|No. 207|Trump Truth Social 27 Dec; Taipei and Beijing responses 28 Dec; in force 1 Jan.|Next peg = BIS rules (60 days), Chinese countermeasure.|
+|llama.cpp host-RAM MoE expert cache (PR #33248, b13758)|Home Lab|No. 207|Merged 28 Dec; owner RTX 5080 DeepSeek-V4.1-Flash 34.15 tok/s.|Next peg = independent outlet test.|
+|Food storage jars &amp; canisters (Atelier)|Atelier|No. 207|See the Atelier Ledger.|Covered; never re-run.|
+|Oura iPhone app / Apple Health storage bug|Kit|No. 207|G&amp;W 25 Dec; 76GB case; app 7.36.0 stops writes.|Next peg = Oura clean-up fix.|
+|Seiko Astron &ldquo;Starry Sky&rdquo; 2027 (HAB013J/HAA001J/HAD004J/HAC004J)|Good Life|No. 207|Release 28 Dec; reservations 29 Dec; sale 9 Jan; &yen;165,000&ndash;385,000.|Next peg = Singapore price or sell-out.|
+|Werwulf (Robert Eggers)|Screen|No. 207|US opening actual US$20.05m at 2,658 cinemas; RT 78%.|Next peg = second weekend, international.|
+|Christmas 2026 box office|Screen|No. 207|Actuals: Jumanji US$55.61m, all films US$271.8m (no record).|Next peg = Disney&rsquo;s Doomsday actual.|
+|Leica Maestro 2001 prototype|Kit|No. 207|Shown 28 Dec (brief).|Brief only.|
+|RAND/Cantor school phone-policy enforcement (JAMA Netw Open)|Family|No. 207|Published 21 Dec.|Next peg = independent reaction.|
+|Moss et al., self-harm ingestion admissions (J Pediatr)|Family|No. 207|Online 26 Dec.|Next peg = full text, expert reaction.|
+|Qi et al., weekend-warrior meta-analysis (BMJ EBM)|Fitness|No. 207|25 Dec; 693,463 adults, HR 1.07.|Next peg = full text.|
+|BoJ Summary of Opinions, 17&ndash;18 Dec meeting|Macro|No. 207|Released 28 Dec; dissenter on US AI spending.|Next peg = January meeting.|
+|Micron fiscal Q1 2027 results|Macro|No. 207|17 Dec: US$63.6bn, +366%; US$68bn guidance.|Next peg = fiscal Q2 report.|
+|P&eacute;tanque (Rabbit Hole)|Rabbit Hole|No. 207|See the Hobby Ledger|Covered; never re-run.|
+|Obut ATX 3-Star boule|Rabbit Hole|No. 207|&euro;320 flagship replacing the starless ATX.|Covered with the hobby.|
+|FIPJP 2027 rulebook, Article 10|Rabbit Hole|No. 207|Adopted 21 Nov 2026, in force 1 Jan 2027.|Next peg = enforcement reports.|
+|Art Basel Hong Kong 2027|Diary|No. 207|Ticket ladder HK$500/720; 25&ndash;27 Mar.|Next peg = exhibitor list or sell-out.|
+|Huayi 2027, Esplanade|Diary|No. 207|19&ndash;28 Feb; seats from S$32.|Next peg = full programme.|
+|Japan AI-assisted manga Umbrella Funeral wins Jump+ ranking (Undercurrent)|Long Read|No. 207|No. 207|undercurrent-ledger governs.|
 |Israel kills Hezbollah military chief Sharaf (Abu Issa) at Dohet al-Hoss|World|No. 206|26 Dec strike, first senior killing under PM Eisenkot; Aoun &ldquo;dangerous escalation&rdquo;; Nabi Chit (Bekaa) bombed 27 Dec; MEA 36 flights cancelled.|Next peg = Hezbollah response; Lebanon talks.|
 |CARICOM offers US&ndash;Cuba mediation; USS Hershel Williams off Cuba|World|No. 206|27 Dec offer (Guyana, T&amp;T excepted); Trump decision &ldquo;next couple of weeks&rdquo; (24 Dec).|Next peg = Trump decision (by ~10 Jan).|
 |Maybank Singapore web-banking shutdown after unauthorised transfers|Singapore|No. 206|Disclosed 27 Dec: ~1,160 customers hit from 24 Dec, 138 lost S$227,000; police/CSA blame AI attack tools.|Next peg = vector, restoration, MAS statement.|
