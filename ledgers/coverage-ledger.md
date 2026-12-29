@@ -4,6 +4,27 @@
 
 |Subject|Type|Last covered|Last peg covered|Status / next peg|
 |US jets strike Havana's Casablanca shipyard; Cuba severs ties with the US|World|No. 207|28 Dec strike (Trump: 32 guided bombs on drone sites; Havana: 1 hurt); Cuba cuts relations; UN sessions requested.|Next peg = UN sessions, War Powers vote, second strike.|
+|UN Security Council emergency session on the US strike on Cuba|World|No. 208|29 Dec: most members call it unlawful; Britain and France decline to back Washington; no vote (US veto).|Next peg = General Assembly session, War Powers vote.|
+|Qatar LNG carrier Bu Samra struck in Hormuz|World|No. 208|28 Dec, fourth Nakilat ship hit since 7 Dec (Nakilat statement).|Next peg = attribution, cargo/destination, insurance.|
+|Singapore Pools customer-data breach (494,000)|Singapore|No. 208|Disclosed 29 Dec; found and contained 26 Dec; vendor-built onboarding module.|Next peg = PDPC/CSA finding, vendor named.|
+|Action for AIDS / Endowus / IHH breaches (29 Dec)|Singapore|No. 208|Brief: same-day disclosures.|Next peg = AfA database validity.|
+|Mirrors (Atelier)|Atelier|No. 208|See the Atelier Ledger.|Covered; never re-run.|
+|Moore Threads C256 supernode|Technology|No. 208|Unveiled late Dec; 256 chips; founder's 7:1 US compute lead.|Next peg = shipments, independent benchmark.|
+|MAGI-2 ComfyUI port (Sand AI)|Home Lab|No. 208|Community port; RTX 5090 8m36s per five-second clip (single-sourced).|Next peg = 12&ndash;24GB card timings.|
+|Galaxy Watch One UI 9 Watch HRV drop|Kit|No. 208|Gadgets &amp; Wearables 29 Dec, owners' forum logs (single-sourced).|Next peg = Samsung explanation or patch.|
+|Revox B77/T77 Pink Floyd <i>Animals</i> edition|Good Life|No. 208|Announced 18 Dec; B77 US$21,995, T77 US$7,795, 75 each; tapes ship 22 Jan.|Next peg = shipping or sell-out.|
+|The Debut (A24, Jesse Eisenberg)|Screen|No. 208|First wide weekend US$8.04m at 1,230 cinemas (25&ndash;27 Dec).|Next peg = second weekend.|
+|Avengers: Doomsday second weekend|Screen|No. 208|US$117.62m actual; Christmas Day US$39.04m.|Next peg = global total.|
+|Karolinska HPV vaccination-age follow-up (Nature Communications)|Family|No. 208|Dec 2026.|Next peg = expert reaction; Singapore nine-valent switch.|
+|Asia-Pacific Myopia Society outdoor-time consensus|Family|No. 208|Dec 2026.|Next peg = MOE/HPB uptake.|
+|Ningbo grip-strength pooled cohort (Maturitas)|Fitness|No. 208|117,738 adults 50&ndash;105.|Next peg = full text, replication.|
+|Gold at lowest since 20 Nov; dollar 22-month high|Macro|No. 208|29 Dec: Kitco US$3,539.30; DXY 106.78 (single-sourced).|Next peg = Fed minutes 30 Dec.|
+|Goldman Sachs memory-chip inflation estimate|Macro|No. 208|About half a point of core inflation (investingLive, single-sourced).|Next peg = Goldman note at source; December CPI.|
+|Karuta (Rabbit Hole)|Rabbit Hole|No. 208|See the Hobby Ledger.|Covered; never re-run.|
+|73rd Meijin / 71st Queen karuta matches, &#332;mi Jing&#363;|Rabbit Hole|No. 208|10 Jan 2027: Kawase v Horimoto; Matsuura v Nozoe.|Next peg = results (11 Jan).|
+|Tokyo National Museum Tale of Genji exhibition|Diary|No. 208|Opens 19 Jan; advance &yen;2,200 to 18 Jan; Kashiwagi scene 19&ndash;31 Jan.|Next peg = scene changes.|
+|Broken Social Scene, Esplanade Theatre|Diary|No. 208|23 Mar 2027.|Next peg = sell-out.|
+|Korea adult taekwondo (seongin taekwondo) (Undercurrent)|Long Read|No. 208|No. 208|undercurrent-ledger governs.|
 |Sheikh Hasina blocked at Petrapole&ndash;Benapole|World|No. 207|28 Dec return attempt, ~5 minutes at the zero line; 15 dead (Daily Star, single-sourced).|Next peg = second attempt or India MEA statement.|
 |Serbia presidential election: Rado&scaron; Sai&#269;i&#263; 84.7%|World|No. 207|27 Dec result (brief).|Brief only.|
 |Megaspeed International CDSA charges (Singapore)|Singapore|No. 207|SPF 28 Dec: two counts, 576 servers, US$161.84m; adjourned to 22 Feb.|Next peg = 22 Feb mention.|

@@ -1,0 +1,198 @@
+{
+ "issue": 208,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "The Security Council met over America's bombing of a Havana shipyard; most members, including Britain and France, called it unlawful, but the US veto meant there was no vote, so the fight moves to Congress.",
+   "weakest": "The Sceptic box: \"Words at the Security Council cost nothing\", two thin quotes that don't make an argument.",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "A fourth Qatari gas tanker this month, the Bu Samra, was hit in the Strait of Hormuz; Doha blames Iran while both sides are firing on shipping.",
+   "weakest": "\"The Bu Samra is a Q-Max... built by Samsung Heavy Industries and delivered in 2009.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 4,
+   "says": "Singapore Pools lost the identity details of about 494,000 customers through a vendor-built onboarding system, one of four breaches disclosed on the same day.",
+   "weakest": "\"the first time since Tharman Shanmugaratnam in 2007 that the finance minister himself, Lawrence Wong, has not.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 2,
+   "says": "Whether a bathroom mirror goes black at the edge depends mostly on its silver backing, so buy 5-6mm copper-free glass with polished edges and keep harsh cleaners away from it.",
+   "weakest": "\"In Kyoto, Yamamoto Akihisa polishes bronze makyo whose face, bouncing sunlight onto a wall, shows the design cast on the back\"",
+   "verdict": "rework",
+   "reason": "The useful advice (copper-free backing, edge sealing, cleaners) is buried under test-standard numbers the reader can't interpret, and the Murano/Battersea/Kyoto craft paragraph and the sextant line have nothing to do with the black edge. Lead with the buying advice, explain the edge test in one plain clause, and cut the craft tour.",
+   "fixed": "p06 now opens with the buying advice (copper-free backing, 5-6mm glass, neutral silicone, no ammonia cleaners), explains the edge test in one plain sentence and cuts the Murano/Kyoto craft tour and sextant line",
+   "recheck": 4
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "Moore Threads unveiled a 256-chip AI rack it claims beats Nvidia's 72-chip rack at training, while its founder admitted America has seven times China's AI computing power.",
+   "weakest": "\"a Dunhuang edition is decorated in cloisonné using about 200 grams of silver and 1,300 carvings a card.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 8,
+   "desk": "Technology",
+   "keep_reading": 2,
+   "says": "A free hobbyist port squeezes Sand AI's huge MAGI-2 video model onto a gaming PC, but a five-second clip takes minutes even on the best home card.",
+   "weakest": "\"The port, quantised with QTIP, comes as QTIP 2-bit (128GiB, the default), QTIP-1.5-Mix (105GiB, for 12–16GB cards), Ternary (115GiB) and W4A8 (256GiB).\"",
+   "verdict": "rework",
+   "reason": "After a clear plain-English explanation, the third paragraph goes back over the same sizes in jargon, and 965GB shows up in the dek, the body and the stat box. Cut the spec dump down to the minimum hardware and one size, and say early and plainly whether a reader with an ordinary card should bother.",
+   "fixed": "p08 says in paragraph one that an ordinary card should wait; the spec dump is cut to the model size, the ~128GB home download and the minimum hardware; 965GB appears once; the stat now carries the 8m36s per clip",
+   "recheck": 4
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 4,
+   "says": "Since a recent update, Galaxy Watch owners' overnight heart-rate variability readings have roughly halved; Samsung hasn't explained it, and it may be a new formula rather than a fault.",
+   "weakest": "\"Samsung's Singapore newsroom says it is available to download here.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 3,
+   "says": "Revox is selling limited Pink Floyd editions of its reel-to-reel deck and turntable, with Animals copied from the master tapes, at a premium of a few thousand dollars.",
+   "weakest": "The A200 speaker sentence: \"comes in 200 pieces at US$1,095 with Wi-Fi, Bluetooth, AirPlay 2 and a 12-hour battery\".",
+   "verdict": "pass"
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 3,
+   "says": "A24's The Debut took a modest US$8m in its first wide weekend after a record per-screen opening, well short of last year's Marty Supreme.",
+   "weakest": "\"Its average fell to US$6,535 a cinema, below Werwulf's US$7,543 but above the US$3,777 estimated for Mr. Irrelevant.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "A follow-up study finds girls given the HPV jab at 12 to 15 are much better protected than those given it at 18, which matters as Singapore's school programme switches to a nine-type vaccine.",
+   "weakest": "\"about one HPV16 detection in ten persisted in the early group, against 76.5 per cent by 25 in the later group\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 3,
+   "says": "An Asia-Pacific expert panel says children's short sight is mainly caused by their surroundings and that more time outdoors is the first defence, though it can't say whether this slows myopia already under way.",
+   "weakest": "\"Authors include Ian Morgan of the Australian National University, Kathryn Rose of the University of Technology Sydney...\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "The dollar's climb to a 22-month high and expectations of another Fed rate rise pushed gold down even as oil fell.",
+   "weakest": "\"hedge funds were short a net 2.61 million ten-year Treasury futures on 21 December, the CFTC's newest count.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "US core inflation is rising again, and Goldman blames about half a point of it on memory-chip prices that it expects to fade.",
+   "weakest": "The Dashboard: \"Brent crude $93.05 +9.72, week\" and \"Dollar index 125.37\"",
+   "verdict": "rework",
+   "reason": "The page contradicts p14 on Brent and the dollar index, and switches between core PCE at 3.4 and core CPI at 2.93 without saying which is which. Use one set of figures, name the measure every time, and drop the re-explanation of the Fed and real rates that p14 already gave.",
+   "fixed": "p15 names core PCE and core CPI every time, matches p14 on Brent (dashboard row dated 22 Dec) and labels the broad trade-weighted dollar, and drops the Fed/real-rate re-explanation for a real-pay line",
+   "recheck": 3
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Karuta is a lightning-fast Japanese poem-card game, and on 10 January Kawase Masayoshi defends the Meijin title against Horimoto Shusui while two newcomers play for the Queen title.",
+   "weakest": "The pull quote repeating the body: \"Seven of the hundred poems are decided by their first sound.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "Karuta needs only the one approved ¥6,600 card set, which champions use too, so everything pricier, up to reissued gold-backed sets and Edo antiques, is for looks.",
+   "weakest": "\"a set attributed to the painter Ogata Kōrin, long rumoured and found in Kyoto, reissued as 200 silk-screened cards\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 2,
+   "says": "How karuta clubs and ranks work, where to play abroad including Singapore, the game's vocabulary, and a plan for a beginner's first ninety days.",
+   "weakest": "Headline and dek: \"Former Meijin Kumehara Keitaro headlines karuta's first US Open\"",
+   "verdict": "rework",
+   "reason": "The headline sells a US Open from February 2026 that gets one paragraph, while the page is really a club and beginner's guide built on a 2020 directory and a 2023 notice. Retitle it to what the page delivers and say up front whether Singapore's clubs are still active.",
+   "fixed": "p18 retitled to what it delivers (Singapore's clubs last advertised a tournament in 2023), first sentence states what is and isn't known about the clubs; US Open demoted",
+   "recheck": 3
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 2,
+   "says": "A pooled study of 117,738 over-50s finds a weak grip predicts disability and earlier death, though a stronger grip hasn't been shown to cause longer life.",
+   "weakest": "\"for death, 1.29, 1.30 and 1.57\"",
+   "verdict": "rework",
+   "reason": "The lead says a recent fall in grip 'added little', but the numbers show strong-but-declining (1.29) carrying the same death risk as weak-and-steady (1.30). Reconcile or change the lead, cut the wall of hazard ratios to the one comparison that matters, and don't aim the page at people in their forties when the study covered over-50s.",
+   "fixed": "p19 lede no longer claims a recent fall 'added little'; quotes the authors, cuts hazard ratios to one comparison, drops the forties framing and states the 50-105 age range",
+   "recheck": 3
+  },
+  {
+   "page": 20,
+   "desk": "The Diary",
+   "keep_reading": 4,
+   "says": "Tokyo National Museum's Genji show displays its oldest scroll one scene at a time from 19 January, so book by date, and the page lists first-quarter events worth booking in Singapore and the region.",
+   "weakest": "Planning Notes: \"Ryogoku's January sumo is sold out every day.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Far East Fried Chicken got its first full review, a glowing one from a hosted tasting, and two new bars nearby are too new to judge.",
+   "weakest": "\"it lent its room to a Vietnamese phin-coffee morning on 20 December.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 22,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Korean taekwondo schools, losing their child pupils, have begun picking up office workers in the yellow children's vans, and thousands of adults have signed up.",
+   "weakest": "\"Korea's children are disappearing.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "The adult class is a survival move for schools built on a first-grade intake that has more than halved since 1999, and the new adults want company and childhood rituals more than training.",
+   "weakest": "\"A survey of 233 adult practitioners in Seoul and Gyeonggi in March 2022 ... was 81.9 per cent male and 86.9 per cent students.\"",
+   "verdict": "pass"
+  },
+  {
+   "page": 24,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Gerber failed in 1974 when it sold baby food to adults while hiding where it came from, whereas Korea's dojangs put the nursery in the window, but they still need a real adult product once the novelty wears off.",
+   "weakest": "The Calls: \"No NYT, BBC, Reuters or FT feature on the adult-taekwondo boom, by 31 Mar 2027.\"",
+   "verdict": "pass"
+  }
+ ]
+}

@@ -328,7 +328,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Brew:33 | Brew:33 | 185 | OPEN | No. 185 build | opening run — record the peg here |
 | Goodbye, Alibi | Goodbye, Alibi | 185 | OPEN | No. 185 build | opening run — record the peg here |
 | Yo-Chi | Yo-Chi | 185 | OPEN | No. 185 build | opening run — record the peg here |
-| Far East Fried Chicken | Far East Fried Chicken | 187 | OPEN | No. 187 build | opening run — record the peg here |
+| Far East Fried Chicken | Far East Fried Chicken | 187, 208 | SPENT | No. 187 build | opening run — record the peg here |
 | Hot Crush | Hot Crush | 187, 194 | SPENT | No. 187 build | opening run — record the peg here |
 | Xian Zhuo Handmade | Xian Zhuo Handmade | 187 | OPEN | No. 187 build | opening run — record the peg here |
 | Botanica | Botanica | 187 | OPEN | No. 187 build | opening run — record the peg here |
@@ -384,3 +384,5 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Curry Kong | Curry Kong | 205 | OPEN | No. 205 build | opening run — record the peg here |
 | Chi Spacca | Chi Spacca | 206 | OPEN | No. 206 build | SECOND run in substance: first ran No. 163 as &ldquo;Chi Spacca Singapore&rdquo; (row above); peg = bookings open, first diners 26 Jan. Editor to merge rows and mark SPENT. |
 | Tutto | Tutto | 206 | OPEN | No. 206 build | opening run: third outlet, VivoCity #02-01/02 (single-sourced). |
+| Orus | Orus | 208 | OPEN | No. 208 build | opening run — record the peg here |
+| Last Call Society | Last Call Society | 208 | OPEN | No. 208 build | opening run — record the peg here |

@@ -3073,9 +3073,10 @@
       "venue": "Far East Fried Chicken",
       "key": "Far East Fried Chicken",
       "runs": [
-        187
+        187,
+        208
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 187 build",
       "note": "opening run — record the peg here"
     },
@@ -3636,9 +3637,29 @@
       "status": "OPEN",
       "checked": "No. 206 build",
       "note": "opening run: third outlet, VivoCity #02-01/02 (single-sourced)."
+    },
+    {
+      "venue": "Orus",
+      "key": "Orus",
+      "runs": [
+        208
+      ],
+      "status": "OPEN",
+      "checked": "No. 208 build",
+      "note": "opening run — record the peg here"
+    },
+    {
+      "venue": "Last Call Society",
+      "key": "Last Call Society",
+      "runs": [
+        208
+      ],
+      "status": "OPEN",
+      "checked": "No. 208 build",
+      "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 208,
+  "barred_for_issue": 209,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3810,6 +3831,7 @@
     "Somewhere Nice",
     "Jean-Pierre",
     "Lumu Kitchen & Bar",
+    "Far East Fried Chicken",
     "Hot Crush",
     "Marumori Cafe",
     "Xing Yue Xuan",
@@ -3818,9 +3840,6 @@
     "Fieldnotes",
     "1910 Bistro",
     "OverEasy",
-    "MAiSEN",
-    "The Porridge Shop",
-    "Mary Grace",
     "Slow Bakes",
     "Kacha Cafe",
     "Rare Sip",
@@ -3836,6 +3855,8 @@
     "All Things Hainanese",
     "Curry Kong",
     "Chi Spacca",
-    "Tutto"
+    "Tutto",
+    "Orus",
+    "Last Call Society"
   ]
 }
