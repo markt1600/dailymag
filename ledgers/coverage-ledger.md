@@ -4,6 +4,23 @@
 
 |Subject|Type|Last covered|Last peg covered|Status / next peg|
 |US jets strike Havana's Casablanca shipyard; Cuba severs ties with the US|World|No. 207|28 Dec strike (Trump: 32 guided bombs on drone sites; Havana: 1 hurt); Cuba cuts relations; UN sessions requested.|Next peg = UN sessions, War Powers vote, second strike.|
+|Russia's 405-missile-and-drone barrage and the Ukraine New Year truce|World|No. 209|30 Dec barrage; 48-hour truce from 23:01 Kyiv 30 Dec; Putin–Trump call; Abu Dhabi talks floated; 350-a-side swap.|Next peg = did the truce hold (2 Jan); Orthodox Christmas pause (5–7 Jan); Abu Dhabi date.|
+|Israeli intelligence on Iranian drones in Cuba; Netanyahu denial|World|No. 209|Reuters report (via Al Jazeera), Netanyahu denial, Díaz-Canel "ridiculous", Swiss good offices, 30 Dec.|Next peg = UNGA on Cuba; Rubio talks outcome.|
+|Maybank Singapore breach — MAS/CSA findings|Singapore|No. 209|30 Dec joint findings: two login flaws in Maybank's own app; other banks clear; web banking shut.|Next peg = reopening; any MAS action.|
+|Bookcases &amp; shelving systems (Atelier)|Atelier|No. 209|See the Atelier Ledger.|Covered; never re-run.|
+|Google Gemini 4 code theft (Hydrogen, Carbon)|Technology|No. 209|Disclosed 29 Dec (blog + 8-K); intruder 24–25 Dec with employee credential.|Next peg = weights taken? attacker named?|
+|ModelBest MiniCPM-o 5.5 (full-duplex omni model)|Home Lab|No. 209|Weights 28 Dec; owner tests 3.4–4.3s per second of live talk on RTX 3060.|Next peg = real-time on a 16GB card; vLLM release.|
+|Samsung Galaxy Buds4 Pro / Buds3 Pro hearing-aid feature (US)|Kit|No. 209|Live in the US 29 Dec (FDA-cleared Aug).|Next peg = Korea / Singapore launch; independent test.|
+|HIFIMAN HE6 WiFi (¥99,000)|Good Life|No. 209|Japan pre-orders; 18 Dec release pulled to after New Year.|Next peg = ships; first measurements; S$ price.|
+|Dune: Part Three China release|Screen|No. 209|Cleared for 31 Dec after the scrapped Beijing premiere; US$172.8m domestic after 12 days.|Next peg = China opening (5 Jan).|
+|NTU parental-lying study (GUSTO, Child Development)|Family|No. 209|30 Dec paper, 564 pairs, children 11–12.|Next peg = full text / expert reaction.|
+|Galway symptom-profile and school-absence study (JCPP Advances)|Family|No. 209|29 Dec paper, 7,423 Growing Up in Ireland children 9–13.|Covered.|
+|FOMC minutes of 8–9 Dec 2026|Macro|No. 209|Released 30 Dec: almost all expect more rises; a couple saw merit in 50bp.|Next peg = 26–27 Jan meeting.|
+|Competitive yo-yo (Rabbit Hole)|Rabbit Hole|No. 209|See the Hobby Ledger.|Covered; never re-run.|
+|Madrid training-zones study (MSSE, 3,482 adults)|Fitness|No. 209|29 Dec paper.|Covered.|
+|Dinosaur Expo 2027, National Museum of Nature and Science (Ueno)|Diary|No. 209|★ 13 Mar–13 Jun; museum's 150th year.|Next peg = prices (by 31 Jan).|
+|Kenshi Yonezu Singapore (Indoor Stadium, 29–30 Jan)|Diary|No. 209|★ pick.|Next peg = sold-out status.|
+|Taiwan swill-feeding ban (廚餘養豬)|Long Read|No. 209|Ban from 1 Jan 2027; fee rises.|See the Undercurrent Ledger.|
 |UN Security Council emergency session on the US strike on Cuba|World|No. 208|29 Dec: most members call it unlawful; Britain and France decline to back Washington; no vote (US veto).|Next peg = General Assembly session, War Powers vote.|
 |Qatar LNG carrier Bu Samra struck in Hormuz|World|No. 208|28 Dec, fourth Nakilat ship hit since 7 Dec (Nakilat statement).|Next peg = attribution, cargo/destination, insurance.|
 |Singapore Pools customer-data breach (494,000)|Singapore|No. 208|Disclosed 29 Dec; found and contained 26 Dec; vendor-built onboarding module.|Next peg = PDPC/CSA finding, vendor named.|

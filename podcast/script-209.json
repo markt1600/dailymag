@@ -1,0 +1,660 @@
+{
+ "show": "The Meridian Briefing",
+ "issue": 209,
+ "date": "Thursday 31 December 2026",
+ "title": "Load-Bearing",
+ "hosts": {
+  "A": "CLAIRE",
+  "B": "THEO"
+ },
+ "turns": [
+  {
+   "s": "A",
+   "t": "Good morning, Singapore — it's Thursday, the thirty-first of December. This is The Meridian Briefing."
+  },
+  {
+   "s": "B",
+   "t": "Twelve desks. One world. Twenty minutes — let's go."
+  },
+  {
+   "s": "A",
+   "t": "Three headlines. Russia fires four hundred and five missiles and drones at Ukraine… hours before a New Year truce begins."
+  },
+  {
+   "s": "B",
+   "t": "At home, regulators say Maybank's own login flaws let an attacker move two hundred and twenty-seven thousand Singapore dollars."
+  },
+  {
+   "s": "A",
+   "t": "And from Friday, Taiwan stops feeding its kitchen scraps to pigs."
+  },
+  {
+   "s": "B",
+   "t": "[amused] Plus a designer shelf rated for three kilos. Three. Today's theme is load-bearing — what things are built to carry."
+  },
+  {
+   "s": "A",
+   "t": "[deadpan] And what they can't. It's New Year's Eve, so naturally we start with a truce."
+  },
+  {
+   "s": "B",
+   "t": "Okay. How big was the barrage?"
+  },
+  {
+   "s": "A",
+   "t": "Ukraine's air force counts fifteen ballistic missiles, forty cruise missiles and three hundred and fifty attack drones, Tuesday evening to Wednesday morning. Aimed at power, heating and water. Air defences stopped most of the drones and cruise missiles. [pause] But only two of the fifteen ballistic missiles."
+  },
+  {
+   "s": "B",
+   "t": "[sighs] Two of fifteen. That's the number that hurts."
+  },
+  {
+   "s": "A",
+   "t": "Seven people hurt in Kyiv. One killed in nearby Boryspil. And in Kryvyi Rih, two hundred and twenty-three miners were trapped underground when the power failed."
+  },
+  {
+   "s": "B",
+   "t": "[gasps] Underground. When the lights went out."
+  },
+  {
+   "s": "A",
+   "t": "Then the truce. Forty-eight hours, from one minute past eleven at night, Kyiv time, on Wednesday. The second of three American-brokered holiday pauses — under strain before it had begun."
+  },
+  {
+   "s": "B",
+   "t": "And the same day, Putin picks up the phone."
+  },
+  {
+   "s": "A",
+   "t": "To Trump. Forty minutes. His aide, Yury Ushakov, says the envoys Steve Witkoff and Jared Kushner are working towards a new round in Abu Dhabi \"as early as January.\" Putin wants a comprehensive settlement, not a short truce."
+  },
+  {
+   "s": "B",
+   "t": "Did anything concrete come out of the call?"
+  },
+  {
+   "s": "A",
+   "t": "Prisoners. Three hundred and fifty a side, swapped in Belarus on Wednesday — the first half of an exchange of seven hundred each. The Moscow Times notes swaps are the only visible result of November's Abu Dhabi round."
+  },
+  {
+   "s": "B",
+   "t": "[wry] And the chatter. Karel Svoboda of Charles University in Prague says Russia treats a truce \"as wasted time that it needs to make up for.\" And: \"They are literally trying to freeze Ukraine.\""
+  },
+  {
+   "s": "A",
+   "t": "The sceptic, though. It was not one-way. A Ukrainian strike on Lgov, in Russia's Kursk region, killed at least fifteen and hurt forty, its governor says, and cut power to about thirty-five thousand customers."
+  },
+  {
+   "s": "B",
+   "t": "[thoughtful] So the truce is the load-bearing wall — and both sides are leaning on it."
+  },
+  {
+   "s": "A",
+   "t": "Page four. Putin's call carried one more thing: Miguel Díaz-Canel's ideas for calming the Cuba stand-off. Which brings us to the evidence behind Monday's strike on Havana."
+  },
+  {
+   "s": "B",
+   "t": "The drones."
+  },
+  {
+   "s": "A",
+   "t": "Reuters reported an Israeli tip-off on Iranian drones reaching Cuba, from June twenty twenty-five. Benjamin Netanyahu, who stepped down as prime minister on the tenth of December, denies knowing of it. His office: \"Anything to the contrary is completely fake news.\" And two of Reuters' three sources said American intelligence had not corroborated it."
+  },
+  {
+   "s": "B",
+   "t": "[scoffs] And the drones in the photos? Wim Zwijnenburg of PAX, a Dutch peace group, says drones like those can be bought \"for two hundred dollars online.\" The Telegraph found a boat hull like one in Trump's photos on Amazon. Fifty pounds."
+  },
+  {
+   "s": "A",
+   "t": "[deadpan] Fifty pounds. For the hull. Díaz-Canel calls the claims \"ridiculous\" — he says firefighters at the bombed site found a plant assembling kitchen appliances."
+  },
+  {
+   "s": "B",
+   "t": "And Singapore?"
+  },
+  {
+   "s": "A",
+   "t": "The foreign ministry is \"deeply concerned,\" opposes \"the threat or use of force against any state,\" and told Singaporeans to defer all travel to Cuba. Germany couldn't conclude the strike was lawful. Switzerland offered to mediate."
+  },
+  {
+   "s": "B",
+   "t": "And the sceptic?"
+  },
+  {
+   "s": "A",
+   "t": "Cheap airframes in a photo do not prove a toy arsenal. In May, Axios cited classified intelligence that Cuba had \"acquired more than three hundred military drones.\" A July State Department report said it had Iranian attack drones and advisers."
+  },
+  {
+   "s": "B",
+   "t": "[thoughtful] So the case predates Israel. The question is whether anyone can show it."
+  },
+  {
+   "s": "A",
+   "t": "Right — money. And we start at home, with Maybank."
+  },
+  {
+   "s": "B",
+   "t": "What did the regulators find?"
+  },
+  {
+   "s": "A",
+   "t": "A joint statement on Wednesday from the Monetary Authority and the Cyber Security Agency. Two weaknesses in Maybank Singapore's own internet-banking application. The first let an attacker start transfers. The second let them skip the second check — the one meant to prove the account holder had asked."
+  },
+  {
+   "s": "B",
+   "t": "So the second factor just… wasn't."
+  },
+  {
+   "s": "A",
+   "t": "It's the first official account of how a hundred and thirty-eight customers lost two hundred and twenty-seven thousand Singapore dollars over Christmas. The fault sits in the bank's software, not customers' phones. All hundred and thirty-eight have been repaid."
+  },
+  {
+   "s": "B",
+   "t": "[wry] On HardwareZone, one reader: \"won't penetration testing point out such fundamental flaw?\" Another hit an transfer cap of eight hundred Singapore dollars. Verdict: \"damn suay.\""
+  },
+  {
+   "s": "A",
+   "t": "The useful advice: keep a second way to pay — PayNow, NETS debit, cards or cash — in case digital services stall."
+  },
+  {
+   "s": "B",
+   "t": "And the sceptic says it's not only Maybank's problem."
+  },
+  {
+   "s": "A",
+   "t": "Officials say the other key banks are clean. Yet the Association of Banks in Singapore warned the same day that members may cut transaction limits and suspend some online services. And the Cyber Security Agency counts monthly incidents since September at three times the January-to-August average."
+  },
+  {
+   "s": "B",
+   "t": "[sighs] Three times. Now the Fed — the minutes are out."
+  },
+  {
+   "s": "A",
+   "t": "Almost all policymakers expect to raise rates again. A couple saw some merit in a half-point rise. They raised a quarter-point on the ninth of December, to four to four and a quarter per cent. Futures put the odds of another rise in late January at about eighty-five per cent — single-sourced."
+  },
+  {
+   "s": "B",
+   "t": "Hawkish. So the market panicked?"
+  },
+  {
+   "s": "A",
+   "t": "Shares fell, the Dow slipping below fifty thousand. But yields and the dollar edged lower — \"already priced in,\" in one analyst's reading. The ten-year closed at five point oh six per cent. After inflation, two point nine — near the top of its one-year range."
+  },
+  {
+   "s": "B",
+   "t": "Explain a credit spread for me. Simply."
+  },
+  {
+   "s": "A",
+   "t": "The extra interest a company pays to borrow, over what the American government pays. For bonds rated triple C — the lowest rung above default — thirteen point three five percentage points. A year earlier, eight point seven eight."
+  },
+  {
+   "s": "B",
+   "t": "[gasps] So it's risen by half."
+  },
+  {
+   "s": "A",
+   "t": "And the whole junk index? A calm three point five one. [pause] The bottom rung has priced a default wave. The index has not."
+  },
+  {
+   "s": "B",
+   "t": "[chuckles] So the bottom's nervous and the middle's napping. Okay — the four funds."
+  },
+  {
+   "s": "A",
+   "t": "VWRA, a hundred and eighty-three US dollars seventeen; lean, slightly lower. PIMCO Income, Singapore-dollar hedged, down zero point two three per cent on the week; lean, a small gain from income. Gold, three thousand five hundred and twenty-one US dollars ninety, down more than seventeen per cent this year; lean, lower or flat. Bitcoin, forty-eight thousand two hundred and thirty-three; lean, range-bound under fifty thousand. [deadpan] Explanation, not investment advice."
+  },
+  {
+   "s": "B",
+   "t": "And the sceptic thinks the Fed may be misreading the economy."
+  },
+  {
+   "s": "A",
+   "t": "The staff said output \"was expanding at a strong pace.\" The Atlanta Fed's model put fourth-quarter growth at zero point eight per cent a year, and the minutes note a November fall in payrolls. [skeptical] The Fed may be tightening into a slowdown."
+  },
+  {
+   "s": "B",
+   "t": "Technology. And Google lost something over Christmas."
+  },
+  {
+   "s": "A",
+   "t": "An intruder spent the twenty-fourth and twenty-fifth of December in a standalone testing environment and copied code from two public models — Gemini Four Hydrogen and Gemini Four Carbon. Experts told Reuters it's the first disclosed theft of AI technology from a major Silicon Valley company."
+  },
+  {
+   "s": "B",
+   "t": "[curious] Okay — what is \"model code,\" exactly?"
+  },
+  {
+   "s": "A",
+   "t": "A model has two parts. The software that runs it. And the model itself — a vast file of learned numbers, the weights. With the weights, a thief could run a copy. With only the software, much less. [pause] Google hasn't said which it lost."
+  },
+  {
+   "s": "B",
+   "t": "And Carbon's the worrying one."
+  },
+  {
+   "s": "A",
+   "t": "Google's own safety report said that without safeguards, it could give \"low to medium-resourced actors\" enough help towards a biological weapon to cause \"additional expected harm at a severe scale.\""
+  },
+  {
+   "s": "B",
+   "t": "[exhales] That's quite a sentence to have in your own report. And the experts split — Toby Walsh of UNSW calls theft of the weights \"highly likely.\" Rebecca Johnson, a former Google employee: \"standalone does not mean air-gapped.\""
+  },
+  {
+   "s": "A",
+   "t": "The sceptic: Hydrogen was already superseded, on the eighteenth, by Gemini Helium. And one SentinelOne researcher says if \"model code\" means the serving software, \"this isn't all that worrying.\""
+  },
+  {
+   "s": "B",
+   "t": "The Home Lab. ModelBest's free assistant — MiniCPM-o five point five — watches, listens and talks back, all at once."
+  },
+  {
+   "s": "A",
+   "t": "Full duplex. A phone line, not a walkie-talkie. You can interrupt it, and it runs privately at home. [wry] But on a twelve-gigabyte card, live talk took more than three seconds for every second of conversation. Typed chat and tools, yes. Live talk on a modest card, not yet."
+  },
+  {
+   "s": "B",
+   "t": "The Kit. Samsung's earbuds become hearing aids. In America."
+  },
+  {
+   "s": "A",
+   "t": "A free feature for the Galaxy Buds Four Pro and Buds Three Pro, cleared by the FDA in August. A five-minute tone test sorts you into one of seven levels, and for mild to moderate loss, the earbuds boost sound to match. Nothing announced for Singapore yet."
+  },
+  {
+   "s": "B",
+   "t": "And the sceptic went to the journals."
+  },
+  {
+   "s": "A",
+   "t": "The first independent test of Apple's equivalent. Users rated it six point seven out of seven for ease. But its benefit for speech in noise was zero point one of a decibel. Not significant. [pause] No one has tested Samsung's."
+  },
+  {
+   "s": "B",
+   "t": "And now the Atelier. [excited] Shelves, Claire. This is the spine."
+  },
+  {
+   "s": "A",
+   "t": "Every bookcase fails the same way. It sags. And a metre of packed hardbacks weighs thirty to sixty kilos."
+  },
+  {
+   "s": "B",
+   "t": "So what matters most?"
+  },
+  {
+   "s": "A",
+   "t": "Length. Make a shelf a quarter longer and it bends nearly two and a half times as far. Make it a third thicker and it bends less than half as much."
+  },
+  {
+   "s": "B",
+   "t": "[thoughtful] That's Galileo's point about scale, isn't it? Sold by the metre."
+  },
+  {
+   "s": "A",
+   "t": "Exactly the contents page's line. Then material: chipboard is a fifth as stiff as hardwood, steel far stiffer. So a thin folded metal shelf can outcarry a fat board."
+  },
+  {
+   "s": "B",
+   "t": "And the famous names?"
+  },
+  {
+   "s": "A",
+   "t": "Montana's own specification limits its sixty-nine point six centimetre shelf, with no divider, to three kilos. Two coffee-table books."
+  },
+  {
+   "s": "B",
+   "t": "[laughs] Three kilos! I own heavier mugs."
+  },
+  {
+   "s": "A",
+   "t": "IKEA rates Billy's chipboard shelf at thirty. String's ash shelf costs about a hundred Singapore dollars and carries fifteen. IKEA's solid-pine Ivar costs fifteen and carries thirty-five."
+  },
+  {
+   "s": "B",
+   "t": "So the premium buys colour and a name. Not stiffness. What do you actually ask a carpenter for?"
+  },
+  {
+   "s": "A",
+   "t": "Laminate on plywood, a hundred and thirty to two hundred and sixty Singapore dollars a foot run. Specify twenty-five-millimetre boards, or spans under eighty centimetres. And check the wall — H D B's drywall guide rates heavy-duty toggles below twenty-five kilos a point. [wry] And now you're going to hold out your hand."
+  },
+  {
+   "s": "B",
+   "t": "Right — take my hand. We're going down the rabbit hole."
+  },
+  {
+   "s": "A",
+   "t": "[sighs] On the last day of the year. Of course."
+  },
+  {
+   "s": "B",
+   "t": "Competitive yo-yo. A judged sport, played to music, on a stage, with a toy most adults last held as children."
+  },
+  {
+   "s": "A",
+   "t": "And the contest yo-yo doesn't come back when you tug it."
+  },
+  {
+   "s": "B",
+   "t": "[excited] That's the bit! It spins on a ball bearing at the end of the string, while the player wraps, slings and catches the string around it. Then calls it home with a flick called a bind."
+  },
+  {
+   "s": "A",
+   "t": "How do people fall in?"
+  },
+  {
+   "s": "B",
+   "t": "By accident, mostly. Aliyah Tan, who won the two-yo-yo division at July's US Nationals, started in middle school with a cheap yo-yo from her grandfather. [warmly] \"I looked up some tricks on YouTube and found this whole crazy world where people are on stage competing.\""
+  },
+  {
+   "s": "A",
+   "t": "And about half her competition tricks are her own inventions."
+  },
+  {
+   "s": "B",
+   "t": "And the summit is the World Yo-Yo Contest. First held in London in nineteen thirty-two. In August, in Himeji — more than five hundred players from twenty-eight countries."
+  },
+  {
+   "s": "A",
+   "t": "And who won?"
+  },
+  {
+   "s": "B",
+   "t": "South Korea's Mir Kim, in one A, on ninety-eight point one points. His fourth title in a row."
+  },
+  {
+   "s": "A",
+   "t": "And Asia took the rest."
+  },
+  {
+   "s": "B",
+   "t": "All five divisions. Thirteen of the fifteen podium places. Singapore has one world title — Jin-Hao Koh, in twenty eleven."
+  },
+  {
+   "s": "A",
+   "t": "The sceptic has a fair point, though."
+  },
+  {
+   "s": "B",
+   "t": "The women's division is a two-minute freestyle that awards no world champion title. So a silver there counts for less than Kim's gold. And next year's Worlds in Calgary rests on one Czech shop — single-sourced. The federation says \"to be decided.\""
+  },
+  {
+   "s": "A",
+   "t": "[amused] And the forum's verdict on Kim?"
+  },
+  {
+   "s": "B",
+   "t": "[laughs] \"anyway Mir is an alien!\""
+  },
+  {
+   "s": "A",
+   "t": "Now the gear. I suspect there's a ladder."
+  },
+  {
+   "s": "B",
+   "t": "A ladder of metal, from about fifty dollars to four hundred. What the money buys is shape — mass pushed out to the rims keeps a yo-yo spinning longer and steadier. Players call the body a \"throw.\""
+  },
+  {
+   "s": "A",
+   "t": "Where do you start?"
+  },
+  {
+   "s": "B",
+   "t": "A metal yo-yo that returns only on a bind. YoYoFactory's Shutter, Gentry Stein's signature — fifty-one US dollars ninety-nine."
+  },
+  {
+   "s": "A",
+   "t": "And the champion's own?"
+  },
+  {
+   "s": "B",
+   "t": "[excited] That's the bargain! The Miracle Four, Mir Kim's signature with his sister Miri. Bimetal — an aluminium body, stainless rims. A hundred and thirty-nine dollars ninety-nine."
+  },
+  {
+   "s": "A",
+   "t": "And at the very top?"
+  },
+  {
+   "s": "B",
+   "t": "Solid titanium. W One L D's Shy Ti, three hundred and ninety-nine dollars ninety-nine. Prized for its feel and its ring, more than any trick it unlocks."
+  },
+  {
+   "s": "A",
+   "t": "[skeptical] So. Does titanium make you better?"
+  },
+  {
+   "s": "B",
+   "t": "One forum member asked, and answered: \"no.\" And Jeffrey Pang, of the titanium maker Luftverk, said it back in twenty sixteen: \"as a manufacture of titanium yoyos: No, you don't.\""
+  },
+  {
+   "s": "A",
+   "t": "[laughs] The maker himself. And the champion's signature costs about a third of a Shy Ti."
+  },
+  {
+   "s": "B",
+   "t": "That one's for the fridge door. Now — Singapore. It runs through Spinworkx, a specialist shop in Orchard that has organised the Asia Pacific Open since two thousand and three. In March, the Open returned to Scape, and Allon Chen won one A. Singapore is second only to Japan in the event's medal table."
+  },
+  {
+   "s": "A",
+   "t": "And the community itself?"
+  },
+  {
+   "s": "B",
+   "t": "[thoughtful] Covid shrank the weekly group from about three hundred to under a hundred. That's Xavier Ng — four times national champion. He first competed at the twenty seventeen Open… and placed near the bottom. Now he teaches children's classes."
+  },
+  {
+   "s": "A",
+   "t": "Your first ninety days, then."
+  },
+  {
+   "s": "B",
+   "t": "Learn the bind first. Buy the Shutter, a hundred Kitty Strings and a spare Center Trac bearing — eighty-nine US dollars ninety-seven, all in. Follow YoTricks' lessons, lurk on the forum, visit a Spinworkx weekend. The bimetal can wait for month three."
+  },
+  {
+   "s": "A",
+   "t": "[deadpan] And a reassurance from the forum: a yo-yo bears \"very little stress.\" \"Not like it's an aircraft part.\""
+  },
+  {
+   "s": "B",
+   "t": "[laughs] The least load-bearing object in today's book."
+  },
+  {
+   "s": "A",
+   "t": "Right. Culture and the body. Dune first."
+  },
+  {
+   "s": "B",
+   "t": "Over a robe, wasn't it?"
+  },
+  {
+   "s": "A",
+   "t": "Dune: Part Three opens across mainland China today, after almost two weeks of doubt. The costume designer said Timothée Chalamet's robe was inspired by the Dalai Lama. Rolling Stone reports the Film Bureau said a \"red line\" had been crossed. The Beijing premiere was scrapped."
+  },
+  {
+   "s": "B",
+   "t": "[skeptical] But does China even matter to this film?"
+  },
+  {
+   "s": "A",
+   "t": "Less than you'd think. China gave Part Two only six point eight per cent of its worldwide gross. A rescued release is not a hit."
+  },
+  {
+   "s": "B",
+   "t": "The Family Desk. And this one's a Singapore study."
+  },
+  {
+   "s": "A",
+   "t": "Peipei Setoh's team at NTU, in Child Development. Five hundred and sixty-four Singapore parent-child pairs, children aged eleven and twelve. Those lied to more by their parents were less well adjusted — and the link ran through a weaker relationship."
+  },
+  {
+   "s": "B",
+   "t": "What kind of lies?"
+  },
+  {
+   "s": "A",
+   "t": "The tactical: \"If you continue to misbehave, I will call the police.\" And the feel-good kind. \"Good job!\" — when it was not."
+  },
+  {
+   "s": "B",
+   "t": "And the sceptic says one fib won't undo a child."
+  },
+  {
+   "s": "A",
+   "t": "Setoh's own earlier review warns \"the studies are correlational.\" The authors call this \"preliminary evidence,\" with no effect sizes in the abstract. General guidance, not medical advice."
+  },
+  {
+   "s": "B",
+   "t": "Fitness. Training zones."
+  },
+  {
+   "s": "A",
+   "t": "A Madrid team tested three thousand four hundred and eighty-two adults. The thresholds coaches use for training zones fall with age at the same pace as maximum aerobic capacity."
+  },
+  {
+   "s": "B",
+   "t": "In plain English?"
+  },
+  {
+   "s": "A",
+   "t": "The engine shrinks, but \"easy\" and \"hard\" stay the same share of it. Men's predicted V O two max fell from sixty-four point eight at twenty to forty-three point seven at sixty."
+  },
+  {
+   "s": "B",
+   "t": "So the percentages hold, but the heart rates behind them move. If your zones came from a test years ago — retest."
+  },
+  {
+   "s": "A",
+   "t": "That's the desk's reading, not the authors'. And the sceptic: different people at each age, not the same people ageing, and, in the desk's view, a sporty crowd. Single-sourced, read from the abstract. General guidance, not medical advice."
+  },
+  {
+   "s": "B",
+   "t": "Okay. The Undercurrent."
+  },
+  {
+   "s": "A",
+   "t": "[thoughtful] Slower, this one."
+  },
+  {
+   "s": "B",
+   "t": "[warmly] Every evening in Taiwan, when the rubbish truck stops at the kerb, residents tip their leftovers into plastic barrels hung on its tailgate. In Taipei there used to be two. A red bucket, for scraps a pig could eat. And a blue one, for compost."
+  },
+  {
+   "s": "A",
+   "t": "Used to be."
+  },
+  {
+   "s": "B",
+   "t": "The red bucket went at the start of this year. And from tomorrow — Friday, the first of January — the rest follow. Restaurants, schools, supermarkets. No pig in Taiwan may be fed the island's kitchen scraps."
+  },
+  {
+   "s": "A",
+   "t": "And the numbers tell you how much the pig carried."
+  },
+  {
+   "s": "B",
+   "t": "In twenty twenty-four, Taiwan collected two thousand one hundred and fifteen tonnes of food waste a day. One thousand three hundred and twenty-four went to pigs. Sixty-three per cent. And in the ministry's breakdown, none to the furnace."
+  },
+  {
+   "s": "A",
+   "t": "[thoughtful] The cheapest recycling plant on the island."
+  },
+  {
+   "s": "B",
+   "t": "Until one farm. October twenty twenty-five, African swine fever — harmless to people, lethal to pigs — at a hog farm in Taichung. A hundred and ninety-five pigs culled. Feeding scraps to pigs was suspended that week."
+  },
+  {
+   "s": "A",
+   "t": "Now the bill."
+  },
+  {
+   "s": "B",
+   "t": "A food stall that paid a hauler about six thousand New Taiwan dollars a month has been quoted eighteen thousand from New Year's Day, the Liberty Times reported. Lunchbox makers say boxed meals will rise fifteen to twenty per cent."
+  },
+  {
+   "s": "A",
+   "t": "Kaohsiung charges restaurants about a third more to burn theirs. And in Yunlin, Nan Ya Plastics composted the county's scraps free of charge. From Friday — nine thousand eight hundred a tonne."
+  },
+  {
+   "s": "B",
+   "t": "And Taiwan's black pigs — a slower native breed, prized for braised pork. Switching one from scraps to feed adds an estimated five thousand New Taiwan dollars a head. Though the national farmers' chairman says only a few hundred households raise them on scraps."
+  },
+  {
+   "s": "A",
+   "t": "Here's the number I keep coming back to. Collected food waste fell from two thousand one hundred and fifteen tonnes a day to one thousand seven hundred and nine. Nineteen per cent in two years."
+  },
+  {
+   "s": "B",
+   "t": "[curious] Thrift?"
+  },
+  {
+   "s": "A",
+   "t": "The ministry hasn't explained it. Some may be real thrift. But on the island's biggest forum, the most common prediction is that the rest will simply be bagged with the household rubbish."
+  },
+  {
+   "s": "B",
+   "t": "[sighs] So a tonne that vanishes from the ledger hasn't necessarily been saved. It may only have moved to the bag."
+  },
+  {
+   "s": "A",
+   "t": "Britain ran this experiment once."
+  },
+  {
+   "s": "B",
+   "t": "Two thousand and one. Foot-and-mouth, traced to a Northumberland farm whose pigs, the accepted account holds, had eaten swill with infected meat not properly heat-treated. The pig was barred within three months. Weekly food-waste collection from most English homes? [pause] Required only from March twenty twenty-six. Twenty-five years."
+  },
+  {
+   "s": "A",
+   "t": "And Japan took the other road."
+  },
+  {
+   "s": "B",
+   "t": "Kept the pig, regulated the pot. Since twenty twenty-one, food-waste feed that may contain meat must be heated to at least ninety degrees Celsius for at least sixty minutes. The farmer is a customer rather than a cook."
+  },
+  {
+   "s": "A",
+   "t": "And Taiwan?"
+  },
+  {
+   "s": "B",
+   "t": "Both at once. Banning the farm, licensing the factory. Treated-feed plants due between late twenty twenty-six and twenty twenty-seven. The pig stays in the circle. The farmer who cooked swill in his own vat leaves it."
+  },
+  {
+   "s": "A",
+   "t": "[thoughtful] Which tells you what the old circle really cost."
+  },
+  {
+   "s": "B",
+   "t": "It looked cheap because the bill was paid downstream. By farmers who carried the disease risk. By a plastics company composting for nothing. By counties absorbing the cost of burning. [pause] Swine fever was the invoice for a subsidy nobody had booked."
+  },
+  {
+   "s": "A",
+   "t": "And the sceptic is fair. Yunlin has run without swill since twenty eighteen. Dioxin tests at the incinerators read below the limit. And public reuse capacity is due to reach one thousand eight hundred and twenty-five tonnes a day by the end of twenty twenty-seven — above the current flow."
+  },
+  {
+   "s": "B",
+   "t": "So here's the test. If the counted tonnes climb back towards two thousand as those plants open, the ban built a circle."
+  },
+  {
+   "s": "A",
+   "t": "And if they stay near seventeen hundred?"
+  },
+  {
+   "s": "B",
+   "t": "[pause] It built a chimney."
+  },
+  {
+   "s": "A",
+   "t": "Galileo, in sixteen thirty-eight. \"A small dog could probably carry on his back two or three dogs of his own size; but I believe that a horse could not carry even one of his own size.\""
+  },
+  {
+   "s": "B",
+   "t": "[warmly] The shelf, the truce, the bond, the pig… What a thing is built to carry is a number. And the number is usually smaller than the job it's been given."
+  },
+  {
+   "s": "A",
+   "t": "[warmly] That's the Briefing. The full book is on your dashboard — twenty-five pages, footnotes and all."
+  },
+  {
+   "s": "B",
+   "t": "Read the footnotes. See you tomorrow, Singapore."
+  }
+ ]
+}

@@ -178,7 +178,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Din Tai Fung | Din Tai Fung | 128, 157 | SPENT | No. 128 build | opening run — record the peg here |
 | Pull by TPG | Pull by TPG | 128, 147 | SPENT | No. 128 build | opening run — record the peg here |
 | Sophia | Sophia | 129 | OPEN | No. 129 build | opening run — record the peg here |
-| Vincenzo Capuano | Vincenzo Capuano | 129 | OPEN | No. 129 build | opening run — record the peg here |
+| Vincenzo Capuano | Vincenzo Capuano | 129, 209 | SPENT | No. 129 build | opening run — record the peg here |
 | Viva Lavender | Viva Lavender | 129 | OPEN | No. 129 build | opening run — record the peg here |
 | Kee’s Restaurant & Bar | Kee’s Restaurant & Bar | 132 | OPEN | No. 132 build | opening run — record the peg here |
 | Skosh | Skosh | 132 | OPEN | No. 132 build | opening run — record the peg here |
@@ -273,7 +273,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Tan Ser Seng | Tan Ser Seng | 166 | OPEN | No. 166 build | opening run — record the peg here |
 | RUXU | RUXU | 167 | OPEN | No. 167 build | opening run — record the peg here |
 | LONGJING | LONGJING | 167 | OPEN | No. 167 build | opening run — record the peg here |
-| Herng Hao Chi Hokkien Mee | Herng Hao Chi Hokkien Mee | 167 | OPEN | No. 167 build | opening run — record the peg here |
+| Herng Hao Chi Hokkien Mee | Herng Hao Chi Hokkien Mee | 167, 209 | SPENT | No. 167 build | opening run — record the peg here |
 | Sol & Manta | Sol & Manta | 167 | OPEN | No. 167 build | opening run — record the peg here |
 | Bagel Chef | Bagel Chef | 167 | OPEN | No. 167 build | opening run — record the peg here |
 | Pugners Dining | Pugners Dining | 168 | OPEN | No. 168 build | opening run — record the peg here |
@@ -386,3 +386,4 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Tutto | Tutto | 206 | OPEN | No. 206 build | opening run: third outlet, VivoCity #02-01/02 (single-sourced). |
 | Orus | Orus | 208 | OPEN | No. 208 build | opening run — record the peg here |
 | Last Call Society | Last Call Society | 208 | OPEN | No. 208 build | opening run — record the peg here |
+| ONE.85 Big Prawn Mee | ONE.85 Big Prawn Mee | 209 | OPEN | No. 209 build | opening run — record the peg here |

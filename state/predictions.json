@@ -14060,6 +14060,262 @@
    "issue": 208,
    "outcome": null,
    "page": 22
+  },
+  {
+   "desk": "The Macro Desk",
+   "issue": 209,
+   "page": 14,
+   "claim": "Lean (No. 209): VWRA slightly lower over the week; wrong on a NAV above US$185.50 by 7 Jan (US$183.17 on 29 Dec, Vanguard)",
+   "check_by": "2027-01-07",
+   "outcome": null
+  },
+  {
+   "desk": "The Macro Desk",
+   "issue": 209,
+   "page": 14,
+   "claim": "Lean (No. 209): PIMCO Income (S$-hedged and US$ classes) a small gain from income; wrong if the US 10-year Treasury yield closes above 5.15% by 7 Jan (5.06 on 30 Dec, Treasury)",
+   "check_by": "2027-01-07",
+   "outcome": null
+  },
+  {
+   "desk": "The Macro Desk",
+   "issue": 209,
+   "page": 14,
+   "claim": "Lean (No. 209): gold lower or flat; wrong on a Kitco spot close above US$3,600 by 7 Jan (US$3,521.90 on 30 Dec)",
+   "check_by": "2027-01-07",
+   "outcome": null
+  },
+  {
+   "desk": "The Macro Desk",
+   "issue": 209,
+   "page": 14,
+   "claim": "Lean (No. 209): bitcoin range-bound under US$50,000; wrong on a Coinbase daily close above US$51,000 or below US$45,000 by 7 Jan (US$48,233 at 21:11 UTC 30 Dec)",
+   "check_by": "2027-01-07",
+   "outcome": null
+  },
+  {
+   "desk": "The Macro Desk",
+   "issue": 209,
+   "page": 15,
+   "claim": "Call condition (No. 209, new): junk-bond spread (FRED BAMLH0A0HYM2) closes above 4.00 points by 31 Mar 2027, a credit squeeze taking over from rates (3.51 on 29 Dec)",
+   "check_by": "2027-03-31",
+   "outcome": null
+  },
+  {
+   "desk": "The Macro Desk",
+   "issue": 209,
+   "page": 15,
+   "claim": "Call condition (No. 209, restated): US 10-year real yield closes below 2.60% by 15 Jan 2027 (2.90 on 30 Dec, Treasury)",
+   "check_by": "2027-01-15",
+   "outcome": null
+  },
+  {
+   "desk": "The Macro Desk",
+   "issue": 209,
+   "page": 15,
+   "claim": "Call condition (No. 209, restated): core PCE below 3.2% y/y in December's figures (BEA, 28 Jan 2027; 3.4 in Nov)",
+   "check_by": "2027-01-28",
+   "outcome": null
+  },
+  {
+   "desk": "The Macro Desk",
+   "issue": 209,
+   "page": 15,
+   "claim": "Call condition (No. 209, restated): US 10-year breakeven closes above 2.50% by 31 Mar 2027 (2.18 on 29 Dec)",
+   "check_by": "2027-03-31",
+   "outcome": null
+  },
+  {
+   "desk": "The Macro Desk",
+   "issue": 209,
+   "page": 14,
+   "claim": "Fed raises rates at its 26-27 Jan 2027 meeting (minutes: almost all saw further increases likely; ~85% CME FedWatch per Kitco, 30 Dec)",
+   "check_by": "2027-01-28",
+   "outcome": null
+  },
+  {
+   "desk": "The World",
+   "claim": "Ukraine's 48-hour New Year truce (23:01 Kyiv 30 Dec to 1 Jan): both sides claim violations but long-range strikes pause",
+   "check_by": "2027-01-02",
+   "issue": 209,
+   "outcome": null,
+   "page": 3
+  },
+  {
+   "desk": "The World",
+   "claim": "An Abu Dhabi round of Russia-Ukraine-US talks takes place in January",
+   "check_by": "2027-01-31",
+   "issue": 209,
+   "outcome": null,
+   "page": 3
+  },
+  {
+   "desk": "The World",
+   "claim": "No further US strikes on Cuba while Rubio's talks run",
+   "check_by": "2027-01-10",
+   "issue": 209,
+   "outcome": null,
+   "page": 4
+  },
+  {
+   "desk": "Singapore",
+   "claim": "Maybank2u Singapore consumer web banking reopens by 15 Jan",
+   "check_by": "2027-01-15",
+   "issue": 209,
+   "outcome": null,
+   "page": 5
+  },
+  {
+   "desk": "Singapore",
+   "claim": "No MAS penalty on Maybank Singapore announced by 31 Mar",
+   "check_by": "2027-03-31",
+   "issue": 209,
+   "outcome": null,
+   "page": 5
+  },
+  {
+   "desk": "Technology",
+   "claim": "Google neither names the attacker nor confirms whether Gemini model weights were taken by 31 Jan",
+   "check_by": "2027-01-31",
+   "issue": 209,
+   "outcome": null,
+   "page": 7
+  },
+  {
+   "desk": "Technology",
+   "claim": "Rhode Island v. OpenAI: motions to dismiss or a stipulated extension by 12 Jan",
+   "check_by": "2027-01-12",
+   "issue": 209,
+   "outcome": null,
+   "page": 7
+  },
+  {
+   "desk": "The Home Lab",
+   "claim": "A vLLM release after 0.36.0 ships MiniCPM-o 5.5 support by 31 Jan",
+   "check_by": "2027-01-31",
+   "issue": 209,
+   "outcome": null,
+   "page": 8
+  },
+  {
+   "desk": "The Home Lab",
+   "claim": "No published real-time full-duplex MiniCPM-o 5.5 result on a 16GB-or-smaller consumer card by 31 Jan",
+   "check_by": "2027-01-31",
+   "issue": 209,
+   "outcome": null,
+   "page": 8
+  },
+  {
+   "desk": "The Kit",
+   "claim": "Samsung's hearing-aid feature launches in South Korea by 31 Mar",
+   "check_by": "2027-03-31",
+   "issue": 209,
+   "outcome": null,
+   "page": 9
+  },
+  {
+   "desk": "The Kit",
+   "claim": "Garmin officially announces the Instinct 4 Pro by 10 Jan",
+   "check_by": "2027-01-10",
+   "issue": 209,
+   "outcome": null,
+   "page": 9
+  },
+  {
+   "desk": "The Good Life",
+   "claim": "HIFIMAN HE6 WiFi ships in Japan by 31 Jan",
+   "check_by": "2027-01-31",
+   "issue": 209,
+   "outcome": null,
+   "page": 10
+  },
+  {
+   "desk": "Screen & Sound",
+   "claim": "Dune: Part Three's China four-day opening comes in below Part Two's US$19.7m three-day opening",
+   "check_by": "2027-01-05",
+   "issue": 209,
+   "outcome": null,
+   "page": 11
+  },
+  {
+   "desk": "Screen & Sound",
+   "claim": "Dune: Part Three passes US$200m domestic by 3 Jan actuals",
+   "check_by": "2027-01-05",
+   "issue": 209,
+   "outcome": null,
+   "page": 11
+  },
+  {
+   "desk": "Screen & Sound",
+   "claim": "Avengers: Doomsday passes US$700m domestic on its 30 Dec daily",
+   "check_by": "2027-01-01",
+   "issue": 209,
+   "outcome": null,
+   "page": 11
+  },
+  {
+   "desk": "The Rabbit Hole",
+   "claim": "IYYF confirms Calgary, 4-7 Aug 2027, for the World Yo-Yo Contest",
+   "check_by": "2027-03-31",
+   "issue": 209,
+   "outcome": null,
+   "page": 16
+  },
+  {
+   "desk": "The Diary",
+   "claim": "Dinosaur Expo 2027 publishes ticket prices by 31 Jan (adult advance at most ¥2,500)",
+   "check_by": "2027-01-31",
+   "issue": 209,
+   "outcome": null,
+   "page": 20
+  },
+  {
+   "desk": "The Diary",
+   "claim": "At least one Kenshi Yonezu Singapore night sells out before 29 Jan",
+   "check_by": "2027-01-29",
+   "issue": 209,
+   "outcome": null,
+   "page": 20
+  },
+  {
+   "desk": "The Diary",
+   "claim": "MAiSEN opens at Plaza Singapura on 18 Jan",
+   "check_by": "2027-01-18",
+   "issue": 209,
+   "outcome": null,
+   "page": 20
+  },
+  {
+   "desk": "The Long Read",
+   "claim": "Taiwan MOENV 2026 average food-waste collection comes in below 1,750 tonnes a day",
+   "check_by": "2027-04-30",
+   "issue": 209,
+   "outcome": null,
+   "page": 22
+  },
+  {
+   "desk": "The Long Read",
+   "claim": "No postponement or exemption to Taiwan's swill-feeding ban, black pigs included",
+   "check_by": "2027-12-31",
+   "issue": 209,
+   "outcome": null,
+   "page": 22
+  },
+  {
+   "desk": "The Long Read",
+   "claim": "A licensed circular-feed plant in Taiwan is producing pig feed from food waste",
+   "check_by": "2027-06-30",
+   "issue": 209,
+   "outcome": null,
+   "page": 22
+  },
+  {
+   "desk": "The Long Read",
+   "claim": "No NYT, BBC, Reuters or FT feature on Taiwan's swill-feeding ban",
+   "check_by": "2027-03-31",
+   "issue": 209,
+   "outcome": null,
+   "page": 22
   }
  ]
 }

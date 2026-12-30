@@ -3,10 +3,6 @@
   "us2y": {
    "readings": [
     {
-     "date": "2025-06-18",
-     "value": 3.94
-    },
-    {
      "date": "2025-06-20",
      "value": 3.9
     },
@@ -1521,6 +1517,10 @@
     {
      "date": "2026-12-24",
      "value": 4.85
+    },
+    {
+     "date": "2026-12-28",
+     "value": 4.85
     }
    ],
    "name": "US 2-year Treasury yield",
@@ -1532,10 +1532,6 @@
   },
   "us10y": {
    "readings": [
-    {
-     "date": "2025-06-18",
-     "value": 4.38
-    },
     {
      "date": "2025-06-20",
      "value": 4.38
@@ -3051,6 +3047,10 @@
     {
      "date": "2026-12-24",
      "value": 5.04
+    },
+    {
+     "date": "2026-12-28",
+     "value": 5.04
     }
    ],
    "name": "US 10-year Treasury yield",
@@ -3062,10 +3062,6 @@
   },
   "real10y": {
    "readings": [
-    {
-     "date": "2025-06-18",
-     "value": 2.07
-    },
     {
      "date": "2025-06-20",
      "value": 2.05
@@ -4581,6 +4577,10 @@
     {
      "date": "2026-12-24",
      "value": 2.87
+    },
+    {
+     "date": "2026-12-28",
+     "value": 2.87
     }
    ],
    "name": "US 10-year real yield (TIPS)",
@@ -4592,10 +4592,6 @@
   },
   "breakeven10": {
    "readings": [
-    {
-     "date": "2025-06-18",
-     "value": 2.31
-    },
     {
      "date": "2025-06-20",
      "value": 2.33
@@ -6115,6 +6111,10 @@
     {
      "date": "2026-12-28",
      "value": 2.17
+    },
+    {
+     "date": "2026-12-29",
+     "value": 2.18
     }
    ],
    "name": "US 10-year breakeven inflation",
@@ -6126,10 +6126,6 @@
   },
   "curve2s10s": {
    "readings": [
-    {
-     "date": "2025-06-18",
-     "value": 0.44
-    },
     {
      "date": "2025-06-20",
      "value": 0.48
@@ -7649,6 +7645,10 @@
     {
      "date": "2026-12-28",
      "value": 0.19
+    },
+    {
+     "date": "2026-12-29",
+     "value": 0.22
     }
    ],
    "name": "US 10-year minus 2-year",
@@ -7660,10 +7660,6 @@
   },
   "termprem10": {
    "readings": [
-    {
-     "date": "2025-06-18",
-     "value": 0.5408
-    },
     {
      "date": "2025-06-20",
      "value": 0.5356
@@ -9191,10 +9187,6 @@
   "fed_bs": {
    "readings": [
     {
-     "date": "2025-06-18",
-     "value": 6.681
-    },
-    {
      "date": "2025-06-25",
      "value": 6.662
     },
@@ -9520,10 +9512,6 @@
   },
   "rrp": {
    "readings": [
-    {
-     "date": "2025-06-18",
-     "value": 205.05
-    },
     {
      "date": "2025-06-20",
      "value": 138.283
@@ -11043,6 +11031,10 @@
     {
      "date": "2026-12-29",
      "value": 0.725
+    },
+    {
+     "date": "2026-12-30",
+     "value": 0.6
     }
    ],
    "name": "Fed overnight reverse repo",
@@ -11054,10 +11046,6 @@
   },
   "tga": {
    "readings": [
-    {
-     "date": "2025-06-18",
-     "value": 337.8
-    },
     {
      "date": "2025-06-25",
      "value": 364.4
@@ -11384,10 +11372,6 @@
   },
   "sofr": {
    "readings": [
-    {
-     "date": "2025-06-18",
-     "value": 4.28
-    },
     {
      "date": "2025-06-20",
      "value": 4.29
@@ -12903,6 +12887,10 @@
     {
      "date": "2026-12-28",
      "value": 4.22
+    },
+    {
+     "date": "2026-12-29",
+     "value": 4.21
     }
    ],
    "name": "Secured Overnight Financing Rate",
@@ -12916,307 +12904,307 @@
    "readings": [
     {
      "date": "2025-06-20",
-     "value": -0.49
+     "value": -0.487
     },
     {
      "date": "2025-06-27",
-     "value": -0.496
+     "value": -0.494
     },
     {
      "date": "2025-07-04",
-     "value": -0.503
+     "value": -0.501
     },
     {
      "date": "2025-07-11",
-     "value": -0.509
+     "value": -0.507
     },
     {
      "date": "2025-07-18",
-     "value": -0.514
+     "value": -0.511
     },
     {
      "date": "2025-07-25",
-     "value": -0.518
+     "value": -0.515
     },
     {
      "date": "2025-08-01",
-     "value": -0.521
+     "value": -0.518
     },
     {
      "date": "2025-08-08",
-     "value": -0.522
+     "value": -0.52
     },
     {
      "date": "2025-08-15",
-     "value": -0.524
+     "value": -0.522
     },
     {
      "date": "2025-08-22",
-     "value": -0.526
-    },
-    {
-     "date": "2025-08-29",
-     "value": -0.526
-    },
-    {
-     "date": "2025-09-05",
-     "value": -0.526
-    },
-    {
-     "date": "2025-09-12",
-     "value": -0.527
-    },
-    {
-     "date": "2025-09-19",
-     "value": -0.526
-    },
-    {
-     "date": "2025-09-26",
-     "value": -0.525
-    },
-    {
-     "date": "2025-10-03",
-     "value": -0.524
-    },
-    {
-     "date": "2025-10-10",
      "value": -0.523
     },
     {
-     "date": "2025-10-17",
+     "date": "2025-08-29",
+     "value": -0.524
+    },
+    {
+     "date": "2025-09-05",
+     "value": -0.524
+    },
+    {
+     "date": "2025-09-12",
+     "value": -0.524
+    },
+    {
+     "date": "2025-09-19",
+     "value": -0.523
+    },
+    {
+     "date": "2025-09-26",
+     "value": -0.523
+    },
+    {
+     "date": "2025-10-03",
+     "value": -0.522
+    },
+    {
+     "date": "2025-10-10",
      "value": -0.52
+    },
+    {
+     "date": "2025-10-17",
+     "value": -0.517
     },
     {
      "date": "2025-10-24",
-     "value": -0.517
-    },
-    {
-     "date": "2025-10-31",
-     "value": -0.513
-    },
-    {
-     "date": "2025-11-07",
-     "value": -0.51
-    },
-    {
-     "date": "2025-11-14",
-     "value": -0.508
-    },
-    {
-     "date": "2025-11-21",
-     "value": -0.507
-    },
-    {
-     "date": "2025-11-28",
-     "value": -0.509
-    },
-    {
-     "date": "2025-12-05",
-     "value": -0.512
-    },
-    {
-     "date": "2025-12-12",
-     "value": -0.517
-    },
-    {
-     "date": "2025-12-19",
-     "value": -0.526
-    },
-    {
-     "date": "2025-12-26",
-     "value": -0.537
-    },
-    {
-     "date": "2026-01-02",
-     "value": -0.548
-    },
-    {
-     "date": "2026-01-09",
-     "value": -0.559
-    },
-    {
-     "date": "2026-01-16",
-     "value": -0.566
-    },
-    {
-     "date": "2026-01-23",
-     "value": -0.568
-    },
-    {
-     "date": "2026-01-30",
-     "value": -0.564
-    },
-    {
-     "date": "2026-02-06",
-     "value": -0.556
-    },
-    {
-     "date": "2026-02-13",
-     "value": -0.543
-    },
-    {
-     "date": "2026-02-20",
-     "value": -0.526
-    },
-    {
-     "date": "2026-02-27",
-     "value": -0.507
-    },
-    {
-     "date": "2026-03-06",
-     "value": -0.489
-    },
-    {
-     "date": "2026-03-13",
-     "value": -0.473
-    },
-    {
-     "date": "2026-03-20",
-     "value": -0.464
-    },
-    {
-     "date": "2026-03-27",
-     "value": -0.46
-    },
-    {
-     "date": "2026-04-03",
-     "value": -0.465
-    },
-    {
-     "date": "2026-04-10",
-     "value": -0.474
-    },
-    {
-     "date": "2026-04-17",
-     "value": -0.485
-    },
-    {
-     "date": "2026-04-24",
-     "value": -0.495
-    },
-    {
-     "date": "2026-05-01",
-     "value": -0.503
-    },
-    {
-     "date": "2026-05-08",
-     "value": -0.507
-    },
-    {
-     "date": "2026-05-15",
-     "value": -0.508
-    },
-    {
-     "date": "2026-05-22",
-     "value": -0.508
-    },
-    {
-     "date": "2026-05-29",
-     "value": -0.506
-    },
-    {
-     "date": "2026-06-05",
-     "value": -0.505
-    },
-    {
-     "date": "2026-06-12",
-     "value": -0.504
-    },
-    {
-     "date": "2026-06-19",
-     "value": -0.506
-    },
-    {
-     "date": "2026-06-26",
-     "value": -0.509
-    },
-    {
-     "date": "2026-07-03",
      "value": -0.514
     },
     {
-     "date": "2026-07-10",
-     "value": -0.52
+     "date": "2025-10-31",
+     "value": -0.511
     },
     {
-     "date": "2026-07-17",
-     "value": -0.526
+     "date": "2025-11-07",
+     "value": -0.507
     },
     {
-     "date": "2026-07-24",
-     "value": -0.532
+     "date": "2025-11-14",
+     "value": -0.505
     },
     {
-     "date": "2026-07-31",
-     "value": -0.537
+     "date": "2025-11-21",
+     "value": -0.505
     },
     {
-     "date": "2026-08-07",
-     "value": -0.541
+     "date": "2025-11-28",
+     "value": -0.506
     },
     {
-     "date": "2026-08-14",
-     "value": -0.544
+     "date": "2025-12-05",
+     "value": -0.509
     },
     {
-     "date": "2026-08-21",
-     "value": -0.545
+     "date": "2025-12-12",
+     "value": -0.514
     },
     {
-     "date": "2026-08-28",
-     "value": -0.543
+     "date": "2025-12-19",
+     "value": -0.523
     },
     {
-     "date": "2026-09-04",
-     "value": -0.538
+     "date": "2025-12-26",
+     "value": -0.534
     },
     {
-     "date": "2026-09-11",
-     "value": -0.531
+     "date": "2026-01-02",
+     "value": -0.546
     },
     {
-     "date": "2026-09-18",
-     "value": -0.52
+     "date": "2026-01-09",
+     "value": -0.557
     },
     {
-     "date": "2026-09-25",
-     "value": -0.508
+     "date": "2026-01-16",
+     "value": -0.564
     },
     {
-     "date": "2026-10-02",
-     "value": -0.495
+     "date": "2026-01-23",
+     "value": -0.565
     },
     {
-     "date": "2026-10-09",
+     "date": "2026-01-30",
+     "value": -0.562
+    },
+    {
+     "date": "2026-02-06",
+     "value": -0.553
+    },
+    {
+     "date": "2026-02-13",
+     "value": -0.54
+    },
+    {
+     "date": "2026-02-20",
+     "value": -0.523
+    },
+    {
+     "date": "2026-02-27",
+     "value": -0.505
+    },
+    {
+     "date": "2026-03-06",
+     "value": -0.486
+    },
+    {
+     "date": "2026-03-13",
+     "value": -0.47
+    },
+    {
+     "date": "2026-03-20",
+     "value": -0.461
+    },
+    {
+     "date": "2026-03-27",
+     "value": -0.458
+    },
+    {
+     "date": "2026-04-03",
+     "value": -0.462
+    },
+    {
+     "date": "2026-04-10",
+     "value": -0.472
+    },
+    {
+     "date": "2026-04-17",
      "value": -0.483
     },
     {
+     "date": "2026-04-24",
+     "value": -0.493
+    },
+    {
+     "date": "2026-05-01",
+     "value": -0.5
+    },
+    {
+     "date": "2026-05-08",
+     "value": -0.505
+    },
+    {
+     "date": "2026-05-15",
+     "value": -0.506
+    },
+    {
+     "date": "2026-05-22",
+     "value": -0.505
+    },
+    {
+     "date": "2026-05-29",
+     "value": -0.504
+    },
+    {
+     "date": "2026-06-05",
+     "value": -0.503
+    },
+    {
+     "date": "2026-06-12",
+     "value": -0.502
+    },
+    {
+     "date": "2026-06-19",
+     "value": -0.503
+    },
+    {
+     "date": "2026-06-26",
+     "value": -0.507
+    },
+    {
+     "date": "2026-07-03",
+     "value": -0.512
+    },
+    {
+     "date": "2026-07-10",
+     "value": -0.518
+    },
+    {
+     "date": "2026-07-17",
+     "value": -0.523
+    },
+    {
+     "date": "2026-07-24",
+     "value": -0.529
+    },
+    {
+     "date": "2026-07-31",
+     "value": -0.534
+    },
+    {
+     "date": "2026-08-07",
+     "value": -0.538
+    },
+    {
+     "date": "2026-08-14",
+     "value": -0.542
+    },
+    {
+     "date": "2026-08-21",
+     "value": -0.542
+    },
+    {
+     "date": "2026-08-28",
+     "value": -0.54
+    },
+    {
+     "date": "2026-09-04",
+     "value": -0.536
+    },
+    {
+     "date": "2026-09-11",
+     "value": -0.528
+    },
+    {
+     "date": "2026-09-18",
+     "value": -0.518
+    },
+    {
+     "date": "2026-09-25",
+     "value": -0.506
+    },
+    {
+     "date": "2026-10-02",
+     "value": -0.493
+    },
+    {
+     "date": "2026-10-09",
+     "value": -0.481
+    },
+    {
      "date": "2026-10-16",
-     "value": -0.471
+     "value": -0.469
     },
     {
      "date": "2026-10-23",
-     "value": -0.459
+     "value": -0.456
     },
     {
      "date": "2026-10-30",
-     "value": -0.449
+     "value": -0.445
     },
     {
      "date": "2026-11-06",
-     "value": -0.439
+     "value": -0.436
     },
     {
      "date": "2026-11-13",
-     "value": -0.433
+     "value": -0.429
     },
     {
      "date": "2026-11-20",
-     "value": -0.427
+     "value": -0.424
     },
     {
      "date": "2026-11-27",
-     "value": -0.426
+     "value": -0.424
     },
     {
      "date": "2026-12-04",
@@ -13224,11 +13212,15 @@
     },
     {
      "date": "2026-12-11",
-     "value": -0.433
+     "value": -0.436
     },
     {
      "date": "2026-12-18",
-     "value": -0.438
+     "value": -0.445
+    },
+    {
+     "date": "2026-12-25",
+     "value": -0.458
     }
    ],
    "name": "Chicago Fed financial conditions (above 0 = tight)",
@@ -13240,10 +13232,6 @@
   },
   "dollar": {
    "readings": [
-    {
-     "date": "2025-06-18",
-     "value": 120.7305
-    },
     {
      "date": "2025-06-20",
      "value": 121.0408
@@ -14770,10 +14758,6 @@
   },
   "hy_oas": {
    "readings": [
-    {
-     "date": "2025-06-18",
-     "value": 3.16
-    },
     {
      "date": "2025-06-19",
      "value": 3.16
@@ -16373,6 +16357,10 @@
     {
      "date": "2026-12-28",
      "value": 3.52
+    },
+    {
+     "date": "2026-12-29",
+     "value": 3.51
     }
    ],
    "name": "US high-yield credit spread",
@@ -16384,10 +16372,6 @@
   },
   "ig_oas": {
    "readings": [
-    {
-     "date": "2025-06-18",
-     "value": 0.88
-    },
     {
      "date": "2025-06-19",
      "value": 0.88
@@ -17987,6 +17971,10 @@
     {
      "date": "2026-12-28",
      "value": 0.96
+    },
+    {
+     "date": "2026-12-29",
+     "value": 0.96
     }
    ],
    "name": "US investment-grade credit spread",
@@ -17998,10 +17986,6 @@
   },
   "vix": {
    "readings": [
-    {
-     "date": "2025-06-18",
-     "value": 20.14
-    },
     {
      "date": "2025-06-19",
      "value": 22.17
@@ -19577,6 +19561,10 @@
     {
      "date": "2026-12-28",
      "value": 15.43
+    },
+    {
+     "date": "2026-12-29",
+     "value": 15.55
     }
    ],
    "name": "VIX equity volatility",
@@ -20128,10 +20116,6 @@
   },
   "brent": {
    "readings": [
-    {
-     "date": "2025-06-18",
-     "value": 78.38
-    },
     {
      "date": "2025-06-19",
      "value": 80.37
@@ -21671,6 +21655,18 @@
     {
      "date": "2026-12-22",
      "value": 93.05
+    },
+    {
+     "date": "2026-12-23",
+     "value": 90.23
+    },
+    {
+     "date": "2026-12-24",
+     "value": 90.11
+    },
+    {
+     "date": "2026-12-29",
+     "value": 88.09
     }
    ],
    "name": "Brent crude, spot",
@@ -21983,6 +21979,11 @@
      "date": "2026-12-21",
      "value": -2607.2,
      "source": "CFTC Traders in Financial Futures, futures only (cftc.gov/dea/futures/financial_lf.htm), header 'Positions as of December 21, 2026', 'Changes from: December 16, 2026' (non-standard dates as printed), read past character 90,000: UST 10Y NOTE (CFTC 043602) leveraged funds long 648,404 / short 3,255,636 (long -14,498, short +53,512); net -2,607,232 computed by the desk (vs -2,539,222 on 16 Dec, -68,010); asset managers long 4,020,863 / short 778,089; open interest 6,300,708 (-14,509); read at source 23 Dec ~21:10 UTC"
+    },
+    {
+     "date": "2026-12-28",
+     "value": -2696.935,
+     "source": "CFTC Traders in Financial Futures, futures only (cftc.gov/dea/futures/financial_lf.htm), curl, read at source 30 Dec ~21:09 UTC past character 90,000: header 'Positions as of December 28, 2026', 'Changes from: December 21, 2026' (non-standard dates as printed): UST 10Y NOTE (043602) open interest 6,284,659; leveraged funds long 608,178 / short 3,305,113 (long -40,226, short +49,477); net -2,696,935 computed by the desk (vs -2,607,232 on 21 Dec, -89,703); asset managers long 4,022,120 / short 765,362; dealers long 166,887 / short 734,446"
     }
    ],
    "name": "Speculative net position, 10-year Treasury futures",
@@ -22239,10 +22240,6 @@
   },
   "usdjpy": {
    "readings": [
-    {
-     "date": "2025-06-18",
-     "value": 144.58
-    },
     {
      "date": "2025-06-20",
      "value": 145.92
@@ -23769,10 +23766,6 @@
   },
   "usdcny": {
    "readings": [
-    {
-     "date": "2025-06-18",
-     "value": 7.1888
-    },
     {
      "date": "2025-06-20",
      "value": 7.1785
@@ -26004,6 +25997,11 @@
      "date": "2026-12-28",
      "value": 183.2007,
      "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk/professional/product/etf/equity/9679), curl, read at source 29 Dec ~21:09 UTC: NAV US$183.2007 at closure 28 Dec (-US$0.43, -0.23%; 24 Dec US$183.6314); market value GBP 143.76 at 29 Dec; 52-week high 195.62, low 161.35; portfolio 30 Nov unchanged (US 62.86, Japan 5.92; P/E 18.9x)"
+    },
+    {
+     "date": "2026-12-29",
+     "value": 183.17,
+     "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk/professional/product/etf/equity/9679), curl, read at source 30 Dec ~21:10 UTC: NAV US$183.1728 at closure 29 Dec (-US$0.0279, -0.02%; 28 Dec US$183.2007); market price EUR 172.06, GBP 143.46 on 30 Dec; NAV 52-week high 195.6216 (13 Aug), low 161.3506 (30 Mar)"
     }
    ],
    "name": "VWRA, Vanguard FTSE All-World UCITS ETF, NAV",
@@ -26181,6 +26179,11 @@
      "date": "2026-12-25",
      "value": 0.1153,
      "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), curl, re-read at source 29 Dec ~21:10 UTC, unchanged since 25 Dec (undated, no price; Morningstar data): 1w +0.1153, 1m +0.3007, 3m +1.2539, 6m -3.4086, YTD -3.44, 1y -3.4285, 3y ann. 2.2633; 12m dividend yield 6.84%"
+    },
+    {
+     "date": "2026-12-30",
+     "value": -0.23,
+     "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), curl, read at source 30 Dec ~21:08 UTC, changed since 29 Dec (undated, no price; Morningstar data): 1w -0.2307, 1m -0.4603, 3m +1.2975, 6m -3.9618, YTD -3.7738, 1y -3.8625, 3y ann. 2.1412; 12m dividend yield 6.84%; last distribution S$0.046157 ex 25 Nov"
     }
    ],
    "name": "PIMCO GIS Income Fund, SGD-hedged class, 1-week total return",
@@ -26359,6 +26362,11 @@
      "date": "2026-12-29",
      "value": 3539.3,
      "source": "Kitco live gold (kitco.com/charts/gold), curl, read at source 29 Dec ~21:10 UTC, page stamp Dec 29 2026 4:08 p.m. ET: bid 3,539.30, -53.60 (-1.49%) from previous close; day range 3,536.70-3,625.00"
+    },
+    {
+     "date": "2026-12-30",
+     "value": 3521.9,
+     "source": "Kitco live gold (kitco.com/charts/gold), curl, read at source 30 Dec ~21:10 UTC, page stamp Dec 30 2026 4:08 p.m. ET: bid 3,521.90, -20.30 (-0.57%) from previous close (3,542.20); day range 3,513.00-3,573.70"
     }
    ],
    "name": "Gold, spot",
@@ -26370,10 +26378,6 @@
   },
   "btc": {
    "readings": [
-    {
-     "date": "2025-06-18",
-     "value": 104671.9
-    },
     {
      "date": "2025-06-19",
      "value": 103317.8
@@ -28604,7 +28608,11 @@
     },
     {
      "date": "2026-12-28",
-     "value": 48806.21
+     "value": 48029.25
+    },
+    {
+     "date": "2026-12-29",
+     "value": 47982.14
     }
    ],
    "name": "Bitcoin, Coinbase",
@@ -28782,6 +28790,11 @@
      "date": "2026-12-25",
      "value": 0.111,
      "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), curl, re-read at source 29 Dec ~21:10 UTC, unchanged since 25 Dec (undated, no price; Morningstar data): 1w +0.1110, 1m +0.4398, 3m +1.6638, 6m -2.3485, YTD -1.3396, 1y -1.3442, 3y ann. 4.1616; 12m dividend yield 6.60%"
+    },
+    {
+     "date": "2026-12-30",
+     "value": -0.11,
+     "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), curl, read at source 30 Dec ~21:08 UTC, changed since 29 Dec (undated, no price; Morningstar data): 1w -0.1110, 1m -0.1110 (as printed, identical), 3m +1.8947, 6m -2.8664, YTD -1.5583, 1y -1.6639, 3y ann. 4.0500; 12m dividend yield 6.60%; last distribution US$0.0496 ex 25 Nov"
     }
    ],
    "name": "PIMCO GIS Income Fund, USD class, 1-week total return",
@@ -28805,19 +28818,19 @@
    ]
   },
   {
-   "issue": 208,
-   "date": "2026-12-30",
+   "issue": 209,
+   "date": "2026-12-31",
    "regime": "A real-rate shock: the Federal Reserve tightening",
    "since": 162,
    "triggers": [
-    "US 10-year real yield closes below 2.60% by 15 Jan 2027 (2.89 on 29 Dec, Treasury real curve)",
-    "Junk-bond spread closes above 4.00 points by 31 Dec 2026 (3.52 on 28 Dec)",
+    "US 10-year real yield closes below 2.60% by 15 Jan 2027 (2.90 on 30 Dec, Treasury real curve)",
     "Core PCE prices, year on year, fall below 3.2% in December's figures (BEA, 28 Jan 2027; 3.4 in November)",
-    "US 10-year breakeven inflation closes above 2.50% by 31 Mar 2027, an inflation scare rather than a real-rate shock (2.17 on 28 Dec)"
+    "US 10-year breakeven inflation closes above 2.50% by 31 Mar 2027, an inflation scare rather than a real-rate shock (2.18 on 29 Dec)",
+    "Junk-bond spread closes above 4.00 points by 31 Mar 2027, a credit squeeze taking over from rates (3.51 on 29 Dec; replaces the 31 Dec 2026 test, which lapsed unmet)"
    ]
   }
  ],
- "fetched": "2026-12-29T21:03:38Z",
+ "fetched": "2026-12-30T21:03:27Z",
  "fetch_errors": {},
  "holds": {
   "fwd_eps": {
@@ -28845,12 +28858,12 @@
    "reason": "18 Dec NAV unread: Vanguard product pages vanguard.co.uk/professional, vanguard.co.uk/uk-fund-directory and de.vanguard all returned HTTP 403 to WebFetch on 19 Dec; justETF shows no NAV; LSE close US$180.86 on 18 Dec (Yahoo VWRA.L header, table lacks the row) printed instead; 17 Dec NAV 178.24 stands"
   },
   "equity_flows": {
-   "issue": 208,
-   "reason": "ICI combined flows (weeks to 16 and 23 Dec) unread at source on 29 Dec ~21:12 UTC: www.ici.org refused the sandbox with HTTP 403 on /research/stats/combined_flows (curl and WebFetch), /news-release (ICI's own press releases) and the home page; fifth straight issue refused; no workaround tried, no third-party figure substituted. Needs a human read or an editor decision"
+   "issue": 209,
+   "reason": "ICI combined flows unread at source 30 Dec ~21:15 UTC, sixth straight issue: www.ici.org refused HTTP 403 to curl with a Chrome browser UA and Accept headers on /research/stats/combined_flows, /news-release, /rss.xml, home page and /statistical-report; WebFetch 403 on combined_flows; PR Newswire ICI newsroom (prnewswire.com/news/investment-company-institute) carries no weekly-flow release; web search found no named report quoting ICI's weeks to 16/23 Dec (LSEG Lipper global flows via The Star 28 Dec exist but are not ICI and not substituted). Needs a human read"
   },
   "bond_flows": {
-   "issue": 208,
-   "reason": "ICI combined flows (weeks to 16 and 23 Dec) unread at source on 29 Dec ~21:12 UTC: www.ici.org refused the sandbox with HTTP 403 on /research/stats/combined_flows (curl and WebFetch), /news-release (ICI's own press releases) and the home page; fifth straight issue refused; no workaround tried, no third-party figure substituted. Needs a human read or an editor decision"
+   "issue": 209,
+   "reason": "ICI combined flows (bond) unread at source 30 Dec ~21:15 UTC, sixth straight issue: same refusals as equity_flows (ici.org HTTP 403 to browser-UA curl and WebFetch on combined_flows, news-release, rss, home; no PR Newswire weekly release; no named report quoting ICI found). Needs a human read"
   }
  }
 }
