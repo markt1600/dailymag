@@ -387,3 +387,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Orus | Orus | 208 | OPEN | No. 208 build | opening run — record the peg here |
 | Last Call Society | Last Call Society | 208 | OPEN | No. 208 build | opening run — record the peg here |
 | ONE.85 Big Prawn Mee | ONE.85 Big Prawn Mee | 209 | OPEN | No. 209 build | opening run — record the peg here |
+| The Smok Hous Destination | The Smok Hous Destination | 210 | OPEN | No. 210 build | opening run — record the peg here |
+| Aubette | Aubette | 210 | OPEN | No. 210 build | opening run — record the peg here |
+| Hokkien Fried Prawn Mee | Hokkien Fried Prawn Mee | 210 | OPEN | No. 210 build | opening run — record the peg here |
+| STA Western | STA Western | 210 | OPEN | No. 210 build | opening run — record the peg here |

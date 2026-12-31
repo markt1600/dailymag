@@ -4,6 +4,25 @@
 
 |Subject|Type|Last covered|Last peg covered|Status / next peg|
 |US jets strike Havana's Casablanca shipyard; Cuba severs ties with the US|World|No. 207|28 Dec strike (Trump: 32 guided bombs on drone sites; Havana: 1 hurt); Cuba cuts relations; UN sessions requested.|Next peg = UN sessions, War Powers vote, second strike.|
+|US weighs resuming major strikes on Iran; Araghchi at Minab|World|No. 210|30 Dec Mar-a-Lago meeting (NYT/Axios); Araghchi 31 Dec "locked and loaded"; Brent +5% to $89.46; Iran claims 13 tankers mined in two days.|Next peg = Trump decision (by 15 Jan).|
+|Umno ministers return to Anwar's cabinet without Zahid|World|No. 210|31 Dec deadline: four confirmed for 6 Jan cabinet; Umno decides 9 Jan.|Next peg = 6 Jan cabinet; 9 Jan assembly.|
+|PM Wong New Year message 2027 and the December cyber surge|Singapore|No. 210|31 Dec: December incidents > Aug–Nov combined; Cordlife, Income/MHC, Pick! breaches.|Next peg = Tan Kiat How statement (Jan sitting); CSA count.|
+|Dish racks &amp; drainers (Atelier)|Atelier|No. 210|See the Atelier Ledger.|Covered; never re-run.|
+|Super Micro securities suit — amended complaint (Nvidia inspector, Megaspeed via Obon)|Technology|No. 210|Filed 22 Dec, CBS 30 Dec; 257 pages, Megaspeed 178 times.|Next peg = motion to dismiss (22 Feb).|
+|Moore Threads MTT S180 (96GB consumer card)|Home Lab|No. 210|Unveiled 29 Dec MUSA conference; no price.|Next peg = price, on-sale, owner tok/s.|
+|Withings app block of GrapheneOS phones and reversal|Kit|No. 210|Blocked 21 Dec; U-turn 30 Dec; fix 27.01 due 4 Jan.|Next peg = fix ships.|
+|Rolex 1 Jan 2027 US steel price rise (reported)|Good Life|No. 210|WatchPro via Ben's Watches: Daytona US$19,100 from 16,900; gold flat.|Next peg = rolex.com confirmation; SG list.|
+|Dune: Part Three China opening|Screen|No. 210|31 Dec opening day RMB30.9m, third (Maoyan).|Next peg = opening weekend (4 Jan).|
+|ESPAD 1995–2024 early-drinking trends (Cerrai, BMJ Public Health)|Family|No. 210|25 Dec paper; 646,830 pupils; 59.5% to 28.7%.|Covered.|
+|NUS one-night sleep-loss meta-analysis (Sleep Med Rev)|Family|No. 210|24 Dec; attention 0.50, cognition 0.17.|Covered.|
+|China household deleveraging (PBoC November credit)|Macro|No. 210|Households repaid 1.8tn yuan Jan–Nov; TSF 7.0%.|Next peg = December data (~14 Jan).|
+|Croquet (Rabbit Hole)|Rabbit Hole|No. 210|See the Hobby Ledger.|Covered; never re-run.|
+|Loenneke heavy-load strength trial (MSSE, 201 adults)|Fitness|No. 210|18 Dec paper.|Covered.|
+|Singapore sustainable aviation fuel levy — first departures|Travel|No. 210|In force on tickets from 1 Jan (sold since 1 Oct); SAFCo first fuel June.|Next peg = SAFCo tender result.|
+|SIA/Scoot 100Wh power-bank limit|Travel|No. 210|In force 1 Jan (IATA DGR 68); JAL/ANA same day.|Covered.|
+|Sapporo Snow Festival 2027 (Matsumoto Castle sculpture)|Diary|No. 210|★ 4–11 Feb, free.|Next peg = opening.|
+|Westlife 25, Singapore Indoor Stadium (16–18 Jan)|Diary|No. 210|★ pick.|Covered.|
+|JPJ Perantara Berdaftar rule and MyEG/Zetrix arrears|Long Read|No. 210|In force 1 Jan 2027; RM314m unremitted.|See the Undercurrent Ledger.|
 |Russia's 405-missile-and-drone barrage and the Ukraine New Year truce|World|No. 209|30 Dec barrage; 48-hour truce from 23:01 Kyiv 30 Dec; Putin–Trump call; Abu Dhabi talks floated; 350-a-side swap.|Next peg = did the truce hold (2 Jan); Orthodox Christmas pause (5–7 Jan); Abu Dhabi date.|
 |Israeli intelligence on Iranian drones in Cuba; Netanyahu denial|World|No. 209|Reuters report (via Al Jazeera), Netanyahu denial, Díaz-Canel "ridiculous", Swiss good offices, 30 Dec.|Next peg = UNGA on Cuba; Rubio talks outcome.|
 |Maybank Singapore breach — MAS/CSA findings|Singapore|No. 209|30 Dec joint findings: two login flaws in Maybank's own app; other banks clear; web banking shut.|Next peg = reopening; any MAS action.|

@@ -1,17 +1,17 @@
 # MACRO LEDGER
 
 The Macro Desk's memory. Rendered by `tools/macro_ledger.py` from `state/macro-ledger.json` — do not edit by hand.
-Last fetch: 2026-12-30T21:03:27Z.
+Last fetch: 2026-12-31T21:03:07Z.
 
 ## The Call
 
-**A real-rate shock: the Federal Reserve tightening** — held since No. 162, last stated No. 209 (2026-12-31).
+**A real-rate shock: the Federal Reserve tightening** — held since No. 162, last stated No. 210 (2027-01-01).
 
 What would change it:
-- US 10-year real yield closes below 2.60% by 15 Jan 2027 (2.90 on 30 Dec, Treasury real curve)
+- US 10-year real yield closes below 2.60% by 15 Jan 2027 (3.01 on 31 Dec, Treasury real curve, its 2026 high)
 - Core PCE prices, year on year, fall below 3.2% in December's figures (BEA, 28 Jan 2027; 3.4 in November)
-- US 10-year breakeven inflation closes above 2.50% by 31 Mar 2027, an inflation scare rather than a real-rate shock (2.18 on 29 Dec)
-- Junk-bond spread closes above 4.00 points by 31 Mar 2027, a credit squeeze taking over from rates (3.51 on 29 Dec; replaces the 31 Dec 2026 test, which lapsed unmet)
+- US 10-year breakeven inflation closes above 2.50% by 31 Mar 2027, an inflation scare rather than a real-rate shock (2.20 on 31 Dec, Treasury nominal less real)
+- Junk-bond spread closes above 4.00 points by 31 Mar 2027, a credit squeeze taking over from rates (3.56 on 30 Dec)
 
 ### Earlier calls
 
@@ -21,21 +21,21 @@ What would change it:
 
 | Key | Indicator | Latest | As of | 1 week | 4 weeks | 13 weeks | 1 year | Trend | Source |
 |---|---|---|---|---|---|---|---|---|---|
-| vwra | VWRA, Vanguard FTSE All-World UCITS ETF, NAV (US$) | 183.17 | 2026-12-29 | +1.88 | -0.81 | — | — | up 2 weeks running; 86% of its 1-year range | Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk/professional/product/etf/equity/9679), curl, read at source 30 Dec ~21:10 UTC: NAV US$183.1728 at closure 29 Dec (-US$0.0279, -0.02%; 28 Dec US$183.2007); market price EUR 172.06, GBP 143.46 on 30 Dec; NAV 52-week high 195.6216 (13 Aug), low 161.3506 (30 Mar) |
-| pimco_income_1w | PIMCO GIS Income Fund, SGD-hedged class, 1-week total return (%) | -0.23 | 2026-12-30 | +0.46 | +0.05 | — | — | up 1 week running; 59% of its 1-year range | POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), curl, read at source 30 Dec ~21:08 UTC, changed since 29 Dec (undated, no price; Morningstar data): 1w -0.2307, 1m -0.4603, 3m +1.2975, 6m -3.9618, YTD -3.7738, 1y -3.8625, 3y ann. 2.1412; 12m dividend yield 6.84%; last distribution S$0.046157 ex 25 Nov |
-| gold | Gold, spot (US$/oz) | 3,522 | 2026-12-30 | -100.10 | -138.30 | — | — | down 3 weeks running; at its 1-year low | Kitco live gold (kitco.com/charts/gold), curl, read at source 30 Dec ~21:10 UTC, page stamp Dec 30 2026 4:08 p.m. ET: bid 3,521.90, -20.30 (-0.57%) from previous close (3,542.20); day range 3,513.00-3,573.70 |
-| btc | Bitcoin, Coinbase (US$) | 47,982 | 2026-12-29 | +979.29 | -11,755 | -35,655 | -39,073 | up 2 weeks running; 9% of its 1-year range | FRED CBBTCUSD |
-| pimco_income_usd_1w | PIMCO GIS Income Fund, USD class, 1-week total return (%) | -0.11 | 2026-12-30 | +0.55 | +0.23 | — | — | up 1 week running; 59% of its 1-year range | POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), curl, read at source 30 Dec ~21:08 UTC, changed since 29 Dec (undated, no price; Morningstar data): 1w -0.1110, 1m -0.1110 (as printed, identical), 3m +1.8947, 6m -2.8664, YTD -1.5583, 1y -1.6639, 3y ann. 4.0500; 12m dividend yield 6.60%; last distribution US$0.0496 ex 25 Nov |
+| vwra | VWRA, Vanguard FTSE All-World UCITS ETF, NAV (US$) | 182.18 | 2026-12-30 | -0.16 | -2.02 | — | — | down 1 week running; 78% of its 1-year range | Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk/professional/product/etf/equity/9679), curl, read at source 31 Dec ~21:10 UTC: NAV US$182.18 at closure 30 Dec (-US$0.99, -0.54%); 31 Dec NAV not yet posted; GBP market value 142.84 on 31 Dec (-0.43%); NAV 52-week high 195.62, low 161.35; portfolio 30 Nov: US 62.86, Japan 5.92, Taiwan 3.11, China 2.30, South Korea 2.09, India 1.83, Australia 1.56; FTSE All-World factsheet still 30 Nov (YTD total return 8.0%, 2025 23.1%) |
+| pimco_income_1w | PIMCO GIS Income Fund, SGD-hedged class, 1-week total return (%) | -0.28 | 2026-12-31 | +0.18 | +0.42 | — | — | up 1 week running; 57% of its 1-year range | POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), curl, read at source 31 Dec ~21:15 UTC, changed since 30 Dec (undated, no price; Morningstar data): 1w -0.2750, 1m -0.5045, 3m +1.2525, 6m -3.6922, YTD -3.8165, 1y -3.9172, 3y ann. 2.1260; 12m dividend yield 6.84%; distribution S$0.046157 ex 30 Dec (pay 31 Dec) |
+| gold | Gold, spot (US$/oz) | 3,574 | 2026-12-31 | -62.40 | -167.60 | — | — | down 2 weeks running; 16% of its 1-year range | Kitco live gold (kitco.com/charts/gold), curl, read at source 31 Dec ~21:12 UTC, page stamp Dec 31 2026 4:11 p.m. ET: bid 3,573.70, +48.60 (+1.38%) from previous close (3,525.10); day range 3,508.50-3,594.80. Year: end-2025 4,339.65, record 5,594.82 on 29 Jan, low 3,426.35 on 25 Nov (investingLive, Itai Levitan, 27 Dec, citing Reuters): 2026 -17.6% (desk's arithmetic) |
+| btc | Bitcoin, Coinbase (US$) | 51,487 | 2026-12-30 | +2,306 | -7,792 | -31,995 | -36,698 | up 2 weeks running; 16% of its 1-year range | FRED CBBTCUSD |
+| pimco_income_usd_1w | PIMCO GIS Income Fund, USD class, 1-week total return (%) | -0.34 | 2026-12-31 | -0.01 | +0.33 | — | — | down 3 weeks running; 51% of its 1-year range | POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), curl, read at source 31 Dec ~21:15 UTC, changed since 30 Dec (undated, no price; Morningstar data): 1w -0.3370, 1m -0.3370 (as printed, identical), 3m +1.7770, 6m -2.6719, YTD -1.6721, 1y -1.7735, 3y ann. 4.0099; 12m dividend yield 6.60%; distribution US$0.0496 ex 30 Dec |
 
 ## Rates
 
 | Key | Indicator | Latest | As of | 1 week | 4 weeks | 13 weeks | 1 year | Trend | Source |
 |---|---|---|---|---|---|---|---|---|---|
-| us2y | US 2-year Treasury yield (%) | 4.85 | 2026-12-28 | -0.01 | +0.11 | -0.07 | +1.39 | down 1 week running; 95% of its 1-year range | FRED DGS2 |
-| us10y | US 10-year Treasury yield (%) | 5.04 | 2026-12-28 | +0.02 | +0.11 | -0.20 | +0.90 | up 2 weeks running; 80% of its 1-year range | FRED DGS10 |
-| real10y | US 10-year real yield (TIPS) (%) | 2.87 | 2026-12-28 | 0.00 | +0.09 | -0.03 | +0.96 | 93% of its 1-year range | FRED DFII10 |
-| breakeven10 | US 10-year breakeven inflation (%) | 2.18 | 2026-12-29 | +0.02 | 0.00 | -0.17 | -0.04 | up 2 weeks running; 26% of its 1-year range | FRED T10YIE |
-| curve2s10s | US 10-year minus 2-year (pp) | 0.22 | 2026-12-29 | +0.05 | 0.00 | -0.15 | -0.45 | up 1 week running; 13% of its 1-year range | FRED T10Y2Y |
+| us2y | US 2-year Treasury yield (%) | 4.85 | 2026-12-29 | 0.00 | +0.01 | -0.04 | +1.40 | 95% of its 1-year range | FRED DGS2 |
+| us10y | US 10-year Treasury yield (%) | 5.07 | 2026-12-29 | +0.05 | +0.01 | -0.19 | +0.95 | up 2 weeks running; 82% of its 1-year range | FRED DGS10 |
+| real10y | US 10-year real yield (TIPS) (%) | 2.89 | 2026-12-29 | +0.03 | +0.01 | -0.02 | +0.99 | up 2 weeks running; 95% of its 1-year range | FRED DFII10 |
+| breakeven10 | US 10-year breakeven inflation (%) | 2.16 | 2026-12-30 | -0.01 | 0.00 | -0.20 | -0.08 | down 1 week running; 21% of its 1-year range | FRED T10YIE |
+| curve2s10s | US 10-year minus 2-year (pp) | 0.23 | 2026-12-30 | +0.06 | +0.02 | -0.18 | -0.46 | up 1 week running; 15% of its 1-year range | FRED T10Y2Y |
 | termprem10 | US 10-year term premium (Kim-Wright) (pp) | 0.90 | 2026-12-24 | +0.03 | +0.06 | -0.13 | +0.33 | up 2 weeks running; 68% of its 1-year range | FRED THREEFYTP10 |
 
 ## Liquidity
@@ -43,9 +43,9 @@ What would change it:
 | Key | Indicator | Latest | As of | 1 week | 4 weeks | 13 weeks | 1 year | Trend | Source |
 |---|---|---|---|---|---|---|---|---|---|
 | fed_bs | Federal Reserve balance sheet (US$tn) | 6.76 | 2026-12-23 | +0.01 | +0.03 | +0.01 | +0.20 | up 4 weeks running; at its 1-year high | FRED WALCL |
-| rrp | Fed overnight reverse repo (US$bn) | 0.60 | 2026-12-30 | -0.81 | -0.28 | -10.94 | -12.01 | down 2 weeks running; at its 1-year low | FRED RRPONTSYD |
+| rrp | Fed overnight reverse repo (US$bn) | 22.28 | 2026-12-31 | +21.43 | +21.34 | +21.93 | -83.72 | up 1 week running; 21% of its 1-year range | FRED RRPONTSYD |
 | tga | US Treasury General Account (US$bn) | 900.40 | 2026-12-23 | +50.70 | -1.60 | -76.70 | +67.30 | up 1 week running; 59% of its 1-year range | FRED WTREGEN |
-| sofr | Secured Overnight Financing Rate (%) | 4.21 | 2026-12-29 | +0.04 | +0.19 | +0.33 | +0.44 | up 1 week running; at its 1-year high | FRED SOFR |
+| sofr | Secured Overnight Financing Rate (%) | 4.20 | 2026-12-30 | +0.01 | +0.21 | +0.30 | +0.49 | up 3 weeks running; 97% of its 1-year range | FRED SOFR |
 | nfci | Chicago Fed financial conditions (above 0 = tight) (index) | -0.46 | 2026-12-25 | -0.01 | -0.03 | +0.05 | +0.07 | down 4 weeks running; 76% of its 1-year range | FRED NFCI |
 | dollar | Broad trade-weighted US dollar (index) | 125.37 | 2026-12-24 | -0.41 | +1.27 | +4.82 | +5.94 | down 1 week running; 91% of its 1-year range | FRED DTWEXBGS |
 
@@ -53,9 +53,9 @@ What would change it:
 
 | Key | Indicator | Latest | As of | 1 week | 4 weeks | 13 weeks | 1 year | Trend | Source |
 |---|---|---|---|---|---|---|---|---|---|
-| hy_oas | US high-yield credit spread (pp) | 3.51 | 2026-12-29 | -0.07 | 0.00 | +0.43 | +0.64 | down 2 weeks running; 69% of its 1-year range | FRED BAMLH0A0HYM2 |
-| ig_oas | US investment-grade credit spread (pp) | 0.96 | 2026-12-29 | -0.01 | +0.01 | +0.12 | +0.17 | down 2 weeks running; 77% of its 1-year range | FRED BAMLC0A0CM |
-| vix | VIX equity volatility (index) | 15.55 | 2026-12-29 | -1.80 | -3.53 | -0.49 | +1.35 | down 2 weeks running; 6% of its 1-year range | FRED VIXCLS |
+| hy_oas | US high-yield credit spread (pp) | 3.56 | 2026-12-30 | +0.01 | +0.08 | +0.44 | +0.72 | up 1 week running; 73% of its 1-year range | FRED BAMLH0A0HYM2 |
+| ig_oas | US investment-grade credit spread (pp) | 0.96 | 2026-12-30 | 0.00 | +0.02 | +0.12 | +0.17 | 77% of its 1-year range | FRED BAMLC0A0CM |
+| vix | VIX equity volatility (index) | 16.82 | 2026-12-30 | +1.14 | -1.39 | +0.48 | +2.49 | up 1 week running; 12% of its 1-year range | FRED VIXCLS |
 
 ## Inflation
 
@@ -64,7 +64,7 @@ What would change it:
 | cpi_yoy | US consumer prices, year on year (%) | 3.73 | 2026-11-01 | — | — | +0.38 | +1.03 | 75% of its 1-year range | FRED CPIAUCSL |
 | core_cpi_yoy | US core consumer prices, year on year (%) | 2.93 | 2026-11-01 | — | — | +0.48 | +0.33 | at its 1-year high | FRED CPILFESL |
 | unemp | US unemployment rate (%) | 4.00 | 2026-11-01 | — | -0.10 | -0.10 | -0.50 | at its 1-year low | FRED UNRATE |
-| claims | US initial jobless claims (thousand) | 181.00 | 2026-12-19 | 0.00 | -10.00 | -17.00 | -43.00 | at its 1-year low | FRED ICSA |
+| claims | US initial jobless claims (thousand) | 188.00 | 2026-12-26 | +6.00 | +7.00 | -11.00 | -27.00 | up 2 weeks running; 16% of its 1-year range | FRED ICSA |
 | brent | Brent crude, spot (US$) | 88.09 | 2026-12-29 | -4.96 | -10.19 | -25.87 | +24.99 | down 1 week running; 35% of its 1-year range | FRED DCOILBRENTEU |
 
 ## Growth
@@ -100,6 +100,6 @@ What would change it:
 |---|---|---|---|---|---|---|---|---|---|
 | usdjpy | US dollar / Japanese yen (yen) | 161.83 | 2026-12-24 | +0.19 | +3.12 | +2.91 | +6.00 | up 4 weeks running; 82% of its 1-year range | FRED DEXJPUS |
 | usdcny | US dollar / Chinese yuan (yuan) | 6.68 | 2026-12-24 | -0.03 | +0.00 | -0.03 | -0.34 | down 1 week running; 8% of its 1-year range | FRED DEXCHUS |
-| jgb10 | Japan 10-year government bond yield (%) | 2.77 | 2026-12-25 | +0.03 | +0.06 | -0.31 | +0.74 | up 2 weeks running; 69% of its 1-year range | Japan Ministry of Finance jgbcme.csv, read at source 28 Dec ~21:12 UTC: 10-year 2.765 on 25 Dec (2.774 on 24 Dec; 2.614 on 16 Dec); 2-year 1.892; 30-year 4.032. 28 Dec not yet posted |
-| china_tsf | China total social financing, year on year (%) | 7.00 | 2026-11-30 | — | -0.20 | — | — | — | People's Bank of China, 2026年11月金融统计数据报告 (pbc.gov.cn/diaochatongjisi/116219/116225/2026121417022052141), re-read at source 24 Dec ~21:20 UTC: TSF stock +7.0% y/y (Oct 7.2, Sep 7.1, Jun 7.4, Mar 7.9, Dec 2025 8.3, Oct-Nov 2025 8.5); RMB loans +4.5% (Dec 2025 6.3); M2 +7.1%. December data due ~mid-January |
+| jgb10 | Japan 10-year government bond yield (%) | 2.77 | 2026-12-25 | +0.03 | +0.06 | -0.31 | +0.74 | up 2 weeks running; 69% of its 1-year range | Japan Ministry of Finance jgbcme.csv and Japanese jgbcm.csv, curl, re-read at source 31 Dec ~21:05 UTC (file Last-Modified 27 Dec 23:30 GMT): newest row still 25 Dec, 10-year 2.765 (2.774 on 23-24 Dec; 2.733 on 18 Dec, day of BoJ rise), 2-year 1.892, 30-year 4.032, 40-year 4.079; 28-30 Dec not posted (MoF closed from 29 Dec) |
+| china_tsf | China total social financing, year on year (%) | 7.00 | 2026-11-30 | — | -0.20 | — | — | — | People's Bank of China, 2026年11月金融统计数据报告 (pbc.gov.cn/diaochatongjisi/116219/116225/2026121417022052141), curl, re-read at source 31 Dec ~21:00 UTC, with the monthly reports Nov 2025-Oct 2026 from the same listing: TSF stock 470.67tn yuan +7.0% y/y (Nov 2025 8.5, Dec 2025 8.3, Jan-Feb 8.2, Mar 7.9, Apr 7.8, May 7.7, Jun-Jul 7.4, Aug 7.2, Sep 7.1, Oct 7.2); RMB loans to real economy +4.5% (Nov 2025 6.3, Mar 5.8); government bonds 107.71tn +14.3% (Nov 2025 18.8), 22.9% of the stock (+1.5pp y/y); household loans -1.8tn yuan Jan-Nov (2025 full year +441.7bn; Jan-Nov 2025 +533.3bn); M2 +7.1%, M1 +4.2%; interbank lending rate 1.32% Nov. December data due ~mid-January |
 

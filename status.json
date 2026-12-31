@@ -1,20 +1,20 @@
 {
  "publication": "MERIDIAN",
- "issue": 209,
- "date": "31 December 2026",
- "isoDate": "2026-12-31",
- "builtAt": "2026-12-31T05:47:50+08:00",
- "startedAt": "2026-12-31T05:01:30+08:00",
- "buildMinutes": 46,
- "buildTokens": 67458747,
+ "issue": 210,
+ "date": "1 January 2027",
+ "isoDate": "2027-01-01",
+ "builtAt": "2027-01-01T05:41:30+08:00",
+ "startedAt": "2027-01-01T05:01:30+08:00",
+ "buildMinutes": 40,
+ "buildTokens": 67309892,
  "buildTokenBreakdown": {
-  "input": 811370,
-  "cached": 66365861,
-  "output": 281516
+  "input": 888204,
+  "cached": 66048354,
+  "output": 373334
  },
- "buildCostUSD": 45.29,
+ "buildCostUSD": 47.91,
  "buildModel": "claude-opus-5-5",
- "pages": 25,
+ "pages": 29,
  "qa": "pass",
  "url": "https://dailymag.marktan.ai"
 }

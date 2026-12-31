@@ -29,7 +29,8 @@
    "desk": "The Macro Desk",
    "claim": "Base case: no Fed rate hike in 2026 (target held 3.50-3.75%)",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Fed raised 25bp on 16 Sep and 9 Dec, to 4.00-4.25% (Fed statements, read at source 31 Dec) (graded No. 210)"
   },
   {
    "issue": 57,
@@ -54,14 +55,16 @@
    "desk": "The Macro Desk",
    "claim": "BoJ moves to 1.25% by year-end 2026 (Oct the favoured meeting), per the 86% Reuters-poll consensus",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "BoJ to 1.25% on 18 Sep and 1.5% on 18 Dec (BoJ statements) (graded No. 210)"
   },
   {
    "issue": 58,
    "desk": "The Macro Desk",
    "claim": "Base case holds: no Fed rate hike in 2026 (target stays 3.50-3.75%)",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Two hikes, Sep and Dec, to 4.00-4.25% (Fed statements) (graded No. 210)"
   },
   {
    "issue": 59,
@@ -120,7 +123,8 @@
    "desk": "Macro",
    "claim": "BofA's 'lost year for gold' call — gold carves a lower high near $4,325-4,500 then sells off into late 2026 (vs the record ~$4,180 chase)",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Gold made a record US$5,594.82 on 29 Jan, not a lower high, before falling; 3,573.70 on 31 Dec (Kitco) (graded No. 210)"
   },
   {
    "issue": 64,
@@ -134,7 +138,8 @@
    "desk": "The Macro Desk",
    "claim": "BofA's gold call: a lower high near $4,325-4,500 before selling resumes into late 2026",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Record high 5,594.82 on 29 Jan, far above the band (graded No. 210)"
   },
   {
    "issue": 66,
@@ -544,7 +549,8 @@
    "desk": "The Macro Desk",
    "claim": "The Fed delivers at least one more 25bp hike this year, consistent with the dot plot (16 of 18 projecting >=1 more).",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "25bp hike on 9 Dec to 4.00-4.25% (graded No. 210)"
   },
   {
    "issue": 105,
@@ -750,7 +756,8 @@
    "desk": "The Macro Desk",
    "claim": "The Bank of Japan's policy rate is at or above 1.25 per cent on 31 December 2026.",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "1.5% from 21 Dec (BoJ, 18 Dec) (graded No. 210)"
   },
   {
    "issue": 108,
@@ -822,14 +829,16 @@
    "desk": "The Macro Desk",
    "claim": "Gold is still below its January 2026 record high.",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "3,573.70 on 31 Dec vs record 5,594.82 on 29 Jan (graded No. 210)"
   },
   {
    "issue": 109,
    "desk": "The Macro Desk",
    "claim": "The US ten-year does not close below four point five per cent while Brent holds above one hundred dollars.",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "10-year closed 4.49% on 3 Jun with Brent at US$101.69 (FRED); marginal (graded No. 210)"
   },
   {
    "issue": 109,
@@ -3891,7 +3900,8 @@
    "desk": "The Macro Desk",
    "claim": "The US 2s10s spread is wider than 35bp at the 31 December 2026 close",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "23bp: 2y 4.98, 10y 5.21 on 31 Dec (Treasury) (graded No. 210)"
   },
   {
    "issue": "135",
@@ -4046,7 +4056,8 @@
    "desk": "The Macro Desk",
    "claim": "The Fed raises at its December 2026 meeting (market-implied 92% on 16 Oct)",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "Raised 25bp on 9 Dec (graded No. 210)"
   },
   {
    "issue": "136",
@@ -4247,7 +4258,8 @@
    "desk": "The Macro Desk",
    "claim": "Gold is still below its Q2 2026 LBMA PM average of US$4,506.29 at year end",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "3,573.70 on 31 Dec (Kitco) (graded No. 210)"
   },
   {
    "issue": 140,
@@ -4625,7 +4637,8 @@
    "desk": "The Macro Desk",
    "claim": "Brent closes below US$100 on at least one session before 31 December 2026",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "83.33 on 15 Dec (FRED) (graded No. 210)"
   },
   {
    "issue": 143,
@@ -4866,14 +4879,16 @@
    "desk": "The Macro Desk",
    "claim": "Brent settles below US$100 at some point before 31 December 2026",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "83.33 on 15 Dec (FRED) (graded No. 210)"
   },
   {
    "issue": 144,
    "desk": "The Macro Desk",
    "claim": "The US ten-year inflation breakeven is above 2.50 per cent on 31 December 2026",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "2.20 on 31 Dec (Treasury) (graded No. 210)"
   },
   {
    "issue": 144,
@@ -6091,7 +6106,8 @@
    "desk": "The Macro Desk",
    "claim": "Brent reclaims $110 on a single escalation headline, showing 4 Nov was a positioning unwind rather than a regime change",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Brent high after 4 Nov was 101.81 (2 Dec, FRED) (graded No. 210)"
   },
   {
    "issue": 154,
@@ -6609,7 +6625,8 @@
    "desk": "The Macro Desk",
    "claim": "Brent is back above US$112 before the end of 2026",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "High after 4 Nov 101.81 (FRED) (graded No. 210)"
   },
   {
    "issue": 158,
@@ -10490,7 +10507,8 @@
    "desk": "The Macro Desk",
    "claim": "Call condition (new): Fed standing repo facility use tops US$50bn on any day before 31 December",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "Not met: peak US$34.0bn on 1 Dec (NY Fed); call stood (graded No. 210)"
   },
   {
    "issue": 185,
@@ -10702,7 +10720,8 @@
    "desk": "The Macro Desk",
    "claim": "Call condition (No. 186): New York Fed standing repo facility use tops US$50bn on any day before 31 December (US$8m on 7 Dec) would make funding the driver",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "Not met: December high US$34.0bn; call stood (graded No. 210)"
   },
   {
    "issue": 186,
@@ -10892,7 +10911,8 @@
    "desk": "The Macro Desk",
    "claim": "Call condition (No. 188, new): US high-yield spread closes above 4.00 points by 31 Dec (3.60 on 8 Dec)",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "Not met: peak 3.91 on 15 Dec; call stood (graded No. 210)"
   },
   {
    "issue": 188,
@@ -11090,7 +11110,8 @@
    "desk": "The Macro Desk",
    "claim": "Call condition (No. 189, new): the broad trade-weighted dollar (FRED DTWEXBGS) falls below 122 by 31 December (124.59 on 4 Dec) would change the real-rate-shock call",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "Not met: dollar low 124.56 on 9 Dec; call stood (graded No. 210)"
   },
   {
    "issue": 189,
@@ -11345,14 +11366,16 @@
    "desk": "The Macro Desk",
    "claim": "Call condition (No. 190, restated): the US high-yield spread closes above 4.00 points by 31 December (3.76 on 10 Dec, FRED)",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "Not met: peak 3.91; call stood (graded No. 210)"
   },
   {
    "issue": 190,
    "desk": "The Macro Desk",
    "claim": "Call condition (No. 190, restated): the broad trade-weighted dollar falls below 122 by 31 December (124.59 on 4 Dec, FRED)",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "Not met: low 124.56; call stood (graded No. 210)"
   },
   {
    "issue": 190,
@@ -12322,7 +12345,8 @@
    "desk": "The Macro Desk",
    "claim": "Call condition (No. 197): junk-bond spread closes above 4.00 by 31 Dec 2026 (3.71 on 17 Dec)",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "Not met: peak 3.91, 3.56 on 30 Dec; call stood (graded No. 210)"
   },
   {
    "issue": 197,
@@ -12525,28 +12549,32 @@
    "desk": "The Macro Desk",
    "claim": "Lean: VWRA NAV flat over the week; wrong below US$176 by 28 Dec",
    "check_by": "2026-12-28",
-   "outcome": null
+   "outcome": "push",
+   "result": "Never near 176, but NAV rose 1.6% rather than holding flat (graded No. 210)"
   },
   {
    "issue": 199,
    "desk": "The Macro Desk",
    "claim": "Lean: PIMCO Income small loss over the week; wrong if US 10-year closes below 4.85% by 28 Dec",
    "check_by": "2026-12-28",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Small gain instead (POEMS 1w +0.12/+0.11) (graded No. 210)"
   },
   {
    "issue": 199,
    "desk": "The Macro Desk",
    "claim": "Lean: gold lower; wrong on a close above US$3,730 by 28 Dec",
    "check_by": "2026-12-28",
-   "outcome": null
+   "outcome": "right",
+   "result": "3,656.90 to 3,593.50, never above 3,730 (Kitco) (graded No. 210)"
   },
   {
    "issue": 199,
    "desk": "The Macro Desk",
    "claim": "Lean: bitcoin lower; wrong above US$50,000 by 28 Dec",
    "check_by": "2026-12-28",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Traded US$50,681 on 25 Dec (Coinbase) (graded No. 210)"
   },
   {
    "issue": 199,
@@ -12590,28 +12618,32 @@
    "desk": "The Macro Desk",
    "claim": "Lean: VWRA flat to firmer over the week; wrong if NAV below US$177",
    "check_by": "2026-12-29",
-   "outcome": null
+   "outcome": "right",
+   "result": "181.93 to 183.17 (Vanguard) (graded No. 210)"
   },
   {
    "issue": 200,
    "desk": "The Macro Desk",
    "claim": "Lean: PIMCO Income a small loss over the week; wrong if US 10-year closes below 4.90%",
    "check_by": "2026-12-29",
-   "outcome": null
+   "outcome": "right",
+   "result": "POEMS 1w -0.23/-0.11; 10-year 5.02-5.07 (graded No. 210)"
   },
   {
    "issue": 200,
    "desk": "The Macro Desk",
    "claim": "Lean: gold lower over the week; wrong if spot closes above US$3,700",
    "check_by": "2026-12-29",
-   "outcome": null
+   "outcome": "right",
+   "result": "3,618.10 to 3,539.30 (Kitco) (graded No. 210)"
   },
   {
    "issue": 200,
    "desk": "The Macro Desk",
    "claim": "Lean: bitcoin lower over the week; wrong if it trades above US$48,000",
    "check_by": "2026-12-29",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Traded US$49,926 on 24 Dec (Coinbase) (graded No. 210)"
   },
   {
    "issue": 200,
@@ -12669,28 +12701,32 @@
    "desk": "The Macro Desk",
    "claim": "Lean: VWRA NAV flat to lower; wrong on a NAV above US$183.50",
    "check_by": "2026-12-30",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "NAV 183.63 on 24 Dec (Vanguard) (graded No. 210)"
   },
   {
    "issue": 201,
    "desk": "The Macro Desk",
    "claim": "Lean: PIMCO Income flat; wrong if the US ten-year closes above 5.10 or below 4.90",
    "check_by": "2026-12-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "10-year 5.02-5.07 through 30 Dec (graded No. 210)"
   },
   {
    "issue": 201,
    "desk": "The Macro Desk",
    "claim": "Lean: gold lower; wrong on a close above US$3,660",
    "check_by": "2026-12-30",
-   "outcome": null
+   "outcome": "right",
+   "result": "3,597.70 to 3,521.90; highest close 3,636.10 (graded No. 210)"
   },
   {
    "issue": 201,
    "desk": "The Macro Desk",
    "claim": "Lean: bitcoin's rise fades; wrong if it holds above US$47,000",
    "check_by": "2026-12-30",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Every Coinbase daily close 23-30 Dec above 47,000 (graded No. 210)"
   },
   {
    "issue": 201,
@@ -12711,7 +12747,8 @@
    "desk": "The Macro Desk",
    "claim": "Call condition: junk-bond spread closes above 4.00 points (3.57 on 21 Dec)",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "Not met; call stood (graded No. 210)"
   },
   {
    "issue": 201,
@@ -12883,28 +12920,32 @@
    "desk": "The Macro Desk",
    "claim": "VWRA lean: flat to lower; wrong on a NAV above US$183.50 on 31 Dec (NAV 181.29 on 22 Dec)",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "NAV 182.18 on 30 Dec (31 Dec NAV not yet posted; re-check) (graded No. 210)"
   },
   {
    "issue": 202,
    "desk": "The Macro Desk",
    "claim": "PIMCO Income lean: flat; wrong if the US 10-year closes above 5.10% or below 4.90% by 31 Dec (5.03 on 23 Dec)",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "10-year closed 5.21% on 31 Dec (Treasury) (graded No. 210)"
   },
   {
    "issue": 202,
    "desk": "The Macro Desk",
    "claim": "Gold lean: sideways to lower; wrong on a close above US$3,660 by 31 Dec (3,622.00 on 23 Dec)",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "3,573.70 on 31 Dec (Kitco) (graded No. 210)"
   },
   {
    "issue": 202,
    "desk": "The Macro Desk",
    "claim": "Bitcoin lean: lower; wrong if above US$49,500 on 31 Dec (46,842 on 23 Dec 21:12 UTC)",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Traded to US$51,657 on 31 Dec (graded No. 210)"
   },
   {
    "issue": 202,
@@ -12925,7 +12966,8 @@
    "desk": "The Macro Desk",
    "claim": "Call condition (kept): Junk-bond spread closes above 4.00 points by 31 Dec 2026 (3.58 on 22 Dec)",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "Not met; call stood (graded No. 210)"
   },
   {
    "issue": 202,
@@ -13086,28 +13128,32 @@
    "desk": "The Macro Desk",
    "claim": "Lean (No. 203): VWRA flat to slightly higher; wrong on a NAV below US$179 by 31 December (US$182.34 on 23 Dec, Vanguard)",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "182.18 on 30 Dec, never below 179 (graded No. 210)"
   },
   {
    "issue": 203,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 203): PIMCO Income (S$-hedged and US$ classes) flat to slightly lower; wrong if the US 10-year closes below 4.90% by 31 December (5.04 on 24 Dec, Treasury)",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "1w -0.28/-0.34 (POEMS 31 Dec); 10-year 5.21 (graded No. 210)"
   },
   {
    "issue": 203,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 203): gold sideways; wrong on a Kitco close above US$3,700 or below US$3,560 by 31 December (US$3,635.80 on 24 Dec)",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Closed 3,539.30 (29 Dec), below 3,560 (graded No. 210)"
   },
   {
    "issue": 203,
    "desk": "The Macro Desk",
    "claim": "Lean (No. 203): bitcoin capped; wrong on a Coinbase daily close above US$50,000 by 31 December (US$48,459 at 21:11 UTC 24 Dec)",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "Highest Coinbase daily close 49,949.03 (30 Dec); 31 Dec final close pending, re-check (graded No. 210)"
   },
   {
    "issue": 203,
@@ -13121,7 +13167,8 @@
    "desk": "The Macro Desk",
    "claim": "Call condition (No. 203, restated): the ICE BofA junk-bond spread closes above 4.00 points by 31 December 2026 (3.55 on 23 Dec)",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "Not met; call stood (graded No. 210)"
   },
   {
    "issue": 203,
@@ -13499,7 +13546,8 @@
    "desk": "The Macro Desk",
    "claim": "VWRA lean: firmer into year-end; wrong if NAV is below US$180 on any close by 31 Dec 2026 (183.63 on 24 Dec)",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Not firmer: 183.63 to 182.18 (graded No. 210)"
   },
   {
    "issue": 205,
@@ -13513,7 +13561,8 @@
    "desk": "The Macro Desk",
    "claim": "Gold lean: sideways, closes within US$3,580-3,700 through 31 Dec 2026; wrong on a close outside that band",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "wrong",
+   "result": "Closed 3,539.30 on 29 Dec (graded No. 210)"
   },
   {
    "issue": 205,
@@ -13590,7 +13639,8 @@
    "desk": "The Macro Desk",
    "claim": "Call condition: junk-bond spread closes above 4.00 points by 31 Dec (3.55)",
    "check_by": "2026-12-31",
-   "outcome": null
+   "outcome": "right",
+   "result": "Not met; call stood (graded No. 210)"
   },
   {
    "issue": 206,
@@ -13978,8 +14028,9 @@
    "claim": "Call condition (standing since No. 207): junk-bond spread closes above 4.00 points by 31 Dec 2026 (3.52 on 28 Dec) — expected to lapse unmet",
    "check_by": "2026-12-31",
    "issue": 208,
-   "outcome": null,
-   "page": 15
+   "outcome": "right",
+   "page": 15,
+   "result": "Lapsed unmet: 3.56 on 30 Dec, peak 3.91 (graded No. 210)"
   },
   {
    "desk": "The Rabbit Hole",
@@ -14316,6 +14367,302 @@
    "issue": 209,
    "outcome": null,
    "page": 22
+  },
+  {
+   "issue": 210,
+   "desk": "The Diary",
+   "claim": "Sapporo Snow Festival runs 4-11 Feb 2027 at Odori, Susukino and Tsudome, free entry, with a Matsumoto Castle large snow sculpture",
+   "check_by": "2027-02-11",
+   "outcome": null,
+   "page": 24
+  },
+  {
+   "issue": 210,
+   "desk": "The Diary",
+   "claim": "Grand Sumo January Tournament runs 10-24 Jan 2027 at Ryogoku Kokugikan",
+   "check_by": "2027-01-24",
+   "outcome": null,
+   "page": 24
+  },
+  {
+   "issue": 210,
+   "desk": "The Diary",
+   "claim": "Westlife play Singapore Indoor Stadium 16, 17 and 18 Jan 2027",
+   "check_by": "2027-01-18",
+   "outcome": null,
+   "page": 24
+  },
+  {
+   "issue": 210,
+   "desk": "The Diary",
+   "claim": "Chingay 2027 runs 19-20 Feb at the F1 Pit Building, 30% early bird ending 3 Jan",
+   "check_by": "2027-02-20",
+   "outcome": null,
+   "page": 24
+  },
+  {
+   "issue": 210,
+   "desk": "The Diary",
+   "claim": "YOASOBI headline the National Stadium on 20 Feb 2027",
+   "check_by": "2027-02-20",
+   "outcome": null,
+   "page": 24
+  },
+  {
+   "issue": 210,
+   "desk": "The Table",
+   "claim": "STA Western (East Coast Road) closes on 2 Jan 2027",
+   "check_by": "2027-01-03",
+   "outcome": null,
+   "page": 25
+  },
+  {
+   "issue": 210,
+   "desk": "The Kit",
+   "claim": "Withings app version 27.01, which lets GrapheneOS/microG phones use the app again, begins rolling out on Monday 4 January 2027",
+   "check_by": "2027-01-08",
+   "outcome": null,
+   "page": 9
+  },
+  {
+   "issue": 210,
+   "desk": "The Good Life",
+   "claim": "Rolex US list from 1 Jan 2027 prices the steel Daytona 126500LN at US$19,100 (from US$16,900) and the Datejust 41 126300 Jubilee at US$10,550; steel up 10-15%",
+   "check_by": "2027-01-03",
+   "outcome": null,
+   "page": 10
+  },
+  {
+   "issue": 210,
+   "desk": "The Good Life",
+   "claim": "Rolex gold and two-tone US prices essentially unchanged on 1 Jan 2027 (two-tone Daytona 126503 stays US$24,550)",
+   "check_by": "2027-01-03",
+   "outcome": null,
+   "page": 10
+  },
+  {
+   "issue": 210,
+   "desk": "The Kit",
+   "claim": "Rokid shows the Rokid Ring at CES (opens 6 Jan) with Rokid Color and Glasses 2",
+   "check_by": "2027-01-09",
+   "outcome": null,
+   "page": 9
+  },
+  {
+   "issue": 210,
+   "desk": "The Long Read",
+   "claim": "MyEG/Zetrix AI is not reinstated as a JPJ revenue collection agent",
+   "check_by": "2027-06-30",
+   "outcome": null,
+   "page": 28
+  },
+  {
+   "issue": 210,
+   "desk": "The Long Read",
+   "claim": "JPJ opens a public check of a registered runner's digital card status",
+   "check_by": "2027-06-30",
+   "outcome": null,
+   "page": 28
+  },
+  {
+   "issue": 210,
+   "desk": "The Long Read",
+   "claim": "The government has recovered less than half of the RM314m Zetrix/MyEG owes JPJ",
+   "check_by": "2027-06-30",
+   "outcome": null,
+   "page": 28
+  },
+  {
+   "issue": 210,
+   "desk": "The Long Read",
+   "claim": "No NYT, BBC, Reuters or FT feature on JPJ's runner rule or the MyEG arrears",
+   "check_by": "2027-03-31",
+   "outcome": null,
+   "page": 28
+  },
+  {
+   "issue": 210,
+   "desk": "The Macro Desk",
+   "claim": "Lean: VWRA slightly lower; wrong on a NAV above US$185 by 8 Jan (182.18 on 30 Dec)",
+   "check_by": "2027-01-08",
+   "outcome": null,
+   "page": 14
+  },
+  {
+   "issue": 210,
+   "desk": "The Macro Desk",
+   "claim": "Lean: PIMCO Income (S$-hedged and US$) a small loss; wrong if the US 10-year closes under 5.05% by 8 Jan (5.21 on 31 Dec)",
+   "check_by": "2027-01-08",
+   "outcome": null,
+   "page": 14
+  },
+  {
+   "issue": 210,
+   "desk": "The Macro Desk",
+   "claim": "Lean: gold flat to lower; wrong on a Kitco close above US$3,700 by 8 Jan (3,573.70 on 31 Dec)",
+   "check_by": "2027-01-08",
+   "outcome": null,
+   "page": 14
+  },
+  {
+   "issue": 210,
+   "desk": "The Macro Desk",
+   "claim": "Lean: bitcoin capped; wrong on a Coinbase daily close above US$52,000 by 8 Jan (49,169 at 21:13 UTC 31 Dec)",
+   "check_by": "2027-01-08",
+   "outcome": null,
+   "page": 14
+  },
+  {
+   "issue": 210,
+   "desk": "The Rabbit Hole",
+   "claim": "WCF Association Croquet World Championship is held in Wellington, NZ, 30 Jan-7 Feb 2027, with an 80-player field (109 entries)",
+   "check_by": "2027-02-08",
+   "outcome": null,
+   "page": 16
+  },
+  {
+   "issue": 210,
+   "desk": "The Rabbit Hole",
+   "claim": "Croquet England's 2027 tournament calendar opens for entries on 1 Feb 2027, including Newcomer events and a Short Croquet Series",
+   "check_by": "2027-02-02",
+   "outcome": null,
+   "page": 18
+  },
+  {
+   "issue": 210,
+   "desk": "The Rabbit Hole",
+   "claim": "Invictus RF Pro stays at A$1,980 with a 4-8 week build time",
+   "check_by": "2027-06-30",
+   "outcome": null,
+   "page": 17
+  },
+  {
+   "issue": 210,
+   "desk": "Screen & Sound",
+   "claim": "Dune: Part Three led Maoyan's New Year's Day (1 Jan) chart in China",
+   "check_by": "2027-01-02",
+   "outcome": null,
+   "page": 11
+  },
+  {
+   "issue": 210,
+   "desk": "Screen & Sound",
+   "claim": "NetEase columnist forecast: Dune: Part Three's mainland China final gross near RMB100m, below Dune (RMB268m) and Part Two (RMB359m)",
+   "check_by": "2027-01-31",
+   "outcome": null,
+   "page": 11
+  },
+  {
+   "issue": 210,
+   "desk": "Technology",
+   "claim": "Super Micro defendants answer or move to dismiss the amended securities complaint by 22 Feb 2027 (N.D. Cal. 3:26-cv-02606)",
+   "check_by": "2027-02-23",
+   "outcome": null,
+   "page": 7
+  },
+  {
+   "issue": 210,
+   "desk": "Technology",
+   "claim": "S.6088 becomes law without signature when the ten-day window closes at the end of 1 Jan in Washington; no veto",
+   "check_by": "2027-01-04",
+   "outcome": null,
+   "page": 7
+  },
+  {
+   "issue": 210,
+   "desk": "The Travel Desk",
+   "claim": "SAFCo's first levy-funded SAF is delivered into Changi's hydrant system from June 2027",
+   "check_by": "2027-07-31",
+   "outcome": null,
+   "page": 20
+  },
+  {
+   "issue": 210,
+   "desk": "The Travel Desk",
+   "claim": "Two Hotel Keihan properties join Unscripted by Hyatt on 1 April 2027",
+   "check_by": "2027-04-02",
+   "outcome": null,
+   "page": 21
+  },
+  {
+   "issue": 210,
+   "desk": "The Travel Desk",
+   "claim": "Gwanghwamun Market runs to 10 January 2027",
+   "check_by": "2027-01-11",
+   "outcome": null,
+   "page": 21
+  },
+  {
+   "issue": 210,
+   "desk": "The Travel Desk",
+   "claim": "Mona Yongpyong's season runs to 21 March 2027",
+   "check_by": "2027-03-22",
+   "outcome": null,
+   "page": 21
+  },
+  {
+   "issue": 210,
+   "desk": "The Travel Desk",
+   "claim": "Thailand's 450-baht entry fee is not collected from air arrivals before mid-2027",
+   "check_by": "2027-06-30",
+   "outcome": null,
+   "page": 23
+  },
+  {
+   "issue": 210,
+   "desk": "The Travel Desk",
+   "claim": "Chiang Rai/Mae Sai PM2.5 goes above the Thai standard (red) in the March 2027 burning season",
+   "check_by": "2027-03-31",
+   "outcome": null,
+   "page": 22
+  },
+  {
+   "issue": 210,
+   "desk": "The Travel Desk",
+   "claim": "Scoot keeps five weekly SIN-CEI flights through the 2026-27 winter",
+   "check_by": "2027-03-28",
+   "outcome": null,
+   "page": 22
+  },
+  {
+   "issue": 210,
+   "desk": "The World",
+   "claim": "Four Umno ministers (Khaled, Johari, Azalina, Noraini) attend Anwar's 6 January cabinet meeting",
+   "check_by": "2027-01-06",
+   "outcome": null,
+   "page": 4
+  },
+  {
+   "issue": 210,
+   "desk": "The World",
+   "claim": "Umno special general assembly decides its position in government on 9 January",
+   "check_by": "2027-01-09",
+   "outcome": null,
+   "page": 4
+  },
+  {
+   "issue": 210,
+   "desk": "The World",
+   "claim": "Russia-Ukraine swap of 500 prisoners a side around 7 January, during the 6-8 Jan Orthodox Christmas pause",
+   "check_by": "2027-01-08",
+   "outcome": null,
+   "page": 3
+  },
+  {
+   "issue": 210,
+   "desk": "Singapore",
+   "claim": "Tan Kiat How gives a ministerial statement on healthcare cyberattacks at the January Parliament sitting",
+   "check_by": "2027-01-31",
+   "outcome": null,
+   "page": 5
+  },
+  {
+   "issue": 210,
+   "desk": "Singapore",
+   "claim": "RTS Link opens to passengers in February 2027 after safety certification",
+   "check_by": "2027-02-28",
+   "outcome": null,
+   "page": 5
   }
  ]
 }

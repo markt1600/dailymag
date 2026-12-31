@@ -1,0 +1,233 @@
+{
+ "issue": 210,
+ "rounds": 2,
+ "reviewer": "fresh subagent, no research context",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Trump is weighing a return to major strikes on Iran, Iran says it is ready, and with tankers hitting mines near Hormuz, oil jumped more than 5%.",
+   "weakest": "Tehran now calls a 20 December truck blast that killed the chemist Aliasghar Abhari, 67, an Israeli assassination",
+   "verdict": "pass"
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 3,
+   "says": "Four Umno ministers are going back to Anwar's cabinet without their party president Zahid, before Umno itself has decided on 9 January whether it stays in government.",
+   "weakest": "Anwar took the home ministry himself, handed finance to Johan Mahmood Merican and moved Saifuddin Nasution Ismail to rural development in Zahid's place.",
+   "verdict": "pass"
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 4,
+   "says": "Wong said Singapore had more cyber incidents in December than in the previous four months combined and warned that attacks could move to disrupting services, as more breaches were disclosed the same day.",
+   "weakest": "The rest of Wong's message was steadier: growth of 5% or more for three years running, not to be counted on",
+   "verdict": "pass"
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 3,
+   "says": "In humid Singapore a dish rack rusts where water pools at joints, so pay for 18-8 steel and a weld-free floor, which the pricey la base set has and IKEA's nickel-free Ordning does not.",
+   "weakest": "And simplehuman's US$100 rack, plastic tray, costs S$290 at Metro.",
+   "verdict": "pass"
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "A shareholder suit claims middlemen bribed Super Micro staff, and paid off an Nvidia inspector, to smuggle restricted servers into China, with a trail that runs through Singapore's Megaspeed.",
+   "weakest": "CBS's report reached Hacker News on 30 December and drew two points and no comments",
+   "verdict": "pass"
+  },
+  {
+   "page": 8,
+   "desk": "The Home Lab",
+   "keep_reading": 2,
+   "says": "A Chinese firm has shown a 96GB consumer graphics card for running AI at home, but it has no price and early tests look like an entry-level card.",
+   "weakest": "Moore Threads claims 57.6 TFLOPS in FP32 and 920 TFLOPS of dense FP4 ... it claims 7x prompt speed and 2.2x output on DeepSeek-V4-Flash in llama-bench.",
+   "verdict": "rework",
+   "reason": "The 'numbers' paragraph and the tok/s rule of thumb assume the reader knows bus widths, FP4, llama-bench and mixture-of-experts, and none of it is explained. Cut to two or three numbers a general reader can follow, explain them, and drop the pull quote that just repeats the paragraph above it.",
+   "fixed": "Removed the pull quote; cut the numbers paragraph to three explained figures (96GB v 16/32GB, 920GB/s memory speed, the 7x/2.2x claim) and a plain-words speed rule of thumb.",
+   "recheck": 4
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 4,
+   "says": "Withings locked GrapheneOS phone owners out of its health app, then promised a fix two days after the project told users to ask for refunds, which shows who controls a gadget after it is sold.",
+   "weakest": "Reddit refused this desk.",
+   "verdict": "pass"
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 3,
+   "says": "Rolex reportedly raises US steel watch prices by 10 to 15% today while gold holds, although steel Daytonas still resell for about twice their list price.",
+   "weakest": "US$17,900 — How far below the steel Daytona's US$37,000 median resale price its reported new US$19,100 retail still sits",
+   "verdict": "pass"
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 4,
+   "says": "After weeks of doubt over the Dalai Lama robe, Dune: Part Three opened in China uncut but came third behind two local films, and one critic expects a small run.",
+   "weakest": "Its audiences have cooled a little: the film's IMDb score opened at 8.0 and has slipped to 7.7.",
+   "verdict": "pass"
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "A big European study finds the share of 16-year-olds in rich countries who drank by 13 has halved since 1995, and higher legal purchase ages track with the fall.",
+   "weakest": "One result cuts the other way: looser drink-drive limits for new drivers went with less drinking",
+   "verdict": "pass"
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 4,
+   "says": "An NUS review finds that one short night clearly dulls children's alertness and attention, which matters as school starts on Monday and Singapore pupils already average about 7 hours of sleep.",
+   "weakest": "an effect size of 0.17, where 0.2 is conventionally small",
+   "verdict": "pass"
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "Bitcoin lost 44% and gold 17.6% in 2026 as the US real yield rose to 3%, and the desk leans lower on all four holdings for the next week.",
+   "weakest": "Year-end tests: no Fed rise in 2026, wrong (two); ... a 2s10s gap above 0.35, wrong (0.23). Leans due 28–31 December: 11 right, 10 wrong, one push",
+   "verdict": "rework",
+   "reason": "The Scoreboard and the PIMCO line are in trader shorthand ('2s10s', 'push', run-on strings of percentages) that the reader can't decode, and 'The desk's call stands (p15)' points to a call that was never explained. Turn the Scoreboard into a few plain sentences and explain the real-yield idea once, clearly.",
+   "fixed": "Explained real yield once in plain words; spelled out the standing call; rewrote PIMCO and the Scoreboard as plain sentences.",
+   "recheck": 3
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "China's households paid down debt this year while government borrowing filled the gap, so credit growth slowed to 7%.",
+   "weakest": "Japan is moving the other way. The Bank of Japan raised its rate to 1.5 per cent on 18 December",
+   "verdict": "rework",
+   "reason": "The page drifts off China: the yuan and yen sentence, the Bank of Japan paragraph and 'The Call' box about the Fed and real rates have nothing to do with the households story. Either tie each one back to China's slowdown or cut it, and say what household deleveraging means for the reader's fund.",
+   "fixed": "Cut the Bank of Japan paragraph and yen line; tied the yuan and The Call to China's slowdown; added what household deleveraging means for the all-world fund.",
+   "recheck": 3
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Croquet is a mostly retired lawn game that Egypt dominates, and Mohamed Nasr has just won its golf-croquet world title again twenty years after his first.",
+   "weakest": "Croquet England had cheered four players into the knockout: Euan Burridge, Sam Cuthbert, Stephen Mulliner and Dominic Nunns.",
+   "verdict": "pass"
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "A serious croquet mallet costs from about £155 to A$1,980, and because the rules limit design, the extra money mostly buys feel, balance and durability.",
+   "weakest": "Jaques London lists its wooden Hurlingham at £366.99, down from £440.99.",
+   "verdict": "pass"
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 2,
+   "says": "Croquet has no big community online, Singapore has no club (only gateball at Bedok), and Croquet England's 2027 Newcomer days let a beginner play a friend first.",
+   "weakest": "Croquet Scores logs results; on New Year's Eve it was following a midsummer open in Victoria, Australia.",
+   "verdict": "rework",
+   "reason": "This is a grab-bag of websites, novelty formats, a sextuple peel and a glossary, under a headline about a minor Newcomer rule that the page repeats three times. Lead with the reader's real question, which is how to start playing from Singapore, and build the page around that.",
+   "fixed": "Rebuilt the page around starting croquet from Singapore (Bedok gateball, Hong Kong and Perth lawns, a first ninety days); Newcomer rule reduced to one line.",
+   "recheck": 4
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 3,
+   "says": "A Mississippi trial found that only training with heavy weights raised novices' one-rep maximum, which suggests maximal strength is partly a skill you have to practise.",
+   "weakest": "The Chatter lists influencer 'wellness peptides' such as BPC-157 and private full-body MRI, which found cancer in 1.57 per cent of 9,000-plus people scanned.",
+   "verdict": "rework",
+   "reason": "The Chatter box is about the BMJ's list of health fads, peptides and MRI scans, not heavy lifting. Replace it with reaction to the trial or a box on the lifting question, and be clearer that the gain is under a kilogram before the page tells the reader to change their routine.",
+   "fixed": "Replaced the off-topic Chatter with Stronger by Science reaction to the heavy-load question; moved the under-a-kilogram caveat to paragraph two.",
+   "recheck": 4
+  },
+  {
+   "page": 20,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "Singapore's new sustainable-fuel levy adds S$1 to S$41.60 to tickets sold since 1 October for flights leaving Changi from today, though the first fuel it buys arrives only in June.",
+   "weakest": "Executive Traveller expects a higher target to bring a higher levy, while transit passengers pay nothing.",
+   "verdict": "pass"
+  },
+  {
+   "page": 21,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "From today SIA and Scoot refuse power banks above 100Wh and allow at most two, but a typical 20,000mAh pack is about 74Wh and still fine.",
+   "weakest": "Emirates allows one.",
+   "verdict": "pass"
+  },
+  {
+   "page": 22,
+   "desk": "The Travel Desk",
+   "keep_reading": 3,
+   "says": "Scoot's non-stop to Chiang Rai makes the far north of Thailand a long weekend, best taken before mid-February when the burning-season smoke arrives.",
+   "weakest": "by late March 2026 its border district was in the red.",
+   "verdict": "pass"
+  },
+  {
+   "page": 23,
+   "desk": "The Travel Desk",
+   "keep_reading": 2,
+   "says": "Chiang Rai's temples, Mae Salong's tea and its khao soi earn the trip, and the Anantara's walked-not-ridden elephants are still captive.",
+   "weakest": "Anantara Golden Triangle adds a pool tent above three borders",
+   "verdict": "rework",
+   "reason": "The headline and first paragraph are about a single new hotel tent, which is not what the page is about or why it matters. Lead with what earns the trip (the temples, the tea hills, the food) and move the tent down to a line in the hotel section.",
+   "fixed": "Led on the temples, tea and food with a new headline on the White Temple fee; Anantara's tent reduced to one hotel line.",
+   "recheck": 3
+  },
+  {
+   "page": 24,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "The Sapporo Snow Festival, free from 4 to 11 February with a Matsumoto Castle sculpture, heads a list of events worth booking in Singapore and Japan this quarter.",
+   "weakest": "Others salute America's 250th year and a new New Chitose–Vancouver direct flight.",
+   "verdict": "pass"
+  },
+  {
+   "page": 25,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "New openings include a brisket house in an Admiralty bungalow, a garden café in Kampong Bugis and a Toa Payoh Hokkien mee stall, and Katong's STA Western closes on 2 January.",
+   "weakest": "Three of this page's four venues rest on a single SETHLUI list that says nothing about who paid for the meals.",
+   "verdict": "pass"
+  },
+  {
+   "page": 26,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "From today Malaysia's JPJ serves only registered runners at its counters, in the same quarter that it found MyEG, its biggest collection agent, had kept RM314 million of road-tax money.",
+   "weakest": "In the same quarter, Malaysia gave the man with the folder a card and found out how much money the company with the app was holding.",
+   "verdict": "pass"
+  },
+  {
+   "page": 27,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "MyEG's parent collapsed from RM6.7 billion to RM208 million after a blockchain spending spree, and it is now offering to repay the arrears in exchange for getting its collection role back.",
+   "weakest": "The debtor's best security was the seat at the counter itself.",
+   "verdict": "pass"
+  },
+  {
+   "page": 28,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "Britain dealt with large middlemen by keeping public money out of the agent's hands, Japan licensed its small ones until they became a profession, and Malaysia is now doing both.",
+   "weakest": "A middleman is the price a state charges, without printing it, for a door it has not made easy to open.",
+   "verdict": "pass"
+  }
+ ]
+}

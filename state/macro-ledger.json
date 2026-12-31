@@ -1521,6 +1521,10 @@
     {
      "date": "2026-12-28",
      "value": 4.85
+    },
+    {
+     "date": "2026-12-29",
+     "value": 4.85
     }
    ],
    "name": "US 2-year Treasury yield",
@@ -3051,6 +3055,10 @@
     {
      "date": "2026-12-28",
      "value": 5.04
+    },
+    {
+     "date": "2026-12-29",
+     "value": 5.07
     }
    ],
    "name": "US 10-year Treasury yield",
@@ -4581,6 +4589,10 @@
     {
      "date": "2026-12-28",
      "value": 2.87
+    },
+    {
+     "date": "2026-12-29",
+     "value": 2.89
     }
    ],
    "name": "US 10-year real yield (TIPS)",
@@ -6115,6 +6127,10 @@
     {
      "date": "2026-12-29",
      "value": 2.18
+    },
+    {
+     "date": "2026-12-30",
+     "value": 2.16
     }
    ],
    "name": "US 10-year breakeven inflation",
@@ -7649,6 +7665,10 @@
     {
      "date": "2026-12-29",
      "value": 0.22
+    },
+    {
+     "date": "2026-12-30",
+     "value": 0.23
     }
    ],
    "name": "US 10-year minus 2-year",
@@ -11035,6 +11055,10 @@
     {
      "date": "2026-12-30",
      "value": 0.6
+    },
+    {
+     "date": "2026-12-31",
+     "value": 22.276
     }
    ],
    "name": "Fed overnight reverse repo",
@@ -12891,6 +12915,10 @@
     {
      "date": "2026-12-29",
      "value": 4.21
+    },
+    {
+     "date": "2026-12-30",
+     "value": 4.2
     }
    ],
    "name": "Secured Overnight Financing Rate",
@@ -14759,10 +14787,6 @@
   "hy_oas": {
    "readings": [
     {
-     "date": "2025-06-19",
-     "value": 3.16
-    },
-    {
      "date": "2025-06-20",
      "value": 3.13
     },
@@ -16361,6 +16385,10 @@
     {
      "date": "2026-12-29",
      "value": 3.51
+    },
+    {
+     "date": "2026-12-30",
+     "value": 3.56
     }
    ],
    "name": "US high-yield credit spread",
@@ -16372,10 +16400,6 @@
   },
   "ig_oas": {
    "readings": [
-    {
-     "date": "2025-06-19",
-     "value": 0.88
-    },
     {
      "date": "2025-06-20",
      "value": 0.88
@@ -17975,6 +17999,10 @@
     {
      "date": "2026-12-29",
      "value": 0.96
+    },
+    {
+     "date": "2026-12-30",
+     "value": 0.96
     }
    ],
    "name": "US investment-grade credit spread",
@@ -17986,10 +18014,6 @@
   },
   "vix": {
    "readings": [
-    {
-     "date": "2025-06-19",
-     "value": 22.17
-    },
     {
      "date": "2025-06-20",
      "value": 20.62
@@ -19565,6 +19589,10 @@
     {
      "date": "2026-12-29",
      "value": 15.55
+    },
+    {
+     "date": "2026-12-30",
+     "value": 16.82
     }
    ],
    "name": "VIX equity volatility",
@@ -20100,11 +20128,15 @@
     },
     {
      "date": "2026-12-12",
-     "value": 181.0
+     "value": 180.0
     },
     {
      "date": "2026-12-19",
-     "value": 181.0
+     "value": 182.0
+    },
+    {
+     "date": "2026-12-26",
+     "value": 188.0
     }
    ],
    "name": "US initial jobless claims",
@@ -20116,10 +20148,6 @@
   },
   "brent": {
    "readings": [
-    {
-     "date": "2025-06-19",
-     "value": 80.37
-    },
     {
      "date": "2025-06-20",
      "value": 78.73
@@ -25797,8 +25825,7 @@
     {
      "date": "2026-12-25",
      "value": 2.765,
-     "source": "Japan Ministry of Finance jgbcme.csv, read at source 28 Dec ~21:12 UTC: 10-year 2.765 on 25 Dec (2.774 on 24 Dec; 2.614 on 16 Dec); 2-year 1.892; 30-year 4.032. 28 Dec not yet posted",
-     "issue": 207
+     "source": "Japan Ministry of Finance jgbcme.csv and Japanese jgbcm.csv, curl, re-read at source 31 Dec ~21:05 UTC (file Last-Modified 27 Dec 23:30 GMT): newest row still 25 Dec, 10-year 2.765 (2.774 on 23-24 Dec; 2.733 on 18 Dec, day of BoJ rise), 2-year 1.892, 30-year 4.032, 40-year 4.079; 28-30 Dec not posted (MoF closed from 29 Dec)"
     }
    ],
    "name": "Japan 10-year government bond yield",
@@ -25825,7 +25852,7 @@
     {
      "date": "2026-11-30",
      "value": 7.0,
-     "source": "People's Bank of China, 2026年11月金融统计数据报告 (pbc.gov.cn/diaochatongjisi/116219/116225/2026121417022052141), re-read at source 24 Dec ~21:20 UTC: TSF stock +7.0% y/y (Oct 7.2, Sep 7.1, Jun 7.4, Mar 7.9, Dec 2025 8.3, Oct-Nov 2025 8.5); RMB loans +4.5% (Dec 2025 6.3); M2 +7.1%. December data due ~mid-January"
+     "source": "People's Bank of China, 2026年11月金融统计数据报告 (pbc.gov.cn/diaochatongjisi/116219/116225/2026121417022052141), curl, re-read at source 31 Dec ~21:00 UTC, with the monthly reports Nov 2025-Oct 2026 from the same listing: TSF stock 470.67tn yuan +7.0% y/y (Nov 2025 8.5, Dec 2025 8.3, Jan-Feb 8.2, Mar 7.9, Apr 7.8, May 7.7, Jun-Jul 7.4, Aug 7.2, Sep 7.1, Oct 7.2); RMB loans to real economy +4.5% (Nov 2025 6.3, Mar 5.8); government bonds 107.71tn +14.3% (Nov 2025 18.8), 22.9% of the stock (+1.5pp y/y); household loans -1.8tn yuan Jan-Nov (2025 full year +441.7bn; Jan-Nov 2025 +533.3bn); M2 +7.1%, M1 +4.2%; interbank lending rate 1.32% Nov. December data due ~mid-January"
     }
    ],
    "name": "China total social financing, year on year",
@@ -26002,6 +26029,11 @@
      "date": "2026-12-29",
      "value": 183.17,
      "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk/professional/product/etf/equity/9679), curl, read at source 30 Dec ~21:10 UTC: NAV US$183.1728 at closure 29 Dec (-US$0.0279, -0.02%; 28 Dec US$183.2007); market price EUR 172.06, GBP 143.46 on 30 Dec; NAV 52-week high 195.6216 (13 Aug), low 161.3506 (30 Mar)"
+    },
+    {
+     "date": "2026-12-30",
+     "value": 182.18,
+     "source": "Vanguard FTSE All-World UCITS ETF (USD) Acc product page (vanguard.co.uk/professional/product/etf/equity/9679), curl, read at source 31 Dec ~21:10 UTC: NAV US$182.18 at closure 30 Dec (-US$0.99, -0.54%); 31 Dec NAV not yet posted; GBP market value 142.84 on 31 Dec (-0.43%); NAV 52-week high 195.62, low 161.35; portfolio 30 Nov: US 62.86, Japan 5.92, Taiwan 3.11, China 2.30, South Korea 2.09, India 1.83, Australia 1.56; FTSE All-World factsheet still 30 Nov (YTD total return 8.0%, 2025 23.1%)"
     }
    ],
    "name": "VWRA, Vanguard FTSE All-World UCITS ETF, NAV",
@@ -26184,6 +26216,11 @@
      "date": "2026-12-30",
      "value": -0.23,
      "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), curl, read at source 30 Dec ~21:08 UTC, changed since 29 Dec (undated, no price; Morningstar data): 1w -0.2307, 1m -0.4603, 3m +1.2975, 6m -3.9618, YTD -3.7738, 1y -3.8625, 3y ann. 2.1412; 12m dividend yield 6.84%; last distribution S$0.046157 ex 25 Nov"
+    },
+    {
+     "date": "2026-12-31",
+     "value": -0.275,
+     "source": "POEMS fund finder, PIMCO GIS Income Admin SGD Hedged (IE00B91RQ825), curl, read at source 31 Dec ~21:15 UTC, changed since 30 Dec (undated, no price; Morningstar data): 1w -0.2750, 1m -0.5045, 3m +1.2525, 6m -3.6922, YTD -3.8165, 1y -3.9172, 3y ann. 2.1260; 12m dividend yield 6.84%; distribution S$0.046157 ex 30 Dec (pay 31 Dec)"
     }
    ],
    "name": "PIMCO GIS Income Fund, SGD-hedged class, 1-week total return",
@@ -26367,6 +26404,11 @@
      "date": "2026-12-30",
      "value": 3521.9,
      "source": "Kitco live gold (kitco.com/charts/gold), curl, read at source 30 Dec ~21:10 UTC, page stamp Dec 30 2026 4:08 p.m. ET: bid 3,521.90, -20.30 (-0.57%) from previous close (3,542.20); day range 3,513.00-3,573.70"
+    },
+    {
+     "date": "2026-12-31",
+     "value": 3573.7,
+     "source": "Kitco live gold (kitco.com/charts/gold), curl, read at source 31 Dec ~21:12 UTC, page stamp Dec 31 2026 4:11 p.m. ET: bid 3,573.70, +48.60 (+1.38%) from previous close (3,525.10); day range 3,508.50-3,594.80. Year: end-2025 4,339.65, record 5,594.82 on 29 Jan, low 3,426.35 on 25 Nov (investingLive, Itai Levitan, 27 Dec, citing Reuters): 2026 -17.6% (desk's arithmetic)"
     }
    ],
    "name": "Gold, spot",
@@ -26378,10 +26420,6 @@
   },
   "btc": {
    "readings": [
-    {
-     "date": "2025-06-19",
-     "value": 103317.8
-    },
     {
      "date": "2025-06-20",
      "value": 102160.03
@@ -28612,7 +28650,11 @@
     },
     {
      "date": "2026-12-29",
-     "value": 47982.14
+     "value": 49949.03
+    },
+    {
+     "date": "2026-12-30",
+     "value": 51487.33
     }
    ],
    "name": "Bitcoin, Coinbase",
@@ -28795,6 +28837,11 @@
      "date": "2026-12-30",
      "value": -0.11,
      "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), curl, read at source 30 Dec ~21:08 UTC, changed since 29 Dec (undated, no price; Morningstar data): 1w -0.1110, 1m -0.1110 (as printed, identical), 3m +1.8947, 6m -2.8664, YTD -1.5583, 1y -1.6639, 3y ann. 4.0500; 12m dividend yield 6.60%; last distribution US$0.0496 ex 25 Nov"
+    },
+    {
+     "date": "2026-12-31",
+     "value": -0.337,
+     "source": "POEMS fund finder, PIMCO GIS Inc E USD Inc (IE00B8K7V925), curl, read at source 31 Dec ~21:15 UTC, changed since 30 Dec (undated, no price; Morningstar data): 1w -0.3370, 1m -0.3370 (as printed, identical), 3m +1.7770, 6m -2.6719, YTD -1.6721, 1y -1.7735, 3y ann. 4.0099; 12m dividend yield 6.60%; distribution US$0.0496 ex 30 Dec"
     }
    ],
    "name": "PIMCO GIS Income Fund, USD class, 1-week total return",
@@ -28818,19 +28865,19 @@
    ]
   },
   {
-   "issue": 209,
-   "date": "2026-12-31",
+   "issue": 210,
+   "date": "2027-01-01",
    "regime": "A real-rate shock: the Federal Reserve tightening",
    "since": 162,
    "triggers": [
-    "US 10-year real yield closes below 2.60% by 15 Jan 2027 (2.90 on 30 Dec, Treasury real curve)",
+    "US 10-year real yield closes below 2.60% by 15 Jan 2027 (3.01 on 31 Dec, Treasury real curve, its 2026 high)",
     "Core PCE prices, year on year, fall below 3.2% in December's figures (BEA, 28 Jan 2027; 3.4 in November)",
-    "US 10-year breakeven inflation closes above 2.50% by 31 Mar 2027, an inflation scare rather than a real-rate shock (2.18 on 29 Dec)",
-    "Junk-bond spread closes above 4.00 points by 31 Mar 2027, a credit squeeze taking over from rates (3.51 on 29 Dec; replaces the 31 Dec 2026 test, which lapsed unmet)"
+    "US 10-year breakeven inflation closes above 2.50% by 31 Mar 2027, an inflation scare rather than a real-rate shock (2.20 on 31 Dec, Treasury nominal less real)",
+    "Junk-bond spread closes above 4.00 points by 31 Mar 2027, a credit squeeze taking over from rates (3.56 on 30 Dec)"
    ]
   }
  ],
- "fetched": "2026-12-30T21:03:27Z",
+ "fetched": "2026-12-31T21:03:07Z",
  "fetch_errors": {},
  "holds": {
   "fwd_eps": {
@@ -28858,12 +28905,12 @@
    "reason": "18 Dec NAV unread: Vanguard product pages vanguard.co.uk/professional, vanguard.co.uk/uk-fund-directory and de.vanguard all returned HTTP 403 to WebFetch on 19 Dec; justETF shows no NAV; LSE close US$180.86 on 18 Dec (Yahoo VWRA.L header, table lacks the row) printed instead; 17 Dec NAV 178.24 stands"
   },
   "equity_flows": {
-   "issue": 209,
-   "reason": "ICI combined flows unread at source 30 Dec ~21:15 UTC, sixth straight issue: www.ici.org refused HTTP 403 to curl with a Chrome browser UA and Accept headers on /research/stats/combined_flows, /news-release, /rss.xml, home page and /statistical-report; WebFetch 403 on combined_flows; PR Newswire ICI newsroom (prnewswire.com/news/investment-company-institute) carries no weekly-flow release; web search found no named report quoting ICI's weeks to 16/23 Dec (LSEG Lipper global flows via The Star 28 Dec exist but are not ICI and not substituted). Needs a human read"
+   "issue": 210,
+   "reason": "ICI combined flows unread at source 31 Dec, seventh straight issue: ici.org refuses automated requests (HTTP 403, per Nos. 204-209), not attempted per desk instruction; no public news report quoting ICI's weekly estimate for weeks to 16/23 Dec turned up in this issue's searches. Needs a human read; do not print it"
   },
   "bond_flows": {
-   "issue": 209,
-   "reason": "ICI combined flows (bond) unread at source 30 Dec ~21:15 UTC, sixth straight issue: same refusals as equity_flows (ici.org HTTP 403 to browser-UA curl and WebFetch on combined_flows, news-release, rss, home; no PR Newswire weekly release; no named report quoting ICI found). Needs a human read"
+   "issue": 210,
+   "reason": "ICI combined flows (bond) unread at source 31 Dec, seventh straight issue: ici.org refuses automated requests (HTTP 403), not attempted per desk instruction; no named news report quoting ICI's weekly bond-fund estimate found. Needs a human read; do not print it"
   }
  }
 }
