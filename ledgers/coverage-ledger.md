@@ -4,6 +4,56 @@
 
 |Subject|Type|Last covered|Last peg covered|Status / next peg|
 |US jets strike Havana's Casablanca shipyard; Cuba severs ties with the US|World|No. 207|28 Dec strike (Trump: 32 guided bombs on drone sites; Havana: 1 hurt); Cuba cuts relations; UN sessions requested.|Next peg = UN sessions, War Powers vote, second strike.|
+|Doormats (coir, rubber backing, WaterHog, Maine rope mats)|The Atelier|No. 211|Atelier category run, No. 211; NE monsoon wet phase|Advance on a new peg only.|
+|AnimeJapan 2027 (Intex Osaka)|The Diary|No. 211|official outline: public days 27-28 Mar, first edition outside Tokyo; prices unannounced|Advance on a new peg only.|
+|Moulin Rouge! The Musical, Singapore|The Diary|No. 211|DELTA: run now listed to 28 Mar (was 14 Mar at May on-sale)|Advance on a new peg only.|
+|Grand Sumo March 2027 (Osaka)|The Diary|No. 211|sale opens 6 Feb; January tournament sold out on all dates|Advance on a new peg only.|
+|BŌTO Grill & Wine Bar (Tanglin Mall)|The Diary|No. 211|opening run: opened 15 Dec, dry-aged fish, chef Kunihiro Moroi|Advance on a new peg only.|
+|M Stand (Suntec City)|The Diary|No. 211|verdict run (first No. 201): second outlet at 160 Orchard Road early 2027; Eatbook 'steeper side'; no scored review|Advance on a new peg only.|
+|Fordham student-teacher developmental relationships and motivation (Zareian Jahromi, Child Dev, 22 Dec 2026)|The Family Desk|No. 211|No. 211 p12 lead; n=1,573, mean age 12.74; indirect beta 0.11 via SEL, direct -0.04|Next peg = full text or expert reaction.|
+|MOE classroom-redesign pilot in three secondary schools (Commonwealth, Deyi, Jurongville) from Jan 2027|The Family Desk|No. 211|No. 211 p12 (para 4): announced 16 Sep 2026; teachers may focus on two of form teachership/CCA/committee work|Next peg = first evaluation or wider rollout.|
+|Beijing Normal friends' stress-mindset study (Zhang ... Niu, J Youth Adolesc, 21 Dec 2026)|The Family Desk|No. 211|No. 211 p13 lead; 386 dyads, mean age 12.77|Next peg = full text or replication.|
+|Collishaw & Armitage JCPP editorial on youth mental-health trends (29 Dec 2026)|The Family Desk|No. 211|No. 211 p12 brief. Discrete.|Advance on a new peg only.|
+|Danish 11 for Health national cluster RCT (Krustrup, BMJ Open SEM, 30 Dec 2026)|The Family Desk|No. 211|No. 211 p13 brief; 5,745 children, DBP -1.8 mmHg, no aerobic gain; DBU co-funded. Discrete.|Advance on a new peg only.|
+|MOE Teacher Workspace rollout to all schools by 2027|The Family Desk|No. 211|No. 211 p12 brief (MOE 16 Sep 2026). Discrete.|Advance on a new peg only.|
+|2027-intake Sec 1 posting COPs and transfer appeals|The Family Desk|No. 211|No. 211 p13 brief: postings 18 Dec; Chung Cheng High (Yishun) 11/22/27; NJC appeal outcomes by 4 Jan|Next peg = appeal outcomes.|
+|Oura IPO / S-1/A amendment 2 (FY2026 results)|The Kit / The Good Life|No. 211|Filed 30 Dec 2026: revenue US$1.747bn, net income US$136.5m, 4.36m rings, 5.85m paid members, range blanked after US$15.6bn valuation pushback (WSJ via Quartz)|Next peg: new price range / pricing.|
+|Rolex 2027 price list (confirmed, live 1 Jan)|The Kit / The Good Life|No. 211|Delta on No. 210: confirmed via Uhren-Nerd rolex.com check, France/Japan/UK figures, Jubilee premium doubled; Ben's resale-vs-retail inversion. Singapore still unread|Next peg: Singapore list or a mid-year gold move.|
+|Garmin Instinct 4 Pro / Instinct 4 Solar (beta-forum leak)|The Kit / The Good Life|No. 211|Brief: beta forum 28 Dec; Quandt from EUR450, 40/45/50mm|Next peg: official launch.|
+|Noise Alt Watch (agentic AI smartwatch)|The Kit / The Good Life|No. 211|Brief: unveiled 31 Dec ahead of CES 6-9 Jan; no price/date.|Advance on a new peg only.|
+|Ben's Watches 2027 predictions|The Kit / The Good Life|No. 211|Brief: Aquanaut anniversary 80%, Omega 1957 trilogy 70th 90%, smaller Sea-Dweller 40%.|Advance on a new peg only.|
+|Vietnam craft liquor (rượu thủ công) under QCVN 30:2026/BCT|The Long Read|No. 211|in force 1 Jan 2027; excise 65→70% same day; draft decree abolishing liquor licences|Advance on a new peg only.|
+|US December jobs report / Fed rate path|The Macro Desk|No. 211|BLS release 8 Jan; Dec FOMC minutes 30 Dec read at source|Advance on a new peg only.|
+|US equity valuation: Shiller CAPE and Excess CAPE Yield|The Macro Desk|No. 211|Shiller December data (ECY 0.96%, lowest December since 2001); TIPS 3.01% above CAPE earnings yield|Advance on a new peg only.|
+|Competitive Scrabble|The Rabbit Hole|No. 211|Kamath wins WESPA's inaugural Summit Cup, Malta, Dec 2026|Advance on a new peg only.|
+|2026 calendar-year box office (North America US$10.45bn; China RMB34.11bn)|Screen & Sound + Fitness|No. 211|Year closed 31 Dec; BOM/The Numbers tallies and China Film Administration release, 1 Jan 2027|Next peg = Comscore final / 2027 first-quarter pace.|
+|Bhandari et al., GLP-1 initiation and device-measured steps (JAMA Netw Open, 29 Dec 2026)|Screen & Sound + Fitness|No. 211|Fitness LEAD - n=1,489 (539 v 950), All of Us wearables; steps DiD -48.1/day (CI -208.7 to 112.6), MVPA -1.53 min/d, weight -5.19kg; controls -196 steps|Next peg = expert reaction or an RCT with exercise arm.|
+|Thompson et al., BFR treadmill walking and VO2max (J Physiol, 31 Dec 2026)|Screen & Sound + Fitness|No. 211|Fitness brief - n=6 BFR v 4 controls, VO2max +~4% via leg blood-flow redistribution.|Advance on a new peg only.|
+|Dune: Part Three China New Year's Day|Screen & Sound + Fitness|No. 211|p11 brief delta (No. 210 callback): led at 13:43, third by 21:00 behind Doomsday (past RMB1.08bn in China).|Advance on a new peg only.|
+|China draft Artificial Intelligence Law (NPC, 81 articles, comment to 29 Jan 2027)|Technology|No. 211|Full text published 31 Dec 2026; first reading 28 Dec|Next peg = comment close 29 Jan, second reading, critical-AI definition.|
+|Samsung / SK hynix China-fab US annual equipment licences (post-VEU)|Technology|No. 211|Brief No. 211: 2026 licences expired 31 Dec, no renewal reported|Next peg = 2027 licence decision.|
+|Agnes AI Agnes 3.1 Flash (Singapore, 42B/4.4B active, Apache-2.0)|Technology|No. 211|Released 31 Dec 2026; owner tok/s; Qwen-lineage question|Next peg = independent benchmark or Agnes statement on base model.|
+|Anthropic chat-title data to Sift (Jun 2024-Dec 2026)|Technology|No. 211|Brief No. 211 (The Verge 1 Jan)|Next peg = Anthropic privacy principles / vendor audit publication.|
+|Japan arrival card law-compliance question|The Travel Desk|No. 211|MOJ ordinance 28 Dec 2026; effective 29 Jan 2027; 1,472 public comments; Visit Japan Web date unconfirmed (p20 lead).|Advance on a new peg only.|
+|SIA fleet freeze and Boeing 777-9 / GE9X mid-seal delay|The Travel Desk|No. 211|Mainly Miles 30 Dec: no delivery since 19 Sep, 777-300ER retirement dropped, 155 registered/150 active, avg 8.7 yrs; GE first seal fix failed (Bloomberg 14 Dec) (p21 lead).|Advance on a new peg only.|
+|Amex Platinum Charge (Singapore) 2027 cuts|The Travel Desk|No. 211|Wine credit S$400 axed; Plat Stay 74->44 hotels, all 34 overseas Banyan Tree out; fee S$1,744 (MileLion 1 Jan, single-sourced) (p21 brief).|Advance on a new peg only.|
+|BOC Elite Miles KrisFlyer transfer fee waived|The Travel Desk|No. 211|Free from 24 Dec (was S$30.56) (p21 brief).|Advance on a new peg only.|
+|Kris+ Audio House 8 mpd|The Travel Desk|No. 211|15-31 Jan 2027, in store only (p21 brief).|Advance on a new peg only.|
+|Changi departure fees 1 Apr 2027|The Travel Desk|No. 211|PSSF +S$3 to S$49.40, aviation levy +S$2 to S$10 (CAAS 2024) (p20 brief).|Advance on a new peg only.|
+|RTS Link feeder bus 968|The Travel Desk|No. 211|SMRT from 31 Jan 2027; opening still 'February' (p20 brief).|Advance on a new peg only.|
+|Jeju Airport New Year's Day cancellations|The Travel Desk|No. 211|52 flights, 1 Jan 2027 (p20 brief).|Advance on a new peg only.|
+|Sapporo & Otaru (Grand Tour)|The Travel Desk|No. 211|Snow Festival 4-11 Feb 2027 inside SIAF2027; SQ660 3x weekly from 30 Jan (pp22-23).|Advance on a new peg only.|
+|Sapporo International Art Festival 2027 (SIAF2027 'Planet Snow')|The Travel Desk|No. 211|16 Jan-21 Feb 2027, 34 artists, 11 venues (first coverage since No. 20).|Advance on a new peg only.|
+|Otaru Snow Light Path 2027 (29th)|The Travel Desk|No. 211|6-13 Feb; organisers' sponsor appeal cites 'very severe economic situation' (new angle vs No. 203 Diary row).|Advance on a new peg only.|
+|US 35% tariff on Canadian cars and core parts (31 Dec 2026 proclamation)|The World + Singapore|No. 211|No. 211 p3 lead; White House fact sheet 31 Dec; Carney 'entirely unjustified'; effective within a week of an unpublished FR notice; LeBlanc talks 2-3 Jan|Next peg = FR notice / deal / Canadian retaliation.|
+|Connected Vehicle Security Act (US ban on Chinese-linked cars, signed 30 Dec)|The World + Singapore|No. 211|No. 211 p3 Beijing panel only; MOFCOM countermeasures promised. Technology desk may own it.|Advance on a new peg only.|
+|UNIFIL mandate end and withdrawal (Lebanon)|The World + Singapore|No. 211|No. 211 p4; mandate ended 31 Dec 2026, drawdown from 1 Jan, 7,485 troops/45 countries; Malaysia 515; Council decides by 31 Mar|Next peg = 31 Mar decision or major withdrawal incident.|
+|Singapore Counselling Centre / Mindlistic breach|The World + Singapore|No. 211|No. 211 p5 lead; 28 Dec intrusion, 8,700 clients, 780 with records; US$50k ransom refused; dark-web listing 29 Dec|Next peg = PDPC finding or arrest of the seller.|
+|Plaud AI recorder breach|The World + Singapore|No. 211|No. 211 p5 body; recordings/transcripts accessed in AWS storage (detected 15 Dec, notice 31 Dec).|Advance on a new peg only.|
+|SPF EDDIES/SONAR e-services breach|The World + Singapore|No. 211|No. 211 p5 body; 200+ people, vendor misconfiguration, detected 26 Dec.|Advance on a new peg only.|
+|Singaporeans detained in Guangxi (pyramid selling)|The World + Singapore|No. 211|No. 211 p5 brief; 19 of 52 released (MFA 1 Jan).|Advance on a new peg only.|
+|Iran: Trump 'nothing imminent'; Tehran regional FM meeting|The World + Singapore|No. 211|No. 211 p3 brief; delta on No. 210.|Advance on a new peg only.|
+|Kashmir Gurez avalanches|The World + Singapore|No. 211|No. 211 p4 brief; toll 72 (from 65 in No. 210).|Advance on a new peg only.|
 |US weighs resuming major strikes on Iran; Araghchi at Minab|World|No. 210|30 Dec Mar-a-Lago meeting (NYT/Axios); Araghchi 31 Dec "locked and loaded"; Brent +5% to $89.46; Iran claims 13 tankers mined in two days.|Next peg = Trump decision (by 15 Jan).|
 |Umno ministers return to Anwar's cabinet without Zahid|World|No. 210|31 Dec deadline: four confirmed for 6 Jan cabinet; Umno decides 9 Jan.|Next peg = 6 Jan cabinet; 9 Jan assembly.|
 |PM Wong New Year message 2027 and the December cyber surge|Singapore|No. 210|31 Dec: December incidents > Aug–Nov combined; Cordlife, Income/MHC, Pick! breaches.|Next peg = Tan Kiat How statement (Jan sitting); CSA count.|

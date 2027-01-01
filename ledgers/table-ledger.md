@@ -344,7 +344,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Busan Pork Soup | Busan Pork Soup | 191 | OPEN | No. 191 build | opening run — record the peg here |
 | Unlucky Day | Unlucky Day | 191 | OPEN | No. 191 build | opening run — record the peg here |
 | Fieldnotes | Fieldnotes | 192, 201 | SPENT | No. 192 build | opening run — record the peg here |
-| BŌTO | BŌTO | 192 | OPEN | No. 192 build | opening run — record the peg here |
+| BŌTO | BŌTO | 192, 211 | SPENT | No. 192 build | opening run — record the peg here |
 | The Daily Fiesta | The Daily Fiesta | 192 | OPEN | No. 192 build | opening run — record the peg here |
 | Canette Wine Club | Canette Wine Club | 192 | OPEN | No. 192 build | opening run — record the peg here |
 | Reference Room | Reference Room | 194 | OPEN | No. 194 build | second run of the venue logged as Reference Room Cafe (No. 164); peg: open, watches from S$5,000, F ZINE 2 Dec — editor to merge rows (SPENT after this run) |
@@ -362,7 +362,7 @@ diacritics folded) · Runs (issue numbers) · Status · Checked · Note.
 | Layali Turkish & Mediterranean Restaurant | Layali Turkish & Mediterranean Restaurant | 200 | OPEN | No. 200 build | opening run — record the peg here |
 | R Slice by Roberta’s | R Slice by Roberta’s | 200 | OPEN | No. 200 build | opening run — record the peg here |
 | Mochi Momo | Mochi Momo | 200 | OPEN | No. 200 build | opening run — record the peg here |
-| M Stand | M Stand | 201 | OPEN | No. 201 build | opening run — record the peg here |
+| M Stand | M Stand | 201, 211 | SPENT | No. 201 build | opening run — record the peg here |
 | Pierre Hermé Paragon | Pierre Hermé Paragon | 201 | OPEN | No. 201 build | opening run — record the peg here |
 | Greens & Grains | Greens & Grains | 201 | OPEN | No. 201 build | opening run — record the peg here |
 | MAiSEN | MAiSEN | 202 | OPEN | No. 202 build | opening run — record the peg here |

@@ -1,0 +1,253 @@
+{
+ "issue": 211,
+ "rounds": 3,
+ "reviewer": "fresh subagent, no research context (tools/editor_brief.md verbatim; given only build/book.txt)",
+ "pages": [
+  {
+   "page": 3,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "Trump has raised the US tariff on Canadian cars to 35% and for the first time put it on core parts, which threatens an industry the two countries run as one; Canada objects, no start date is set and talks resume this weekend.",
+   "weakest": "Held since No. 205, now settled: the New Year truce took effect...",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 4,
+   "desk": "The World",
+   "keep_reading": 4,
+   "says": "After almost 49 years, UN peacekeepers have begun a year-long withdrawal from southern Lebanon, which leaves the Lebanese army alone on the Blue Line while Israeli strikes continue.",
+   "weakest": "\"Our personnel are expected to start returning next January...\" (said in October, so 'next January' now reads as 2028)",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 5,
+   "desk": "Singapore",
+   "keep_reading": 3,
+   "says": "A hacker stole data on about 8,700 Singapore Counselling Centre clients, including therapy records for 780, in the latest of a string of local data thefts.",
+   "weakest": "The regulators' weekend advice is plain: keep a second way to pay, such as PayNow, NETS, a card or cash. Maybank's web banking, shut since Christmas...",
+   "verdict": "rework",
+   "reason": "The last paragraph drifts into police e-services, Thomson Medical and a Maybank outage the page never explains, so the counselling story gets lost. Cut it back to the breach and what clients should do, or explain the Maybank outage and say how it connects.",
+   "fixed": "Cut the drifting paragraph on other breaches and Maybank; replaced with what the centre did and three steps for clients; fixed a garbled sentence after the first recheck.",
+   "recheck": 4
+  },
+  {
+   "page": 6,
+   "desk": "The Atelier",
+   "keep_reading": 3,
+   "says": "A doormat's lifespan depends on its backing: cheap coir wears out fast, the rubber-dammed WaterHog lasts, and backless Maine rope mats have nothing to rot.",
+   "weakest": "Kleen-Tex, also LaGrange, invented the washable rubber-backed mat for rental laundries and now makes in Austria, Poland, South Africa and Thailand, with over 660 staff.",
+   "verdict": "rework",
+   "reason": "The headline promises a story about M+A Matting and the WaterHog, but the page is a three-tier buyer's guide padded with company histories, a 1999 patent and Changi rainfall. Lead with the buying advice for a wet Singapore corridor and cut the trivia.",
+   "fixed": "New headline and opening as buying advice for a wet corridor; cut Kleen-Tex, company history, Custom Cordage story and rainfall trivia.",
+   "recheck": 4
+  },
+  {
+   "page": 7,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "China has published its first draft national AI law, which lets Beijing retaliate against countries that restrict it on AI and which arrives the same weekend a US ban on advanced chip sales to China takes effect.",
+   "weakest": "The translation drew three points on Hacker News on New Year's Day.",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 8,
+   "desk": "Technology",
+   "keep_reading": 4,
+   "says": "A Singapore company has released a free AI model that runs on one home graphics card and is good at code but guesses on facts, and its blueprint looks almost identical to Alibaba's Qwen.",
+   "weakest": "No news outlet had reported it by 1 January.",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 9,
+   "desk": "The Kit",
+   "keep_reading": 4,
+   "says": "Oura's revised listing papers show the smart ring now makes a profit, mostly because buyers pay a monthly membership, but the share price is still blank after investors balked at the valuation.",
+   "weakest": "Reddit refused this desk.",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 10,
+   "desk": "The Good Life",
+   "keep_reading": 3,
+   "says": "Rolex's 2027 prices raise steel models by about 10 to 16 per cent and leave gold flat, which shrinks the gap between dealer and resale prices.",
+   "weakest": "Held since No. 210, now settled: Rolex's 2027 list: live on rolex.com in Germany (25 prices checked by Uhren-Nerd)...",
+   "verdict": "rework",
+   "reason": "The page repeats itself: the Germany check and Daytona price come up in the dek, the lead and again in the closing box, and the third paragraph is a long list of prices country by country. Keep three or four prices that show the pattern, drop the repeated box, and make the US$241 figure readable without working it out.",
+   "fixed": "Cut the country-by-country list to the steel-up/gold-flat pattern, folded the repeated held box into one sentence, spelled out the US$241 comparison and what the resale gap means for a buyer.",
+   "recheck": 4
+  },
+  {
+   "page": 11,
+   "desk": "Screen & Sound",
+   "keep_reading": 4,
+   "says": "North American cinemas passed US$10bn in 2026 for the first time since 2019, while China's takings fell by a third against the Ne Zha 2 year.",
+   "weakest": "against RMB337 million a year earlier (single-sourced).",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 12,
+   "desk": "The Family Desk",
+   "keep_reading": 3,
+   "says": "A Fordham study of 12-year-olds found that closeness to teachers raises motivation only a little, and only by improving pupils' self-control and judgement, just as Singapore's Secondary One pupils start school.",
+   "weakest": "A teacher-training trial that moved no one's motivation would undercut it.",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 13,
+   "desk": "The Family Desk",
+   "keep_reading": 3,
+   "says": "A Beijing study found that 12-year-olds' beliefs about stress drift towards their best friend's over a year, though mindset research has oversold its effects before.",
+   "weakest": "The authors come from Beijing Normal, Shanghai Jiao Tong, Virginia, Duke, UCL, Pennsylvania and Mount Sinai.",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 14,
+   "desk": "The Macro Desk",
+   "keep_reading": 2,
+   "says": "The US jobs report on 8 January will show whether the Fed raises rates again, with knock-on effects for four holdings the desk tracks.",
+   "weakest": "The Four box: \"Last week's lean, steady, held its US$180 floor but drifted lower: half right. Lean: flat to lower...\"",
+   "verdict": "rework",
+   "reason": "Most of the page is 'The Four', which assumes the reader knows what VWRA, PIMCO Income and AGGU are, what a 'lean' is and why these four are tracked, and it never explains any of them. Add one line that introduces the four and the lean system, and cut the scoreboard jargon.",
+   "fixed": "Added a plain-words paragraph introducing VWRA, PIMCO Income, gold and bitcoin and what a weekly Lean is; cut the Scoreboard strip to one line and dropped AGGU.",
+   "recheck": 3
+  },
+  {
+   "page": 15,
+   "desk": "The Macro Desk",
+   "keep_reading": 3,
+   "says": "By Shiller's measure, US shares now pay almost no extra reward over inflation-protected bonds, the thinnest margin in about two decades, though forward earnings estimates look less stretched.",
+   "weakest": "The Call · A Real-Rate Shock, Held Since No. 162 ... The expected-inflation test is retired, at 2.20 far from its 2.50 trigger.",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 16,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Competitive Scrabble is a global memory sport, and a 16-year-old Indian player has just won its new elite Summit Cup in Malta.",
+   "weakest": "The pull quote repeating \"He doesn't speak French at all, he just learnt the words.\"",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 17,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 3,
+   "says": "Serious Scrabble kit runs from a US$70 board to a US$430 heirloom set, but the real change is Macondo, a free engine that now trains the best players.",
+   "weakest": "Mitch Poplack 3D-prints tiles to order by email.",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 18,
+   "desk": "The Rabbit Hole",
+   "keep_reading": 4,
+   "says": "Here is how to start playing competitive Scrabble in Singapore: which clubs to join, what it costs, a 90-day plan, and a local organiser's plan for a festival at Marina Bay Sands in 2030.",
+   "weakest": "Reddit's r/scrabble refused our fetch.",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 19,
+   "desk": "Fitness",
+   "keep_reading": 4,
+   "says": "People who start Ozempic-class drugs lose weight but walk no more than similar people who don't, so exercise has to be planned deliberately.",
+   "weakest": "In months 7 to 12 the gap was 48 steps a day (95 per cent confidence interval, 209 fewer to 113 more), which rules out any rise above 113 steps",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 20,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "From 29 January, Japan's arrival card adds a yes-or-no question asking whether you intend to obey Japanese law, and answering no means an interview with an officer.",
+   "weakest": "Held since No. 205, now settled: the question starts on 29 January, on three secondary reports that agree.",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 21,
+   "desk": "The Travel Desk",
+   "keep_reading": 3,
+   "says": "SIA is keeping all its older 777s flying because engine trouble has delayed the 777-9s that are meant to carry its new cabins.",
+   "weakest": "Two readers replied. One, Barry Chong, spent his comment on the new Business seat's grey and neon-yellow colours...",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 22,
+   "desk": "The Travel Desk",
+   "keep_reading": 4,
+   "says": "This year Sapporo's Snow Festival (4 to 11 February) falls inside a winter art triennial, but SQ660 drops to three flights a week and Chinese New Year adds to the crowds, so go early and book a spare night.",
+   "weakest": "It began in 1950 with six statues by school pupils on a city snow dump. (reads as if it means the art festival)",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 23,
+   "desk": "The Travel Desk",
+   "keep_reading": 3,
+   "says": "Otaru's lantern-lit canal walk overlaps the Sapporo festival, and the page adds skiing at Teine, hot springs, miso ramen and costs for a family trip.",
+   "weakest": "The Chatter · What Sapporo Voted For In Snow (a box about last year's Sapporo sculpture vote)",
+   "verdict": "rework",
+   "reason": "The headline is Otaru, but Otaru gets two paragraphs and the Chatter, Sceptic and cost table are all about Sapporo. Either retitle it as the rest-of-the-trip page or give the boxes an Otaru angle.",
+   "fixed": "Retitled as the rest-of-the-trip page (Otaru, Teine and the table) so the Sapporo boxes sit under it; fixed the ambiguous 1950 sentence on p22.",
+   "recheck": 3
+  },
+  {
+   "page": 24,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "AnimeJapan moves to Osaka on 27 and 28 March, the same weekend the sumo tournament ends there, and the page lists Singapore and regional events worth booking through March.",
+   "weakest": "Under an hour away in Nara, the Shuni-e rite... (it appears again in the listings below)",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 25,
+   "desk": "The Diary",
+   "keep_reading": 3,
+   "says": "Little Farms has opened BŌTO, a dry-aged fish grill in Tanglin Mall, which is too new to review, and Shanghai's M Stand café plans a second outlet on Orchard Road.",
+   "weakest": "Too new to call: BŌTO Grill & Wine Bar / Check the hours: BŌTO / Second outlet coming: M Stand / Not halal-certified: M Stand",
+   "verdict": "rework",
+   "reason": "The page says the same things twice: 'too new to call' and 'check the hours' come up in the text, the Sceptic and again in the closing tags, and the M Stand item leans on 'first ran in No. 201. The new peg'. Cut the repeated tag strip and explain M Stand without house jargon.",
+   "fixed": "Removed the repeated tag strip, rewrote M Stand without house jargon, gave the Sceptic new ground (no ageing times or fish origins stated).",
+   "recheck": 4
+  },
+  {
+   "page": 26,
+   "desk": "The Long Read",
+   "keep_reading": 5,
+   "says": "From 1 January, Vietnam holds village rice liquor to the same methanol limit as factory spirit while the tax on legal bottles rises every year, in a country where most alcohol is never recorded.",
+   "weakest": "The jug now answers to the same table as the factory bottle, in the season when it sells most",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 27,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "Vietnam is also abolishing liquor licences, which were mostly ignored anyway, at the same time as it tightens the chemistry test and the tax, and the consultation left open who the rules really reach.",
+   "weakest": "The pull quote repeating \"Vietnam is dropping the permit to distil in the same season it raises the chemistry test and the tax.\"",
+   "verdict": "pass",
+   "reason": ""
+  },
+  {
+   "page": 28,
+   "desk": "The Long Read",
+   "keep_reading": 4,
+   "says": "French Indochina's ban on village stills bred contraband and colonial Korea's licence-and-tax regime killed home brewing; Vietnam is trying a third way that will likely leave only branded villages standing.",
+   "weakest": "In 1918 Korea had 375,757 licensed home brewers; by 1932 it had one... The home licence was abolished in 1934",
+   "verdict": "pass",
+   "reason": ""
+  }
+ ]
+}

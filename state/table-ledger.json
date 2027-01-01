@@ -3242,9 +3242,10 @@
       "venue": "BŌTO",
       "key": "BŌTO",
       "runs": [
-        192
+        192,
+        211
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 192 build",
       "note": "opening run — record the peg here"
     },
@@ -3424,9 +3425,10 @@
       "venue": "M Stand",
       "key": "M Stand",
       "runs": [
-        201
+        201,
+        211
       ],
-      "status": "OPEN",
+      "status": "SPENT",
       "checked": "No. 201 build",
       "note": "opening run — record the peg here"
     },
@@ -3711,7 +3713,7 @@
       "note": "opening run — record the peg here"
     }
   ],
-  "barred_for_issue": 211,
+  "barred_for_issue": 212,
   "barred": [
     "Assaggi (Neil Road)",
     "Kuro Kare (Havelock II)",
@@ -3892,12 +3894,10 @@
     "Thunder Chicken",
     "Little NOLA",
     "Fieldnotes",
+    "BŌTO",
     "1910 Bistro",
     "OverEasy",
-    "Konditori",
-    "JPOT",
-    "All Things Hainanese",
-    "Curry Kong",
+    "M Stand",
     "Chi Spacca",
     "Tutto",
     "Orus",
